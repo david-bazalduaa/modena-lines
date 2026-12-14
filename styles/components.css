@@ -318,7 +318,7 @@
   font-weight: 600;
 }
 
-/* ── CHESSREPS TRAINING DECK MODES WIDGET ── */
+/* ── TRAINING DECK MODES WIDGET ── */
 .training-deck-widget {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
@@ -1667,7 +1667,7 @@ body.modal-open {
 }
 
 /* ============================================================
-   CHESSREPS-STYLE STUDY BOTTOM CONTROL BAR & MODE POPOVER MODAL
+   STUDY BOTTOM CONTROL BAR & MODE POPOVER MODAL
    ============================================================ */
 
 .study-bottom-bar,

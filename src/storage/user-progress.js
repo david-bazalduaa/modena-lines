@@ -148,7 +148,10 @@ class UserProgress {
     progressRepository.saveProgress(this.state, this.currentUser, options);
   }
 
-  getLineStat(lineId) {
+  /**
+   * Internal write helper: ensures a mutable stat entry exists in state.lineStats.
+   */
+  _ensureLineStat(lineId) {
     if (!this.state.lineStats[lineId]) {
       this.state.lineStats[lineId] = {
         completed: false,
@@ -161,9 +164,27 @@ class UserProgress {
   }
 
   /**
-   * Evaluates and updates the daily practice streak based on calendar activity.
+   * Pure read-only accessor for line stats. Does NOT pollute state.lineStats
+   * with empty records when inspecting unplayed lines across the 3,500+ line catalog.
    */
-  checkAndUpdateDailyStreak() {
+  getLineStat(lineId) {
+    const existing = lineId ? this.state.lineStats[lineId] : null;
+    if (existing) {
+      return existing;
+    }
+    return {
+      completed: false,
+      attempts: 0,
+      accuracy: 100,
+      mistakes: 0
+    };
+  }
+
+  /**
+   * Evaluates and updates the daily practice streak based on calendar activity.
+   * @param {boolean} [skipSave=false] - Skip standalone save when caller persists immediately after.
+   */
+  checkAndUpdateDailyStreak(skipSave = false) {
     if (!this.state.streakData) {
       this.state.streakData = {
         currentDailyStreak: 0,
@@ -197,7 +218,9 @@ class UserProgress {
     }
 
     this.state.updatedAt = new Date().toISOString();
-    this.save();
+    if (!skipSave) {
+      this.save();
+    }
     return this.state.streakData.currentDailyStreak;
   }
 
@@ -222,7 +245,7 @@ class UserProgress {
 
   recordAttempt(lineId) {
     const nowIso = new Date().toISOString();
-    const st = this.getLineStat(lineId);
+    const st = this._ensureLineStat(lineId);
     st.attempts = (st.attempts || 0) + 1;
     st.lastAttemptedAt = nowIso;
     st.updatedAt = nowIso;
@@ -230,38 +253,44 @@ class UserProgress {
     this.state.totalAttempts = (this.state.totalAttempts || 0) + 1;
     this.state.updatedAt = nowIso;
 
-    this.checkAndUpdateDailyStreak();
+    this.checkAndUpdateDailyStreak(true);
     this.save();
     this.notifySubscribers();
   }
 
   getLineAttempts(lineId) {
     if (!lineId) return 0;
-    const st = this.getLineStat(lineId);
-    return st.attempts || 0;
+    const st = this.state.lineStats[lineId];
+    return st ? (st.attempts || 0) : 0;
   }
 
   getSubCourseAttempts(subCourseLines = []) {
     if (!Array.isArray(subCourseLines) || subCourseLines.length === 0) return 0;
-    return subCourseLines.reduce((total, line) => {
-      if (!line || !line.id) return total;
-      const st = this.getLineStat(line.id);
-      return total + (st.attempts || 0);
-    }, 0);
+    let total = 0;
+    for (let i = 0; i < subCourseLines.length; i++) {
+      const item = subCourseLines[i];
+      const lineId = typeof item === 'string' ? item : (item && item.id);
+      if (!lineId) continue;
+      const st = this.state.lineStats[lineId];
+      if (st && st.attempts) total += st.attempts;
+    }
+    return total;
   }
 
   getSubCourseAccuracy(subCourseLines = []) {
     if (!Array.isArray(subCourseLines) || subCourseLines.length === 0) return 100;
     let sum = 0;
     let count = 0;
-    subCourseLines.forEach((line) => {
-      if (!line || !line.id) return;
-      const st = this.getLineStat(line.id);
+    for (let i = 0; i < subCourseLines.length; i++) {
+      const item = subCourseLines[i];
+      const lineId = typeof item === 'string' ? item : (item && item.id);
+      if (!lineId) continue;
+      const st = this.state.lineStats[lineId];
       if (st && (st.attempts > 0 || st.completed)) {
         sum += (st.accuracy !== undefined ? st.accuracy : 100);
         count++;
       }
-    });
+    }
     return count > 0 ? Math.round(sum / count) : 100;
   }
 
@@ -271,7 +300,7 @@ class UserProgress {
 
   recordMistake(lineId) {
     const nowIso = new Date().toISOString();
-    const st = this.getLineStat(lineId);
+    const st = this._ensureLineStat(lineId);
     st.mistakes = (st.mistakes || 0) + 1;
     st.updatedAt = nowIso;
     this.state.updatedAt = nowIso;
@@ -293,7 +322,7 @@ class UserProgress {
 
   markCompleted(lineId, totalMoves) {
     const nowIso = new Date().toISOString();
-    const st = this.getLineStat(lineId);
+    const st = this._ensureLineStat(lineId);
     st.completed = true;
     const mistakes = st.mistakes || 0;
     const moves = totalMoves && totalMoves > 0 ? totalMoves : 1;
@@ -304,7 +333,7 @@ class UserProgress {
     st.updatedAt = nowIso;
     this.state.updatedAt = nowIso;
 
-    this.checkAndUpdateDailyStreak();
+    this.checkAndUpdateDailyStreak(true);
     // Immediate save for line mastery to guarantee zero progress loss across devices
     this.save({ immediate: true });
     this.notifySubscribers();
@@ -321,11 +350,12 @@ class UserProgress {
     let accCount = 0;
 
     const linesList = allLines || [];
-    linesList.forEach(line => {
-      const isCompleted = this.isLineCompleted(line);
-      if (isCompleted) completedCount++;
+    for (let i = 0; i < linesList.length; i++) {
+      const line = linesList[i];
+      const lineId = typeof line === 'string' ? line : (line && line.id);
+      if (this.isLineCompleted(line)) completedCount++;
 
-      const st = this.state.lineStats[line.id];
+      const st = lineId ? this.state.lineStats[lineId] : null;
       if (st) {
         attemptsTotal += (st.attempts || 0);
         if (st.accuracy !== undefined && (st.attempts > 0 || st.completed)) {
@@ -333,7 +363,7 @@ class UserProgress {
           accCount++;
         }
       }
-    });
+    }
 
     this.state.completedCount = completedCount;
     this.state.totalAttempts = attemptsTotal;

@@ -2,6 +2,7 @@
    TRAINER VIEW (DIRECT COURSE BOARD & UNIFIED MOVE ENGINE)
    ============================================================ */
 
+import { Chess } from 'chess.js';
 import { APP_CONFIG } from '../config/settings.js';
 import {
   createChessgroundBoard,
@@ -29,13 +30,22 @@ export function stripEmojis(str) {
   return str.replace(/[\u{1F300}-\u{1F9FF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{1F600}-\u{1F64F}\u{1F680}-\u{1F6FF}\u{1F900}-\u{1F9FF}\u{1F1E6}-\u{1F1FF}]/gu, '').trim();
 }
 
+function escapeOptionHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 export class TrainerView {
   constructor() {
     this.currentCourse = null;
     this.currentSubCourse = null;
     this.currentLine = null;
     this.moveIndex = 0;
-    this.game = new Chess();
+    const ChessCtor = typeof Chess === 'function' ? Chess : globalThis.Chess;
+    this.game = new ChessCtor();
     this.board = null;
     this.toastTimer = null;
     
@@ -45,9 +55,13 @@ export class TrainerView {
     this.streakScore = 0;
     this.blindPool = [];
 
-    // Active CPU turn and glide animation guard
+    // Active CPU turn, glide animation guard & async session token
     this.isBlackAnimating = false;
     this.opponentMoveTimeout = null;
+    this.blindNextLineTimer = null;
+    this.blindEndTimer = null;
+    this._sessionToken = 0;
+    this._resizeFrame = null;
 
     // Multi-Premove Ordered Queue State Engine
     this.premoveQueue = []; // Ordered array of { from, to, promo }
@@ -274,12 +288,13 @@ export class TrainerView {
   }
 
   /**
-   * Evaluates if White faces an ambiguous branching point and conditionally applies pulsing visual hints.
-    * Runs universally across ALL training modes (Learn, Practice, Drill, Arena) when true ambiguity exists.
+   * Evaluates if the active player faces an ambiguous branching point and conditionally applies pulsing visual hints.
+   * Runs universally across ALL training modes (Learn, Practice, Drill, Arena) and both sides (White & Black).
    */
   checkAndApplyAmbiguityHint() {
     if (!this.currentLine || this.moveIndex >= this.currentLine.moves.length) return;
-    if (this.game.turn() !== 'w') return;
+    const playerColor = this.getPlayerColor();
+    if (this.game.turn() !== playerColor[0]) return;
 
     const activePool = this.currentSubCourse || this.currentCourse;
     const subCourseLines = activePool ? (activePool.lines || []) : [];
@@ -290,7 +305,7 @@ export class TrainerView {
       this.moveIndex,
       subCourseLines,
       moveHistory,
-      this.getPlayerColor()
+      playerColor
     );
 
     if (isAmbiguous) {
@@ -484,11 +499,17 @@ export class TrainerView {
     }
 
     if (typeof window !== 'undefined') {
-      $(window).on('resize orientationchange', () => {
-        if (this.board && typeof this.board.resize === 'function') {
-          this.board.resize();
-        }
-      });
+      $(window)
+        .off('resize.trainer orientationchange.trainer')
+        .on('resize.trainer orientationchange.trainer', () => {
+          if (this._resizeFrame) return;
+          this._resizeFrame = requestAnimationFrame(() => {
+            this._resizeFrame = null;
+            if (this.board && typeof this.board.resize === 'function') {
+              this.board.resize();
+            }
+          });
+        });
     }
   }
 
@@ -602,14 +623,30 @@ export class TrainerView {
   }
 
   /**
-   * Cleans up active training session timers, streaks, and premoves upon route exit.
+   * Cancels all pending async timers (auto-advance, opponent delay, blind streak transitions).
    */
-  teardownActiveSession() {
+  clearPendingTimers() {
     this.cancelAutoAdvance();
     if (this.opponentMoveTimeout) {
       clearTimeout(this.opponentMoveTimeout);
       this.opponentMoveTimeout = null;
     }
+    if (this.blindNextLineTimer) {
+      clearTimeout(this.blindNextLineTimer);
+      this.blindNextLineTimer = null;
+    }
+    if (this.blindEndTimer) {
+      clearTimeout(this.blindEndTimer);
+      this.blindEndTimer = null;
+    }
+  }
+
+  /**
+   * Cleans up active training session timers, streaks, and premoves upon route exit.
+   */
+  teardownActiveSession() {
+    this._sessionToken++;
+    this.clearPendingTimers();
     this.isBlackAnimating = false;
     this.clearPremove();
     this.isBlindStreak = false;
@@ -627,11 +664,8 @@ export class TrainerView {
    * Deterministically resets the training mode to default 'learn' on every sub-module entry.
    */
   loadSubCourse(subCourse, lineIndex = null, parentCourse = null) {
-    this.cancelAutoAdvance();
-    if (this.opponentMoveTimeout) {
-      clearTimeout(this.opponentMoveTimeout);
-      this.opponentMoveTimeout = null;
-    }
+    this._sessionToken++;
+    this.clearPendingTimers();
     this.isBlackAnimating = false;
     this.clearPremove();
 
@@ -686,19 +720,21 @@ export class TrainerView {
     if (!$select.length) return;
 
     const poolLines = this.getActivePoolLines();
-    $select.empty();
 
     if (this.currentMode === 'practice' && poolLines.length === 0) {
-      $select.append('<option value="" disabled selected>No learned lines unlocked</option>');
+      $select.html('<option value="" disabled selected>No learned lines unlocked</option>');
       return;
     }
 
-    poolLines.forEach((line, index) => {
+    const optionsHtml = [];
+    for (let index = 0; index < poolLines.length; index++) {
+      const line = poolLines[index];
       const isCompleted = userProgress.isLineCompleted(line);
-      const cleanName = stripEmojis(line.name);
+      const cleanName = escapeOptionHtml(stripEmojis(line.name));
       const label = `${cleanName} ${isCompleted ? '(Mastered)' : '(New)'}`;
-      $select.append(`<option value="${index}">${label}</option>`);
-    });
+      optionsHtml.push(`<option value="${index}">${label}</option>`);
+    }
+    $select.html(optionsHtml.join(''));
 
     if (this.currentLine) {
       const currentIdx = poolLines.findIndex(l => l.id === this.currentLine.id);
@@ -798,11 +834,8 @@ export class TrainerView {
    * and automated CPU opening move execution for Black defense repertoires.
    */
   initTrainingSession(targetLine = null, options = {}) {
-    this.cancelAutoAdvance();
-    if (this.opponentMoveTimeout) {
-      clearTimeout(this.opponentMoveTimeout);
-      this.opponentMoveTimeout = null;
-    }
+    const sessionToken = ++this._sessionToken;
+    this.clearPendingTimers();
     this.isBlackAnimating = false;
     this.clearPremove();
     $('#board').css('pointer-events', '');
@@ -821,6 +854,7 @@ export class TrainerView {
     this.moveIndex = 0;
 
     const onBoardReady = () => {
+      if (sessionToken !== this._sessionToken) return;
       if (this.board) {
         this.board.setFen('start');
         this.board.setOrientation(playerColor);
@@ -855,6 +889,7 @@ export class TrainerView {
 
         this.opponentMoveTimeout = setTimeout(() => {
           this.opponentMoveTimeout = null;
+          if (sessionToken !== this._sessionToken) return;
           this.playOpponentMove();
         }, APP_CONFIG.blackDelayMs || 300);
       } else {
@@ -1099,11 +1134,13 @@ export class TrainerView {
 
     const playerColor = this.getPlayerColor();
     if (this.game.turn() !== playerColor[0]) {
+      const sessionToken = this._sessionToken;
       this.isBlackAnimating = true;
       this.syncBoardState();
       if (this.opponentMoveTimeout) clearTimeout(this.opponentMoveTimeout);
       this.opponentMoveTimeout = setTimeout(() => {
         this.opponentMoveTimeout = null;
+        if (sessionToken !== this._sessionToken) return;
         this.playOpponentMove();
       }, APP_CONFIG.blackDelayMs || 300);
     }
@@ -1130,6 +1167,7 @@ export class TrainerView {
       return;
     }
 
+    const sessionToken = this._sessionToken;
     this.isBlackAnimating = true;
 
     const oppMoveData = this.currentLine.moves[this.moveIndex];
@@ -1154,6 +1192,9 @@ export class TrainerView {
     }
 
     const onComplete = () => {
+      // Abort stale animation completion if the user reset, switched lines, or exited view
+      if (sessionToken !== this._sessionToken) return;
+
       // 1. Resync FEN only if a multi-piece special move occurred (castling or promotion)
       if (this.board && (oppMoveData.san.includes('O-O') || oppMoveData.san.includes('='))) {
         this.board.setFen(this.game.fen());
@@ -1192,7 +1233,9 @@ export class TrainerView {
       }
 
       // 4. Asynchronously refresh peripheral UI decks (commentary, move tree) outside frame budget
-      requestAnimationFrame(() => this.updateUI());
+      requestAnimationFrame(() => {
+        if (sessionToken === this._sessionToken) this.updateUI();
+      });
 
       if (this.moveIndex >= this.currentLine.moves.length) {
         this.isBlackAnimating = false;
@@ -1208,6 +1251,7 @@ export class TrainerView {
         if (this.opponentMoveTimeout) clearTimeout(this.opponentMoveTimeout);
         this.opponentMoveTimeout = setTimeout(() => {
           this.opponentMoveTimeout = null;
+          if (sessionToken !== this._sessionToken) return;
           this.playOpponentMove();
         }, APP_CONFIG.blackDelayMs || 300);
       }
@@ -1256,7 +1300,11 @@ export class TrainerView {
         this.showToast(`Line Cleared! Continuing Survival Streak (${this.streakScore} ${lineUnit})!`, 'success');
       }
       this.updateUI();
-      setTimeout(() => {
+      const sessionToken = this._sessionToken;
+      if (this.blindNextLineTimer) clearTimeout(this.blindNextLineTimer);
+      this.blindNextLineTimer = setTimeout(() => {
+        this.blindNextLineTimer = null;
+        if (sessionToken !== this._sessionToken) return;
         this.pickNextBlindLine();
       }, 1000);
       return;
@@ -1265,11 +1313,6 @@ export class TrainerView {
     userProgress.markCompleted(this.currentLine.id, this.currentLine.totalHalfMoves / 2);
     if (this.currentLine) {
       this.completedInLoop.add(this.currentLine.id);
-    }
-
-    // Immediately trigger reactive header update
-    if (window.appInstance && typeof window.appInstance.updateHeaderMetrics === 'function') {
-      window.appInstance.updateHeaderMetrics();
     }
 
     this.renderVariationDropdown();
@@ -1293,7 +1336,11 @@ export class TrainerView {
     const lineUnit = finalScore === 1 ? 'Line' : 'Lines';
     this.showToast(`Streak Ended! Final Score: ${finalScore} ${lineUnit}. Resetting to 0.`, 'error');
 
-    setTimeout(() => {
+    const sessionToken = this._sessionToken;
+    if (this.blindEndTimer) clearTimeout(this.blindEndTimer);
+    this.blindEndTimer = setTimeout(() => {
+      this.blindEndTimer = null;
+      if (sessionToken !== this._sessionToken) return;
       if (confirm(`Streak Ended!\nFinal Survival Score: ${finalScore} ${lineUnit} Completed.\n\nYour streak has been reset to 0. Would you like to start a new streak run?`)) {
         this.streakScore = 0;
         this.pickNextBlindLine();
@@ -1313,11 +1360,9 @@ export class TrainerView {
   }
 
   stepPrev() {
-    this.cancelAutoAdvance();
-    if (this.opponentMoveTimeout) {
-      clearTimeout(this.opponentMoveTimeout);
-      this.opponentMoveTimeout = null;
-    }
+    this._sessionToken++;
+    this.clearPendingTimers();
+    this.isBlackAnimating = false;
     if (this.moveIndex > 0) {
       this.moveIndex--;
       if (this.game.history().length > 0) this.game.undo();
@@ -1331,11 +1376,9 @@ export class TrainerView {
   }
 
   stepNext() {
-    this.cancelAutoAdvance();
-    if (this.opponentMoveTimeout) {
-      clearTimeout(this.opponentMoveTimeout);
-      this.opponentMoveTimeout = null;
-    }
+    this._sessionToken++;
+    this.clearPendingTimers();
+    this.isBlackAnimating = false;
     if (this.currentLine && this.moveIndex < this.currentLine.moves.length) {
       const nextM = this.currentLine.moves[this.moveIndex];
       this.game.move(nextM.san);

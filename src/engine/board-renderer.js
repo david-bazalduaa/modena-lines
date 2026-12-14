@@ -24,16 +24,24 @@ export const SVG_PIECES = {
   bK: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45"><g fill="none" fill-rule="evenodd" stroke="#1b1c20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 11.63V6M20 8h5" stroke-linejoin="miter"/><path d="M22.5 25c4.5 0 8-3.5 8-8 0-3-2.5-6-5.5-7h-5C17 11 14.5 14 14.5 17c0 4.5 3.5 8 8 8z" fill="#2d3038"/><path d="M11.5 37c5.5 3.5 16.5 3.5 22 0v-7s9-4.5 6-10.5c-4-1-5 2.5-7.5 2-3.5-.5-4-5-9.5-5s-6 4.5-9.5 5c-2.5.5-3.5-3-7.5-2-3 6 6 10.5 6 10.5v7z" fill="#2d3038"/><path d="M11.5 30c5.5-3 16.5-3 22 0M11.5 33.5c5.5-3 16.5-3 22 0M11.5 37c5.5-3 16.5-3 22 0" stroke="#ffffff" opacity="0.3"/></g></svg>`
 };
 
+// Precompute SVG data URIs once to avoid repeating encodeURIComponent() on every render
+const PIECE_DATA_URI_CACHE = Object.fromEntries(
+  Object.entries(SVG_PIECES).map(([k, svg]) => [
+    k,
+    'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg)
+  ])
+);
+
+const MINI_BOARD_HTML_CACHE = new Map();
+const MAX_MINI_BOARD_CACHE_ENTRIES = 256;
+
 /**
- * Generates data URI for embedded SVG piece graphic.
+ * Returns cached data URI for embedded SVG piece graphic.
  * @param {string} piece - Piece code like 'wP', 'bN'
  * @returns {string} data URI string
  */
 export function getPieceDataURI(piece) {
-  if (SVG_PIECES[piece]) {
-    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(SVG_PIECES[piece]);
-  }
-  return '';
+  return PIECE_DATA_URI_CACHE[piece] || '';
 }
 
 /**
@@ -99,27 +107,32 @@ export function parseFENPosition(fen) {
  * @returns {string}
  */
 export function generateMiniBoardHTML(fen) {
+  const cacheKey = (fen || 'start').split(' ')[0];
+  const cached = MINI_BOARD_HTML_CACHE.get(cacheKey);
+  if (cached) return cached;
+
   try {
-    let boardArr;
-    if (typeof Chess !== 'undefined') {
-      try { boardArr = new Chess(fen).board(); } catch (e) { boardArr = parseFENPosition(fen); }
-    } else {
-      boardArr = parseFENPosition(fen);
-    }
-    let html = '<div class="mini-board-grid">';
+    const boardArr = parseFENPosition(fen);
+    const parts = ['<div class="mini-board-grid">'];
     for (let r = 0; r < 8; r++) {
+      const row = boardArr[r];
       for (let c = 0; c < 8; c++) {
-        const piece = boardArr && boardArr[r] && boardArr[r][c];
+        const piece = row && row[c];
         const sqClass = (r + c) % 2 === 0 ? 'mini-sq light' : 'mini-sq dark';
-        let pieceImg = '';
         if (piece && piece.type) {
           const pieceCode = (piece.color === 'w' ? 'w' : 'b') + piece.type.toUpperCase();
-          pieceImg = `<img src="${getPieceDataURI(pieceCode)}" alt="${pieceCode}" draggable="false" />`;
+          parts.push(`<div class="${sqClass}"><img src="${PIECE_DATA_URI_CACHE[pieceCode] || ''}" alt="${pieceCode}" draggable="false" /></div>`);
+        } else {
+          parts.push(`<div class="${sqClass}"></div>`);
         }
-        html += `<div class="${sqClass}">${pieceImg}</div>`;
       }
     }
-    html += '</div>';
+    parts.push('</div>');
+    const html = parts.join('');
+    if (MINI_BOARD_HTML_CACHE.size >= MAX_MINI_BOARD_CACHE_ENTRIES) {
+      MINI_BOARD_HTML_CACHE.clear();
+    }
+    MINI_BOARD_HTML_CACHE.set(cacheKey, html);
     return html;
   } catch (err) {
     console.warn('[BoardRenderer] Error generating mini board HTML:', err);

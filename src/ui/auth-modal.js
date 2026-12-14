@@ -220,6 +220,26 @@ export class AuthModal {
 
 export const authModal = new AuthModal();
 
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function sanitizeAvatarUrl(url) {
+  if (!url || typeof url !== 'string') return '';
+  try {
+    const parsed = new URL(url, window.location.origin);
+    if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+      return escapeHtml(parsed.href);
+    }
+  } catch (e) {}
+  return '';
+}
+
 /**
  * Render Header User Profile / Auth Button Component.
  */
@@ -249,12 +269,14 @@ export function renderHeaderAuth(containerElement, user, onSignInClick) {
     });
   } else {
     // Logged In / Authenticated State
-    const displayName = user.displayName || user.email.split('@')[0] || 'Grandmaster';
-    const initials = (displayName.charAt(0) || 'U').toUpperCase();
-    const photoURL = user.photoURL;
+    const rawDisplayName = user.displayName || (user.email ? user.email.split('@')[0] : '') || 'Grandmaster';
+    const displayName = escapeHtml(rawDisplayName);
+    const emailDisplay = escapeHtml(user.email || 'Cloud Account');
+    const initials = escapeHtml((rawDisplayName.charAt(0) || 'U').toUpperCase());
+    const safePhotoURL = sanitizeAvatarUrl(user.photoURL);
 
-    const avatarHTML = photoURL
-      ? `<img class="user-avatar-img" src="${photoURL}" alt="${displayName}" referrerpolicy="no-referrer" />`
+    const avatarHTML = safePhotoURL
+      ? `<img class="user-avatar-img" src="${safePhotoURL}" alt="${displayName}" referrerpolicy="no-referrer" />`
       : `<span class="user-avatar-initials">${initials}</span>`;
 
     $container.html(`
@@ -275,7 +297,7 @@ export function renderHeaderAuth(containerElement, user, onSignInClick) {
         <div id="user-profile-dropdown" class="user-profile-dropdown hidden">
           <div class="user-dropdown-header">
             <p class="dropdown-user-name">${displayName}</p>
-            <p class="dropdown-user-email">${user.email || 'Cloud Account'}</p>
+            <p class="dropdown-user-email">${emailDisplay}</p>
           </div>
           <div class="dropdown-sync-status">
             <span class="sync-status-indicator"></span>

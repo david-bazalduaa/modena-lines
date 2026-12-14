@@ -9,8 +9,11 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id) {
-          if (id.includes('firebase')) {
+          if (id.includes('node_modules/firebase') || id.includes('node_modules/@firebase')) {
             return 'firebase';
+          }
+          if (id.includes('node_modules/chessground') || id.includes('node_modules/chess.js')) {
+            return 'chess-engine';
           }
         }
       }

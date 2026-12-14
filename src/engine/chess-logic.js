@@ -4,10 +4,42 @@
 
 import { Chess } from 'chess.js';
 
+const processedLineCache = new WeakMap();
+const parsedTokensCache = new WeakMap();
+
+const BLACK_COURSE_IDS = new Set([
+  'pirc-defense',
+  'sicilian-defense',
+  'caro-kann',
+  'french-defense',
+  'kings-indian-defense',
+  'nimzo-indian-defense',
+  'slav-defense',
+  'scandinavian-defense',
+  'grunfeld-defense'
+]);
+
 export function parsePGN(pgn) {
+  if (!pgn || typeof pgn !== 'string') return [];
   return pgn
     .split(/\s+/)
     .filter(token => token !== '' && !/^\d+\.$/.test(token));
+}
+
+function getLineTokensFast(rawLine) {
+  if (!rawLine) return [];
+  if (Array.isArray(rawLine.moves) && rawLine.moves.length > 0) {
+    return rawLine.moves.map(m => (typeof m === 'string' ? m : m.san));
+  }
+  const cached = parsedTokensCache.get(rawLine);
+  if (cached && cached.pgn === rawLine.pgn) {
+    return cached.tokens;
+  }
+  const tokens = parsePGN(rawLine.pgn || '');
+  if (typeof rawLine === 'object') {
+    parsedTokensCache.set(rawLine, { pgn: rawLine.pgn, tokens });
+  }
+  return tokens;
 }
 
 export function normalizeMoves(rawMoves) {
@@ -34,29 +66,31 @@ export function normalizeMoves(rawMoves) {
 
 export function processLineData(rawLine) {
   if (!rawLine) return null;
+
+  if (typeof rawLine === 'object') {
+    const cached = processedLineCache.get(rawLine);
+    if (cached && cached.pgn === rawLine.pgn && cached.side === (rawLine.side || cached.side)) {
+      return cached;
+    }
+  }
+
   const rawMoves = parsePGN(rawLine.pgn || '');
   const normMoves = normalizeMoves(rawMoves);
   let side = rawLine.side;
   if (!side && rawLine.courseId) {
-    const blackCourseIds = [
-      'pirc-defense',
-      'sicilian-defense',
-      'caro-kann',
-      'french-defense',
-      'kings-indian-defense',
-      'nimzo-indian-defense',
-      'slav-defense',
-      'scandinavian-defense',
-      'grunfeld-defense'
-    ];
-    side = blackCourseIds.includes(rawLine.courseId) ? 'black' : 'white';
+    side = BLACK_COURSE_IDS.has(rawLine.courseId) ? 'black' : 'white';
   }
-  return {
+  const processed = {
     ...rawLine,
     side: side || 'white',
     moves: normMoves,
     totalHalfMoves: normMoves.length
   };
+
+  if (typeof rawLine === 'object') {
+    processedLineCache.set(rawLine, processed);
+  }
+  return processed;
 }
 
 
@@ -80,28 +114,32 @@ export function isAmbiguousBranch(currentLine, moveIndex, subCourseLines, moveHi
   const prevMoveCount = moveHistory ? moveHistory.length : moveIndex;
   const candidateMoves = new Set();
 
-  for (const rawLine of subCourseLines) {
-    const line = processLineData(rawLine);
-    if (!line.moves || line.moves.length <= moveIndex) continue;
+  for (let i = 0; i < subCourseLines.length; i++) {
+    const rawLine = subCourseLines[i];
+    const tokens = getLineTokensFast(rawLine);
+    if (tokens.length <= moveIndex) continue;
 
     // Verify if all prior moves match the played move history
     let matchesHistory = true;
     for (let m = 0; m < prevMoveCount; m++) {
-      const expectedMove = moveHistory && moveHistory[m] 
-        ? moveHistory[m] 
-        : (currentLine.moves[m] ? currentLine.moves[m].san : null);
-      if (!line.moves[m] || line.moves[m].san !== expectedMove) {
+      const expectedMove = moveHistory && moveHistory[m]
+        ? moveHistory[m]
+        : (currentLine.moves && currentLine.moves[m] ? currentLine.moves[m].san : null);
+      if (tokens[m] !== expectedMove) {
         matchesHistory = false;
         break;
       }
     }
 
-    if (matchesHistory && line.moves[moveIndex]) {
-      candidateMoves.add(line.moves[moveIndex].san);
+    if (matchesHistory && tokens[moveIndex]) {
+      candidateMoves.add(tokens[moveIndex]);
+      if (candidateMoves.size >= 2) {
+        return true;
+      }
     }
   }
 
-  return candidateMoves.size >= 2;
+  return false;
 }
 
 export function isAmbiguousWhiteBranch(currentLine, moveIndex, subCourseLines, moveHistory) {

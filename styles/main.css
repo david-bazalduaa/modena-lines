@@ -429,8 +429,39 @@ body {
     display: flex !important;
   }
 
-  #commentary-card {
+  #commentary-card,
+  #commentary-card.coach-card {
     order: 2;
+    height: 112px;
+    min-height: 112px;
+    max-height: 112px;
+    flex-shrink: 0;
+    padding: 0.85rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  #commentary-card .card-header {
+    margin-bottom: 0.45rem;
+    flex-shrink: 0;
+  }
+
+  #commentary-card .coach-commentary-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: none;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 0.35rem;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.45) transparent;
+  }
+
+  #commentary-card #commentary-text {
+    margin: 0;
+    line-height: 1.48;
   }
 
   #board-wrapper {

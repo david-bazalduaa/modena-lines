@@ -2,20 +2,67 @@
    DASHBOARD VIEW (COURSE CATALOG & SIDE-BASED FILTERING)
    ============================================================ */
 
-import { COURSES } from '../data/courses.js';
+import { COURSES, prefetchCourse } from '../data/courses.js';
 import { generateMiniBoardHTML } from '../engine/board-renderer.js';
 import { userProgress } from '../storage/user-progress.js';
 
-/**
- * Renders the main Course Catalog grid filtered by repertoire side ('white' | 'black').
- * @param {Function} onSelectCourse - Callback invoked when a course card is selected
- * @param {'white' | 'black'} activeColorFilter - Selected side filter
- * @param {Function} onSwitchFilter - Optional callback to switch filter programmatically
- */
+const courseSearchCache = new WeakMap();
+
+function getCourseSearchHaystack(course) {
+  if (!course) return '';
+  if (typeof course.searchIndex === 'string' && course.searchIndex.length > 0) {
+    return course.searchIndex;
+  }
+  const cached = courseSearchCache.get(course);
+  if (cached !== undefined) return cached;
+
+  const parts = [];
+  if (course.title) parts.push(course.title);
+  if (course.subtitle) parts.push(course.subtitle);
+  if (course.category) parts.push(course.category);
+  if (course.description) parts.push(course.description);
+
+  const collectLine = (line) => {
+    if (!line) return;
+    if (line.name) parts.push(line.name);
+    if (line.shortName) parts.push(line.shortName);
+    if (line.category) parts.push(line.category);
+    if (line.description) parts.push(line.description);
+    if (line.fullAnnotation) parts.push(line.fullAnnotation);
+    if (line.tag) parts.push(line.tag);
+    if (line.punishmentTag) parts.push(line.punishmentTag);
+    if (Array.isArray(line.tags)) parts.push(line.tags.join(' '));
+    if (line.annotations && typeof line.annotations === 'object') {
+      for (const val of Object.values(line.annotations)) {
+        if (val) parts.push(val);
+      }
+    }
+  };
+
+  if (Array.isArray(course.subCourses)) {
+    for (let i = 0; i < course.subCourses.length; i++) {
+      const sub = course.subCourses[i];
+      if (!sub) continue;
+      if (sub.title) parts.push(sub.title);
+      if (sub.description) parts.push(sub.description);
+      if (Array.isArray(sub.lines)) {
+        for (let j = 0; j < sub.lines.length; j++) collectLine(sub.lines[j]);
+      }
+    }
+  }
+  if (Array.isArray(course.lines)) {
+    for (let j = 0; j < course.lines.length; j++) collectLine(course.lines[j]);
+  }
+
+  const haystack = parts.join(' ').toLowerCase();
+  courseSearchCache.set(course, haystack);
+  return haystack;
+}
+
 /**
  * Pure helper function to test if a course matches a search query.
- * Matches against course title, subtitle, category, description, sub-course variations,
- * and individual line names, annotations, and tactical punishment tags (e.g. Checkmate, Greek Gift, Fork, Blunder, Gambit).
+ * Uses precomputed searchIndex for O(1) instant filtering across 55+ courses,
+ * with automatic fallback indexing for custom or dynamically constructed course objects.
  * @param {Object} course
  * @param {string} query
  * @returns {boolean}
@@ -24,52 +71,7 @@ export function matchesCourseQuery(course, query) {
   if (!course) return false;
   if (!query || !query.trim()) return true;
   const q = query.toLowerCase().trim();
-
-  // 1. Top-level course metadata
-  if (course.title && course.title.toLowerCase().includes(q)) return true;
-  if (course.subtitle && course.subtitle.toLowerCase().includes(q)) return true;
-  if (course.category && course.category.toLowerCase().includes(q)) return true;
-  if (course.description && course.description.toLowerCase().includes(q)) return true;
-
-  const testLine = (line) => {
-    if (!line) return false;
-    if (line.name && line.name.toLowerCase().includes(q)) return true;
-    if (line.shortName && line.shortName.toLowerCase().includes(q)) return true;
-    if (line.category && line.category.toLowerCase().includes(q)) return true;
-    if (line.description && line.description.toLowerCase().includes(q)) return true;
-    if (line.fullAnnotation && line.fullAnnotation.toLowerCase().includes(q)) return true;
-    if (line.tag && line.tag.toLowerCase().includes(q)) return true;
-    if (line.punishmentTag && line.punishmentTag.toLowerCase().includes(q)) return true;
-    if (Array.isArray(line.tags) && line.tags.some(t => t && t.toLowerCase().includes(q))) return true;
-    if (line.annotations && typeof line.annotations === 'object') {
-      for (const key of Object.keys(line.annotations)) {
-        if (line.annotations[key] && line.annotations[key].toLowerCase().includes(q)) return true;
-      }
-    }
-    return false;
-  };
-
-  // 2. Sub-course modules & lines inspection
-  const subCourses = Array.isArray(course.subCourses) ? course.subCourses : [];
-  for (const sub of subCourses) {
-    if (!sub) continue;
-    if (sub.title && sub.title.toLowerCase().includes(q)) return true;
-    if (sub.description && sub.description.toLowerCase().includes(q)) return true;
-
-    const lines = Array.isArray(sub.lines) ? sub.lines : [];
-    for (const line of lines) {
-      if (testLine(line)) return true;
-    }
-  }
-
-  // 3. Flat course lines fallback
-  if (Array.isArray(course.lines)) {
-    for (const line of course.lines) {
-      if (testLine(line)) return true;
-    }
-  }
-
-  return false;
+  return getCourseSearchHaystack(course).includes(q);
 }
 
 /**
@@ -167,32 +169,48 @@ export function renderDashboard(onSelectCourse, activeColorFilter = 'white', onS
     return;
   }
 
+  // Pre-build O(1) index map and batch all course cards into a single DOM write
+  const courseIndexMap = new Map();
+  for (let i = 0; i < courseList.length; i++) {
+    if (courseList[i] && courseList[i].id) {
+      courseIndexMap.set(courseList[i].id, i);
+    }
+  }
+
+  const cardsHtmlParts = [];
+
   // Render course cards for filtered repertoires with resilient error handling
   filteredCourses.forEach((course) => {
     try {
-      const originalCourseIndex = courseList.findIndex(c => c && c.id === course.id);
+      const originalCourseIndex = courseIndexMap.has(course.id)
+        ? courseIndexMap.get(course.id)
+        : courseList.indexOf(course);
       let completedCount = 0;
       let totalLines = 0;
 
-      // Safe calculation of completed lines and total lines
+      // Safe calculation of completed lines and total lines (supports lazy-loaded lineIds)
       if (course.subCourses && Array.isArray(course.subCourses)) {
         course.subCourses.forEach(sub => {
           if (!sub) return;
-          const lines = Array.isArray(sub.lines) ? sub.lines : [];
-          totalLines += lines.length;
-          lines.forEach(line => {
-            if (!line) return;
+          const items = (Array.isArray(sub.lines) && sub.lines.length > 0)
+            ? sub.lines
+            : (Array.isArray(sub.lineIds) ? sub.lineIds : []);
+          totalLines += items.length;
+          for (let i = 0; i < items.length; i++) {
+            const line = items[i];
+            if (!line) continue;
             try {
               if (userProgress && typeof userProgress.isLineCompleted === 'function') {
                 if (userProgress.isLineCompleted(line)) completedCount++;
               } else if (userProgress && typeof userProgress.getLineStat === 'function') {
-                const stat = userProgress.getLineStat(line.id);
+                const lineId = typeof line === 'string' ? line : line.id;
+                const stat = userProgress.getLineStat(lineId);
                 if (stat && stat.completed) completedCount++;
               }
             } catch (err) {
-              console.warn('[DashboardView] Progress calculation warning for line:', line.id, err);
+              console.warn('[DashboardView] Progress calculation warning for line:', line, err);
             }
-          });
+          }
         });
       } else if (course.lines && Array.isArray(course.lines)) {
         totalLines = course.lines.length;
@@ -222,7 +240,7 @@ export function renderDashboard(onSelectCourse, activeColorFilter = 'white', onS
         miniBoardHTML = '<div class="mini-board-grid"></div>';
       }
 
-      const cardHTML = `
+      cardsHtmlParts.push(`
         <div class="course-card" data-course-index="${originalCourseIndex}" data-course-id="${course.id || ''}">
           <div class="card-top-preview card-preview-board">
             <span class="course-badge">${course.category || 'Repertoire'}</span>
@@ -248,23 +266,34 @@ export function renderDashboard(onSelectCourse, activeColorFilter = 'white', onS
             <span>Explore Sub-Courses &rarr;</span>
           </button>
         </div>
-      `;
-      $grid.append(cardHTML);
+      `);
     } catch (courseRenderErr) {
       console.error('[DashboardView] Failed to render course card:', course, courseRenderErr);
-      const fallbackHTML = `
+      cardsHtmlParts.push(`
         <div class="course-card" data-course-id="${(course && course.id) || 'course'}">
           <div class="course-card-info">
             <h4>${(course && course.title) || 'Opening Repertoire'}</h4>
             <p>${(course && course.description) || 'Master your opening lines with structured practice.'}</p>
           </div>
         </div>
-      `;
-      $grid.append(fallbackHTML);
+      `);
     }
   });
 
-  $('.view-course-btn, .course-card').off('click').on('click', function (e) {
+  // Single batched DOM insertion to eliminate per-card layout thrashing
+  $grid.html(cardsHtmlParts.join(''));
+
+  // Event delegation on grid container: single listener instead of N*2 listeners + instant hover prefetch
+  $grid.off('click.courseSelect mouseenter.coursePrefetch touchstart.coursePrefetch');
+
+  $grid.on('mouseenter.coursePrefetch touchstart.coursePrefetch', '.course-card', function () {
+    const idx = $(this).data('course-index');
+    if (idx !== undefined && courseList[idx]) {
+      prefetchCourse(courseList[idx]);
+    }
+  });
+
+  $grid.on('click.courseSelect', '.course-card, .view-course-btn', function (e) {
     e.stopPropagation();
     const idx = $(this).data('course-index');
     if (idx !== undefined && onSelectCourse && courseList[idx]) {

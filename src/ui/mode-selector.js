@@ -1,5 +1,5 @@
 /* ============================================================
-   CHESSREPS TRAINING DECK MODES WIDGET & PROGRESSION RULES
+   TRAINING DECK MODES WIDGET & PROGRESSION RULES
    ============================================================ */
 
 export function renderModeDeck(containerId, course, userProgress, onSelectMode, activeModeId = 'learn', isPopover = false) {
@@ -9,14 +9,17 @@ export function renderModeDeck(containerId, course, userProgress, onSelectMode, 
   $container.empty();
 
   let learnedCount = 0;
-  const totalCount = course ? course.lines.length : 0;
+  const items = course
+    ? ((Array.isArray(course.lines) && course.lines.length > 0) ? course.lines : (Array.isArray(course.lineIds) ? course.lineIds : []))
+    : [];
+  const totalCount = items.length;
 
-  if (course && course.lines) {
-    course.lines.forEach(line => {
-      if (typeof userProgress.isLineCompleted === 'function' ? userProgress.isLineCompleted(line) : userProgress.getLineStat(line.id).completed) {
-        learnedCount++;
-      }
-    });
+  for (let i = 0; i < items.length; i++) {
+    const line = items[i];
+    const lineId = typeof line === 'string' ? line : line.id;
+    if (typeof userProgress.isLineCompleted === 'function' ? userProgress.isLineCompleted(line) : userProgress.getLineStat(lineId).completed) {
+      learnedCount++;
+    }
   }
 
   const isDrillUnlocked = learnedCount >= 1;

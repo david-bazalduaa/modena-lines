@@ -2,7 +2,7 @@
    MAIN APPLICATION ENTRY POINT & 3-LEVEL ROUTER (DOM ISOLATION)
    ============================================================ */
 
-import { COURSES, getAllLines } from './data/courses.js';
+import { COURSES, getAllLines, ensureSubCourseLoaded, prefetchCourse } from './data/courses.js';
 import { APP_CONFIG, PAYPAL_DONATE_URL } from './config/settings.js';
 import { userProgress } from './storage/user-progress.js';
 import { authService } from './services/auth-service.js';
@@ -24,6 +24,24 @@ class App {
     this.allLines = getAllLines();
     this.headerView = null;
     this.searchController = null;
+    this._navToken = 0;
+    this._progressUpdateFrame = null;
+  }
+
+  scheduleProgressRefresh(includeView = true) {
+    if (this._progressUpdateFrame) return;
+    const dispatch = () => {
+      this._progressUpdateFrame = null;
+      this.updateHeaderMetrics();
+      if (includeView) {
+        this.refreshCurrentView();
+      }
+    };
+    if (typeof requestAnimationFrame !== 'undefined') {
+      this._progressUpdateFrame = requestAnimationFrame(dispatch);
+    } else {
+      this._progressUpdateFrame = setTimeout(dispatch, 0);
+    }
   }
 
   init() {
@@ -34,29 +52,14 @@ class App {
     this.initAuth();
 
     // Subscribe to progress changes from local or cloud synchronization
-    // Batch and frame-pace expensive metric aggregations over all 271 lines
-    let progressUpdateFrame = null;
+    // Batch and frame-pace metric aggregations across the entire catalog
     userProgress.subscribe(() => {
-      if (progressUpdateFrame) return;
-      const dispatch = () => {
-        progressUpdateFrame = null;
-        this.updateHeaderMetrics();
-        this.refreshCurrentView();
-      };
-      if (typeof requestAnimationFrame !== 'undefined') {
-        progressUpdateFrame = requestAnimationFrame(dispatch);
-      } else {
-        progressUpdateFrame = setTimeout(dispatch, 0);
-      }
+      this.scheduleProgressRefresh(true);
     });
 
     // Listen to real-time line mastery events for frame-paced header pill updates
     window.addEventListener('line-mastered', () => {
-      if (typeof requestAnimationFrame !== 'undefined') {
-        requestAnimationFrame(() => this.updateHeaderMetrics());
-      } else {
-        this.updateHeaderMetrics();
-      }
+      this.scheduleProgressRefresh(false);
     });
 
     // Default initial route: render Level 1 Course Catalog View on both desktop & mobile
@@ -189,6 +192,7 @@ class App {
    * LEVEL 1: MAIN CATALOG VIEW (/catalog)
    */
   showCatalogView() {
+    this._navToken++;
     this.currentView = 'catalog';
     if (this.trainer && typeof this.trainer.teardownActiveSession === 'function') {
       this.trainer.teardownActiveSession();
@@ -246,6 +250,7 @@ class App {
    * LEVEL 2: SUB-COURSE SELECTION HUB (/course/:courseId)
    */
   showSubCourseHub(course) {
+    this._navToken++;
     this.currentView = 'subcourse';
     if (this.trainer && typeof this.trainer.teardownActiveSession === 'function') {
       this.trainer.teardownActiveSession();
@@ -259,6 +264,9 @@ class App {
       this.showCatalogView();
       return;
     }
+
+    // Prefetch the selected course's line chunks immediately so Level 3 opens in 0ms
+    prefetchCourse(this.selectedCourse);
 
     // Hide Level 1 Catalog & Level 3 Study View
     $('#dashboard-view').addClass('hidden').removeClass('active');
@@ -284,7 +292,8 @@ class App {
   /**
    * LEVEL 3: INTERACTIVE STUDY BOARD VIEW (/study/:subCourseId)
    */
-  showStudyView(subCourse = null) {
+  async showStudyView(subCourse = null) {
+    const navToken = ++this._navToken;
     this.currentView = 'study';
     $('body').addClass('study-active');
     $('#mobile-trainer-toolbar').removeClass('hidden');
@@ -296,16 +305,33 @@ class App {
     // Show Study Board
     $('#study-view').removeClass('hidden').addClass('active');
 
-    if (subCourse) {
-      this.selectedSubCourse = subCourse;
-      this.trainer.loadSubCourse(subCourse, null, this.selectedCourse);
-    } else if (!this.trainer.currentSubCourse) {
-      // Default to first subcourse of first course
+    let targetSub = subCourse;
+    if (!targetSub && !this.trainer.currentSubCourse) {
       if (COURSES.length > 0 && COURSES[0].subCourses && COURSES[0].subCourses.length > 0) {
         this.selectedCourse = COURSES[0];
-        this.selectedSubCourse = COURSES[0].subCourses[0];
-        this.trainer.loadSubCourse(this.selectedSubCourse, null, this.selectedCourse);
+        targetSub = COURSES[0].subCourses[0];
       }
+    }
+
+    if (targetSub) {
+      this.selectedSubCourse = targetSub;
+      if (!targetSub.lines || targetSub.lines.length === 0) {
+        $('#commentary-text').text('Loading repertoire lines...');
+        try {
+          await ensureSubCourseLoaded(targetSub);
+        } catch (err) {
+          console.error('[App] Failed to load sub-course lines:', err);
+          if (navToken === this._navToken) {
+            $('#commentary-text').text('Unable to load repertoire lines. Please try again.');
+          }
+          return;
+        }
+        // Guard against user navigating away while the chunk was loading
+        if (navToken !== this._navToken || this.currentView !== 'study') {
+          return;
+        }
+      }
+      this.trainer.loadSubCourse(targetSub, null, this.selectedCourse);
     } else if (this.trainer.board) {
       setTimeout(() => this.trainer.board.resize(), 50);
     }
@@ -321,10 +347,12 @@ class App {
     this.showSubCourseHub(course);
   }
 
-  startBlindStreakMode(subCourse, mode) {
-    this.showStudyView(subCourse);
-    this.trainer.startBlindStreak(subCourse, mode);
-    this.updateHeaderMetrics();
+  async startBlindStreakMode(subCourse, mode) {
+    await this.showStudyView(subCourse);
+    if (this.currentView === 'study' && this.selectedSubCourse === subCourse) {
+      this.trainer.startBlindStreak(subCourse, mode);
+      this.updateHeaderMetrics();
+    }
   }
 }
 

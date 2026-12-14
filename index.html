@@ -24,18 +24,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Chessground Base CSS -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/chessground@9/assets/chessground.base.css">
-
-  <!-- Modular Design System Stylesheets -->
+  <!-- Modular Design System Stylesheets (chessground.base.css is bundled via board.css) -->
   <link rel="stylesheet" href="./styles/variables.css">
   <link rel="stylesheet" href="./styles/main.css">
   <link rel="stylesheet" href="./styles/components.css">
   <link rel="stylesheet" href="./styles/board.css">
 
-  <!-- External Library Dependencies -->
-  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <!-- External Library Dependencies (deferred so HTML parsing & first paint are never blocked) -->
+  <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 </head>
 <body>
 
@@ -343,7 +339,7 @@
         </div>
       </div>
 
-      <!-- Right Column: Coach & ChessReps Mode Deck Panel -->
+      <!-- Right Column: Coach & Training Mode Deck Panel -->
       <div id="info-panel">
 
         <!-- Line Header & Variation Selector Card -->
@@ -372,7 +368,7 @@
           </div>
         </div>
 
-        <!-- ChessReps Interactive Mode Deck -->
+        <!-- Interactive Training Mode Deck -->
         <div id="trainer-mode-deck-card" class="panel-card">
           <div class="card-header" style="margin-bottom: 0.4rem;">
             <span class="card-icon">

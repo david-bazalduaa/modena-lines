@@ -20,20 +20,30 @@ export function renderSubCourseHub(course, userProgress, onSelectSubCourse, onBa
     let totalCourseLines = 0;
     let totalCourseMastered = 0;
 
-    subCourses.forEach(sub => {
-      if (!sub) return;
-      const lines = Array.isArray(sub.lines) ? sub.lines : [];
-      totalCourseLines += lines.length;
-      lines.forEach(line => {
-        if (!line) return;
+    // Single pass to compute per-subcourse and overall mastery stats (supports lazy-loaded lineIds)
+    const subStats = subCourses.map((sub) => {
+      if (!sub) return { total: 0, completed: 0 };
+      const items = (Array.isArray(sub.lines) && sub.lines.length > 0)
+        ? sub.lines
+        : (Array.isArray(sub.lineIds) ? sub.lineIds : []);
+      let subCompletedCount = 0;
+      for (let i = 0; i < items.length; i++) {
+        const line = items[i];
+        if (!line) continue;
         try {
-          if (userProgress && typeof userProgress.isLineCompleted === 'function' ? userProgress.isLineCompleted(line) : (userProgress && userProgress.getLineStat(line.id).completed)) {
-            totalCourseMastered++;
+          const lineId = typeof line === 'string' ? line : line.id;
+          if (userProgress && typeof userProgress.isLineCompleted === 'function'
+            ? userProgress.isLineCompleted(line)
+            : (userProgress && userProgress.getLineStat(lineId).completed)) {
+            subCompletedCount++;
           }
         } catch (e) {
           // ignore
         }
-      });
+      }
+      totalCourseLines += items.length;
+      totalCourseMastered += subCompletedCount;
+      return { total: items.length, completed: subCompletedCount };
     });
 
     const percentOverall = totalCourseLines > 0 ? Math.round((totalCourseMastered / totalCourseLines) * 100) : 0;
@@ -44,22 +54,11 @@ export function renderSubCourseHub(course, userProgress, onSelectSubCourse, onBa
     $('#subcourse-avg-accuracy').text(percentOverall + '%');
     $('#subcourse-grid-badge').text(`${subCourses.length} Sub-Course Modules`);
 
-    // Render Sub-Course Cards
-    subCourses.forEach((subCourse) => {
+    // Render Sub-Course Cards in a single batched DOM update
+    const cardsHtmlParts = [];
+    subCourses.forEach((subCourse, idx) => {
       try {
-        const lines = Array.isArray(subCourse.lines) ? subCourse.lines : [];
-        let subCompletedCount = 0;
-
-        lines.forEach(line => {
-          if (!line) return;
-          try {
-            if (userProgress && typeof userProgress.isLineCompleted === 'function' ? userProgress.isLineCompleted(line) : (userProgress && userProgress.getLineStat(line.id).completed)) {
-              subCompletedCount++;
-            }
-          } catch (e) {}
-        });
-
-        const subTotalLines = lines.length;
+        const { total: subTotalLines, completed: subCompletedCount } = subStats[idx];
         const subPercent = subTotalLines > 0 ? Math.round((subCompletedCount / subTotalLines) * 100) : 0;
 
         let miniBoardHTML = '';
@@ -69,7 +68,7 @@ export function renderSubCourseHub(course, userProgress, onSelectSubCourse, onBa
           miniBoardHTML = '<div class="mini-board-grid"></div>';
         }
 
-        const cardHTML = `
+        cardsHtmlParts.push(`
           <div class="course-card subcourse-card" data-subcourse-id="${subCourse.id || ''}">
             <div class="card-top-preview card-preview-board">
               <span class="course-badge">${subCourse.category || 'Repertoire'}</span>
@@ -95,20 +94,21 @@ export function renderSubCourseHub(course, userProgress, onSelectSubCourse, onBa
               <span>Train Sub-Course Module &rarr;</span>
             </button>
           </div>
-        `;
-        $grid.append(cardHTML);
+        `);
       } catch (subErr) {
         console.error('[SubCourseView] Error rendering subcourse card:', subErr);
       }
     });
+
+    $grid.html(cardsHtmlParts.join(''));
 
     // Bind Back Button
     $('#btn-back-to-catalog').off('click').on('click', () => {
       if (onBackToCatalog) onBackToCatalog();
     });
 
-    // Bind Card Click Events
-    $('.view-subcourse-btn, .subcourse-card').off('click').on('click', function (e) {
+    // Bind Card Click Events via delegation
+    $grid.off('click.subSelect').on('click.subSelect', '.view-subcourse-btn, .subcourse-card', function (e) {
       e.stopPropagation();
       const subId = $(this).data('subcourse-id');
       const matchedSub = subCourses.find(s => s && s.id === subId);
