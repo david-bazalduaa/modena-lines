@@ -122,7 +122,7 @@ export class EvalBarController {
     els.root.setAttribute('title', `Evaluation: ${label}`);
 
     if (els.whiteFill) {
-      els.whiteFill.style.height = `${whitePct}%`;
+      els.root.style.setProperty('--eval-white-pct', `${whitePct}%`);
     }
 
     // Place label on the advantaged side's end (bottom for White when normal, top when flipped)

@@ -1287,11 +1287,12 @@ body {
   #board-stage {
     order: 1 !important;
     display: flex !important;
-    align-items: stretch !important;
+    flex-direction: column !important;
+    align-items: center !important;
     justify-content: center !important;
     gap: 6px !important;
     width: 100% !important;
-    max-width: min(calc(100vw - 16px), 390px) !important;
+    max-width: min(calc(100vw - 20px), 390px, calc(100dvh - 275px)) !important;
     flex-shrink: 0 !important;
     margin: 0 auto !important;
   }
@@ -1299,7 +1300,7 @@ body {
   #board-wrapper {
     order: 1 !important;
     width: 100% !important;
-    max-width: min(calc(100vw - 50px), 356px, calc(100dvh - 250px)) !important;
+    max-width: min(calc(100vw - 20px), 390px, calc(100dvh - 275px)) !important;
     height: auto !important;
     aspect-ratio: 1 / 1 !important;
     padding: 6px !important;
