@@ -200,6 +200,8 @@ export function createChessgroundBoard(targetElement, options = {}) {
   const startFen = options.fen || 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
   const initialOrientation = options.orientation || 'white';
   const initialTurn = options.turnColor || (startFen.includes(' b ') ? 'black' : 'white');
+  const defaultAnimationEnabled = options.animationEnabled !== false;
+  const defaultAnimationDuration = options.animationDuration || 250;
 
   // Track active custom square highlight classes (hints, ambiguity, etc.)
   const customHighlights = new Map();
@@ -214,8 +216,8 @@ export function createChessgroundBoard(targetElement, options = {}) {
     disableContextMenu: true,
     blockTouchScroll: true,
     animation: {
-      enabled: options.animationEnabled !== false,
-      duration: options.animationDuration || 250
+      enabled: defaultAnimationEnabled,
+      duration: defaultAnimationDuration
     },
     highlight: {
       lastMove: options.highlightLastMove !== false,
@@ -290,8 +292,14 @@ export function createChessgroundBoard(targetElement, options = {}) {
       ground.set({
         fen: normalizedFen,
         turnColor: turn,
-        animation: { enabled: Boolean(animate) }
+        animation: { enabled: Boolean(animate), duration: defaultAnimationDuration }
       });
+
+      // Restore default animation config immediately so subsequent move() calls stay smooth
+      if (!animate && defaultAnimationEnabled && ground.state && ground.state.animation) {
+        ground.state.animation.enabled = true;
+        ground.state.animation.duration = defaultAnimationDuration;
+      }
     },
 
     /**
@@ -458,6 +466,10 @@ export function createChessgroundBoard(targetElement, options = {}) {
      */
     move(orig, dest) {
       if (!orig || !dest) return;
+      if (defaultAnimationEnabled && ground.state && ground.state.animation) {
+        ground.state.animation.enabled = true;
+        ground.state.animation.duration = defaultAnimationDuration;
+      }
       ground.move(orig, dest);
     },
 
