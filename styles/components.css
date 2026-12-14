@@ -521,6 +521,74 @@
   pointer-events: none;
 }
 
+/* ── Chapter Number Badge & Submodule Filter Pills ── */
+.chapter-number-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2;
+  padding: 0.22rem 0.62rem;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--bg-surface, #E0E5EC);
+  box-shadow: var(--shadow-extruded-sm);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--primary-accent-dark, #1E293B);
+}
+
+.chapter-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0.35rem 0.2rem 0.65rem;
+  margin-bottom: 0.6rem;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.chapter-filter-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.chapter-filter-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: var(--radius-pill, 9999px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  background: var(--bg-surface, #E0E5EC);
+  box-shadow: 3px 3px 6px rgba(163, 177, 198, 0.45), -3px -3px 6px rgba(255, 255, 255, 0.8);
+  color: var(--text-secondary, #4A5568);
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: box-shadow 0.16s ease, color 0.16s ease, transform 0.14s ease;
+}
+
+.chapter-filter-pill:hover {
+  color: var(--primary-accent-dark, #1E293B);
+  transform: translateY(-1px);
+}
+
+.chapter-filter-pill.active {
+  box-shadow: inset 3px 3px 6px rgba(163, 177, 198, 0.55), inset -3px -3px 6px rgba(255, 255, 255, 0.85);
+  color: var(--primary-accent-dark, #1E293B);
+}
+
+.chapter-pill-count {
+  font-size: 0.66rem;
+  font-weight: 800;
+  opacity: 0.72;
+}
+
 /* ── Clean Neumorphic Empty State Card ── */
 .empty-state-card {
   display: flex;

@@ -1572,7 +1572,10 @@ export class TrainerView {
       return;
     }
 
-    const subTitle = this.currentSubCourse ? stripEmojis(this.currentSubCourse.category || this.currentSubCourse.title) : 'Main Line';
+    const rawSubTitle = this.currentSubCourse ? stripEmojis(this.currentSubCourse.category || this.currentSubCourse.title) : 'Main Line';
+    const subTitle = (this.currentSubCourse && this.currentSubCourse.chapterNumber)
+      ? `Chapter ${this.currentSubCourse.chapterNumber} · ${rawSubTitle}`
+      : rawSubTitle;
     const activePool = this.currentSubCourse || this.currentCourse;
     const subCourseLines = activePool ? (activePool.lines || []) : [];
     const playerColor = this.getPlayerColor();
