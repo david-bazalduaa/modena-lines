@@ -579,11 +579,18 @@ cg-board square.highlight-ambiguity-hint {
     text-overflow: ellipsis;
   }
 
+  .mobile-streak-pills {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
   .mobile-streak-pill {
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    padding: 2px 9px;
+    padding: 2px 8px;
     border-radius: var(--radius-pill, 9999px);
     background: var(--bg-surface, #E0E5EC);
     box-shadow: 2px 2px 5px rgba(163, 177, 198, 0.45), -2px -2px 5px rgba(255, 255, 255, 0.78);
@@ -593,6 +600,12 @@ cg-board square.highlight-ambiguity-hint {
     font-variant-numeric: tabular-nums;
     color: var(--primary-accent, #334155);
     flex-shrink: 0;
+  }
+
+  .mobile-streak-best-pill {
+    color: var(--text-muted, #718096);
+    font-weight: 700;
+    box-shadow: inset 1.5px 1.5px 3px rgba(163, 177, 198, 0.42), inset -1.5px -1.5px 3px rgba(255, 255, 255, 0.75);
   }
 
   #eval-bar,

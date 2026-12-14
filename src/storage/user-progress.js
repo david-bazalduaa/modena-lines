@@ -298,6 +298,48 @@ class UserProgress {
     return this.state.totalAttempts || 0;
   }
 
+  /**
+   * Read-only getter for highest Drill or Arena streak achieved in a sub-course (or course).
+   * @param {string} scopeId - subCourse.id (or course.id fallback)
+   * @param {'drill'|'arena'} [mode='drill']
+   * @returns {number}
+   */
+  getBestStreak(scopeId, mode = 'drill') {
+    if (!scopeId || !this.state.bestStreaks) return 0;
+    const entry = this.state.bestStreaks[scopeId];
+    if (!entry || typeof entry !== 'object') return 0;
+    return Number(entry[mode === 'arena' ? 'arena' : 'drill']) || 0;
+  }
+
+  /**
+   * Updates highest Drill or Arena streak for a sub-course when the new streak beats the record.
+   * @param {string} scopeId
+   * @param {'drill'|'arena'} mode
+   * @param {number} streak
+   * @returns {{ best: number, isNewRecord: boolean }}
+   */
+  recordBestStreak(scopeId, mode = 'drill', streak = 0) {
+    const key = mode === 'arena' ? 'arena' : 'drill';
+    const numericStreak = Math.max(0, Math.floor(Number(streak) || 0));
+    if (!scopeId) return { best: numericStreak, isNewRecord: false };
+
+    const currentBest = this.getBestStreak(scopeId, key);
+    if (numericStreak <= currentBest) {
+      return { best: currentBest, isNewRecord: false };
+    }
+
+    if (!this.state.bestStreaks || typeof this.state.bestStreaks !== 'object') {
+      this.state.bestStreaks = {};
+    }
+    if (!this.state.bestStreaks[scopeId] || typeof this.state.bestStreaks[scopeId] !== 'object') {
+      this.state.bestStreaks[scopeId] = { drill: 0, arena: 0 };
+    }
+    this.state.bestStreaks[scopeId][key] = numericStreak;
+    this.state.updatedAt = new Date().toISOString();
+    this.save();
+    return { best: numericStreak, isNewRecord: true };
+  }
+
   recordMistake(lineId) {
     const nowIso = new Date().toISOString();
     const st = this._ensureLineStat(lineId);

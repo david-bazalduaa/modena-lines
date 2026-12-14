@@ -94,15 +94,20 @@ export class ModeDialogModal {
    * Opens a Neumorphic modal when a Drill/Arena survival streak ends.
    * @param {Object} opts
    * @param {number} opts.finalScore
+   * @param {number} [opts.bestStreak=0]
    * @param {Function} [opts.onRetry]
    * @param {Function} [opts.onBackToLearn]
    */
-  openStreakEnded({ finalScore = 0, onRetry = null, onBackToLearn = null }) {
+  openStreakEnded({ finalScore = 0, bestStreak = 0, onRetry = null, onBackToLearn = null }) {
     const lineUnit = finalScore === 1 ? 'Line' : 'Lines';
+    const bestVal = Math.max(finalScore, bestStreak || 0);
+    const subtitle = bestVal > 0
+      ? `Final Score: ${finalScore} ${lineUnit} · Best: ${bestVal}`
+      : `Final Score: ${finalScore} ${lineUnit} Completed`;
     this.open({
       icon: 'flame',
       title: 'Streak Ended',
-      subtitle: `Final Score: ${finalScore} ${lineUnit} Completed`,
+      subtitle,
       message: 'Your streak has been reset to 0 after that mistake. Ready to jump straight into a fresh survival run or review in Learn Mode?',
       progress: null,
       primaryLabel: 'Start New Streak',

@@ -178,6 +178,21 @@ export function reconcileProgressStates(stateA, stateB) {
     mergedStreak = { ...streakB };
   }
 
+  // Best streak resolution per sub-course and mode (monotonic max across devices)
+  const streaksA = (a.bestStreaks && typeof a.bestStreaks === 'object') ? a.bestStreaks : {};
+  const streaksB = (b.bestStreaks && typeof b.bestStreaks === 'object') ? b.bestStreaks : {};
+  const mergedBestStreaks = {};
+  const allStreakKeys = new Set([...Object.keys(streaksA), ...Object.keys(streaksB)]);
+  allStreakKeys.forEach((subId) => {
+    const entryA = streaksA[subId] && typeof streaksA[subId] === 'object' ? streaksA[subId] : {};
+    const entryB = streaksB[subId] && typeof streaksB[subId] === 'object' ? streaksB[subId] : {};
+    const drill = Math.max(Number(entryA.drill) || 0, Number(entryB.drill) || 0);
+    const arena = Math.max(Number(entryA.arena) || 0, Number(entryB.arena) || 0);
+    if (drill > 0 || arena > 0) {
+      mergedBestStreaks[subId] = { drill, arena };
+    }
+  });
+
   // Global updatedAt resolution
   const globalTimeA = parseTime(a.updatedAt);
   const globalTimeB = parseTime(b.updatedAt);
@@ -192,6 +207,7 @@ export function reconcileProgressStates(stateA, stateB) {
     completedCount,
     overallAccuracy,
     streakData: mergedStreak,
+    bestStreaks: mergedBestStreaks,
     updatedAt: globalUpdatedAt
   };
 }
@@ -323,6 +339,7 @@ export class ProgressRepository {
         completedCount: state.completedCount || 0,
         overallAccuracy: state.overallAccuracy !== undefined ? state.overallAccuracy : 100,
         streakData: state.streakData || { currentDailyStreak: 0, lastActiveDate: null },
+        bestStreaks: state.bestStreaks || {},
         updatedAt: serverTimestamp()
       }, { merge: true });
     } catch (error) {
@@ -531,6 +548,7 @@ export class ProgressRepository {
         currentDailyStreak: 0,
         lastActiveDate: null
       },
+      bestStreaks: {},
       updatedAt: null
     };
   }

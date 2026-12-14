@@ -1377,12 +1377,16 @@ export class TrainerView {
 
     if (this.isBlindStreak) {
       this.streakScore++;
+      const scopeId = this.currentSubCourse?.id || this.currentCourse?.id || null;
+      const streakMode = this.currentMode === 'arena' ? 'arena' : 'drill';
+      const { best, isNewRecord } = userProgress.recordBestStreak(scopeId, streakMode, this.streakScore);
       const lineUnit = this.streakScore === 1 ? 'Line' : 'Lines';
+      const recordTag = isNewRecord && this.streakScore > 1 ? ` · New Best (${best})!` : '';
       if (this.currentMode === 'drill') {
         const info = this.drillDeckController.getProgressInfo();
-        this.showToast(`Line Cleared! Round ${info.round} (${info.index}/${info.total})`, 'success');
+        this.showToast(`Line Cleared! Round ${info.round} (${info.index}/${info.total})${recordTag}`, 'success');
       } else {
-        this.showToast(`Line Cleared! Continuing Survival Streak (${this.streakScore} ${lineUnit})!`, 'success');
+        this.showToast(`Line Cleared! Survival Streak: ${this.streakScore} ${lineUnit}${recordTag}`, 'success');
       }
       this.updateUI();
       const sessionToken = this._sessionToken;
@@ -1449,6 +1453,12 @@ export class TrainerView {
 
   onBlindStreakEnd() {
     const finalScore = this.streakScore;
+    const scopeId = this.currentSubCourse?.id || this.currentCourse?.id || null;
+    const streakMode = this.currentMode === 'arena' ? 'arena' : 'drill';
+    const bestStreak = Math.max(finalScore, userProgress.getBestStreak(scopeId, streakMode));
+    if (finalScore > 0 && scopeId) {
+      userProgress.recordBestStreak(scopeId, streakMode, finalScore);
+    }
     this.streakScore = 0;
     this.updateUI();
     if (this.currentMode === 'drill') {
@@ -1457,7 +1467,7 @@ export class TrainerView {
     }
     this.triggerErrorShake();
     const lineUnit = finalScore === 1 ? 'Line' : 'Lines';
-    this.showToast(`Streak Ended! Final Score: ${finalScore} ${lineUnit}. Resetting to 0.`, 'error');
+    this.showToast(`Streak Ended! Final Score: ${finalScore} ${lineUnit} (Best: ${bestStreak}).`, 'error');
 
     const sessionToken = this._sessionToken;
     if (this.blindEndTimer) clearTimeout(this.blindEndTimer);
@@ -1466,6 +1476,7 @@ export class TrainerView {
       if (sessionToken !== this._sessionToken) return;
       modeDialogModal.openStreakEnded({
         finalScore,
+        bestStreak,
         onRetry: () => {
           this.streakScore = 0;
           if (this.currentMode === 'drill') {
@@ -1546,6 +1557,10 @@ export class TrainerView {
     const playerColor = this.getPlayerColor();
 
     const $mobileStreakBar = $('#mobile-streak-bar');
+    const streakScopeId = this.currentSubCourse?.id || this.currentCourse?.id || null;
+    const activeStreakMode = this.currentMode === 'arena' ? 'arena' : 'drill';
+    const bestStreak = Math.max(this.streakScore, userProgress.getBestStreak(streakScopeId, activeStreakMode));
+
     if (this.isBlindStreak) {
       if (this.currentMode === 'drill') {
         const progressInfo = this.drillDeckController.getProgressInfo();
@@ -1556,8 +1571,9 @@ export class TrainerView {
             : 'Mastered Deck Shuffle'
         );
         if ($mobileStreakBar.length) {
-          $('#mobile-streak-mode').text(`Drill · Round ${progressInfo.round} (${progressInfo.index}/${progressInfo.total})`);
-          $('#mobile-streak-count').text(`${this.streakScore} Streak`);
+          $('#mobile-streak-mode').text(`Drill · R${progressInfo.round} (${progressInfo.index}/${progressInfo.total})`);
+          $('#mobile-streak-count').text(`${this.streakScore}`);
+          $('#mobile-streak-best').text(`Best ${bestStreak}`);
           $mobileStreakBar.removeClass('hidden');
         }
       } else {
@@ -1565,7 +1581,8 @@ export class TrainerView {
         $('#active-line-title').text('Master Survival Challenge');
         if ($mobileStreakBar.length) {
           $('#mobile-streak-mode').text('Arena · Survival');
-          $('#mobile-streak-count').text(`${this.streakScore} Streak`);
+          $('#mobile-streak-count').text(`${this.streakScore}`);
+          $('#mobile-streak-best').text(`Best ${bestStreak}`);
           $mobileStreakBar.removeClass('hidden');
         }
       }
@@ -1633,12 +1650,12 @@ export class TrainerView {
           ? Math.round((progressInfo.index / progressInfo.total) * 100)
           : 0;
         $('#progress-label').text(`Deck Progress: Line ${progressInfo.index} / ${progressInfo.total} (Round ${progressInfo.round})`);
-        $('#progress-percent').text(`${deckPercent}% Deck Complete`);
+        $('#progress-percent').text(`${deckPercent}% · Best ${bestStreak}`);
         $('#progress-bar').css('width', `${deckPercent}%`);
       } else {
         const lineUnit = this.streakScore === 1 ? 'Line' : 'Lines';
         $('#progress-label').text(`Survival Streak: ${this.streakScore} ${lineUnit}`);
-        $('#progress-percent').text(`${this.streakScore} ${lineUnit} Streak`);
+        $('#progress-percent').text(`Best ${bestStreak} ${bestStreak === 1 ? 'Line' : 'Lines'}`);
         const streakPercent = Math.min(100, this.streakScore * 20);
         $('#progress-bar').css('width', `${streakPercent}%`);
       }
