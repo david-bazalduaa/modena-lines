@@ -539,9 +539,9 @@ cg-board square.highlight-ambiguity-hint {
     flex-direction: column !important;
     align-items: center !important;
     justify-content: center !important;
-    gap: 6px !important;
+    gap: 8px !important;
     width: 100% !important;
-    max-width: min(calc(100vw - 20px), 390px, calc(100dvh - 275px)) !important;
+    max-width: min(calc(100vw - 32px), 376px, calc(100dvh - 275px)) !important;
     margin: 0 auto !important;
   }
 
@@ -554,6 +554,7 @@ cg-board square.highlight-ambiguity-hint {
     max-height: 22px !important;
     padding: 3px !important;
     border-radius: 8px !important;
+    box-shadow: 2px 2px 6px rgba(163, 177, 198, 0.45), -2px -2px 6px rgba(255, 255, 255, 0.78) !important;
     flex-shrink: 0 !important;
   }
 

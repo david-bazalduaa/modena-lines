@@ -982,6 +982,11 @@ body {
     align-items: center;
     box-sizing: border-box;
     flex-shrink: 0;
+    background: var(--bg-canvas, #E0E5EC) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: 0 1px 0 rgba(163, 177, 198, 0.32) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.65) !important;
   }
 
   .header-content {
@@ -1274,7 +1279,7 @@ body {
     gap: 10px !important;
     flex: 1 !important;
     min-height: 0 !important;
-    overflow: hidden !important;
+    overflow: visible !important;
     padding: 0 !important;
     margin: 0 auto !important;
   }
@@ -1290,9 +1295,9 @@ body {
     flex-direction: column !important;
     align-items: center !important;
     justify-content: center !important;
-    gap: 6px !important;
+    gap: 8px !important;
     width: 100% !important;
-    max-width: min(calc(100vw - 20px), 390px, calc(100dvh - 275px)) !important;
+    max-width: min(calc(100vw - 32px), 376px, calc(100dvh - 275px)) !important;
     flex-shrink: 0 !important;
     margin: 0 auto !important;
   }
@@ -1300,12 +1305,12 @@ body {
   #board-wrapper {
     order: 1 !important;
     width: 100% !important;
-    max-width: min(calc(100vw - 20px), 390px, calc(100dvh - 275px)) !important;
+    max-width: min(calc(100vw - 32px), 376px, calc(100dvh - 275px)) !important;
     height: auto !important;
     aspect-ratio: 1 / 1 !important;
     padding: 6px !important;
     border-radius: var(--radius-md, 14px) !important;
-    box-shadow: var(--shadow-extruded, 4px 4px 10px #b8c0cc, -4px -4px 10px #ffffff) !important;
+    box-shadow: 3px 3px 8px rgba(163, 177, 198, 0.5), -3px -3px 8px rgba(255, 255, 255, 0.8) !important;
     margin: 0 auto !important;
     flex-shrink: 0 !important;
     box-sizing: border-box !important;
@@ -1334,7 +1339,7 @@ body {
   .coach-guidance-box {
     order: 2 !important;
     width: 100% !important;
-    max-width: min(calc(100vw - 20px), 390px) !important;
+    max-width: min(calc(100vw - 32px), 376px) !important;
     height: 120px !important;
     min-height: 110px !important;
     max-height: 140px !important;
@@ -1342,7 +1347,7 @@ body {
     padding: 8px 12px 10px 12px !important;
     border-radius: var(--radius-md, 14px) !important;
     background: var(--bg-surface, #e8ecf1) !important;
-    box-shadow: var(--shadow-extruded-sm, 3px 3px 6px #b8c0cc, -3px -3px 6px #ffffff) !important;
+    box-shadow: 3px 3px 8px rgba(163, 177, 198, 0.5), -3px -3px 8px rgba(255, 255, 255, 0.8) !important;
     border: var(--border-subtle, 1px solid rgba(255, 255, 255, 0.6)) !important;
     display: flex !important;
     flex-direction: column !important;
