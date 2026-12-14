@@ -70,7 +70,12 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.75rem;
   margin-bottom: 1.4rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .section-title-bar h3 {
@@ -78,6 +83,12 @@
   font-weight: 800;
   color: var(--text-primary);
   margin: 0;
+  min-width: 0;
+}
+
+.section-title-bar .course-badge {
+  position: static;
+  flex-shrink: 0;
 }
 
 /* ── Desktop Recessed Catalog Search Bar ── */
@@ -543,11 +554,36 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   overflow-x: auto;
   padding: 0.35rem 0.2rem 0.65rem;
   margin-bottom: 0.6rem;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
+  touch-action: pan-x;
+}
+
+@media (max-width: 480px) {
+  .subcourse-card .chapter-number-badge {
+    top: 0.55rem;
+    left: 0.55rem;
+    font-size: 0.6rem;
+    padding: 0.2rem 0.52rem;
+  }
+
+  .subcourse-card .course-badge {
+    top: 0.55rem;
+    right: 0.55rem;
+    font-size: 0.6rem;
+    padding: 0.2rem 0.55rem;
+    max-width: 48%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
 }
 
 .chapter-filter-bar::-webkit-scrollbar {

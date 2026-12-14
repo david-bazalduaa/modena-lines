@@ -1167,7 +1167,12 @@ body {
   /* Catalog & Sub-Course Hub Internal View Scroll */
   #dashboard-view,
   #subcourse-view {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 !important;
     overflow-y: auto;
+    overflow-x: hidden;
     -webkit-overflow-scrolling: touch;
     touch-action: pan-y;
     height: 100%;
@@ -1182,6 +1187,15 @@ body {
     padding: 1.25rem;
     gap: 1rem;
     margin-bottom: 1.5rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .hero-text {
+    min-width: 0;
+    max-width: 100%;
   }
 
   .hero-text h2 {
@@ -1198,6 +1212,9 @@ body {
     padding: 0.85rem 0.4rem;
     gap: 0.3rem;
     justify-items: center;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .hero-stat-divider {
@@ -1214,12 +1231,26 @@ body {
   }
 
   .course-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.2rem;
+    width: 100%;
+    max-width: 100%;
   }
 
   .course-card {
     padding: 1.1rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .course-card-info,
+  .course-card-info h4,
+  .course-card-info p {
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
   }
 
   .card-top-preview {
