@@ -292,8 +292,8 @@ body {
   justify-content: space-between;
   padding: 0.65rem 1.2rem;
   min-height: 52px;
-  width: min(calc(100vh - 240px), 66vh, 100%);
-  max-width: min(calc(100vh - 240px), 66vh, 100%);
+  width: var(--desktop-board-size, min(calc(100dvh - 300px), 760px, 100%));
+  max-width: var(--desktop-board-size, min(calc(100dvh - 300px), 760px, 100%));
   background: var(--bg-surface, #e8ecf1);
   border-radius: var(--radius-md, 14px);
   box-shadow: var(--shadow-extruded-sm, 3px 3px 6px #b8c0cc, -3px -3px 6px #ffffff);
@@ -360,22 +360,24 @@ body {
   border: 1px solid #555;
 }
 
-/* HD Board Wrapper — Maximize Viewport Dynamic Scaling with Elevated Clearance */
+/* HD Board Wrapper — Dynamic Viewport Scaling */
 #board-wrapper {
   position: relative;
-  width: min(calc(100vh - 240px), 66vh, 100%);
-  max-width: min(calc(100vh - 240px), 66vh, 100%);
+  width: min(calc(100vh - 300px), 100%);
+  width: min(calc(100dvh - 300px), 100%);
+  max-width: min(calc(100dvh - 300px), 760px, 100%);
   height: auto;
   aspect-ratio: 1 / 1;
   border-radius: var(--radius-lg, 20px);
-  padding: 12px;
+  padding: 10px;
   background: var(--bg-surface, #e8ecf1);
   box-shadow: var(--shadow-extruded-lg, 6px 6px 16px #b8c0cc, -6px -6px 16px #ffffff);
   border: 1px solid rgba(255, 255, 255, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0;
+  box-sizing: border-box;
 }
 
 #board-glow {
@@ -416,27 +418,54 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.85rem;
-  width: min(calc(100vh - 240px), 66vh, 100%);
-  max-width: min(calc(100vh - 240px), 66vh, 100%);
-  margin-top: 0.35rem;
-  padding: 0.3rem 0.5rem;
+  width: min(calc(100dvh - 300px), 760px, 100%);
+  max-width: min(calc(100dvh - 300px), 760px, 100%);
+  margin-top: 0.1rem;
+  padding: 0.2rem 0.5rem;
   box-sizing: border-box;
 }
 
 @media (min-width: 768px) {
+  body.study-active {
+    padding-bottom: 0;
+  }
+
+  body.study-active #app-main {
+    padding: 0.65rem 1.5rem 0.75rem;
+  }
+
+  #study-view.active {
+    min-height: calc(100dvh - 96px);
+    padding: 0.25rem 0.5rem 0.75rem 0.5rem;
+    gap: 1.75rem;
+  }
+
+  #board-section {
+    --desktop-board-size: clamp(320px, min(calc(100vh - 300px), 100%), 760px);
+    --desktop-board-size: clamp(320px, min(calc(100dvh - 300px), 100%), 760px);
+    gap: 0.55rem;
+    padding-bottom: 0.25rem;
+  }
+
   #board-header-bar {
     order: 1;
     display: flex !important;
+    width: var(--desktop-board-size);
+    max-width: var(--desktop-board-size);
+    min-height: 46px;
+    padding: 0.5rem 1.05rem;
   }
 
   #commentary-card,
   #commentary-card.coach-card {
     order: 2;
-    height: 112px;
-    min-height: 112px;
-    max-height: 112px;
+    width: var(--desktop-board-size);
+    max-width: var(--desktop-board-size);
+    height: 70px;
+    min-height: 70px;
+    max-height: 70px;
     flex-shrink: 0;
-    padding: 0.85rem 1.25rem;
+    padding: 0.45rem 1.05rem;
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -444,8 +473,22 @@ body {
   }
 
   #commentary-card .card-header {
-    margin-bottom: 0.45rem;
+    margin-bottom: 0.25rem;
     flex-shrink: 0;
+    gap: 0.5rem;
+  }
+
+  #commentary-card .card-icon {
+    padding: 0.15rem 0.45rem;
+  }
+
+  #commentary-card .coach-heading {
+    font-size: 0.74rem;
+  }
+
+  #commentary-card .coach-badge {
+    font-size: 0.66rem;
+    padding: 0.15rem 0.55rem;
   }
 
   #commentary-card .coach-commentary-scroll {
@@ -461,16 +504,25 @@ body {
 
   #commentary-card #commentary-text {
     margin: 0;
-    line-height: 1.48;
+    font-size: 0.78rem;
+    line-height: 1.38;
   }
 
   #board-wrapper {
     order: 3;
+    width: var(--desktop-board-size);
+    max-width: var(--desktop-board-size);
   }
 
   .desktop-board-toolbar {
     order: 4;
     display: flex;
+    width: var(--desktop-board-size);
+    max-width: var(--desktop-board-size);
+  }
+
+  #info-panel {
+    max-height: calc(100dvh - 104px);
   }
 }
 
@@ -646,8 +698,8 @@ body {
 #commentary-card {
   position: relative;
   border-left: none;
-  width: min(calc(100vh - 240px), 66vh, 100%);
-  max-width: min(calc(100vh - 240px), 66vh, 100%);
+  width: var(--desktop-board-size, min(calc(100dvh - 300px), 760px, 100%));
+  max-width: var(--desktop-board-size, min(calc(100dvh - 300px), 760px, 100%));
 }
 
 /* Interactive Move History */
@@ -869,8 +921,8 @@ body {
   #commentary-card,
   #board-wrapper,
   #desktop-board-toolbar {
-    max-width: min(calc(100vh - 250px), 66vh, 100%);
-    width: 100%;
+    max-width: min(calc(100dvh - 300px), 760px, 100%);
+    width: var(--desktop-board-size, min(calc(100dvh - 300px), 100%));
   }
 
   #info-panel {
