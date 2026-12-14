@@ -713,6 +713,7 @@ export class TrainerView {
     this.completedInLoop.clear();
     this.drillDeckController.reset();
     this.closeModePopover();
+    $('#mobile-streak-bar').addClass('hidden');
     $('#board').css('pointer-events', '');
   }
 
@@ -1164,10 +1165,8 @@ export class TrainerView {
       // Record mistake penalty in progress metrics
       userProgress.recordMistake(this.currentLine.id);
 
-      // In blind streak modes (Drill/Arena), immediately reset streak and terminate the run
+      // In blind streak modes (Drill/Arena), terminate the run and capture finalScore before resetting
       if (this.isBlindStreak) {
-        this.streakScore = 0;
-        this.updateUI();
         this.onBlindStreakEnd();
         return null;
       }
@@ -1452,6 +1451,10 @@ export class TrainerView {
     const finalScore = this.streakScore;
     this.streakScore = 0;
     this.updateUI();
+    if (this.currentMode === 'drill') {
+      const activePool = this.currentSubCourse || this.currentCourse;
+      this.drillDeckController.startDeck(activePool, userProgress);
+    }
     this.triggerErrorShake();
     const lineUnit = finalScore === 1 ? 'Line' : 'Lines';
     this.showToast(`Streak Ended! Final Score: ${finalScore} ${lineUnit}. Resetting to 0.`, 'error');
@@ -1465,6 +1468,10 @@ export class TrainerView {
         finalScore,
         onRetry: () => {
           this.streakScore = 0;
+          if (this.currentMode === 'drill') {
+            const activePool = this.currentSubCourse || this.currentCourse;
+            this.drillDeckController.startDeck(activePool, userProgress);
+          }
           this.pickNextBlindLine();
         },
         onBackToLearn: () => {
@@ -1538,6 +1545,7 @@ export class TrainerView {
     const subCourseLines = activePool ? (activePool.lines || []) : [];
     const playerColor = this.getPlayerColor();
 
+    const $mobileStreakBar = $('#mobile-streak-bar');
     if (this.isBlindStreak) {
       if (this.currentMode === 'drill') {
         const progressInfo = this.drillDeckController.getProgressInfo();
@@ -1547,9 +1555,19 @@ export class TrainerView {
             ? 'Exploration Round (0 Mastered Lines)'
             : 'Mastered Deck Shuffle'
         );
+        if ($mobileStreakBar.length) {
+          $('#mobile-streak-mode').text(`Drill · Round ${progressInfo.round} (${progressInfo.index}/${progressInfo.total})`);
+          $('#mobile-streak-count').text(`${this.streakScore} Streak`);
+          $mobileStreakBar.removeClass('hidden');
+        }
       } else {
         $('#active-line-category').text('ARENA MODE');
         $('#active-line-title').text('Master Survival Challenge');
+        if ($mobileStreakBar.length) {
+          $('#mobile-streak-mode').text('Arena · Survival');
+          $('#mobile-streak-count').text(`${this.streakScore} Streak`);
+          $mobileStreakBar.removeClass('hidden');
+        }
       }
       $('#line-name').text('??? Hidden Line');
       $('#line-eco').text('Blind Recall Test');
@@ -1558,6 +1576,9 @@ export class TrainerView {
       const lineUnit = this.streakScore === 1 ? 'Line' : 'Lines';
       $('#stat-lines').text(`${this.streakScore} ${lineUnit}`);
     } else {
+      if ($mobileStreakBar.length) {
+        $mobileStreakBar.addClass('hidden');
+      }
       if (this.currentMode === 'learn') {
         $('#active-line-category').text(subTitle);
         $('#active-line-title').text(stripEmojis(this.currentLine ? this.currentLine.name : 'Discover New Lines'));
