@@ -441,8 +441,9 @@ body {
   }
 
   #board-section {
-    --desktop-board-size: clamp(320px, min(calc(100vh - 300px), 100%), 760px);
-    --desktop-board-size: clamp(320px, min(calc(100dvh - 300px), 100%), 760px);
+    --desktop-board-size: clamp(320px, min(calc(100vh - 300px), calc(100% - 44px)), 760px);
+    --desktop-board-size: clamp(320px, min(calc(100dvh - 300px), calc(100% - 44px)), 760px);
+    --desktop-stage-width: min(calc(var(--desktop-board-size) + 44px), 100%);
     gap: 0.55rem;
     padding-bottom: 0.25rem;
   }
@@ -450,8 +451,8 @@ body {
   #board-header-bar {
     order: 1;
     display: flex !important;
-    width: var(--desktop-board-size);
-    max-width: var(--desktop-board-size);
+    width: var(--desktop-stage-width);
+    max-width: var(--desktop-stage-width);
     min-height: 46px;
     padding: 0.5rem 1.05rem;
   }
@@ -459,8 +460,8 @@ body {
   #commentary-card,
   #commentary-card.coach-card {
     order: 2;
-    width: var(--desktop-board-size);
-    max-width: var(--desktop-board-size);
+    width: var(--desktop-stage-width);
+    max-width: var(--desktop-stage-width);
     height: 70px;
     min-height: 70px;
     max-height: 70px;
@@ -508,10 +509,21 @@ body {
     line-height: 1.38;
   }
 
+  #board-stage {
+    order: 3;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 10px;
+    width: var(--desktop-stage-width);
+    max-width: 100%;
+  }
+
   #board-wrapper {
     order: 3;
     width: var(--desktop-board-size);
     max-width: var(--desktop-board-size);
+    flex-shrink: 0;
   }
 
   .desktop-board-toolbar {
@@ -1272,10 +1284,22 @@ body {
   }
 
   /* Fixed Viewport 1:1 Chessboard Placement - Anchored and Stable in Mobile Study View */
+  #board-stage {
+    order: 1 !important;
+    display: flex !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    width: 100% !important;
+    max-width: min(calc(100vw - 16px), 390px) !important;
+    flex-shrink: 0 !important;
+    margin: 0 auto !important;
+  }
+
   #board-wrapper {
     order: 1 !important;
     width: 100% !important;
-    max-width: min(calc(100vw - 20px), 390px, calc(100dvh - 250px)) !important;
+    max-width: min(calc(100vw - 50px), 356px, calc(100dvh - 250px)) !important;
     height: auto !important;
     aspect-ratio: 1 / 1 !important;
     padding: 6px !important;

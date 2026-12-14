@@ -2,6 +2,8 @@
    TRAINING DECK MODES WIDGET & PROGRESSION RULES
    ============================================================ */
 
+import { modeDialogModal } from './mode-lock-modal.js';
+
 export function renderModeDeck(containerId, course, userProgress, onSelectMode, activeModeId = 'learn', isPopover = false) {
   const $container = $(`#${containerId}`);
   if (!$container.length) return;
@@ -121,11 +123,16 @@ export function renderModeDeck(containerId, course, userProgress, onSelectMode, 
     const modeId = $(this).data('mode-id');
 
     if (!unlocked) {
-      if (modeId === 'drill') {
-        alert('Drill Mode unlocks as soon as you complete at least 1 line in Learn Mode!');
-      } else if (modeId === 'arena') {
-        alert('Arena Mode unlocks when you complete 100% of all lines in this course!');
-      }
+      modeDialogModal.openLockedMode({
+        modeId,
+        learnedCount,
+        totalCount,
+        onGoToLearn: () => {
+          if (onSelectMode) {
+            onSelectMode('learn');
+          }
+        }
+      });
       return;
     }
 

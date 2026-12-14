@@ -302,11 +302,20 @@
           </div>
         </div>
 
-        <!-- HD Board Wrapper -->
-        <div id="board-wrapper">
-          <div id="board-glow"></div>
-          <div id="board-container">
-            <div id="board"></div>
+        <!-- HD Board Stage (Vertical Evaluation Bar + 1:1 Chessboard) -->
+        <div id="board-stage" class="board-stage">
+          <div id="eval-bar" class="eval-bar" role="meter" aria-label="Position evaluation +0.2" title="Evaluation: +0.2">
+            <div class="eval-bar-track">
+              <div class="eval-bar-white" style="height: 52%;"></div>
+              <span class="eval-label eval-label-top"></span>
+              <span class="eval-label eval-label-bottom">+0.2</span>
+            </div>
+          </div>
+          <div id="board-wrapper">
+            <div id="board-glow"></div>
+            <div id="board-container">
+              <div id="board"></div>
+            </div>
           </div>
         </div>
 
@@ -473,6 +482,117 @@
       </div>
       <div id="mode-popover-deck-container" class="mode-popover-deck-container">
         <!-- Rendered dynamically by mode-selector.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LINE COMPLETE SUMMARY POPUP ==================== -->
+  <div id="line-complete-overlay" class="mode-popover-overlay line-complete-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="line-complete-title">
+    <div class="mode-popover-card line-complete-card">
+      <div class="mode-popover-header">
+        <div class="mode-popover-title-row">
+          <div class="mode-popover-icon-badge lc-icon-badge">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <div class="lc-title-block">
+            <h3 id="line-complete-title" class="mode-popover-title">Line Mastered!</h3>
+            <p id="line-complete-subtitle" class="mode-popover-subtitle">Opening Variation</p>
+          </div>
+        </div>
+        <button id="line-complete-close" class="mode-popover-close-btn" type="button" aria-label="Close and inspect board">&times;</button>
+      </div>
+
+      <div class="lc-metrics-row">
+        <div class="lc-metric-pill">
+          <span class="lc-metric-label">Final Eval</span>
+          <div class="lc-metric-val-row">
+            <span id="lc-eval-score" class="lc-eval-badge">+0.2</span>
+            <span id="lc-eval-desc" class="lc-eval-desc">Balanced Position</span>
+          </div>
+        </div>
+        <div class="lc-metric-pill lc-metric-accuracy">
+          <span class="lc-metric-label">Accuracy</span>
+          <span id="lc-accuracy-val" class="lc-accuracy-num">100%</span>
+        </div>
+      </div>
+
+      <div class="lc-coach-section">
+        <div class="lc-coach-header">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7z"></path>
+            <path d="M9 21h6"></path>
+          </svg>
+          <span>Coach Takeaway &amp; Advantages</span>
+        </div>
+        <div id="lc-coach-summary-box" class="lc-coach-summary-box">
+          <p id="lc-coach-summary" class="lc-coach-summary-text"></p>
+        </div>
+      </div>
+
+      <div class="lc-actions">
+        <button id="btn-lc-next" class="lc-btn lc-btn-primary" type="button">
+          <span id="btn-lc-next-label">Next Line</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+        <div class="lc-secondary-actions">
+          <button id="btn-lc-mode" class="lc-btn lc-btn-secondary" type="button">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <circle cx="12" cy="12" r="6"></circle>
+              <circle cx="12" cy="12" r="2"></circle>
+            </svg>
+            <span>Change Mode</span>
+          </button>
+          <button id="btn-lc-replay" class="lc-btn lc-btn-secondary" type="button">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+              <path d="M3 3v5h5"></path>
+            </svg>
+            <span>Replay</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LOCKED MODE / STREAK DIALOG POPUP ==================== -->
+  <div id="mode-dialog-overlay" class="mode-popover-overlay mode-dialog-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="mode-dialog-title">
+    <div class="mode-popover-card mode-dialog-card">
+      <div class="mode-popover-header">
+        <div class="mode-popover-title-row">
+          <div id="mode-dialog-icon" class="mode-popover-icon-badge md-icon-badge"></div>
+          <div class="lc-title-block">
+            <h3 id="mode-dialog-title" class="mode-popover-title">Arena Mode Locked</h3>
+            <p id="mode-dialog-subtitle" class="mode-popover-subtitle">Master Survival Challenge</p>
+          </div>
+        </div>
+        <button id="mode-dialog-close" class="mode-popover-close-btn" type="button" aria-label="Close Dialog">&times;</button>
+      </div>
+
+      <p id="mode-dialog-message" class="md-message-text"></p>
+
+      <div id="mode-dialog-progress" class="md-progress-card">
+        <div class="course-progress-header md-progress-header">
+          <span id="mode-dialog-progress-label">Mastery Progress</span>
+          <span id="mode-dialog-progress-pct">0%</span>
+        </div>
+        <div class="course-progress-track">
+          <div id="mode-dialog-progress-fill" class="course-progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="md-actions">
+        <button id="btn-md-primary" class="lc-btn lc-btn-primary" type="button">
+          <span id="btn-md-primary-label">Go to Learn Mode</span>
+        </button>
+        <button id="btn-md-secondary" class="lc-btn lc-btn-secondary" type="button">
+          <span id="btn-md-secondary-label">Close</span>
+        </button>
       </div>
     </div>
   </div>

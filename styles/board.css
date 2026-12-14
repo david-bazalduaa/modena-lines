@@ -440,3 +440,108 @@ cg-board square.highlight-ambiguity-hint {
   }
 }
 
+/* ============================================================
+   VERTICAL POSITION EVALUATION BAR (NEUMORPHIC SLATE DESIGN)
+   Matches Modena Lines surface, shadow, and typography tokens
+   ============================================================ */
+
+.board-stage {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.eval-bar {
+  width: 34px;
+  flex-shrink: 0;
+  padding: 3px;
+  border-radius: var(--radius-sm, 10px);
+  background: var(--bg-surface, #E0E5EC);
+  box-shadow: var(--shadow-extruded-sm, 4px 4px 10px #A3B1C6, -4px -4px 10px #FFFFFF);
+  border: var(--border-subtle, 1px solid rgba(255, 255, 255, 0.6));
+  display: flex;
+  align-items: stretch;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.eval-bar-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  background: var(--primary-accent-dark, #1E293B);
+  overflow: hidden;
+  box-shadow: inset 1.5px 1.5px 3px rgba(15, 23, 42, 0.35);
+}
+
+.eval-bar-white {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 52%;
+  background: #F8FAFC;
+  transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: height;
+}
+
+.eval-bar.eval-flipped .eval-bar-white {
+  bottom: auto;
+  top: 0;
+}
+
+.eval-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 9px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  z-index: 2;
+  pointer-events: none;
+  padding: 0 2px;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.eval-label-top {
+  top: 6px;
+  color: #F8FAFC;
+}
+
+.eval-label-bottom {
+  bottom: 6px;
+  color: var(--primary-accent-dark, #1E293B);
+}
+
+.eval-bar.eval-flipped .eval-label-top {
+  color: var(--primary-accent-dark, #1E293B);
+}
+
+.eval-bar.eval-flipped .eval-label-bottom {
+  color: #F8FAFC;
+}
+
+@media (max-width: 767px) {
+  .eval-bar {
+    width: 28px;
+    padding: 2.5px;
+    border-radius: 8px;
+  }
+
+  .eval-label {
+    font-size: 8px;
+    padding: 0 1px;
+  }
+}
+

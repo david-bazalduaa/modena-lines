@@ -19,6 +19,10 @@ import {
 import { getCourseById } from '../data/courses.js';
 import { userProgress } from '../storage/user-progress.js';
 import { renderModeDeck } from './mode-selector.js';
+import { EvalBarController } from './eval-bar.js';
+import { lineCompleteModal } from './line-complete-modal.js';
+import { modeDialogModal } from './mode-lock-modal.js';
+import { soundManager } from '../engine/sound-manager.js';
 import { DrillDeckController } from '../engine/drill-controller.js';
 import { resolveInitialLearnLineIndex, LearnQueueController } from '../engine/learn-controller.js';
 
@@ -77,6 +81,10 @@ export class TrainerView {
     this.sessionAttempts = 0;
     this.drillDeckController = new DrillDeckController();
     this.learnQueueController = new LearnQueueController();
+    this.evalBar = new EvalBarController('#eval-bar', {
+      onEvalChange: (evalData) => lineCompleteModal.updateEval(evalData)
+    });
+    this.lineCompletePopupTimer = null;
     this.isAllMasteredReviewPass = false;
 
     // Unified move execution alias
@@ -230,6 +238,40 @@ export class TrainerView {
     }
     this.isAutoAdvancing = false;
     this.autoAdvanceSecondsRemaining = 0;
+  }
+
+  /**
+   * Advances explicitly to the next line in the active queue (invoked by the Line Complete modal).
+   */
+  advanceToNextLine() {
+    this.cancelAutoAdvance();
+    const poolLines = this.getActivePoolLines();
+    const nextIndex = this.getNextLineIndexFromQueue();
+
+    if (nextIndex >= 0 && poolLines && poolLines[nextIndex]) {
+      const nextLine = poolLines[nextIndex];
+      $('#variation-select').val(nextIndex);
+      this.loadLine(nextLine, this.currentMode);
+      this.showToast(`Loaded next line: ${stripEmojis(nextLine.name)}`, 'success');
+      return;
+    }
+
+    // All lines in this pool/module completed — restart review loop cleanly
+    this.completedInLoop.clear();
+    this.initLineQueue();
+    if (this.currentMode === 'learn') {
+      this.isAllMasteredReviewPass = true;
+      this.renderVariationDropdown();
+      this.renderModeDeckPanel();
+    }
+    if (poolLines && poolLines.length > 0) {
+      $('#variation-select').val(0);
+      this.loadLine(poolLines[0], this.currentMode);
+    }
+    this.showToast(
+      this.currentMode === 'practice' ? 'Starting fresh practice pass!' : 'Module Mastered! Starting review pass.',
+      'success'
+    );
   }
 
   /**
@@ -518,7 +560,12 @@ export class TrainerView {
     $('#btn-start, #btn-reset, #btn-action-reset, #btn-desktop-reset').off('click').on('click', () => this.resetDrill());
     $('#btn-hint, #btn-action-hint, #btn-desktop-hint').off('click').on('click', () => this.requestHint());
     $('#btn-flip, #btn-action-flip, #btn-desktop-flip').off('click').on('click', () => {
-      if (this.board) this.board.flip();
+      if (this.board) {
+        this.board.flip();
+        if (this.evalBar && typeof this.board.getOrientation === 'function') {
+          this.evalBar.setOrientation(this.board.getOrientation());
+        }
+      }
     });
 
     $('#btn-action-mode').off('click').on('click', (e) => {
@@ -566,6 +613,7 @@ export class TrainerView {
   selectMode(selectedMode) {
     const activePool = this.currentSubCourse || this.currentCourse;
     this.cancelAutoAdvance();
+    lineCompleteModal.close();
     this.currentMode = selectedMode;
     this.completedInLoop.clear();
     this.closeModePopover();
@@ -639,6 +687,10 @@ export class TrainerView {
       clearTimeout(this.blindEndTimer);
       this.blindEndTimer = null;
     }
+    if (this.lineCompletePopupTimer) {
+      clearTimeout(this.lineCompletePopupTimer);
+      this.lineCompletePopupTimer = null;
+    }
   }
 
   /**
@@ -647,6 +699,11 @@ export class TrainerView {
   teardownActiveSession() {
     this._sessionToken++;
     this.clearPendingTimers();
+    lineCompleteModal.close();
+    modeDialogModal.close();
+    if (this.evalBar) {
+      this.evalBar.cancelPending();
+    }
     this.isBlackAnimating = false;
     this.clearPremove();
     this.isBlindStreak = false;
@@ -666,6 +723,8 @@ export class TrainerView {
   loadSubCourse(subCourse, lineIndex = null, parentCourse = null) {
     this._sessionToken++;
     this.clearPendingTimers();
+    lineCompleteModal.close();
+    modeDialogModal.close();
     this.isBlackAnimating = false;
     this.clearPremove();
 
@@ -677,6 +736,9 @@ export class TrainerView {
     this.drillDeckController.reset();
     this.currentSubCourse = subCourse;
     this.currentCourse = parentCourse || (subCourse ? getCourseById(subCourse.courseId) : null);
+    if (this.evalBar) {
+      this.evalBar.preload();
+    }
 
     if (!subCourse || !subCourse.lines || subCourse.lines.length === 0) return;
 
@@ -836,6 +898,7 @@ export class TrainerView {
   initTrainingSession(targetLine = null, options = {}) {
     const sessionToken = ++this._sessionToken;
     this.clearPendingTimers();
+    lineCompleteModal.close();
     this.isBlackAnimating = false;
     this.clearPremove();
     $('#board').css('pointer-events', '');
@@ -852,6 +915,12 @@ export class TrainerView {
     const playerColor = this.getPlayerColor();
     this.game.reset();
     this.moveIndex = 0;
+
+    if (this.evalBar) {
+      this.evalBar.setOrientation(playerColor);
+      this.evalBar.reset();
+      this.evalBar.updateForPosition(this.game.fen(), this.game);
+    }
 
     const onBoardReady = () => {
       if (sessionToken !== this._sessionToken) return;
@@ -962,7 +1031,7 @@ export class TrainerView {
       const lines = activePool ? (activePool.lines || []) : [];
       this.blindPool = lines;
       if (this.blindPool.length === 0) {
-        alert('No lines available for this mode in this sub-course yet!');
+        this.showToast('No lines available for this mode in this sub-course yet.', 'error');
         this.isBlindStreak = false;
         this.currentMode = 'learn';
         this.renderModeDeckPanel();
@@ -1006,7 +1075,7 @@ export class TrainerView {
     }
 
     if (!this.blindPool || this.blindPool.length === 0) {
-      alert('No lines available for this mode in this sub-course yet!');
+      this.showToast('No lines available for this mode in this sub-course yet.', 'error');
       this.isBlindStreak = false;
       this.currentMode = 'learn';
       this.renderModeDeckPanel();
@@ -1067,6 +1136,7 @@ export class TrainerView {
 
     if (!testMove) {
       if (this.board) this.board.setFen(this.game.fen());
+      soundManager.playWrongMove();
       this.showToast('Illegal move!', 'error');
       this.triggerErrorShake();
       this.clearHighlights();
@@ -1082,6 +1152,7 @@ export class TrainerView {
         this.board.setFen(this.game.fen());
         this.board.highlightHint(expected.from, expected.to);
       }
+      soundManager.playWrongMove();
       this.triggerErrorShake();
       this.clearHighlights();
 
@@ -1109,6 +1180,10 @@ export class TrainerView {
 
     // 3. Move is correct: advance index and update board
     this.moveIndex++;
+    soundManager.playMoveSound(testMove);
+    if (this.evalBar) {
+      this.evalBar.updateForPosition(this.game.fen(), this.game);
+    }
 
     if (this.board) {
       if (isPremove) {
@@ -1173,6 +1248,10 @@ export class TrainerView {
     const oppMoveData = this.currentLine.moves[this.moveIndex];
     this.game.move(oppMoveData.san);
     this.moveIndex++;
+    soundManager.playMoveSound(oppMoveData);
+    if (this.evalBar) {
+      this.evalBar.updateForPosition(this.game.fen(), this.game);
+    }
 
     const playerColor = this.getPlayerColor();
     const oppName = playerColor === 'white' ? 'Black' : 'White';
@@ -1285,6 +1364,13 @@ export class TrainerView {
     this.isBlackAnimating = false;
     $('#board').css('pointer-events', '');
 
+    const completeToken = this._sessionToken;
+    setTimeout(() => {
+      if (completeToken === this._sessionToken) {
+        soundManager.playLineComplete();
+      }
+    }, 160);
+
     // Ensure attempt was registered for completed line
     if (!this.currentAttemptRegistered && this.currentLine) {
       this.registerLineAttempt();
@@ -1320,9 +1406,43 @@ export class TrainerView {
     this.triggerSuccessGlow();
     this.updateUI();
 
-    // Auto-advance in Learn and Practice modes
+    // Show interactive Line Complete summary modal in Learn & Practice modes
+    // (replaces automatic 2-second skip so the user can review coach takeaway & final evaluation)
     if (this.currentMode === 'learn' || this.currentMode === 'practice') {
-      this.triggerAutoAdvance();
+      const completedLine = this.currentLine;
+      const lineStat = completedLine ? userProgress.getLineStat(completedLine.id) : null;
+      const accuracy = lineStat && typeof lineStat.accuracy === 'number' ? lineStat.accuracy : 100;
+      const totalHalfMoves = completedLine ? completedLine.totalHalfMoves : 0;
+      const finalSummary = completedLine
+        ? (completedLine.annotations?.[totalHalfMoves]
+          || completedLine.fullAnnotation
+          || completedLine.annotations?.[totalHalfMoves - 1]
+          || 'Line completed! Review the final piece placement and central control.')
+        : 'Line completed!';
+
+      const nextIndex = this.getNextLineIndexFromQueue();
+      const hasNextLine = nextIndex >= 0;
+      const modalTitle = hasNextLine
+        ? 'Line Mastered!'
+        : (this.currentMode === 'practice' ? 'Practice Complete!' : 'Module Mastered!');
+
+      if (this.lineCompletePopupTimer) clearTimeout(this.lineCompletePopupTimer);
+      this.lineCompletePopupTimer = setTimeout(() => {
+        this.lineCompletePopupTimer = null;
+        if (completeToken !== this._sessionToken) return;
+        lineCompleteModal.open({
+          title: modalTitle,
+          lineName: stripEmojis(completedLine ? completedLine.name : 'Opening Variation'),
+          coachSummary: stripEmojis(finalSummary),
+          evalData: this.evalBar ? this.evalBar.lastEval : null,
+          accuracy,
+          hasNextLine,
+          nextLabel: hasNextLine ? 'Next Line' : (this.currentMode === 'practice' ? 'Practice Again' : 'Review Module'),
+          onNextLine: () => this.advanceToNextLine(),
+          onChangeMode: () => this.openModePopover(),
+          onReplay: () => this.resetDrill()
+        });
+      }, 320);
     } else {
       this.showToast(`Line Mastered! 100% Complete!`, 'success');
     }
@@ -1341,27 +1461,33 @@ export class TrainerView {
     this.blindEndTimer = setTimeout(() => {
       this.blindEndTimer = null;
       if (sessionToken !== this._sessionToken) return;
-      if (confirm(`Streak Ended!\nFinal Survival Score: ${finalScore} ${lineUnit} Completed.\n\nYour streak has been reset to 0. Would you like to start a new streak run?`)) {
-        this.streakScore = 0;
-        this.pickNextBlindLine();
-      } else {
-        this.currentMode = 'learn';
-        this.renderModeDeckPanel();
-        const activePool = this.currentSubCourse || this.currentCourse;
-        const subLines = (activePool && activePool.lines) ? activePool.lines : [];
-        if (subLines.length > 0) {
-          const lineIdx = resolveInitialLearnLineIndex(subLines, userProgress);
-          this.isAllMasteredReviewPass = this.learnQueueController.isModuleFullyMastered(subLines, userProgress);
-          this.loadLine(subLines[lineIdx], 'learn');
+      modeDialogModal.openStreakEnded({
+        finalScore,
+        onRetry: () => {
+          this.streakScore = 0;
+          this.pickNextBlindLine();
+        },
+        onBackToLearn: () => {
+          this.currentMode = 'learn';
+          this.renderModeDeckPanel();
+          const activePool = this.currentSubCourse || this.currentCourse;
+          const subLines = (activePool && activePool.lines) ? activePool.lines : [];
+          if (subLines.length > 0) {
+            const lineIdx = resolveInitialLearnLineIndex(subLines, userProgress);
+            this.isAllMasteredReviewPass = this.learnQueueController.isModuleFullyMastered(subLines, userProgress);
+            this.loadLine(subLines[lineIdx], 'learn');
+          }
+          this.renderVariationDropdown();
         }
-        this.renderVariationDropdown();
-      }
-    }, 400);
+      });
+    }, 360);
   }
 
   stepPrev() {
     this._sessionToken++;
     this.clearPendingTimers();
+    lineCompleteModal.close();
+    modeDialogModal.close();
     this.isBlackAnimating = false;
     if (this.moveIndex > 0) {
       this.moveIndex--;
@@ -1369,6 +1495,9 @@ export class TrainerView {
       if (this.board) {
         this.board.position(this.game.fen());
         this.board.setLastMove(null, null);
+      }
+      if (this.evalBar) {
+        this.evalBar.updateForPosition(this.game.fen(), this.game);
       }
       this.syncBoardState();
       this.updateUI();
@@ -1383,9 +1512,13 @@ export class TrainerView {
       const nextM = this.currentLine.moves[this.moveIndex];
       this.game.move(nextM.san);
       this.moveIndex++;
+      soundManager.playMoveSound(nextM);
       if (this.board) {
         this.board.position(this.game.fen());
         this.board.setLastMove(nextM.from, nextM.to);
+      }
+      if (this.evalBar) {
+        this.evalBar.updateForPosition(this.game.fen(), this.game);
       }
       this.syncBoardState();
       this.updateUI();
@@ -1545,7 +1678,10 @@ export class TrainerView {
     } else {
       commentary = this.currentLine.annotations[this.moveIndex] || this.currentLine.annotations[this.moveIndex - 1] || this.currentLine.fullAnnotation;
       if (this.moveIndex >= this.currentLine.totalHalfMoves) {
-        commentary = "Line Complete! You've mastered all moves in this repertoire variation.";
+        const finalSummary = this.currentLine.annotations[this.currentLine.totalHalfMoves];
+        commentary = finalSummary
+          ? `Line Complete! ${finalSummary}`
+          : "Line Complete! You've mastered all moves in this repertoire variation.";
       }
     }
 
