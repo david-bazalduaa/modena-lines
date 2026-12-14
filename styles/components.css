@@ -427,19 +427,43 @@
   pointer-events: none;
 }
 
-@media (max-width: 767px) {
-  .toast {
-    z-index: 100001 !important;
-    bottom: calc(64px + env(safe-area-inset-bottom, 16px)) !important;
-  }
-}
-
 .toast.success {
   color: var(--accent-emerald);
 }
 
 .toast.error {
   color: var(--accent-crimson);
+}
+
+@media (max-width: 767px) {
+  .toast {
+    z-index: 100001 !important;
+    top: calc(56px + env(safe-area-inset-top, 0px)) !important;
+    bottom: auto !important;
+    padding: 0.34rem 0.9rem !important;
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.01em;
+    background: var(--bg-surface, #E0E5EC) !important;
+    color: var(--text-secondary, #4A5568) !important;
+    box-shadow: 2px 2px 6px rgba(163, 177, 198, 0.45), -2px -2px 6px rgba(255, 255, 255, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.65) !important;
+    max-width: calc(100vw - 32px) !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    pointer-events: none !important;
+  }
+
+  .toast.success,
+  .toast.error,
+  .toast.warning {
+    color: var(--text-secondary, #4A5568) !important;
+  }
+
+  .toast.hidden {
+    transform: translate(-50%, -8px) !important;
+  }
 }
 
 

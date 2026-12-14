@@ -5,25 +5,86 @@
    and blind streak run results.
    ============================================================ */
 
+const REOPEN_IGNORE_SELECTOR = [
+  '#app-header',
+  '#mode-dialog-overlay',
+  '#line-complete-overlay',
+  '#mode-popover-overlay',
+  '#auth-modal-overlay',
+  '#support-modal-overlay',
+  '#desktop-board-toolbar',
+  '#mobile-trainer-toolbar',
+  '#trainer-mode-deck-card',
+  '#variation-select',
+  'button',
+  'a',
+  'select',
+  'input',
+  'textarea'
+].join(', ');
+
 export class ModeDialogModal {
   constructor() {
     this.isOpen = false;
     this._onPrimary = null;
     this._onSecondary = null;
+    this._lastConfig = null;
+    this._awaitingReopenTap = false;
+    this._reopenAttachTimer = null;
     this._eventsBound = false;
   }
+
+  _clearReopenListener() {
+    this._awaitingReopenTap = false;
+    if (this._reopenAttachTimer) {
+      clearTimeout(this._reopenAttachTimer);
+      this._reopenAttachTimer = null;
+    }
+    if (typeof document !== 'undefined') {
+      document.removeEventListener('pointerup', this._onStudyTapReopen, true);
+    }
+  }
+
+  _armReopenListener() {
+    if (typeof document === 'undefined' || !this._lastConfig || !this._lastConfig.reopenOnTap) return;
+    this._clearReopenListener();
+    this._awaitingReopenTap = true;
+
+    // Defer binding slightly so the dismiss tap/click does not immediately reopen the popup
+    this._reopenAttachTimer = setTimeout(() => {
+      this._reopenAttachTimer = null;
+      if (!this._awaitingReopenTap || this.isOpen || !this._lastConfig) return;
+      document.addEventListener('pointerup', this._onStudyTapReopen, true);
+    }, 60);
+  }
+
+  _onStudyTapReopen = (e) => {
+    if (!this._awaitingReopenTap || this.isOpen || !this._lastConfig) {
+      this._clearReopenListener();
+      return;
+    }
+    const target = e.target;
+    if (!target || typeof target.closest !== 'function') return;
+
+    // Only reopen when interacting inside #study-view and NOT on navigation/action controls
+    if (!target.closest('#study-view')) return;
+    if (target.closest(REOPEN_IGNORE_SELECTOR)) return;
+
+    this._clearReopenListener();
+    this.reopen();
+  };
 
   _bindEvents() {
     if (this._eventsBound || typeof $ === 'undefined') return;
     this._eventsBound = true;
 
-    const closeModal = () => this.close();
+    const dismissModal = () => this.dismiss();
 
-    $('#mode-dialog-close').off('click.modeDialog').on('click.modeDialog', closeModal);
+    $('#mode-dialog-close').off('click.modeDialog').on('click.modeDialog', dismissModal);
 
     $('#mode-dialog-overlay').off('click.modeDialog').on('click.modeDialog', (e) => {
       if ($(e.target).is('#mode-dialog-overlay')) {
-        closeModal();
+        dismissModal();
       }
     });
 
@@ -43,7 +104,7 @@ export class ModeDialogModal {
       if (!this.isOpen) return;
       if (e.key === 'Escape') {
         e.preventDefault();
-        closeModal();
+        dismissModal();
       } else if (e.key === 'Enter') {
         e.preventDefault();
         const cb = this._onPrimary;
@@ -113,7 +174,8 @@ export class ModeDialogModal {
       primaryLabel: 'Start New Streak',
       secondaryLabel: 'Back to Learn',
       onPrimary: onRetry,
-      onSecondary: onBackToLearn
+      onSecondary: onBackToLearn,
+      reopenOnTap: true
     });
   }
 
@@ -122,7 +184,9 @@ export class ModeDialogModal {
     const $overlay = $('#mode-dialog-overlay');
     if (!$overlay.length) return;
 
+    this._clearReopenListener();
     this._bindEvents();
+    this._lastConfig = { ...config };
     this._onPrimary = config.onPrimary || null;
     this._onSecondary = config.onSecondary || null;
 
@@ -154,7 +218,34 @@ export class ModeDialogModal {
     $overlay.removeClass('hidden');
   }
 
+  /**
+   * Reopens a dismissed modal (e.g., Streak Ended) with its preserved configuration.
+   */
+  reopen() {
+    if (!this._lastConfig) return;
+    this.open(this._lastConfig);
+  }
+
+  /**
+   * Dismisses the modal temporarily. When reopenOnTap is enabled (Streak Ended),
+   * arms a tap/click listener inside #study-view so the user can inspect the board
+   * and tap anywhere to bring the dialog back.
+   */
+  dismiss() {
+    if (!this._lastConfig || !this._lastConfig.reopenOnTap) {
+      this.close();
+      return;
+    }
+    this.isOpen = false;
+    if (typeof $ !== 'undefined') {
+      $('#mode-dialog-overlay').addClass('hidden');
+    }
+    this._armReopenListener();
+  }
+
   close() {
+    this._clearReopenListener();
+    this._lastConfig = null;
     this.isOpen = false;
     this._onPrimary = null;
     this._onSecondary = null;

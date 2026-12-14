@@ -92,6 +92,13 @@ export class TrainerView {
   }
 
   /**
+   * Returns true when rendered on smartphone viewports (< 768px).
+   */
+  isMobileViewport() {
+    return typeof window !== 'undefined' && window.innerWidth <= 767;
+  }
+
+  /**
    * Registers an attempt for the active line and updates session metrics telemetry.
    * Prevents duplicate attempt inflation during the same line run unless forced.
    * @param {boolean} force
@@ -252,7 +259,9 @@ export class TrainerView {
       const nextLine = poolLines[nextIndex];
       $('#variation-select').val(nextIndex);
       this.loadLine(nextLine, this.currentMode);
-      this.showToast(`Loaded next line: ${stripEmojis(nextLine.name)}`, 'success');
+      if (!this.isMobileViewport()) {
+        this.showToast(`Loaded next line: ${stripEmojis(nextLine.name)}`, 'success');
+      }
       return;
     }
 
@@ -614,6 +623,7 @@ export class TrainerView {
     const activePool = this.currentSubCourse || this.currentCourse;
     this.cancelAutoAdvance();
     lineCompleteModal.close();
+    modeDialogModal.close();
     this.currentMode = selectedMode;
     this.completedInLoop.clear();
     this.closeModePopover();
@@ -900,6 +910,7 @@ export class TrainerView {
     const sessionToken = ++this._sessionToken;
     this.clearPendingTimers();
     lineCompleteModal.close();
+    modeDialogModal.close();
     this.isBlackAnimating = false;
     this.clearPremove();
     $('#board').css('pointer-events', '');
@@ -940,11 +951,13 @@ export class TrainerView {
 
       this.updateUI();
 
-      if (options.isBlind) {
-        const lineUnit = this.streakScore === 1 ? 'Line' : 'Lines';
-        this.showToast(`Blind Streak Active! Current Streak: ${this.streakScore} ${lineUnit}`, 'success');
-      } else {
-        this.showToast(`Drill started: ${stripEmojis(this.currentLine.name || 'Opening Line')}`, 'success');
+      if (!this.isMobileViewport()) {
+        if (options.isBlind) {
+          const lineUnit = this.streakScore === 1 ? 'Line' : 'Lines';
+          this.showToast(`Blind Streak Active! Current Streak: ${this.streakScore} ${lineUnit}`, 'success');
+        } else {
+          this.showToast(`Drill started: ${stripEmojis(this.currentLine.name || 'Opening Line')}`, 'success');
+        }
       }
 
       // Turn Handshake at Position 0:
@@ -1025,7 +1038,7 @@ export class TrainerView {
       const progressInfo = this.drillDeckController.getProgressInfo();
       if (progressInfo.isFallback) {
         this.showToast('Exploration Mode: No mastered lines yet. Shuffling all sub-course lines!', 'warning');
-      } else {
+      } else if (!this.isMobileViewport()) {
         this.showToast(`Drill Mode Started • Round 1 (${progressInfo.total} Mastered Lines)`, 'success');
       }
     } else {
@@ -1466,8 +1479,16 @@ export class TrainerView {
       this.drillDeckController.startDeck(activePool, userProgress);
     }
     this.triggerErrorShake();
-    const lineUnit = finalScore === 1 ? 'Line' : 'Lines';
-    this.showToast(`Streak Ended! Final Score: ${finalScore} ${lineUnit} (Best: ${bestStreak}).`, 'error');
+    // Freeze board input after streak failure so inspecting & tapping cleanly reopens the dialog
+    if (this.board && typeof this.board.syncTurnAndDests === 'function') {
+      const playerColor = this.getPlayerColor();
+      const activeTurn = this.game.turn() === 'w' ? 'white' : 'black';
+      this.board.syncTurnAndDests(activeTurn, new Map(), playerColor);
+    }
+    if (!this.isMobileViewport()) {
+      const lineUnit = finalScore === 1 ? 'Line' : 'Lines';
+      this.showToast(`Streak Ended! Final Score: ${finalScore} ${lineUnit} (Best: ${bestStreak}).`, 'error');
+    }
 
     const sessionToken = this._sessionToken;
     if (this.blindEndTimer) clearTimeout(this.blindEndTimer);
