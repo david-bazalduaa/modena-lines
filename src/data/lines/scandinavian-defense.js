@@ -249,13 +249,13 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "7": "4... Nc6 — After 4.Be2 protects the knight, develop actively and clear the queenside for castling.",
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Qd7 — Develop the queen to d7, improving piece coordination.",
+      "9": "5... Qd7 — Once 5.Nc3 hits the queen, tuck it neatly on d7 where it stays protected and supports queenside castling.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O-O — Castle queenside to activate the rook along the central file.",
+      "11": "6... O-O-O — Opposite-side castling gives Black dynamic central counterplay with ...e5 or ...f6 while our rook hits the d-file immediately.",
       "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
       "13": "7... e5 — Advance the pawn to e5 to contest central space.",
       "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
@@ -307,7 +307,7 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
+      "5": "3... e5 — Because White did not kick our queen with 3.Nc3, immediately counterattack the center with ...e5 to equalize with ease.",
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... Qxd4 — Capture on d4 with the queen.",
       "8": "5. Qxd4 — Capture on d4 with the queen.",
@@ -400,7 +400,7 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... Qe6+ — Play queen to e6 with check, seizing the initiative.",
       "8": "5. Be2 — Develop the bishop to e2, improving piece coordination.",
@@ -647,7 +647,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Be2 Nc6 5. O-O O-O-O",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Be2 Nc6 5. O-O O-O-O 6. Nc3 Qd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "Pin the knight right away, prepare queenside castling, and launch an opposite-side fight.",
     "previewFEN": "2kr1bnr/pppqpppp/2n5/8/6b1/2N2N2/PPPPBPPP/R1BQ1RK1 w - - 8 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -655,13 +655,14 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "7": "4... Nc6 — After 4.Be2 protects the knight, develop actively and clear the queenside for castling.",
       "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
       "9": "5... O-O-O — Castle queenside to activate the rook along the central file.",
       "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "11": "6... Qd7 — Place the queen on d7 to consolidate the repertoire position."
+      "11": "6... Qd7 — Place the queen on d7 to consolidate the repertoire position.",
+      "12": "Pin the knight right away, prepare queenside castling, and launch an opposite-side fight."
     }
   },
   {
@@ -682,7 +683,7 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
+      "5": "3... e5 — Because White did not kick our queen with 3.Nc3, immediately counterattack the center with ...e5 to equalize with ease.",
       "6": "4. dxe5 — Capture on e5 with the d-pawn.",
       "7": "4... Qxd1+ — Capture on d1 with the queen with check.",
       "8": "5. Kxd1 — Capture on d1 with the king.",
@@ -798,7 +799,7 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
+      "5": "3... e5 — Because White did not kick our queen with 3.Nc3, immediately counterattack the center with ...e5 to equalize with ease.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. Nxd4 — Capture on d4 with the knight.",
@@ -1208,11 +1209,11 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
+      "5": "3... e5 — Because White did not kick our queen with 3.Nc3, immediately counterattack the center with ...e5 to equalize with ease.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. Qxd4 — Capture on d4 with the queen.",
-      "9": "5... Qe6+ — Play queen to e6 with check, seizing the initiative.",
+      "9": "5... Qe6+ — Sidestep the queen trade on d4 and gain a tempo with check while developing rapidly.",
       "10": "6. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
       "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
     }
@@ -1347,7 +1348,7 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... Qe6+ — Play queen to e6 with check, seizing the initiative.",
       "8": "5. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
@@ -1403,7 +1404,7 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. h3 — Push the pawn to h3 to support your pawn structure.",
       "7": "4... Qe4+ — Play queen to e4 with check, seizing the initiative."
     }
@@ -1691,13 +1692,13 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
+      "5": "3... e5 — Because White did not kick our queen with 3.Nc3, immediately counterattack the center with ...e5 to equalize with ease.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. Qxd4 — Capture on d4 with the queen.",
-      "9": "5... Qe6+ — Play queen to e6 with check, seizing the initiative.",
+      "9": "5... Qe6+ — Sidestep the queen trade on d4 and gain a tempo with check while developing rapidly.",
       "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "11": "6... Nc6 — Attack White’s queen with tempo, then follow with ...Bd7 and ...O-O-O for an active, comfortable middlegame.",
       "12": "7. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
       "13": "7... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
     }
@@ -1720,7 +1721,7 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
       "7": "4... Bxf3 — Capture on f3 with the bishop."
     }
@@ -2010,7 +2011,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Be2 Nc6 5. Nc3 Qd7",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Be2 Nc6 5. Nc3 Qd7 6. O-O O-O-O",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "Pin the knight right away, prepare queenside castling, and launch an opposite-side fight.",
     "previewFEN": "2kr1bnr/pppqpppp/2n5/8/6b1/2N2N2/PPPPBPPP/R1BQ1RK1 w - - 8 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2018,13 +2019,14 @@ export const scandinavianDefenseSub1Lines = [
       "2": "2. exd5 — Capture on d5 with the e-pawn.",
       "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "7": "4... Nc6 — After 4.Be2 protects the knight, develop actively and clear the queenside for castling.",
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Qd7 — Develop the queen to d7, improving piece coordination.",
+      "9": "5... Qd7 — Once 5.Nc3 hits the queen, tuck it neatly on d7 where it stays protected and supports queenside castling.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O-O — Castle queenside to activate the rook along the central file."
+      "11": "6... O-O-O — Opposite-side castling gives Black dynamic central counterplay with ...e5 or ...f6 while our rook hits the d-file immediately.",
+      "12": "Pin the knight right away, prepare queenside castling, and launch an opposite-side fight."
     }
   },
   {
@@ -2203,10 +2205,6 @@ export const scandinavianDefenseSub1Lines = [
   }
 ];
 
-/* ============================================================
-   SCANDINAVIAN DEFENSE – SIDELINES & DEVIATIONS (14 VARIATIONS)
-   ============================================================ */
-
 export const scandinavianDefenseSub2Lines = [
   {
     "id": "scandinavian-defense-sidelines-01",
@@ -2248,7 +2246,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. e5 Bf5 3. d4 e6 4. Nf3 c5 5. c3 Nc6",
     "pgn": "1. e4 d5 2. e5 Bf5 3. d4 e6 4. Nf3 c5 5. c3 Nc6 6. Bb5 Qb6 7. Bxc6+ bxc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "Get a dream Caro-Kann structure with an extra tempo on the ...c5 pawn break.",
     "previewFEN": "r3kbnr/p4ppp/1qp1p3/2ppPb2/3P4/2P2N2/PP3PPP/RNBQK2R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2258,13 +2256,14 @@ export const scandinavianDefenseSub2Lines = [
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
       "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... c5 — Advance the pawn to c5 to contest central space.",
+      "7": "4... c5 — The huge bonus over a normal Caro-Kann: you strike White’s center with ...c5 in one move instead of spending a tempo on ...c6 first.",
       "8": "5. c3 — Push the pawn to c3 to support your pawn structure.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "11": "6... Qb6 — Develop the queen to b6, improving piece coordination.",
+      "11": "6... Qb6 — Hit the b5-bishop and pressure d4 and b2 simultaneously.",
       "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
-      "13": "7... bxc6 — Capture on c6 with the b-pawn."
+      "13": "7... bxc6 — If White trades on c6, Black gets the bishop pair, a reinforced center, and the open b-file — already clearly preferable for Black.",
+      "14": "Get a dream Caro-Kann structure with an extra tempo on the ...c5 pawn break."
     }
   },
   {
@@ -2347,7 +2346,7 @@ export const scandinavianDefenseSub2Lines = [
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
       "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... c5 — Advance the pawn to c5 to contest central space.",
+      "7": "4... c5 — The huge bonus over a normal Caro-Kann: you strike White’s center with ...c5 in one move instead of spending a tempo on ...c6 first.",
       "8": "5. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",

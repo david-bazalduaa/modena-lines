@@ -25,7 +25,7 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. Nxe4 — Capture on e4 with the knight.",
       "11": "6... dxe4 — Capture on e4 with the d-pawn.",
       "12": "7. Ne5 — Develop the knight to e5, improving piece coordination.",
@@ -112,7 +112,7 @@ export const grunfeldDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Bg5 Ne4",
     "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Bg5 Ne4 6. Nxd5 Nxg5 7. Nxg5 e6",
-    "fullAnnotation": "Welcome to the Grunfeld Course, which will help you face 1.d4. There are many possible options to play against 1.d4, but the Grunfeld is the one you can go with, and the reason for that is that most of the time it's a structure-based opening, not a memory-based one where you have to learn dozens of variations before playing it. The main structure for Black is Nf6, g6, d6, Bg7 and O-O. That's mostly what it looks like for Black. And now let's start!",
+    "fullAnnotation": "After 5.Bg5 Ne4, grabbing the central pawn with 6.Nxd5? is a major blunder that club players fall into all the time. Trade 6...Nxg5 7.Nxg5 and spring 7...e6, attacking the d5-knight with your pawn while uncovering your queen against the g5-knight to win a piece.",
     "previewFEN": "rnbqk2r/ppp2pbp/4p1p1/3N2N1/2PP4/8/PP2PPPP/R2QKB1R w KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -124,11 +124,12 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. Nxd5 — Capture on d5 with the knight.",
       "11": "6... Nxg5 — Capture on g5 with the knight.",
       "12": "7. Nxg5 — Capture on g5 with the knight.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
+      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
+      "14": "After 5.Bg5 Ne4, grabbing the central pawn with 6.Nxd5? is a major blunder that club players fall into all the time. Trade 6...Nxg5 7.Nxg5 and spring 7...e6, attacking the d5-knight with your pawn while uncovering your queen against the g5-knight to win a piece."
     }
   },
   {
@@ -141,7 +142,7 @@ export const grunfeldDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Bg5 Ne4",
     "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Bg5 Ne4 6. cxd5 Nxg5 7. Nxg5 e6 8. Nf3 exd5 9. e3 O-O 10. Be2 c6 11. O-O Qe7",
-    "fullAnnotation": "Welcome to the Grunfeld Course, which will help you face 1.d4. There are many possible options to play against 1.d4, but the Grunfeld is the one you can go with, and the reason for that is that most of the time it's a structure-based opening, not a memory-based one where you have to learn dozens of variations before playing it. The main structure for Black is Nf6, g6, d6, Bg7 and O-O. That's mostly what it looks like for Black. And now let's start!",
+    "fullAnnotation": "Jump into e4 right away, claim the bishop pair on g5, win the d5-pawn back with 7...e6, and stay solid with 10...c6.",
     "previewFEN": "rnb2rk1/pp2qpbp/2p3p1/3p4/3P4/2N1PN2/PP2BPPP/R2Q1RK1 w - - 2 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -153,19 +154,20 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. cxd5 — Capture on d5 with the c-pawn.",
-      "11": "6... Nxg5 — Capture on g5 with the knight.",
+      "11": "6... Nxg5 — A bishop is stronger than a knight, so take on g5 right away to claim the bishop pair.",
       "12": "7. Nxg5 — Capture on g5 with the knight.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
+      "13": "7... e6 — At first White may think they won a pawn, but pawn to e6 makes it clear you are winning the d5-pawn straight back.",
       "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
       "15": "8... exd5 — Capture on d5 with the e-pawn.",
       "16": "9. e3 — Push the pawn to e3 to support your pawn structure.",
       "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
       "18": "10. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
+      "19": "10... c6 — After recapturing on d5 and castling, avoid 10...c5 because it can leave you with a vulnerable, isolated pawn on d5. Since you already hold the advantage of the bishop pair, play solidly with 10...c6.",
       "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... Qe7 — Place the queen on e7 to consolidate the repertoire position."
+      "21": "11... Qe7 — The order of development matters: queen to e7 develops your queen while stopping White from pushing b4 or centralizing a knight on e5. Finish developing the bishop and knight, then centralize your rooks.",
+      "22": "Jump into e4 right away, claim the bishop pair on g5, win the d5-pawn back with 7...e6, and stay solid with 10...c6."
     }
   },
   {
@@ -190,7 +192,7 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. Nxe4 — Capture on e4 with the knight.",
       "11": "6... dxe4 — Capture on e4 with the d-pawn.",
       "12": "7. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
@@ -219,7 +221,7 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
       "12": "7. bxc3 — Capture on c3 with the b-pawn.",
@@ -260,7 +262,7 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. Bh4 — Develop the bishop to h4, improving piece coordination.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
       "12": "7. bxc3 — Capture on c3 with the b-pawn.",
@@ -297,7 +299,7 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
       "12": "7. bxc3 — Capture on c3 with the b-pawn.",
@@ -336,11 +338,11 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. cxd5 — Capture on d5 with the c-pawn.",
-      "11": "6... Nxg5 — Capture on g5 with the knight.",
+      "11": "6... Nxg5 — A bishop is stronger than a knight, so take on g5 right away to claim the bishop pair.",
       "12": "7. Nxg5 — Capture on g5 with the knight.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
+      "13": "7... e6 — At first White may think they won a pawn, but pawn to e6 makes it clear you are winning the d5-pawn straight back.",
       "14": "8. Qd2 — Develop the queen to d2, improving piece coordination.",
       "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
       "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
@@ -418,7 +420,7 @@ export const grunfeldDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
+      "9": "5... Ne4 — A key moment in the Grünfeld: whenever White plays bishop to g5, immediately centralize your knight by parking it on e4.",
       "10": "6. Bh4 — Develop the bishop to h4, improving piece coordination.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
       "12": "7. bxc3 — Capture on c3 with the b-pawn.",
@@ -475,10 +477,6 @@ export const grunfeldDefenseSub1Lines = [
     }
   }
 ];
-
-/* ============================================================
-   GRÜNFELD DEFENSE – 4. CXD5 SYSTEM (5 VARIATIONS)
-   ============================================================ */
 
 export const grunfeldDefenseSub2Lines = [
   {
@@ -717,10 +715,6 @@ export const grunfeldDefenseSub2Lines = [
   }
 ];
 
-/* ============================================================
-   GRÜNFELD DEFENSE – 4. BG5 SYSTEM (4 VARIATIONS)
-   ============================================================ */
-
 export const grunfeldDefenseSub3Lines = [
   {
     "id": "grunfeld-defense-4-bg5-01",
@@ -732,7 +726,7 @@ export const grunfeldDefenseSub3Lines = [
     "category": "Indian Defenses",
     "eco": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Bg5 Ne4 5. Nxe4 dxe4",
     "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Bg5 Ne4 5. Nxe4 dxe4 6. e3 c6 7. Ne2 Qa5+ 8. Qd2 Qxg5",
-    "fullAnnotation": "Welcome to the Grunfeld Course, which will help you face 1.d4. There are many possible options to play against 1.d4, but the Grunfeld is the one you can go with, and the reason for that is that most of the time it's a structure-based opening, not a memory-based one where you have to learn dozens of variations before playing it. The main structure for Black is Nf6, g6, d6, Bg7 and O-O. That's mostly what it looks like for Black. And now let's start!",
+    "fullAnnotation": "Against 4.Bg5 Ne4 5.Nxe4 dxe4 6.e3, the quiet 6...c6 sets a simple trap. Natural developing moves like 7.Ne2? or 7.Qc2? leave the g5-bishop undefended, allowing 7...Qa5+ to fork White’s king and bishop and win the piece cleanly.",
     "previewFEN": "rnb1kb1r/pp2pp1p/2p3p1/6q1/2PPp3/4P3/PP1QNPPP/R3KB1R w KQkq - 0 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -750,7 +744,8 @@ export const grunfeldDefenseSub3Lines = [
       "12": "7. Ne2 — Develop the knight to e2, improving piece coordination.",
       "13": "7... Qa5+ — Play queen to a5 with check, seizing the initiative.",
       "14": "8. Qd2 — Place the queen on d2 to consolidate the repertoire position.",
-      "15": "8... Qxg5 — Capture on g5 with the queen."
+      "15": "8... Qxg5 — Capture on g5 with the queen.",
+      "16": "Against 4.Bg5 Ne4 5.Nxe4 dxe4 6.e3, the quiet 6...c6 sets a simple trap. Natural developing moves like 7.Ne2? or 7.Qc2? leave the g5-bishop undefended, allowing 7...Qa5+ to fork White’s king and bishop and win the piece cleanly."
     }
   },
   {
@@ -856,10 +851,6 @@ export const grunfeldDefenseSub3Lines = [
   }
 ];
 
-/* ============================================================
-   GRÜNFELD DEFENSE – SIDELINES & DEVIATIONS (4 VARIATIONS)
-   ============================================================ */
-
 export const grunfeldDefenseSub4Lines = [
   {
     "id": "grunfeld-defense-sidelines-01",
@@ -943,7 +934,7 @@ export const grunfeldDefenseSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O",
     "pgn": "1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Bf4 Bg7 5. e3 O-O 6. cxd5 Nxd5 7. Nxd5 Qxd5 8. Bxc7 Na6 9. Bxa6 Qxg2 10. Qf3 Qxf3 11. Nxf3 bxa6",
-    "fullAnnotation": "Welcome to the Grunfeld Course, which will help you face 1.d4. There are many possible options to play against 1.d4, but the Grunfeld is the one you can go with, and the reason for that is that most of the time it's a structure-based opening, not a memory-based one where you have to learn dozens of variations before playing it. The main structure for Black is Nf6, g6, d6, Bg7 and O-O. That's mostly what it looks like for Black. And now let's start!",
+    "fullAnnotation": "Give up c7 on purpose for rapid development, counterattack with 8...Na6 and 9...Qxg2, and enjoy the bishop pair.",
     "previewFEN": "r1b2rk1/p1B1ppbp/p5p1/8/3P4/4PN2/PP3P1P/R3K2R w KQ - 0 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -957,17 +948,18 @@ export const grunfeldDefenseSub4Lines = [
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
       "10": "6. cxd5 — Capture on d5 with the c-pawn.",
-      "11": "6... Nxd5 — Capture on d5 with the knight.",
+      "11": "6... Nxd5 — White often trades on d5 because it leaves your c7-pawn hanging. Give up that pawn on purpose, because in exchange you get fast development as compensation.",
       "12": "7. Nxd5 — Capture on d5 with the knight.",
       "13": "7... Qxd5 — Capture on d5 with the queen.",
       "14": "8. Bxc7 — Capture on c7 with the bishop.",
-      "15": "8... Na6 — Develop the knight to a6, improving piece coordination.",
+      "15": "8... Na6 — You are down a pawn, yet even playing Black you are ahead in development. Develop even faster with knight to a6 so you can start an attack right away.",
       "16": "9. Bxa6 — Capture on a6 with the bishop.",
-      "17": "9... Qxg2 — Capture on g2 with the queen.",
+      "17": "9... Qxg2 — White takes the knight with tempo instead of retreating the dark-squared bishop and losing time. Rather than taking the bishop first, grab the g2-pawn and attack White’s rook as well.",
       "18": "10. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "19": "10... Qxf3 — Capture on f3 with the queen.",
+      "19": "10... Qxf3 — Trade queens here; declining the trade would leave you down material.",
       "20": "11. Nxf3 — Capture on f3 with the knight.",
-      "21": "11... bxa6 — Capture on a6 with the b-pawn."
+      "21": "11... bxa6 — Now take the bishop on a6. Even though engines call the position equal, from a human perspective it is much easier for Black to play with the bishop pair, followed by ...Bb7 and doubling rooks on the c-file.",
+      "22": "Give up c7 on purpose for rapid development, counterattack with 8...Na6 and 9...Qxg2, and enjoy the bishop pair."
     }
   },
   {

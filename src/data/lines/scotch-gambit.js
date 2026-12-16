@@ -16,7 +16,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1b1kb1r/ppppqppp/2n2n2/4P3/2Bp4/5N2/PPP2PPP/RNBQ1RK1 b kq - 2 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -42,7 +42,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1b1k2r/ppppbppp/8/8/2nQ1P2/8/PPP3PP/RNB3K1 b kq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -62,7 +62,8 @@ export const scotchGambitSub1Lines = [
       "17": "9... Nxc4 — Capture on c4 with the knight.",
       "18": "10. Rxe7+ — Capture on e7 with the rook with check.",
       "19": "10... Bxe7 — Capture on e7 with the bishop.",
-      "20": "11. Qxd4 — Capture on d4 with the queen."
+      "20": "11. Qxd4 — Capture on d4 with the queen.",
+      "21": "If Black grabs e5 greedily after 6.O-O (+2.10), 7.Nxe5 Nxe5 8.Re1 pins the knight to the uncastled king. After 8...Qe7 9.f4, Black cannot save the piece without losing the queen to 10.Rxe7+."
     }
   },
   {
@@ -78,7 +79,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r2q1rk1/p1pb1ppp/2p5/2bpP1n1/3N1P2/4B3/PPP3PP/RN1Q1RK1 b - - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -88,19 +89,20 @@ export const scotchGambitSub1Lines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e5 — Here we play pawn to e5 to gain space and to attack the black knight.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
+      "10": "6. Bb5 — Your bishop is under attack after 5...d5, so move it to an active place pinning the c6-knight.",
       "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "12": "7. Nxd4 — Capture on d4 with the knight.",
+      "12": "7. Nxd4 — Take on d4 with your knight to put pressure on the pinned Black knight on c6.",
       "13": "7... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "14": "8. Bxc6 — Capture on c6 with the bishop.",
+      "14": "8. Bxc6 — Capture with your bishop so your knight on d4 remains strong, then castle short (9.O-O) for development.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
       "17": "9... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
+      "18": "10. Be3 — Develop your bishop first so your b1-knight can develop to d2. Protecting your e5-pawn is important, and Black has a weakness in their doubled c-pawns.",
       "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. f3 — Push the pawn to f3 to support your pawn structure.",
+      "20": "11. f3 — Kick the Black knight away and keep kicking it with 12.f4 while gaining space on the kingside.",
       "21": "11... Ng5 — Place the knight on g5 to consolidate the repertoire position.",
-      "22": "12. f4 — Push the pawn to f4 to support your pawn structure."
+      "22": "12. f4 — Push the pawn to f4 to support your pawn structure.",
+      "23": "Black’s sharpest central reply (0.00). Regain the pawn on d4, double Black’s c-pawns, and expand with f3 and f4."
     }
   },
   {
@@ -116,7 +118,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bq1rk1/ppppbppp/2n5/2n1P3/2B5/2N1BN2/PP2QPPP/R4RK1 b - - 4 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -150,7 +152,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bq1rk1/ppppbp1p/7p/4P3/2BQ4/7P/PPP2PP1/RN2R1K1 b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -186,7 +188,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bq1rk1/p1p2ppp/2B5/2npP3/8/8/PPP2PPP/RN1QK2R b KQ - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -196,9 +198,9 @@ export const scotchGambitSub1Lines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e5 — Here we play pawn to e5 to gain space and to attack the black knight.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
+      "10": "6. Bb5 — Your bishop is under attack after 5...d5, so move it to an active place pinning the c6-knight.",
       "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "12": "7. Nxd4 — Capture on d4 with the knight.",
+      "12": "7. Nxd4 — Take on d4 with your knight to put pressure on the pinned Black knight on c6.",
       "13": "7... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
@@ -222,7 +224,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bqkb1r/pppp1ppp/2n5/2n1P3/2B5/2PpQN2/PP3PPP/RNB1K2R b KQkq - 1 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -252,7 +254,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r2qk2r/p1pb1ppp/2p5/2bpP3/3Nn3/4B3/PPP2PPP/RN1Q1RK1 b kq - 3 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -262,15 +264,15 @@ export const scotchGambitSub1Lines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e5 — Here we play pawn to e5 to gain space and to attack the black knight.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
+      "10": "6. Bb5 — Your bishop is under attack after 5...d5, so move it to an active place pinning the c6-knight.",
       "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "12": "7. Nxd4 — Capture on d4 with the knight.",
+      "12": "7. Nxd4 — Take on d4 with your knight to put pressure on the pinned Black knight on c6.",
       "13": "7... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "14": "8. Bxc6 — Capture on c6 with the bishop.",
+      "14": "8. Bxc6 — Capture with your bishop so your knight on d4 remains strong, then castle short (9.O-O) for development.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
       "17": "9... Bc5 — Place the bishop on c5 to consolidate the repertoire position.",
-      "18": "10. Be3 — Place the bishop on e3 to consolidate the repertoire position."
+      "18": "10. Be3 — Develop your bishop first so your b1-knight can develop to d2. Protecting your e5-pawn is important, and Black has a weakness in their doubled c-pawns."
     }
   },
   {
@@ -286,7 +288,7 @@ export const scotchGambitSub1Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1b1kb1r/ppppRppp/8/8/2np1P2/8/PPP3PP/RNBQ2K1 b kq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -309,10 +311,6 @@ export const scotchGambitSub1Lines = [
   }
 ];
 
-/* ============================================================
-   SCOTCH GAMBIT – 4...BC5 SYSTEM (4 VARIATIONS)
-   ============================================================ */
-
 export const scotchGambitSub2Lines = [
   {
     "id": "scotch-gambit-4-bc5-01",
@@ -327,7 +325,7 @@ export const scotchGambitSub2Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r2qk1nr/ppp4p/2np2p1/1Q6/4P1b1/2N2N2/PP3PPP/R1B1K2R b KQ - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -363,7 +361,7 @@ export const scotchGambitSub2Lines = [
     "fullAnnotation": "Bishop to b4 is Black's only reasonable choice. Black gives check instead of retreating, while still keeping up the threat against the e4 pawn. In fact, no matter how we play, Black can next eliminate it with the knight taking on e4. Here, the two most common choices are bishop to d2 and knight to c3; the former is more solid, while the latter is a bit risky. But in this course, we want to surprise our opponent with another move. Although this move looks unnatural, compared with knight to c3, if Black directly captures the e4 pawn, then Black no longer has the threat of their knight taking on c3, so we can advance our central pawns to put pressure on Black; compared with bishop to d2, Black has fewer ideal ways to place the bishop on b4:",
     "previewFEN": "r1bqk2r/ppppnppp/8/8/2BP4/5N2/PP1Q1PPP/R3R1K1 b kq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -399,7 +397,7 @@ export const scotchGambitSub2Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bq1knr/pppp2pp/2n5/2b5/4P3/1Bp2N2/PP3PPP/RNBQK2R b KQ - 2 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -427,7 +425,7 @@ export const scotchGambitSub2Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bqk1nr/pppp2pp/2n5/2Q5/4P3/2p2N2/PP3PPP/RNB1K2R b KQ - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -446,10 +444,6 @@ export const scotchGambitSub2Lines = [
   }
 ];
 
-/* ============================================================
-   SCOTCH GAMBIT – 4...H6 SYSTEM (4 VARIATIONS)
-   ============================================================ */
-
 export const scotchGambitSub3Lines = [
   {
     "id": "scotch-gambit-4-h6-01",
@@ -464,7 +458,7 @@ export const scotchGambitSub3Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bqk1nr/pppp1pp1/2n4p/8/2B1P3/2P2N2/P4PPP/R1BQ1RK1 b kq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -494,7 +488,7 @@ export const scotchGambitSub3Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bqkbnr/ppp2pp1/2np3p/8/2B1P3/2N2N2/PP3PPP/R1BQ1RK1 b kq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -522,7 +516,7 @@ export const scotchGambitSub3Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bqk2r/ppp2pp1/2n4p/3pP3/1b1P2n1/1BN2N2/PP3PPP/R1BQK2R b KQkq - 3 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -554,7 +548,7 @@ export const scotchGambitSub3Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1bqkbnr/pppp1pp1/2n4p/8/2B1P3/2N2N2/PP3PPP/R1BQK2R b KQkq - 0 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -568,10 +562,6 @@ export const scotchGambitSub3Lines = [
     }
   }
 ];
-
-/* ============================================================
-   SCOTCH GAMBIT – SIDELINES & DEVIATIONS (7 VARIATIONS)
-   ============================================================ */
 
 export const scotchGambitSub4Lines = [
   {
@@ -587,7 +577,7 @@ export const scotchGambitSub4Lines = [
     "fullAnnotation": "This is one of my favorite lines to play in the Scotch Gambit as we get quick activity and force our opponent's king to move.",
     "previewFEN": "r1bqk1nr/pppp2pp/2n5/2Q5/4P3/2P2N2/P4PPP/RNB1K2R b KQ - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -620,7 +610,7 @@ export const scotchGambitSub4Lines = [
     "fullAnnotation": "Here we maintain an active position. Remember, keep the forcing moves coming and limit trades. Moves such as rook to e1, backing up the e-pawn, and bishop to a3 are great to consider here.",
     "previewFEN": "r1b1k1nr/ppppqppp/2n5/b7/2B1P3/1QP2N2/P4PPP/RNB2RK1 b kq - 4 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -651,7 +641,7 @@ export const scotchGambitSub4Lines = [
     "fullAnnotation": "This is such a great line to lock in on, and I have seen firsthand in blitz games online how often people fall into this trap.",
     "previewFEN": "r1b2rk1/pppp1ppp/2n5/6N1/2B1P3/2P5/P4PPP/RN2K2R b KQ - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -688,7 +678,7 @@ export const scotchGambitSub4Lines = [
     "fullAnnotation": "Can we ask for any more? A yacht and a million dollars. I rest my case!",
     "previewFEN": "r1bqk2r/ppppbQ1p/2n4p/8/2B1P3/2p2N2/PP3PPP/RN2K2R b KQkq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -719,7 +709,7 @@ export const scotchGambitSub4Lines = [
     "fullAnnotation": "This line offers us so many opportunities to attack on the kingside. Just be sure to practice your reps so you do not get swindled by getting too greedy, as our rook in the corner can be stolen!",
     "previewFEN": "r1bq1r2/ppppbpkp/2n5/3Q4/2B1P3/2N2N2/PP3PPP/R3K2R b KQ - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -752,7 +742,7 @@ export const scotchGambitSub4Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1b1kb1r/ppp1qppp/2np1n2/8/2B1P3/1QN2N2/PP3PPP/R1B2RK1 b kq - 4 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -766,7 +756,8 @@ export const scotchGambitSub4Lines = [
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
       "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
       "13": "7... Qe7 — Place the queen on e7 to consolidate the repertoire position.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks."
+      "14": "8. O-O — Black defends f7 with 7...Qe7, blocking their dark-squared bishop. Castle first, reminding Black that they are behind in development.",
+      "15": "Jumping 7.Nb5? looks tempting against f7 and c7, but Black answers 7...Ne5, defending f7 while attacking your c4-bishop. Play 7.Qb3 instead to develop the queen and pressure f7 safely before castling."
     }
   },
   {
@@ -782,7 +773,7 @@ export const scotchGambitSub4Lines = [
     "fullAnnotation": "Here, we begin the Scotch Gambit. If we took on d4 with our knight, it would be the Scotch Game. We are gambiting our d4 pawn for a fun, exciting gambit. Roll up your sleeves, or better yet, start a framework of looking at the forcing moves: checks, captures and threats.",
     "previewFEN": "r1b1kbnr/pppp1ppp/2n2q2/8/2BpP3/5N2/PPP2PPP/RNBQ1RK1 b kq - 3 5",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Hi! Welcome to my course on the Scotch Gambit. My name is Laura Smith and I am a National Master with experience teaching chess to both kids and adults. I have enjoyed playing the Scotch Gambit for about a decade now. As a young competitor I learned the King's Gambit, which is also dynamic and fascinating; however, now I prefer the Scotch Gambit. It is fun without being overly risky. I have tried to explain moves using the framework of forcing moves: looking for checks, captures, and threats each move, as well as always going back to the grounding principle of gambits: we give up something (a pawn or two pawns) to get a few key things. One of those is active pieces. Another is a strong center. Lastly, we get a quick attack. It is important to remember to always look at your opponent's forcing moves with as much attention as you give to your own plans. Easier said than done! If you only look at your ideas, you will lose sight of your opponent's ideas. Keep in mind, it is not only about winning pieces but also about not losing pieces. If you do not consider what your opponent's last move did, all the opening prep in the world will not matter. Real talk! I hope you enjoy my course, and the more you study, the more progress you will see. Study the course, and then try out the Scotch Gambit whenever the game starts with pawn to e4, pawn to e5. Happy studying!",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — We bring the knight to f3 for development and it just so happens to be the first forcing move of the game as our knight attacks the e5 pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",

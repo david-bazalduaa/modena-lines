@@ -155,9 +155,9 @@ export const rousseauGambitSub1Lines = [
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "11": "6... Qg5 — Boring people would just capture the f5 pawn here. But we're not boring, are we? Queen to g5, attacking the undefended g2 pawn.",
       "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
-      "13": "7... bxc6 — Capture on c6 with the b-pawn.",
+      "13": "7... bxc6 — That's totally fine - pawn takes bishop on c6.",
       "14": "8. g3 — Push the pawn to g3 to support your pawn structure.",
-      "15": "8... Qxf5 — Capture on f5 with the queen.",
+      "15": "8... Qxf5 — Time to grab the f5 pawn. We could take it with the bishop, but the queen’s sitting a little uncomfortably where she is. Queen takes f5 cleans things up and puts her on a better square.",
       "16": "9. d3 — Push the pawn to d3 to support your pawn structure.",
       "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
       "18": "10. dxe4 — Capture on e4 with the d-pawn.",
@@ -196,9 +196,9 @@ export const rousseauGambitSub1Lines = [
       "14": "8. Qd2 — Develop the queen to d2, improving piece coordination.",
       "15": "8... Nxc2+ — Dang... white moved their queen AND defended knight to c2. The funny part? We can STILL play knight to c2, completely sacrificing our knight.",
       "16": "9. Qxc2 — Capture on c2 with the queen.",
-      "17": "9... exd3+ — Capture on d3 with the e-pawn with check.",
+      "17": "9... exd3+ — Do you see the best move? The move that will make white quit the game? Hint: it's pawn takes pawn on d3, opening up a CHECK to the king and ATTACKING the queen. That means no-matter what white does, that queen is ours.",
       "18": "10. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "19": "10... dxe2 — Capture on e2 with the d-pawn.",
+      "19": "10... dxe2 — Pawn. Takes. Queen.",
       "20": "11. Nxe2 — Capture on e2 with the knight.",
       "21": "11... d5 — Advance the pawn to d5 to contest central space.",
       "22": "12. Bd3 — Develop the bishop to d3, improving piece coordination.",
@@ -410,7 +410,8 @@ export const rousseauGambitSub1Lines = [
       "8": "5. Nd4 — Develop the knight to d4, improving piece coordination.",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Nxc6 — Capture on c6 with the knight.",
-      "11": "6... bxc6 — Capture on c6 with the b-pawn."
+      "11": "6... bxc6 — Capture on c6 with the b-pawn.",
+      "12": "If White leaves the knight on d4 instead of retreating to g1, do not grab it with 5...Nxd4?. That opens the e8-h5 diagonal for 6.Qh5+, leaving your king exposed to a mating attack. Ignore the knight, play 5...Nf6 to cover h5, and recapture toward the center with 6...bxc6."
     }
   },
   {
@@ -575,7 +576,7 @@ export const rousseauGambitSub1Lines = [
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "11": "6... Qg5 — Boring people would just capture the f5 pawn here. But we're not boring, are we? Queen to g5, attacking the undefended g2 pawn.",
       "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
-      "13": "7... bxc6 — Capture on c6 with the b-pawn.",
+      "13": "7... bxc6 — That's totally fine - pawn takes bishop on c6.",
       "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
       "15": "8... Qxg2 — Capture on g2 with the queen.",
       "16": "9. Qh5+ — Play queen to h5 with check, seizing the initiative.",
@@ -851,9 +852,9 @@ export const rousseauGambitSub1Lines = [
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "11": "6... Qg5 — Boring people would just capture the f5 pawn here. But we're not boring, are we? Queen to g5, attacking the undefended g2 pawn.",
       "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
-      "13": "7... bxc6 — Capture on c6 with the b-pawn.",
+      "13": "7... bxc6 — That's totally fine - pawn takes bishop on c6.",
       "14": "8. g3 — Push the pawn to g3 to support your pawn structure.",
-      "15": "8... Qxf5 — Capture on f5 with the queen.",
+      "15": "8... Qxf5 — Time to grab the f5 pawn. We could take it with the bishop, but the queen’s sitting a little uncomfortably where she is. Queen takes f5 cleans things up and puts her on a better square.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
       "17": "9... d4 — Advance the pawn to d4 to contest central space."
     }
@@ -1024,7 +1025,7 @@ export const rousseauGambitSub1Lines = [
       "14": "8. Qd2 — Develop the queen to d2, improving piece coordination.",
       "15": "8... Nxc2+ — Dang... white moved their queen AND defended knight to c2. The funny part? We can STILL play knight to c2, completely sacrificing our knight.",
       "16": "9. Qxc2 — Capture on c2 with the queen.",
-      "17": "9... exd3+ — Capture on d3 with the e-pawn with check.",
+      "17": "9... exd3+ — Do you see the best move? The move that will make white quit the game? Hint: it's pawn takes pawn on d3, opening up a CHECK to the king and ATTACKING the queen. That means no-matter what white does, that queen is ours.",
       "18": "10. Be6 — Place the bishop on e6 to consolidate the repertoire position.",
       "19": "10... dxc2 — Capture on c2 with the d-pawn."
     }
@@ -1197,10 +1198,6 @@ export const rousseauGambitSub1Lines = [
     }
   }
 ];
-
-/* ============================================================
-   ROUSSEAU GAMBIT – 4. D3 SYSTEM (14 VARIATIONS)
-   ============================================================ */
 
 export const rousseauGambitSub2Lines = [
   {
@@ -1386,11 +1383,12 @@ export const rousseauGambitSub2Lines = [
       "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
       "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... f4 — Push the pawn to f4 to support your pawn structure.",
+      "9": "5... f4 — White declined your f-pawn with 5.Nc3, so push pawn to f4 to block in White’s dark-squared bishop.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
+      "11": "6... d6 — Play pawn to d6 so you can activate your light-squared bishop.",
       "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "13": "7... Bg4 — Ignore White’s queenside push with 7.a3 and focus on White’s kingside. Pin the f3-knight with bishop to g4, preparing knight to d4 to pile pressure onto f3.",
+      "14": "When White declines with 4.d3 and 5.Nc3, play ...Bc5, ...f4, ...d6 and ...Bg4 to build kingside pressure."
     }
   },
   {
@@ -1696,10 +1694,6 @@ export const rousseauGambitSub2Lines = [
   }
 ];
 
-/* ============================================================
-   ROUSSEAU GAMBIT – SIDELINES & DEVIATIONS (6 VARIATIONS)
-   ============================================================ */
-
 export const rousseauGambitSub3Lines = [
   {
     "id": "rousseau-gambit-sidelines-01",
@@ -1721,7 +1715,7 @@ export const rousseauGambitSub3Lines = [
       "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
+      "7": "4... exd4 — 4.d4 is White’s best move in the center. Capture immediately with pawn takes d4.",
       "8": "5. Nxd4 — Capture on d4 with the knight.",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Nxf5 — Capture on f5 with the knight.",
@@ -1762,7 +1756,7 @@ export const rousseauGambitSub3Lines = [
       "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
+      "7": "4... exd4 — 4.d4 is White’s best move in the center. Capture immediately with pawn takes d4.",
       "8": "5. exf5 — Capture on f5 with the e-pawn.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
@@ -1791,15 +1785,16 @@ export const rousseauGambitSub3Lines = [
       "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
+      "7": "4... exd4 — 4.d4 is White’s best move in the center. Capture immediately with pawn takes d4.",
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
+      "9": "5... d5 — After 5.e5 your pieces feel cramped and short on space. Push pawn to d5 to hit White’s bishop and open up your own light-squared bishop.",
       "10": "6. exd6 — Capture on d6 with the e-pawn.",
-      "11": "6... Qxd6 — Capture on d6 with the queen.",
+      "11": "6... Qxd6 — With more breathing room after the en passant capture, recapture with queen takes d6.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
+      "13": "7... Nf6 — Continue developing cleanly with knight to f6.",
       "14": "8. Re1+ — Play rook to e1 with check, seizing the initiative.",
-      "15": "8... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "15": "8... Be7 — Block the rook check with bishop to e7. Because White’s c4-bishop stops short castling, your next priority is developing your light-squared bishop and castling queenside.",
+      "16": "Break free with 5...d5 against White’s strongest central counter, then develop smoothly for queenside castling."
     }
   },
   {
@@ -1822,9 +1817,9 @@ export const rousseauGambitSub3Lines = [
       "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... fxe4 — Capture on e4 with the f-pawn.",
+      "7": "4... fxe4 — White defended their pawn with the knight. Pretty normal move, right? Looks harmless enough. But actually… nope. That little knight just lost white the whole game. I'm serious. Pawn takes pawn on e4.",
       "8": "5. Nxe4 — Capture on e4 with the knight.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
+      "9": "5... d5 — Now we just play pawn to d5, forking the knight and bishop, and white can resign.",
       "10": "6. Bxd5 — Capture on d5 with the bishop.",
       "11": "6... Qxd5 — Capture on d5 with the queen.",
       "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",

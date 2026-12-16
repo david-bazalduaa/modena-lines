@@ -16,7 +16,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "We're up 3.3 on the eval bar and have a 74% winrate from here",
     "previewFEN": "r1b2rk1/pppp1ppp/2n2q2/8/1b6/2N2N2/PP1BBPPP/R2QK2R b KQ - 4 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -49,7 +49,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "We're up 4.0 on the eval bar and have a 77% winrate from here",
     "previewFEN": "r3kb1r/pppbqppp/5n2/1B2N3/8/8/PP3PPP/RNBQ1RK1 b kq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -84,7 +84,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1b1qrk1/ppp2p1p/2n4p/3Np3/1bBP4/5N1P/PP3PP1/R2Q1RK1 b - - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -124,7 +124,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "1r1k1b1r/p3qppp/2Bpb3/8/2P5/8/PP3PPP/RNBQR1K1 b - - 0 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -132,19 +132,19 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
+      "14": "8. dxc6 — Let's take back with pawn to c6, threatening discovered check on the next move.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
+      "16": "9. Nxc6 — Let's take back with knight to c6, once again threatening discovered check on the next move",
       "17": "9... Nxc6 — Capture on c6 with the knight.",
-      "18": "10. Bxc6+ — Capture on c6 with the bishop with check.",
+      "18": "10. Bxc6+ — Let's take back with the bishop on c6, creating a beautiful triple fork on Black's king, rook, and knight.",
       "19": "10... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "20": "11. Bxe4 — Capture on e4 with the bishop.",
+      "20": "11. Bxe4 — The bishop can take either trade for the rook, or capture the knight for free. Let's take the knight for free with bishop to e4.",
       "21": "11... Qe7 — Develop the queen to e7, improving piece coordination.",
       "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
       "23": "12... Rb8 — Develop the rook to b8, improving piece coordination.",
@@ -168,7 +168,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqkb1r/pppp1ppp/2n5/3nP3/3P4/5N2/PP3PPP/RNBQKB1R b KQkq - 0 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -194,7 +194,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "2kr1b1r/pppbq1pp/2npPp2/1B4B1/3P4/2P2N2/P4PPP/R2Q1RK1 b - - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -232,7 +232,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk2r/ppp3pp/2np1P1n/6B1/1b1P4/2N2N1P/PP3PP1/R2QKB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -266,7 +266,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqkb1r/pppp1ppp/8/3Pp3/1PB1n3/2P2N2/P4PPP/RNBQK2R b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -274,7 +274,7 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Na5 — Develop the knight to a5, improving piece coordination.",
       "10": "6. b4 — Push the pawn to b4 to support your pawn structure.",
       "11": "6... Nc4 — Place the knight on c4 to consolidate the repertoire position.",
@@ -294,7 +294,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r4b1r/pp1knppp/3p4/3p4/3Q4/2P5/PP3PPP/RNB1K2R b KQ - 1 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -302,11 +302,11 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "14": "8. Bxd7+ — Capture on d7 with the bishop with check.",
       "15": "8... Qxd7 — Capture on d7 with the queen.",
@@ -332,7 +332,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r6r/p1k1bppp/1q1p2n1/3Q4/3N4/2P5/PP3PPP/RNB2RK1 b - - 2 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -340,17 +340,17 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
+      "14": "8. dxc6 — Let's take back with pawn to c6, threatening discovered check on the next move.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
+      "16": "9. Nxc6 — Let's take back with knight to c6, once again threatening discovered check on the next move",
       "17": "9... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "18": "10. Nd4+ — Play knight to d4 with check, seizing the initiative.",
+      "18": "10. Nd4+ — Clever! Black forked our knight and bishop, but we can retreat the knight back to d4, guarding the bishop and discovering a check to the king.",
       "19": "10... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "20": "11. Bxd7+ — Capture on d7 with the bishop with check.",
       "21": "11... Kxd7 — Capture on d7 with the king.",
@@ -376,7 +376,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk2r/pppp1p1p/2n2p2/8/1b6/2N2N2/PBQ2PPP/R3KB1R b KQkq - 3 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -408,7 +408,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqkb1r/pppp2pp/2n4n/4p3/2BP4/2N2N1P/PP3PP1/R1BQK2R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -440,7 +440,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqkb1r/pppp1Qpp/5n2/4N3/8/2P5/PP3PPP/RNB1KB1R b KQkq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -448,9 +448,9 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... Nxd5 — Capture on d5 with the knight.",
       "12": "7. Qxd5 — Capture on d5 with the queen.",
       "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
@@ -470,7 +470,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bq1rk1/pppp3p/2n2p1B/8/1b1P4/2N2N1P/PP3PP1/R2QKB1R b KQ - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -506,7 +506,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r4b1r/p3nkpp/3p4/1b6/4n3/1QP5/PP3PPP/RNB1K2R b KQ - 1 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -514,15 +514,15 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
+      "14": "8. dxc6 — Let's take back with pawn to c6, threatening discovered check on the next move.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
+      "16": "9. Nxc6 — Let's take back with knight to c6, once again threatening discovered check on the next move",
       "17": "9... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "18": "10. Nxd8 — Capture on d8 with the knight.",
       "19": "10... Bxb5 — Capture on b5 with the bishop.",
@@ -544,7 +544,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r3kb1r/pppBqppp/8/n2Pp3/8/2P2N2/P4PPP/R1BQ1RK1 b kq - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -582,7 +582,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqkb1r/pp3ppp/2Np4/1B6/4n3/2P5/PP3PPP/RNBQK2R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -590,13 +590,13 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
+      "14": "8. dxc6 — Let's take back with pawn to c6, threatening discovered check on the next move.",
       "15": "8... Nxc6 — Capture on c6 with the knight.",
       "16": "9. Nxc6 — Capture on c6 with the knight."
     }
@@ -614,7 +614,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqkb1r/pP2nppp/8/1B2p3/4n3/2P5/PP3PPP/RNBQK2R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -622,13 +622,13 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
+      "14": "8. dxc6 — Let's take back with pawn to c6, threatening discovered check on the next move.",
       "15": "8... dxe5 — Capture on e5 with the d-pawn.",
       "16": "9. cxb7+ — Capture on b7 with the c-pawn with check."
     }
@@ -646,7 +646,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "1r1qkb1r/p2b1ppp/3p4/8/4B3/2P5/PP1N1PPP/R1BQK2R b KQk - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -654,19 +654,19 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
+      "14": "8. dxc6 — Let's take back with pawn to c6, threatening discovered check on the next move.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
+      "16": "9. Nxc6 — Let's take back with knight to c6, once again threatening discovered check on the next move",
       "17": "9... Nxc6 — Capture on c6 with the knight.",
-      "18": "10. Bxc6+ — Capture on c6 with the bishop with check.",
+      "18": "10. Bxc6+ — Let's take back with the bishop on c6, creating a beautiful triple fork on Black's king, rook, and knight.",
       "19": "10... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "20": "11. Bxe4 — Capture on e4 with the bishop.",
+      "20": "11. Bxe4 — The bishop can take either trade for the rook, or capture the knight for free. Let's take the knight for free with bishop to e4.",
       "21": "11... Rb8 — Place the rook on b8 to consolidate the repertoire position.",
       "22": "12. Nd2 — Place the knight on d2 to consolidate the repertoire position."
     }
@@ -684,7 +684,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1b1kb1r/ppp1qppp/2n5/1B2p3/3P4/2P2N2/P4PPP/R1BQ1RK1 b kq - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -718,7 +718,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1k1Qb1r/ppp1nppp/3p4/3P4/4n3/2P5/PP3PPP/RNB1K2R b KQ - 3 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -726,11 +726,11 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "14": "8. Bxd7+ — Capture on d7 with the bishop with check.",
       "15": "8... Qxd7 — Capture on d7 with the queen.",
@@ -754,7 +754,7 @@ export const ponzianiOpeningSub1Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r4b1r/p2k1ppp/1qnp4/8/3Nn1Q1/2P5/PP3PPP/RNB2RK1 b - - 3 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -762,17 +762,17 @@ export const ponzianiOpeningSub1Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. d4 — Let's continue our plan to take the center with pawn to d4.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
+      "8": "5. d5 — Black took our pawn with their knight which is a bit dangerous. We can now kick the other knight out with pawn to d5.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "10": "6. Nxe5 — Capture on e5 with the knight.",
+      "10": "6. Nxe5 — Let's recapture the e5 pawn with our knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "12": "7. Bb5+ — Black opening up their king in this position is a huge blunder and loses them the game! We begin a vicious attack with bishop to b5 with check.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
+      "14": "8. dxc6 — Let's take back with pawn to c6, threatening discovered check on the next move.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
+      "16": "9. Nxc6 — Let's take back with knight to c6, once again threatening discovered check on the next move",
       "17": "9... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "18": "10. Nd4+ — Play knight to d4 with check, seizing the initiative.",
+      "18": "10. Nd4+ — Clever! Black forked our knight and bishop, but we can retreat the knight back to d4, guarding the bishop and discovering a check to the king.",
       "19": "10... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "20": "11. Bxd7+ — Capture on d7 with the bishop with check.",
       "21": "11... Kxd7 — Capture on d7 with the king.",
@@ -782,10 +782,6 @@ export const ponzianiOpeningSub1Lines = [
     }
   }
 ];
-
-/* ============================================================
-   PONZIANI OPENING – 3...BC5 SYSTEM (15 VARIATIONS)
-   ============================================================ */
 
 export const ponzianiOpeningSub2Lines = [
   {
@@ -801,7 +797,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "Well done! We are a full piece ahead and have a dominant position. The computer puts our position at a +4 point advantage.",
     "previewFEN": "r2qk2r/pppbnppp/3p1n2/3P4/1Q2P3/2NB1N2/PP3PPP/R1B1K2R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -816,7 +812,7 @@ export const ponzianiOpeningSub2Lines = [
       "12": "7. d5 — Black has developed their other knight, which allows us to shove our opponent's pieces backwards and finish our development. Pawn to d5 this time.",
       "13": "7... Ne7 — Develop the knight to e7, improving piece coordination.",
       "14": "8. Bd3 — Let's finish our development and protect the pawn on e4 with bishop to d3.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
+      "15": "8... d6 — Well done! Look at how cramped Black's position is here - all thanks to our vicious Ponziani pawns. Our pieces are developed, we own the center, and we are ready to castle kingside. Even though the material is equal, chess engines give our position more than 1 point of advantage!",
       "16": "9. Qa4+ — Black blundered by opening up their king while their bishop is still undefended on b4! Now White to move and win a piece. Can you find it? Hint: Queen to a4 check, winning the bishop on the next move.",
       "17": "9... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
       "18": "10. Qxb4 — Now let's take the free bishop with queen b4!",
@@ -836,7 +832,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "We're up 3.0 on the eval bar and have a 69% winrate from here",
     "previewFEN": "r1bqk1nr/pppp1ppp/1bn5/3PP3/8/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -867,7 +863,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qk1nr/p1pb1p1p/1p1p2p1/1N1P4/1Q2P3/5P2/PP3P1P/R1B1KBR1 b Qkq - 1 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -879,11 +875,11 @@ export const ponzianiOpeningSub2Lines = [
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "10": "6. Nc3 — Let's block Black's check while developing a piece with knight to c3.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. d5 — Advance the pawn to d5 to contest central space.",
+      "12": "7. d5 — Black moved their pawn to open up their light squared bishop, but this move slightly opens up their king and allows us to set a nasty trap. First, let's kick the knight out of the way with pawn to d5.",
       "13": "7... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "14": "8. Qa4+ — Play queen to a4 with check, seizing the initiative.",
+      "14": "8. Qa4+ — Black fell for our trap! Now White to move and win a piece. Can you find it? Hint: Queen to a4 check, winning the bishop on the next move.",
       "15": "8... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "16": "9. Qxb4 — Capture on b4 with the queen.",
+      "16": "9. Qxb4 — Now let's take the free bishop with queen b4!",
       "17": "9... Nxf3+ — Capture on f3 with the knight with check.",
       "18": "10. gxf3 — Capture on f3 with the g-pawn.",
       "19": "10... b6 — Push the pawn to b6 to support your pawn structure.",
@@ -905,7 +901,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk2r/pp1p2pp/1b1P1p1n/8/2B5/2N2N1P/PP3PP1/R2QK2R b KQkq - 1 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -947,7 +943,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk2r/pppp1ppp/8/n2PP3/Qb2n3/2N2N2/PP3PPP/R1B1KB1R b KQkq - 2 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -979,7 +975,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk1nr/pppp1ppp/8/8/3QP3/8/PP3PPP/RNB1KB1R b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1007,7 +1003,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk1nr/pp2nppp/3p4/1N1p4/1Q2P3/5N2/PP3PPP/R1B1KB1R b KQkq - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1019,7 +1015,7 @@ export const ponzianiOpeningSub2Lines = [
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "10": "6. Nc3 — Let's block Black's check while developing a piece with knight to c3.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. d5 — Advance the pawn to d5 to contest central space.",
+      "12": "7. d5 — Black moved their pawn to open up their light squared bishop, but this move slightly opens up their king and allows us to set a nasty trap. First, let's kick the knight out of the way with pawn to d5.",
       "13": "7... Nce7 — Develop the knight to e7, improving piece coordination.",
       "14": "8. Qa4+ — Play queen to a4 with check, seizing the initiative.",
       "15": "8... c6 — Push the pawn to c6 to support your pawn structure.",
@@ -1041,7 +1037,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qk2r/p1pb1ppp/1p3n2/3Pp3/1Q2P3/2N1BP2/PP4PP/R3KB1R b KQkq - 1 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1053,11 +1049,11 @@ export const ponzianiOpeningSub2Lines = [
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "10": "6. Nc3 — Let's block Black's check while developing a piece with knight to c3.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. d5 — Advance the pawn to d5 to contest central space.",
+      "12": "7. d5 — Black moved their pawn to open up their light squared bishop, but this move slightly opens up their king and allows us to set a nasty trap. First, let's kick the knight out of the way with pawn to d5.",
       "13": "7... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "14": "8. Qa4+ — Play queen to a4 with check, seizing the initiative.",
+      "14": "8. Qa4+ — Black fell for our trap! Now White to move and win a piece. Can you find it? Hint: Queen to a4 check, winning the bishop on the next move.",
       "15": "8... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "16": "9. Qxb4 — Capture on b4 with the queen.",
+      "16": "9. Qxb4 — Now let's take the free bishop with queen b4!",
       "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
       "18": "10. Nxe5 — Capture on e5 with the knight.",
       "19": "10... dxe5 — Capture on e5 with the d-pawn.",
@@ -1079,7 +1075,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qk2r/pppb1p1p/3p1np1/3P4/3QP3/2N2P2/PP3P1P/R1B1KBR1 b Qkq - 1 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1091,11 +1087,11 @@ export const ponzianiOpeningSub2Lines = [
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "10": "6. Nc3 — Let's block Black's check while developing a piece with knight to c3.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. d5 — Advance the pawn to d5 to contest central space.",
+      "12": "7. d5 — Black moved their pawn to open up their light squared bishop, but this move slightly opens up their king and allows us to set a nasty trap. First, let's kick the knight out of the way with pawn to d5.",
       "13": "7... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "14": "8. Qa4+ — Play queen to a4 with check, seizing the initiative.",
+      "14": "8. Qa4+ — Black fell for our trap! Now White to move and win a piece. Can you find it? Hint: Queen to a4 check, winning the bishop on the next move.",
       "15": "8... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "16": "9. Qxb4 — Capture on b4 with the queen.",
+      "16": "9. Qxb4 — Now let's take the free bishop with queen b4!",
       "17": "9... Nxf3+ — Capture on f3 with the knight with check.",
       "18": "10. gxf3 — Capture on f3 with the g-pawn.",
       "19": "10... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1117,7 +1113,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1b1k2r/ppppq2p/1b3p1B/3P4/1n6/2N2N1P/PP2BPP1/R2QK2R b KQkq - 2 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1157,7 +1153,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk1nr/ppp2ppp/2np4/3P4/4P3/2P2N2/P4PPP/R1BQKB1R b KQkq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1169,7 +1165,7 @@ export const ponzianiOpeningSub2Lines = [
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "10": "6. Nc3 — Let's block Black's check while developing a piece with knight to c3.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. d5 — Advance the pawn to d5 to contest central space.",
+      "12": "7. d5 — Black moved their pawn to open up their light squared bishop, but this move slightly opens up their king and allows us to set a nasty trap. First, let's kick the knight out of the way with pawn to d5.",
       "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
       "14": "8. bxc3 — Capture on c3 with the b-pawn."
     }
@@ -1187,7 +1183,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "Black blundered by opening up their king while their bishop is still undefended on b4! Now White to move and win a piece. Can you find it? Hint: Queen to a4 check, winning the bishop on the next move.",
     "previewFEN": "r1bqk2r/pp2nppp/3p1n2/3p2B1/1Q2P3/2NB1N2/PP3PPP/R3K2R b KQkq - 1 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1202,7 +1198,7 @@ export const ponzianiOpeningSub2Lines = [
       "12": "7. d5 — Black has developed their other knight, which allows us to shove our opponent's pieces backwards and finish our development. Pawn to d5 this time.",
       "13": "7... Ne7 — Develop the knight to e7, improving piece coordination.",
       "14": "8. Bd3 — Let's finish our development and protect the pawn on e4 with bishop to d3.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
+      "15": "8... d6 — Well done! Look at how cramped Black's position is here - all thanks to our vicious Ponziani pawns. Our pieces are developed, we own the center, and we are ready to castle kingside. Even though the material is equal, chess engines give our position more than 1 point of advantage!",
       "16": "9. Qa4+ — Black blundered by opening up their king while their bishop is still undefended on b4! Now White to move and win a piece. Can you find it? Hint: Queen to a4 check, winning the bishop on the next move.",
       "17": "9... c6 — Push the pawn to c6 to support your pawn structure.",
       "18": "10. Qxb4 — Capture on b4 with the queen.",
@@ -1223,7 +1219,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk2r/p1pp1ppp/1p6/n2PP3/6n1/2Q2N1P/PP3PP1/R1B1KB1R b KQkq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1259,7 +1255,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk2r/pp1p3p/1bnP1p1p/8/2B5/2N2N1P/PP3PP1/R2QK2R b KQkq - 1 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1301,7 +1297,7 @@ export const ponzianiOpeningSub2Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1bqk2r/pppp3p/1bnP1p1B/8/8/2N2N1P/PP3PP1/R2QKB1R b KQkq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1330,10 +1326,6 @@ export const ponzianiOpeningSub2Lines = [
   }
 ];
 
-/* ============================================================
-   PONZIANI OPENING – 3...D6 SYSTEM (8 VARIATIONS)
-   ============================================================ */
-
 export const ponzianiOpeningSub3Lines = [
   {
     "id": "ponziani-opening-3-d6-01",
@@ -1348,7 +1340,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qkbnr/ppp2ppp/2np4/8/Q2PP3/5P2/PP3P1P/RNB1KB1R b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1376,7 +1368,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2q1bnr/p1p1kppp/2Qp4/5P2/3pP2n/2P5/PP2KP1P/RNB2B1R b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1412,7 +1404,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "1r1qkb1r/ppp2ppp/2np1n2/3Pp3/4P3/1QP1BP2/PP3P1P/RN2KB1R b KQk - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1442,7 +1434,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r3kb1r/p1pqnppp/1pnp4/1B1Pp3/Q3P3/2P2P2/PP3P1P/RNB1K2R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1474,7 +1466,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qkbnr/p4ppp/2pp4/Qp2p3/1P1PP1b1/2P2N2/P4PPP/RNB1KB1R b KQkq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1504,7 +1496,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "1r1qkbnr/ppp2ppp/2np4/3Pp3/4P3/1QP2P2/PP3P1P/RNB1KB1R b KQk - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1532,7 +1524,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qkbnr/p4ppp/Q2p4/nBp5/3pP3/2P2P2/PP3P1P/RNB1K2R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1564,7 +1556,7 @@ export const ponzianiOpeningSub3Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qkb1r/pQp1nppp/2np4/1B6/3pP3/2P2P2/PP3P1P/RNB1K2R b KQkq - 2 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1578,14 +1570,11 @@ export const ponzianiOpeningSub3Lines = [
       "11": "6... exd4 — Capture on d4 with the e-pawn.",
       "12": "7. Qxb7 — Capture on b7 with the queen.",
       "13": "7... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
-      "14": "8. Bb5 — Place the bishop on b5 to consolidate the repertoire position."
+      "14": "8. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
+      "15": "Passive 3...d6 followed by 4...Bg4? leaves the b7-pawn undefended. 5.Qb3 hits b7 immediately, and after 5...Bxf3 6.gxf3 exd4 7.Qxb7 White grabs the pawn and pins the knight with 8.Bb5."
     }
   }
 ];
-
-/* ============================================================
-   PONZIANI OPENING – SIDELINES & DEVIATIONS (5 VARIATIONS)
-   ============================================================ */
 
 export const ponzianiOpeningSub4Lines = [
   {
@@ -1601,7 +1590,7 @@ export const ponzianiOpeningSub4Lines = [
     "fullAnnotation": "We're up 2.0 on the eval bar and have an 81% winrate from here",
     "previewFEN": "2kr3r/pppqbppp/2n2n2/8/3P4/2PB1Q2/PP3PPP/RNB1K2R b KQ - 4 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1636,7 +1625,7 @@ export const ponzianiOpeningSub4Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "4r1k1/pppqrppp/2nb1n2/8/2NP4/2PB1Q2/PP3PPP/R1B2RK1 b - - 12 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1678,7 +1667,7 @@ export const ponzianiOpeningSub4Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r2qkb1r/pppb1ppp/5n2/3Pp3/2B5/2P2Q2/PP1P1PPP/RNB1K2R b KQkq - 2 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1686,13 +1675,14 @@ export const ponzianiOpeningSub4Lines = [
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. Qa4 — Black played d5, the best move, but we can still set some traps with queen a4.",
       "7": "4... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
+      "8": "5. exd5 — Black broke the pin with 4...Bd7 and offered a free pawn. Take with e pawn takes d5 and stay careful afterward.",
       "9": "5... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "10": "6. Qd1 — Develop the queen to d1, improving piece coordination.",
+      "10": "6. Qd1 — Your queen is under attack from 5...Nd4. Move it back home to d1 where it is safe and can defend your knight.",
       "11": "6... Nxf3+ — Capture on f3 with the knight with check.",
-      "12": "7. Qxf3 — Capture on f3 with the queen.",
+      "12": "7. Qxf3 — Take back with the queen on f3 to keep your pieces active.",
       "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "14": "8. Bc4 — Place the bishop on c4 to consolidate the repertoire position."
+      "14": "8. Bc4 — Develop your bishop and add a defender to your pawn with bishop to c4. You are up a pawn and ready to castle kingside.",
+      "15": "Take the d5-pawn, step back safely to d1 against 5...Nd4, and hold the extra central pawn with 8.Bc4."
     }
   },
   {
@@ -1708,7 +1698,7 @@ export const ponzianiOpeningSub4Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r3r1k1/ppp1bppp/2n2n2/8/3P4/2P3P1/PP3PBP/RNB2RK1 b - - 4 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1746,7 +1736,7 @@ export const ponzianiOpeningSub4Lines = [
     "fullAnnotation": "After Black responds with knight c6, we can begin the Ponziani. Let's push our pawn to c3. The idea is to sacrifice the natural developing square for our knight in order to build a big pawn center.",
     "previewFEN": "r1b1kbnr/ppp2ppp/2q5/1B6/Q3p3/2P5/PP1P1PPP/RNB1K2R b KQkq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn a tricky and dangerous opening weapon: the Ponziani. Start by pushing the king's pawn forward two squares to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nf3 — Now let's develop the king's knight to f3.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",

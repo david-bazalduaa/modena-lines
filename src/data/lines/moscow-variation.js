@@ -16,7 +16,7 @@ export const moscowVariationSub1Lines = [
     "fullAnnotation": "The e4-pawn is under attack, but we are not concerned about it. Instead, we open the center and launch an attack against the uncastled king. We have a lead in development and must make full use of it.",
     "previewFEN": "r2qkb1r/1p2pppp/p2p1n2/2p3B1/3Pb3/2P2N2/PP3PPP/RN1QR1K1 b kq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -48,7 +48,7 @@ export const moscowVariationSub1Lines = [
     "fullAnnotation": "The e4-pawn is under attack, but we are not concerned about it. Instead, we open the center and launch an attack against the uncastled king. We have a lead in development and must make full use of it.",
     "previewFEN": "r2qkb1r/1p1bpp1p/p2p1p2/2pP4/8/2P2N2/PP1N1PPP/R2QR1K1 b kq - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -86,7 +86,7 @@ export const moscowVariationSub1Lines = [
     "fullAnnotation": "The e4-pawn is under attack, but we are not concerned about it. Instead, we open the center and launch an attack against the uncastled king. We have a lead in development and must make full use of it.",
     "previewFEN": "r3kb1r/1p1qpppp/p2p1n2/6B1/3P4/2N2Q2/PP3PPP/R3R1K1 b kq - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -124,7 +124,7 @@ export const moscowVariationSub1Lines = [
     "fullAnnotation": "The e4-pawn is under attack, but we are not concerned about it. Instead, we open the center and launch an attack against the uncastled king. We have a lead in development and must make full use of it.",
     "previewFEN": "r2qk2r/1p3pbp/p4p2/2pPp3/8/4NQ2/PP3PPP/R3R1K1 b kq - 2 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -170,7 +170,7 @@ export const moscowVariationSub1Lines = [
     "fullAnnotation": "The e4-pawn is under attack, but we are not concerned about it. Instead, we open the center and launch an attack against the uncastled king. We have a lead in development and must make full use of it.",
     "previewFEN": "r3k2r/1p2bppp/p2p1q2/3Pp3/QpP5/5N2/P4PPP/1R2R1K1 b kq - 2 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -214,7 +214,7 @@ export const moscowVariationSub1Lines = [
     "fullAnnotation": "The e4-pawn is under attack, but we are not concerned about it. Instead, we open the center and launch an attack against the uncastled king. We have a lead in development and must make full use of it.",
     "previewFEN": "r2qk2r/1p2ppbb/p2p1p1p/2pP3Q/7N/2P5/PP1N1PPP/R3R1K1 b kq - 5 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -245,10 +245,6 @@ export const moscowVariationSub1Lines = [
   }
 ];
 
-/* ============================================================
-   MOSCOW VARIATION – 3...BD7 SYSTEM (4 VARIATIONS)
-   ============================================================ */
-
 export const moscowVariationSub2Lines = [
   {
     "id": "moscow-variation-3-bd7-01",
@@ -263,7 +259,7 @@ export const moscowVariationSub2Lines = [
     "fullAnnotation": "A developing move with check that helps us castle quickly. This is the hallmark of the Moscow Variation; after this move, we enter the Moscow Variation.",
     "previewFEN": "2r2rk1/3qppbp/p4np1/3Pp3/R3P3/1QN1B2P/1P3PP1/4R1K1 b - - 0 17",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -311,7 +307,7 @@ export const moscowVariationSub2Lines = [
     "fullAnnotation": "A developing move with check that helps us castle quickly. This is the hallmark of the Moscow Variation; after this move, we enter the Moscow Variation.",
     "previewFEN": "2r1r1k1/np2bp1p/p3p1pB/1q1pP3/3P4/P4N1R/1P1Q1PPP/R5K1 b - - 5 20",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -365,7 +361,7 @@ export const moscowVariationSub2Lines = [
     "fullAnnotation": "A developing move with check that helps us castle quickly. This is the hallmark of the Moscow Variation; after this move, we enter the Moscow Variation.",
     "previewFEN": "r2qr1k1/1p3ppp/p1n2b2/2pNp3/4P3/2P2N2/PP2QPPP/R3R1K1 b - - 1 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -411,7 +407,7 @@ export const moscowVariationSub2Lines = [
     "fullAnnotation": "A developing move with check that helps us castle quickly. This is the hallmark of the Moscow Variation; after this move, we enter the Moscow Variation.",
     "previewFEN": "r4rk1/pp1q1ppp/2np1b2/2P1p3/4P3/2P2N2/PP3PPP/RN1QR1K1 b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -436,10 +432,6 @@ export const moscowVariationSub2Lines = [
   }
 ];
 
-/* ============================================================
-   MOSCOW VARIATION – SIDELINES & DEVIATIONS (3 VARIATIONS)
-   ============================================================ */
-
 export const moscowVariationSub3Lines = [
   {
     "id": "moscow-variation-sidelines-01",
@@ -454,7 +446,7 @@ export const moscowVariationSub3Lines = [
     "fullAnnotation": "As I mentioned earlier, we should avoid losing tempo. Therefore, we play a move that gains tempo, seizes the initiative, and strengthens our lead in development. We certainly do not want to retreat the bishop.",
     "previewFEN": "r2qkb1r/1p1b1ppp/p2p1n2/4p3/2P1P3/3Q1N2/PP3PPP/RNB2RK1 b kq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -486,7 +478,7 @@ export const moscowVariationSub3Lines = [
     "fullAnnotation": "As I mentioned earlier, we should avoid losing tempo. Therefore, we play a move that gains tempo, seizes the initiative, and strengthens our lead in development. We certainly do not want to retreat the bishop.",
     "previewFEN": "2rq1rk1/1p2bppp/p2pbn2/4p1B1/2P1P3/1PNQ1N2/P4PPP/R2R2K1 b - - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -526,7 +518,7 @@ export const moscowVariationSub3Lines = [
     "fullAnnotation": "If we play bishop to a3 immediately, Black can be annoying with moves like queen to a5 or pawn to b5. Therefore, we should first prepare the a3-square by gaining space, creating a safe route for the bishop to attack the d6-pawn. Strong pawn play!",
     "previewFEN": "r2r2k1/1pq1bpp1/p1bp1n1p/4p3/P1P1P3/BPNQ1N2/5PPP/2RR2K1 b - - 6 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — We start with pawn to e4, the move that most commonly leads to open games and dynamic positions.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. Nf3 — Develop the knight, preparing to enter the Moscow Variation.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",

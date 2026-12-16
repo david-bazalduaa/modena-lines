@@ -16,7 +16,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "And just like that, this one short variation already accounts for about 8% of the wins you will get against the Caro-Kann. Of course, your individual statistics will vary - lower-rated players will get more games like this while higher-rated players will get fewer.",
     "previewFEN": "rn1qkbnr/pp3ppp/2p1p3/3pP2P/3P2P1/5P2/PPQ5/RNB1KBNR b KQkq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -47,7 +47,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r2qkbnr/pp1np1p1/2p1p1Qp/3p4/3P2PP/8/PPP2P2/RNB1K1NR b KQkq - 2 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -79,7 +79,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "We're up a piece for two pawns with a fantastic position.",
     "previewFEN": "rn1q1b1r/pp1kp1p1/2p1p2p/3p4/3P2QP/5N2/PPP2P2/RNB1K2R b KQ - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -116,7 +116,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r2qkb1r/pp1np1p1/2p1pnQp/3p4/3P2PP/5N2/PPP2P2/RNB1K2R b KQkq - 4 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -150,7 +150,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "We are up a Rook for a pawn and easily winning.",
     "previewFEN": "r4b2/ppknp1p1/2p1p1Np/3p4/3P2PP/8/PPPB1P2/R3K2R b KQ - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -197,7 +197,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the most common move by Black, played 62% of the time, and it makes sense - Black is trying to get the Bishop outside the pawn chain before closing it with pawn to e6. Here, I recommend an aggressive option to grab more space on the kingside while setting up a trap: pawn to h4.",
     "previewFEN": "r3k2r/ppRnnpp1/4p1b1/3pP1Bp/3P3P/q5N1/P3BPP1/3Q1RK1 b kq - 3 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -241,7 +241,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r2k1b1r/pp2p1p1/2p1pPQp/1q1p4/3P2PP/2P5/PP6/RNB1K2R b KQ - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -287,7 +287,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the most common move by Black, played 62% of the time, and it makes sense - Black is trying to get the Bishop outside the pawn chain before closing it with pawn to e6. Here, I recommend an aggressive option to grab more space on the kingside while setting up a trap: pawn to h4.",
     "previewFEN": "r3k2r/pp1n1pp1/1q6/3pPQBp/1b1P3P/5N2/PP3PP1/R4K1R b kq - 2 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -329,7 +329,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "2kr1b1r/pp2p1pn/2pqp2p/3pP3/3P2PP/3Q4/PPP5/RNB1K2R b KQ - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -369,7 +369,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "rnk2b1N/pp2p1p1/2p1pn1p/3p4/3P2PP/2Q5/PqPB1P2/RN2K2R b KQ - 1 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -411,7 +411,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the most common move by Black, played 62% of the time, and it makes sense - Black is trying to get the Bishop outside the pawn chain before closing it with pawn to e6. Here, I recommend an aggressive option to grab more space on the kingside while setting up a trap: pawn to h4.",
     "previewFEN": "rn1qkbnr/pp3pp1/2p1p3/4Pb1p/2BP3P/2N5/PP3PP1/R1BQK1NR b KQkq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -439,7 +439,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the most common move by Black, played 62% of the time, and it makes sense - Black is trying to get the Bishop outside the pawn chain before closing it with pawn to e6. Here, I recommend an aggressive option to grab more space on the kingside while setting up a trap: pawn to h4.",
     "previewFEN": "r2qkb1r/pp1nnpp1/2p1p3/3PPbBp/3P3P/2N5/PP3PP1/R2QKBNR b KQkq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -469,7 +469,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the most common move by Black, played 62% of the time, and it makes sense - Black is trying to get the Bishop outside the pawn chain before closing it with pawn to e6. Here, I recommend an aggressive option to grab more space on the kingside while setting up a trap: pawn to h4.",
     "previewFEN": "r3k2r/pp1q1p2/1np1pBp1/4Pn1p/3P3P/2NQ4/PP3PP1/3RK2R b Kkq - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -515,7 +515,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "2kr1bnr/pp2p1p1/2p1p3/3pP1Pp/1q1P3P/2NQ4/PPP5/R1B1K2R b KQ - 0 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -557,7 +557,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "rn1qkb1r/pp2p1p1/2p1pnQp/3pN3/3P2PP/8/PPP2P2/RNB1K2R b KQ - 6 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -593,7 +593,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r4b1N/ppknp1p1/2p1pnQp/1q1p4/3P1PPP/2P5/PP6/RNB1K2R b KQ - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -639,7 +639,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r4b1r/ppknpNp1/2p1pnQp/3p4/1q1P1PPP/2P5/PP6/RNB1K2R b KQ - 0 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -681,7 +681,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r1q2bQ1/ppknpNp1/2p1p2p/3p4/3P2PP/8/PPPB1P2/R3K2R b KQ - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -727,7 +727,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r2k1b1r/pp2p1p1/2p1pnQp/3pP3/1q1P2PP/2P5/PP6/RNB1K2R b KQ - 0 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -771,7 +771,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r4b1r/ppknpNp1/2p1pnQp/1q1p4/3P1PPP/2P5/PP6/RNB1K2R w KQ - 1 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -816,7 +816,7 @@ export const counterCaroKannSub1Lines = [
     "fullAnnotation": "This is the second most popular move by Black in this position. The idea is to vacate the h7-square for the Bishop so that it does not get trapped. But here, our pawn push to h4 is not just a cheap trick - it is also a sound plan to expand aggressively on the kingside. This brings us to the continuation with pawn to g4.",
     "previewFEN": "r2k1b1r/pp2p1p1/2p1pnQp/3pP3/1q1P2PP/2P5/PP6/RNB1K2R b KQ - 0 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -847,10 +847,6 @@ export const counterCaroKannSub1Lines = [
   }
 ];
 
-/* ============================================================
-   COUNTER THE CARO-KANN – 3...C5 SYSTEM (9 VARIATIONS)
-   ============================================================ */
-
 export const counterCaroKannSub2Lines = [
   {
     "id": "counter-caro-kann-3-c5-01",
@@ -865,7 +861,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "r4bnr/pp1kpNpp/8/2Pp4/8/2P5/PP3PPP/RNBK3R b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -901,7 +897,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "r2qkbnr/pp3ppp/2n1p3/2Pp4/6Q1/2P1BN2/PP3PPP/RN2KB1R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -933,7 +929,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "2rqr1k1/pp1b1ppp/1b2p1n1/1P2P3/PBp1R3/2P2N2/3N1PPP/R2Q2K1 b - - 3 17",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -981,7 +977,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "r2q1rk1/pp2bppp/2n5/1BPR4/8/4BQ2/PP3PPP/2K4R b - - 0 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1025,7 +1021,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "1Bb2rk1/pp2bpp1/5qp1/2Pp4/8/8/PPPQ1PPP/2KR3R b - - 0 17",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1073,7 +1069,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "r3kbnr/pp1q1ppp/2n1p3/1BPp4/6Q1/2P1BN2/PP3PPP/RN2K2R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1107,7 +1103,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "r2q1bnr/pp2kppp/4p3/2PpN3/Q5b1/2P1B3/PP3PPP/RN2KB1R b KQ - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1139,7 +1135,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "2rqr1k1/pp1b1ppp/1b2p1n1/nP1pP3/PB6/2PB1N2/3N1PPP/R2QR1K1 b - - 2 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1183,7 +1179,7 @@ export const counterCaroKannSub2Lines = [
     "fullAnnotation": "Here, I recommend grabbing more space by advancing the pawn to e5. Even at the Super GM level, this is the move that Caro-Kann players dislike facing the most.",
     "previewFEN": "r3kb1r/ppq2ppp/2n1b3/3pPp2/N2P1B2/5N2/PP3PPP/2RQ1RK1 b kq - 3 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to Beating the Caro-Kann! In this short course, I will give you an overview of the most common structures, and how to put pressure on the most popular replies by Black.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. d4 — We continue by occupying the centre with pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",

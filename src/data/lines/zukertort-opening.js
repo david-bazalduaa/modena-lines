@@ -16,7 +16,7 @@ export const zukertortOpeningSub1Lines = [
     "fullAnnotation": "Our future plan is to push our a-pawn to a3, preventing the knight from jumping to b4. Then we push our f-pawn to f4, bring the queen to f3 and then h3, and move our second knight via f3 to g5. That gives us an attack on Black's king position and the h7 pawn.",
     "previewFEN": "r1bq1rk1/p3bppp/1pn1pn2/2ppN3/3P4/1P1BP3/PBPN1PPP/R2Q1RK1 b - - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my new course about the Zukertort system! I am Nikolai Maevskiy, a chess coach since 2016, a FIDE master and a sports psychologist. I love this system because it's not so popular, so you can surprise your opponent; it's an attacking, tricky system, and it has a solid positional foundation. This opening is also known as the Yusupov-Rubinstein system, because these two players brought many interesting ideas and played it a lot. For your opponents it can be a very unpleasant surprise, and it is simple to understand and add to your opening repertoire. I hope you enjoy our journey! Let's start!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. Nf3 — Playing knight to f3, we develop the knight and control the e5 square.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -49,7 +49,7 @@ export const zukertortOpeningSub1Lines = [
     "fullAnnotation": "We have a nice position: we control the centre and the e5 square and can put a knight there, while Black's light-squared bishop is passive and can't easily enter the game or develop initiative on the kingside. Lack of counterplay gives us a stable advantage. Control of the centre helps us create a dangerous attack on the kingside. After we put a knight on e5 we can even think about a pawn storm, pushing our f-pawn to f4 and our g-pawn to g4 and g5.",
     "previewFEN": "r1bq1rk1/pp3ppp/2nbpn2/3p4/3P4/PP1B1N2/1BPN1PPP/R2Q1RK1 b - - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my new course about the Zukertort system! I am Nikolai Maevskiy, a chess coach since 2016, a FIDE master and a sports psychologist. I love this system because it's not so popular, so you can surprise your opponent; it's an attacking, tricky system, and it has a solid positional foundation. This opening is also known as the Yusupov-Rubinstein system, because these two players brought many interesting ideas and played it a lot. For your opponents it can be a very unpleasant surprise, and it is simple to understand and add to your opening repertoire. I hope you enjoy our journey! Let's start!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. Nf3 — Playing knight to f3, we develop the knight and control the e5 square.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -84,7 +84,7 @@ export const zukertortOpeningSub1Lines = [
     "fullAnnotation": "Black should definitely close the position by pushing their f-pawn to f5, and it's good for them to trade queens. But we have a better position because of our space advantage, active pieces, and threats to Black's king. We can also push our a-pawn to a3 to prevent the knight from jumping to b4 and avoid a bishop trade. Our main plan is to concentrate pieces on the kingside and make a pawn breakthrough.",
     "previewFEN": "r1bq1rk1/p2n2pp/1pn1pp2/2ppP2Q/5P2/1P1BP3/PBPN2PP/R4RK1 b - - 1 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my new course about the Zukertort system! I am Nikolai Maevskiy, a chess coach since 2016, a FIDE master and a sports psychologist. I love this system because it's not so popular, so you can surprise your opponent; it's an attacking, tricky system, and it has a solid positional foundation. This opening is also known as the Yusupov-Rubinstein system, because these two players brought many interesting ideas and played it a lot. For your opponents it can be a very unpleasant surprise, and it is simple to understand and add to your opening repertoire. I hope you enjoy our journey! Let's start!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. Nf3 — Playing knight to f3, we develop the knight and control the e5 square.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -123,7 +123,7 @@ export const zukertortOpeningSub1Lines = [
     "fullAnnotation": "Black's position is rather passive: the bishop on b7 and the rooks aren't doing much, so we could continue our invasion on the kingside: f4+Qe2+Rf3+Rh3+Rf1+Nd2-f3-g5. It's quite unpleasant for Black to play this type of position because it's not clear how Black can stop our attack or find counterplay.",
     "previewFEN": "r2q1rk1/pb3ppp/1pnbpn2/3pN3/3P4/PP1B4/1BPN1PPP/R2Q1RK1 b - - 3 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my new course about the Zukertort system! I am Nikolai Maevskiy, a chess coach since 2016, a FIDE master and a sports psychologist. I love this system because it's not so popular, so you can surprise your opponent; it's an attacking, tricky system, and it has a solid positional foundation. This opening is also known as the Yusupov-Rubinstein system, because these two players brought many interesting ideas and played it a lot. For your opponents it can be a very unpleasant surprise, and it is simple to understand and add to your opening repertoire. I hope you enjoy our journey! Let's start!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. Nf3 — Playing knight to f3, we develop the knight and control the e5 square.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -160,7 +160,7 @@ export const zukertortOpeningSub1Lines = [
     "fullAnnotation": "We are ready for the pawn storm - our pawn is going to f5 soon. If Black stops our pawn from reaching f5, we shouldn't take en passant; it's better to play c4 and then Qe2, Rad1 and take on d5, followed by pushing e4.",
     "previewFEN": "r2q1rk1/pb1nbppp/1p2p3/2ppP3/5P2/PP1BP3/1BPN2PP/R2Q1RK1 b - - 0 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my new course about the Zukertort system! I am Nikolai Maevskiy, a chess coach since 2016, a FIDE master and a sports psychologist. I love this system because it's not so popular, so you can surprise your opponent; it's an attacking, tricky system, and it has a solid positional foundation. This opening is also known as the Yusupov-Rubinstein system, because these two players brought many interesting ideas and played it a lot. For your opponents it can be a very unpleasant surprise, and it is simple to understand and add to your opening repertoire. I hope you enjoy our journey! Let's start!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. Nf3 — Playing knight to f3, we develop the knight and control the e5 square.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",

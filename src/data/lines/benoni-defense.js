@@ -419,7 +419,7 @@ export const benoniDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6",
     "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. e4 a6 8. a4 Bg4 9. Be2 Bxf3 10. Bxf3 Bg7 11. O-O O-O 12. Re1 Nbd7 13. Bf4 Ne5 14. Bxe5 dxe5",
-    "fullAnnotation": "White fights for the center from the very first move by pushing the pawn to d4, aiming for a calmer positional game. We won't allow calm positions with our Benoni. First we develop our kingside knight and allow White to occupy the center with their pawns, which will serve as our targets soon!",
+    "fullAnnotation": "Provoke 8.a4 to remove White’s Qa4+ check, trade on f3 with 8...Bg4, and clamp the center with 13...Ne5.",
     "previewFEN": "r2q1rk1/1p3pbp/p4np1/2pPp3/P3P3/2N2B2/1P3PPP/R2QR1K1 w - - 0 15",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -435,21 +435,22 @@ export const benoniDefenseSub1Lines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... g6 — Push the pawn to g6 to support your pawn structure.",
       "12": "7. e4 — Advance the pawn to e4 to contest central space.",
-      "13": "7... a6 — Push the pawn to a6 to support your pawn structure.",
+      "13": "7... a6 — You want to exchange your light-squared bishop with ...Bg4, but playing it right away allows Qa4+. First threaten ...b5 with 7...a6 so White responds with a4 and takes the a4-square away from the queen.",
       "14": "8. a4 — Push the pawn to a4 to support your pawn structure.",
-      "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "15": "8... Bg4 — With 8.a4 taking away the queen’s checking square, pin White’s knight to exchange your problematic light-squared bishop, which is restricted by your own pawns.",
       "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... Bxf3 — Capture on f3 with the bishop.",
+      "17": "9... Bxf3 — Capture White’s knight right away to complete the exchange of your light-squared bishop before fianchettoing with 10...Bg7 and castling.",
       "18": "10. Bxf3 — Capture on f3 with the bishop.",
       "19": "10... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
       "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
       "22": "12. Re1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Nbd7 — Develop the knight to d7, improving piece coordination.",
+      "23": "12... Nbd7 — White plays 12.Re1 preparing to push e5 and create a strong passed pawn on d5. Prevent White’s plan by developing your knight from b8 to d7 and keeping the center under control.",
       "24": "13. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "25": "13... Ne5 — Develop the knight to e5, improving piece coordination.",
+      "25": "13... Ne5 — White attacks your d6-pawn with 13.Bf4. Block White’s attack cleanly by jumping with your knight to the e5-square.",
       "26": "14. Bxe5 — Capture on e5 with the bishop.",
-      "27": "14... dxe5 — Capture on e5 with the d-pawn."
+      "27": "14... dxe5 — Capture the bishop with your pawn to open up the d6-square. Next, maneuver the knight to d6 via e8, support c5 with ...Rc8, and prepare kingside play with ...f5.",
+      "28": "Provoke 8.a4 to remove White’s Qa4+ check, trade on f3 with 8...Bg4, and clamp the center with 13...Ne5."
     }
   },
   {
@@ -681,7 +682,7 @@ export const benoniDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6",
     "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f3 Bg7 8. Be3 O-O 9. Qd2 a6 10. a4 Re8 11. Bh6 Nxe4 12. Nxe4 Qh4+ 13. g3 Qxh6",
-    "fullAnnotation": "White fights for the center from the very first move by pushing the pawn to d4, aiming for a calmer positional game. We won't allow calm positions with our Benoni. First we develop our kingside knight and allow White to occupy the center with their pawns, which will serve as our targets soon!",
+    "fullAnnotation": "Against 7.f3, White often tries to trade off your g7-bishop with Be3, Qd2, and Bh6. Once your rook reaches e8, 11.Bh6? is a blunder: 11...Nxe4! attacks the queen, and after 12.Nxe4 Qh4+ 13.g3 Qxh6 you win a clean pawn and keep the bishop pair.",
     "previewFEN": "rnb1r1k1/1p3pbp/p2p2pq/2pP4/P3N3/5PP1/1P1Q3P/R3KBNR w KQ - 0 14",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -709,7 +710,8 @@ export const benoniDefenseSub1Lines = [
       "22": "12. Nxe4 — Capture on e4 with the knight.",
       "23": "12... Qh4+ — Play queen to h4 with check, seizing the initiative.",
       "24": "13. g3 — Push the pawn to g3 to support your pawn structure.",
-      "25": "13... Qxh6 — Capture on h6 with the queen."
+      "25": "13... Qxh6 — Capture on h6 with the queen.",
+      "26": "Against 7.f3, White often tries to trade off your g7-bishop with Be3, Qd2, and Bh6. Once your rook reaches e8, 11.Bh6? is a blunder: 11...Nxe4! attacks the queen, and after 12.Nxe4 Qh4+ 13.g3 Qxh6 you win a clean pawn and keep the bishop pair."
     }
   },
   {
@@ -742,13 +744,13 @@ export const benoniDefenseSub1Lines = [
       "14": "8. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Re8 — Develop the rook to e8, improving piece coordination.",
+      "17": "9... Re8 — Both sides have fianchettoed on the kingside, leaving a balanced structure. Activate your f8-rook along the e-file to increase central pressure and coordinate with your knights.",
       "18": "10. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "19": "10... a6 — Push the pawn to a6 to support your pawn structure.",
+      "19": "10... a6 — White wants to place the knight on c4 to support e4 and attack your d6-pawn. Create the threat of a future pawn push to b5 by advancing your a-pawn one square.",
       "20": "11. a4 — Push the pawn to a4 to support your pawn structure.",
       "21": "11... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "22": "12. Nc4 — Develop the knight to c4, improving piece coordination.",
-      "23": "12... Ne5 — Develop the knight to e5, improving piece coordination.",
+      "23": "12... Ne5 — After 11.a4 Nbd7, White threatens your d6-pawn with 12.Nc4. That knight is a strong piece, so immediately deal with it by offering an exchange with 12...Ne5, keeping your pawn structure intact with 13...Rxe5.",
       "24": "13. Na3 — Develop the knight to a3, improving piece coordination.",
       "25": "13... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "26": "14. h3 — Push the pawn to h3 to support your pawn structure.",
@@ -781,7 +783,7 @@ export const benoniDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6",
     "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f4 Bg7 8. Bb5+ Nfd7 9. a4 Na6 10. Nf3 Nb4 11. O-O a6 12. Be2 O-O 13. Nd2 f5 14. exf5 gxf5 15. Nc4 Nb6 16. Ne3 a5",
-    "fullAnnotation": "White fights for the center from the very first move by pushing the pawn to d4, aiming for a calmer positional game. We won't allow calm positions with our Benoni. First we develop our kingside knight and allow White to occupy the center with their pawns, which will serve as our targets soon!",
+    "fullAnnotation": "FM Vuk Zegarac’s biggest theoretical test in the Four Pawns Attack: avoid disharmony, jump to b4, and counterstrike with 13...f5.",
     "previewFEN": "r1bq1rk1/1p4bp/1n1p4/p1pP1p2/Pn3P2/2N1N3/1P2B1PP/R1BQ1RK1 w - - 0 17",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -801,21 +803,22 @@ export const benoniDefenseSub1Lines = [
       "14": "8. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "15": "8... Nfd7 — White forces our knight to retreat, which is the only good move. On the other hand, we might get a tempo to push our pawns to a6 and b5.",
       "16": "9. a4 — Push the pawn to a4 to support your pawn structure.",
-      "17": "9... Na6 — Develop the knight to a6, improving piece coordination.",
+      "17": "9... Na6 — White plays 9.a4 to stop you from expanding with ...a6 and ...b5, but significantly weakens the b4-square. Exploit that immediately by jumping with your knight to a6 on its way to b4.",
       "18": "10. Nf3 — Develop the knight to f3, improving piece coordination.",
       "19": "10... Nb4 — Develop the knight to b4, improving piece coordination.",
       "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... a6 — Push the pawn to a6 to support your pawn structure.",
+      "21": "11... a6 — After occupying b4 with 10...Nb4, test White’s understanding before castling by attacking their light-squared bishop with your a-pawn.",
       "22": "12. Be2 — Develop the bishop to e2, improving piece coordination.",
       "23": "12... O-O — Castle kingside to secure king safety and connect the rooks.",
       "24": "13. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "25": "13... f5 — Push the pawn to f5 to support your pawn structure.",
+      "25": "13... f5 — White reroutes the knight toward c4 with 13.Nd2. Do not waste time: strike in the center right away by pushing your f-pawn two squares forward, and recapture 14...gxf5 to fight for control of the e4-square.",
       "26": "14. exf5 — Capture on f5 with the e-pawn.",
       "27": "14... gxf5 — Capture on f5 with the g-pawn.",
       "28": "15. Nc4 — Develop the knight to c4, improving piece coordination.",
-      "29": "15... Nb6 — Develop the knight to b6, improving piece coordination.",
+      "29": "15... Nb6 — White placed the knight on an active square at c4. Do not allow it to remain there: immediately challenge it with your d7-knight, offering an exchange on b6.",
       "30": "16. Ne3 — Place the knight on e3 to consolidate the repertoire position.",
-      "31": "16... a5 — Push the pawn to a5 to support your pawn structure."
+      "31": "16... a5 — Prevent White from advancing their pawn to a5 and keep control over the queenside. Next, play ...Bd7 to pressure a4, ...Kh8, ...Qf6, and ...Rae8 in a double-edged fight.",
+      "32": "FM Vuk Zegarac’s biggest theoretical test in the Four Pawns Attack: avoid disharmony, jump to b4, and counterstrike with 13...f5."
     }
   },
   {
@@ -844,9 +847,9 @@ export const benoniDefenseSub1Lines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... g6 — Push the pawn to g6 to support your pawn structure.",
       "12": "7. e4 — Advance the pawn to e4 to contest central space.",
-      "13": "7... a6 — Push the pawn to a6 to support your pawn structure.",
+      "13": "7... a6 — You want to exchange your light-squared bishop with ...Bg4, but playing it right away allows Qa4+. First threaten ...b5 with 7...a6 so White responds with a4 and takes the a4-square away from the queen.",
       "14": "8. a4 — Push the pawn to a4 to support your pawn structure.",
-      "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
+      "15": "8... Bg4 — With 8.a4 taking away the queen’s checking square, pin White’s knight to exchange your problematic light-squared bishop, which is restricted by your own pawns.",
       "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
       "17": "9... Bxf3 — Capture on f3 with the bishop.",
       "18": "10. Qxf3 — Capture on f3 with the queen.",
@@ -1102,7 +1105,7 @@ export const benoniDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6",
     "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f4 Bg7 8. Nf3 O-O 9. Bd3 b5 10. Nxb5 Re8 11. Nc3 Nxe4 12. Nxe4 f5 13. Ng5 fxe4 14. Nxe4 Bf5 15. Qf3 Qe7 16. O-O Bxe4 17. Bxe4 Qxe4",
-    "fullAnnotation": "White fights for the center from the very first move by pushing the pawn to d4, aiming for a calmer positional game. We won't allow calm positions with our Benoni. First we develop our kingside knight and allow White to occupy the center with their pawns, which will serve as our targets soon!",
+    "fullAnnotation": "If White grabs your b5-pawn with 10.Nxb5 while uncastled, hit e4 with 10...Re8. After 11.Nc3, sacrifice the knight with 11...Nxe4! 12.Nxe4 f5! Because the e-file pin traps White’s pieces, 14...Bf5 and 15...Qe7 win a full piece cleanly.",
     "previewFEN": "rn2r1k1/p5bp/3p2p1/2pP4/4qP2/5Q2/PP4PP/R1B2RK1 w - - 0 18",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1138,7 +1141,8 @@ export const benoniDefenseSub1Lines = [
       "30": "16. O-O — Castle kingside to secure king safety and connect the rooks.",
       "31": "16... Bxe4 — Capture on e4 with the bishop.",
       "32": "17. Bxe4 — Capture on e4 with the bishop.",
-      "33": "17... Qxe4 — Capture on e4 with the queen."
+      "33": "17... Qxe4 — Capture on e4 with the queen.",
+      "34": "If White grabs your b5-pawn with 10.Nxb5 while uncastled, hit e4 with 10...Re8. After 11.Nc3, sacrifice the knight with 11...Nxe4! 12.Nxe4 f5! Because the e-file pin traps White’s pieces, 14...Bf5 and 15...Qe7 win a full piece cleanly."
     }
   },
   {
@@ -1423,7 +1427,7 @@ export const benoniDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6",
     "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f4 Bg7 8. Nf3 O-O 9. Bd3 b5 10. e5 dxe5 11. fxe5 Ng4 12. Bxb5 Nxe5 13. O-O a6 14. Be2 Nbd7",
-    "fullAnnotation": "White fights for the center from the very first move by pushing the pawn to d4, aiming for a calmer positional game. We won't allow calm positions with our Benoni. First we develop our kingside knight and allow White to occupy the center with their pawns, which will serve as our targets soon!",
+    "fullAnnotation": "Castle safely against 7.f4, expand immediately on the queenside with 9...b5, and seize the e5 outpost against White’s critical 10.e5.",
     "previewFEN": "r1bq1rk1/3n1pbp/p5p1/2pPn3/8/2N2N2/PP2B1PP/R1BQ1RK1 w - - 2 15",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1447,13 +1451,14 @@ export const benoniDefenseSub1Lines = [
       "18": "10. e5 — Advance the pawn to e5 to contest central space.",
       "19": "10... dxe5 — Capture on e5 with the d-pawn.",
       "20": "11. fxe5 — Capture on e5 with the f-pawn.",
-      "21": "11... Ng4 — Develop the knight to g4, improving piece coordination.",
+      "21": "11... Ng4 — Against 10.e5, capture 10...dxe5 to eliminate one pair of pawns and reduce White’s central pressure. After 11.fxe5, immediately jump to g4, attacking the e5-pawn and forcing White to react.",
       "22": "12. Bxb5 — Capture on b5 with the bishop.",
       "23": "12... Nxe5 — Capture on e5 with the knight.",
       "24": "13. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "25": "13... a6 — Push the pawn to a6 to support your pawn structure.",
+      "25": "13... a6 — After 12.Bxb5 Nxe5 13.O-O, immediately seize the initiative by attacking White’s light-squared bishop with your a-pawn.",
       "26": "14. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "27": "14... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
+      "27": "14... Nbd7 — Reinforce your dominant knight on e5 by defending it with the other knight on d7, solidifying your control of the center. Next, bring the rook to b8, trade on f3, and place your other knight on e5.",
+      "28": "Castle safely against 7.f4, expand immediately on the queenside with 9...b5, and seize the e5 outpost against White’s critical 10.e5."
     }
   },
   {
@@ -1572,11 +1577,11 @@ export const benoniDefenseSub1Lines = [
       "14": "8. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "15": "8... Nfd7 — White forces our knight to retreat, which is the only good move. On the other hand, we might get a tempo to push our pawns to a6 and b5.",
       "16": "9. a4 — Push the pawn to a4 to support your pawn structure.",
-      "17": "9... Na6 — Develop the knight to a6, improving piece coordination.",
+      "17": "9... Na6 — White plays 9.a4 to stop you from expanding with ...a6 and ...b5, but significantly weakens the b4-square. Exploit that immediately by jumping with your knight to a6 on its way to b4.",
       "18": "10. Nf3 — Develop the knight to f3, improving piece coordination.",
       "19": "10... Nb4 — Develop the knight to b4, improving piece coordination.",
       "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... a6 — Push the pawn to a6 to support your pawn structure.",
+      "21": "11... a6 — After occupying b4 with 10...Nb4, test White’s understanding before castling by attacking their light-squared bishop with your a-pawn.",
       "22": "12. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "23": "12... Nb6 — Develop the knight to b6, improving piece coordination.",
       "24": "13. Bb3 — Develop the bishop to b3, improving piece coordination.",
@@ -1687,7 +1692,7 @@ export const benoniDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6",
     "pgn": "1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. Nf3 g6 7. g3 Bg7 8. Bg2 O-O 9. O-O Re8 10. Nd2 a6 11. a4 Nbd7 12. Nc4 Ne5 13. Nxe5 Rxe5 14. Bf4 Re8 15. e4 Ng4 16. h3 Ne5 17. Qc2 Bd7 18. a5 b5 19. axb6 Qxb6",
-    "fullAnnotation": "White fights for the center from the very first move by pushing the pawn to d4, aiming for a calmer positional game. We won't allow calm positions with our Benoni. First we develop our kingside knight and allow White to occupy the center with their pawns, which will serve as our targets soon!",
+    "fullAnnotation": "Meet 12.Nc4 straight away with 12...Ne5, establish an outpost on e5, and open the b-file with 18...b5.",
     "previewFEN": "r3r1k1/3b1pbp/pq1p2p1/2pPn3/4PB2/2N3PP/1PQ2PB1/R4RK1 w - - 0 20",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1707,27 +1712,28 @@ export const benoniDefenseSub1Lines = [
       "14": "8. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Re8 — Develop the rook to e8, improving piece coordination.",
+      "17": "9... Re8 — Both sides have fianchettoed on the kingside, leaving a balanced structure. Activate your f8-rook along the e-file to increase central pressure and coordinate with your knights.",
       "18": "10. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "19": "10... a6 — Push the pawn to a6 to support your pawn structure.",
+      "19": "10... a6 — White wants to place the knight on c4 to support e4 and attack your d6-pawn. Create the threat of a future pawn push to b5 by advancing your a-pawn one square.",
       "20": "11. a4 — Push the pawn to a4 to support your pawn structure.",
       "21": "11... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "22": "12. Nc4 — Develop the knight to c4, improving piece coordination.",
-      "23": "12... Ne5 — Develop the knight to e5, improving piece coordination.",
+      "23": "12... Ne5 — After 11.a4 Nbd7, White threatens your d6-pawn with 12.Nc4. That knight is a strong piece, so immediately deal with it by offering an exchange with 12...Ne5, keeping your pawn structure intact with 13...Rxe5.",
       "24": "13. Nxe5 — Capture on e5 with the knight.",
       "25": "13... Rxe5 — Capture on e5 with the rook.",
       "26": "14. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "27": "14... Re8 — Develop the rook to e8, improving piece coordination.",
       "28": "15. e4 — Advance the pawn to e4 to contest central space.",
-      "29": "15... Ng4 — Develop the knight to g4, improving piece coordination.",
+      "29": "15... Ng4 — White expands with 15.e4. Now maneuver your f6-knight toward the e5 outpost via g4, completing the journey after 16.h3 Ne5.",
       "30": "16. h3 — Push the pawn to h3 to support your pawn structure.",
       "31": "16... Ne5 — Develop the knight to e5, improving piece coordination.",
       "32": "17. Qc2 — Develop the queen to c2, improving piece coordination.",
       "33": "17... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "34": "18. a5 — Push the pawn to a5 to support your pawn structure.",
-      "35": "18... b5 — Push the pawn to b5 to support your pawn structure.",
+      "35": "18... b5 — After preparing with 17...Bd7, White plays 18.a5 to stop your queenside expansion. Push your b-pawn two squares forward anyway, because capturing en passant opens the b-file for your pieces.",
       "36": "19. axb6 — Capture on b6 with the a-pawn.",
-      "37": "19... Qxb6 — Capture on b6 with the queen."
+      "37": "19... Qxb6 — Recapture with your queen to exert pressure along the open b-file. Follow up with ...Reb8 targeting b2 and ...c4 preparing a powerful knight jump to d3.",
+      "38": "Meet 12.Nc4 straight away with 12...Ne5, establish an outpost on e5, and open the b-file with 18...b5."
     }
   },
   {
@@ -1799,7 +1805,7 @@ export const benoniDefenseSub1Lines = [
       "24": "13. Bf1 — Develop the bishop to f1, improving piece coordination.",
       "25": "13... Re8 — We continue with a natural developent.",
       "26": "14. h3 — Push the pawn to h3 to support your pawn structure.",
-      "27": "14... f5 — Push the pawn to f5 to support your pawn structure.",
+      "27": "14... f5 — I'm all for fighting for the centre.",
       "28": "15. Ng5 — Develop the knight to g5, improving piece coordination.",
       "29": "15... Nf8 — Exploiting the weakness on e6 seems to be the most logical. Retreating the knight here is crucial, as it doesn't restrict any pieces and it defends the key square.",
       "30": "16. e5 — Advance the pawn to e5 to contest central space.",
@@ -1849,7 +1855,7 @@ export const benoniDefenseSub1Lines = [
       "24": "13. Bf1 — Develop the bishop to f1, improving piece coordination.",
       "25": "13... Re8 — We continue with a natural developent.",
       "26": "14. h3 — Push the pawn to h3 to support your pawn structure.",
-      "27": "14... f5 — Push the pawn to f5 to support your pawn structure.",
+      "27": "14... f5 — I'm all for fighting for the centre.",
       "28": "15. exf5 — Capture on f5 with the e-pawn.",
       "29": "15... Rxe1 — The immediate exchange is the usual response, but not the best one. We're forcing White to take the rook with one of his pieces, but both ways have their disadvantages.",
       "30": "16. Qxe1 — Capture on e1 with the queen.",
@@ -1992,10 +1998,6 @@ export const benoniDefenseSub1Lines = [
     }
   }
 ];
-
-/* ============================================================
-   BENONI DEFENSE – SIDELINES & DEVIATIONS (1 VARIATIONS)
-   ============================================================ */
 
 export const benoniDefenseSub2Lines = [
   {

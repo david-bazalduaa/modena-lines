@@ -210,7 +210,7 @@ export const retiOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. Nf3 d5 2. g3 c5 3. Bg2 Nc6 4. d4 cxd4 5. Nxd4 e5",
     "pgn": "1. Nf3 d5 2. g3 c5 3. Bg2 Nc6 4. d4 cxd4 5. Nxd4 e5 6. Nxc6 bxc6 7. c4 Be6 8. Nc3 Bb4 9. O-O Bxc3 10. bxc3 Ne7 11. Ba3",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
+    "fullAnnotation": "Strike with 4.d4 before Black plays ...e5, undermine with 7.c4, ignore 8...Bb4, and seize the a3-f8 diagonal.",
     "previewFEN": "r2qk2r/p3nppp/2p1b3/3pp3/2P5/B1P3P1/P3PPBP/R2Q1RK1 b kq - 2 11",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -219,21 +219,22 @@ export const retiOpeningSub1Lines = [
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
       "4": "3. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Do not allow Black to play ...e5 freely into a reversed King’s Indian. Strike back with pawn to d4 to enter a pleasant Reversed Grünfeld where your extra tempo matters.",
       "7": "4... cxd4 — Capture on d4 with the c-pawn.",
       "8": "5. Nxd4 — Capture on d4 with the knight.",
       "9": "5... e5 — Advance the pawn to e5 to contest central space.",
       "10": "6. Nxc6 — Capture on c6 with the knight.",
       "11": "6... bxc6 — Capture on c6 with the b-pawn.",
-      "12": "7. c4 — Advance the pawn to c4 to contest central space.",
+      "12": "7. c4 — After trading on c6, quickly undermine Black’s center with pawn to c4 and knight to c3, posing Black problems right out of the opening.",
       "13": "7... Be6 — Develop the bishop to e6, improving piece coordination.",
       "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
       "15": "8... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "16": "9. O-O — Black often tries 8...Bb4 to handle your pressure, yet the pin is not very effective. Simply castle, renewing the threat of cxd5, since parting with the dark-squared bishop hurts Black.",
       "17": "9... Bxc3 — Capture on c3 with the bishop.",
-      "18": "10. bxc3 — Capture on c3 with the b-pawn.",
+      "18": "10. bxc3 — Recapture with the pawn to open the attractive a3-f8 diagonal for your dark-squared bishop.",
       "19": "10... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
-      "20": "11. Ba3 — Place the bishop on a3 to consolidate the repertoire position."
+      "20": "11. Ba3 — Place the bishop on a3 to put Black’s entire position under strain. With two powerful bishops hitting Black from both angles, holding everything together is already tough.",
+      "21": "Strike with 4.d4 before Black plays ...e5, undermine with 7.c4, ignore 8...Bb4, and seize the a3-f8 diagonal."
     }
   },
   {
@@ -307,7 +308,7 @@ export const retiOpeningSub1Lines = [
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
       "4": "3. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Do not allow Black to play ...e5 freely into a reversed King’s Indian. Strike back with pawn to d4 to enter a pleasant Reversed Grünfeld where your extra tempo matters.",
       "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
       "8": "5. O-O — Castle kingside to secure king safety and connect the rooks."
     }
@@ -480,7 +481,7 @@ export const retiOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. Nf3 d5 2. g3 Nf6 3. Bg2 g6 4. c4 c6 5. b3 Bg7",
     "pgn": "1. Nf3 d5 2. g3 Nf6 3. Bg2 g6 4. c4 c6 5. b3 Bg7 6. Bb2 O-O 7. O-O",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
+    "fullAnnotation": "Once Black fortifies d5 with 4...c6 before putting the bishop on g7, oppose the long diagonal immediately with 5.b3 and 6.Bb2. Castling first lets Black play ...Bg7 and make b3 awkward because of discovered attacks.",
     "previewFEN": "rnbq1rk1/pp2ppbp/2p2np1/3p4/2P5/1P3NP1/PB1PPPBP/RN1Q1RK1 b - - 4 7",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -495,14 +496,11 @@ export const retiOpeningSub1Lines = [
       "9": "5... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "10": "6. Bb2 — Develop the bishop to b2, improving piece coordination.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks."
+      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "13": "Once Black fortifies d5 with 4...c6 before putting the bishop on g7, oppose the long diagonal immediately with 5.b3 and 6.Bb2. Castling first lets Black play ...Bg7 and make b3 awkward because of discovered attacks."
     }
   }
 ];
-
-/* ============================================================
-   RÉTI OPENING – SIDELINES & DEVIATIONS (10 VARIATIONS)
-   ============================================================ */
 
 export const retiOpeningSub2Lines = [
   {
@@ -682,9 +680,9 @@ export const retiOpeningSub2Lines = [
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
       "4": "3. c4 — Advance the pawn to c4 to contest central space.",
       "5": "3... dxc4 — Capture on c4 with the d-pawn.",
-      "6": "4. d5 — Advance the pawn to d5 to contest central space.",
+      "6": "4. d5 — Club players constantly block their c-pawn with 3...Nc6?. Gain central space immediately with tempo.",
       "7": "4... Nb8 — Develop the knight to b8, improving piece coordination.",
-      "8": "5. e4 — Advance the pawn to e4 to contest central space.",
+      "8": "5. e4 — Now that Black’s knight retreated back to b8, seize maximum central space while threatening Bxc4.",
       "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
       "10": "6. Bxc4 — Capture on c4 with the bishop.",
       "11": "6... exd5 — Capture on d5 with the e-pawn.",
@@ -696,7 +694,8 @@ export const retiOpeningSub2Lines = [
       "17": "9... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "18": "10. Qd2 — Develop the queen to d2, improving piece coordination.",
       "19": "10... Bxd2+ — Capture on d2 with the bishop with check.",
-      "20": "11. Nfxd2 — Capture on d2 with the knight."
+      "20": "11. Nfxd2 — Capture on d2 with the knight.",
+      "21": "Against 1...Nc6, switch straight to 2.d4 and 3.c4. After 6.Bxc4 exd5 7.Bxd5, the natural 7...Nf6 walks into 8.Bxf7+ Kxf7 9.Qxd8; Black recovers the queen with 9...Bb4+ 10.Qd2 Bxd2+ 11.Nfxd2, leaving you a clean pawn up."
     }
   },
   {
@@ -739,9 +738,9 @@ export const retiOpeningSub2Lines = [
       "5": "3... g6 — Push the pawn to g6 to support your pawn structure.",
       "6": "4. O-O — Castle kingside to secure king safety and connect the rooks.",
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "8": "5. c4 — Advance the pawn to c4 to contest central space.",
+      "8": "5. c4 — After continuing with 2.g3, 3.Bg2, and 4.O-O against Black’s Sicilian setup, put the pawn on c4 to start fighting directly for the central squares.",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
+      "10": "6. d4 — Black’s 5...Nf6 signals the right moment to open the center to your benefit with 6.d4, recapturing with the knight and developing 8.Nc3.",
       "11": "6... cxd4 — Capture on d4 with the c-pawn.",
       "12": "7. Nxd4 — Capture on d4 with the knight.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
@@ -749,11 +748,12 @@ export const retiOpeningSub2Lines = [
       "15": "8... Nxd4 — Capture on d4 with the knight.",
       "16": "9. Qxd4 — Capture on d4 with the queen.",
       "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
-      "18": "10. Qd3 — Develop the queen to d3, improving piece coordination.",
+      "18": "10. Qd3 — After 8...Nxd4 9.Qxd4 d6, prophylactically tuck your queen back to d3 to move out of the way of discovered attacks along the long diagonal.",
       "19": "10... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "20": "11. e4 — Advance the pawn to e4 to contest central space.",
+      "20": "11. e4 — Black’s 10...Bf5 is the most obvious try against your queen, so chase the bishop away immediately with tempo by playing pawn to e4.",
       "21": "11... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "22": "12. b3 — Push the pawn to b3 to support your pawn structure."
+      "22": "12. b3 — Solidify the Maróczy Bind with 12.b3. Your c4- and e4-pawns stop Black from freeing the position with ...b5 or ...d5, leaving a stable space advantage.",
+      "23": "Open the center with 6.d4 once Black plays ...Nf6, step out of discoveries with 10.Qd3, and lock down the board with 11.e4 and 12.b3."
     }
   },
   {

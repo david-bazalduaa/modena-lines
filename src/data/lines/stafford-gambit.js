@@ -101,7 +101,8 @@ export const staffordGambitSub1Lines = [
       "16": "9. Kh2 — Develop the king to h2, improving piece coordination.",
       "17": "9... Qe5+ — Play queen to e5 with check, seizing the initiative.",
       "18": "10. Kg1 — Place the king on g1 to consolidate the repertoire position.",
-      "19": "10... Qd4+ — Play queen to d4 with check, seizing the initiative."
+      "19": "10... Qd4+ — Play queen to d4 with check, seizing the initiative.",
+      "20": "When White plays 6.h3 to stop ...Ng4, you still have a tactical shot: sacrifice the bishop with 6...Bxf2+ 7.Kxf2, then play 7...Nxe4+. White cannot capture the knight without dropping the queen on the d-file, and after 8.Kg1 Qd4+ you force a draw by perpetual check."
     }
   },
   {
@@ -128,7 +129,7 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
       "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
       "14": "8. d4 — Advance the pawn to d4 to contest central space.",
@@ -243,11 +244,11 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
+      "13": "7... Ng4 — White castled their king directly into your attack. Continue your plan with knight to g4, hoping White captures and opens your h-file rook.",
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Qd6 — Develop the queen to d6, improving piece coordination.",
+      "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. hxg4 — Capture on g4 with the h-pawn.",
       "17": "9... hxg4 — Capture on g4 with the h-pawn.",
       "18": "10. g3 — Push the pawn to g3 to support your pawn structure.",
@@ -278,7 +279,7 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "13": "7... Qd4 — Develop the queen to d4, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
@@ -480,15 +481,15 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
+      "13": "7... Ng4 — White castled their king directly into your attack. Continue your plan with knight to g4, hoping White captures and opens your h-file rook.",
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Qd6 — Develop the queen to d6, improving piece coordination.",
+      "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. Bxg4 — Capture on g4 with the bishop.",
       "17": "9... hxg4 — Capture on g4 with the h-pawn.",
       "18": "10. e5 — Advance the pawn to e5 to contest central space.",
-      "19": "10... Qg6 — Develop the queen to g6, improving piece coordination.",
+      "19": "10... Qg6 — After 9.Bxg4 hxg4 10.e5, do not take the e5-pawn or your queen gets pinned. Slide your queen to g6 instead, threatening gxh3 since White’s g2-pawn is pinned.",
       "20": "11. d4 — Advance the pawn to d4 to contest central space.",
       "21": "11... gxh3 — Capture on h3 with the g-pawn.",
       "22": "12. g3 — Push the pawn to g3 to support your pawn structure.",
@@ -496,9 +497,10 @@ export const staffordGambitSub1Lines = [
       "24": "13. Kh1 — Develop the king to h1, improving piece coordination.",
       "25": "13... Qe4+ — Play queen to e4 with check, seizing the initiative.",
       "26": "14. f3 — Push the pawn to f3 to support your pawn structure.",
-      "27": "14... Qxd4 — Capture on d4 with the queen.",
+      "27": "14... Qxd4 — After 11.d4 gxh3 12.g3 h2+ 13.Kh1 Qe4+ 14.f3, both your queen and bishop are attacked by pawns. Solve both problems in one move with queen takes d4, recapturing with Bxd4.",
       "28": "15. Qxd4 — Capture on d4 with the queen.",
-      "29": "15... Bxd4 — Capture on d4 with the bishop."
+      "29": "15... Bxd4 — Capture on d4 with the bishop.",
+      "30": "When White knows 6.Be2, launch 6...h5 and 7...Ng4, sacrificing the knight with 8...Qd6 to rip open the h-file."
     }
   },
   {
@@ -525,7 +527,7 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "13": "7... Qd4 — Develop the queen to d4, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
@@ -628,11 +630,11 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
+      "13": "7... Ng4 — White castled their king directly into your attack. Continue your plan with knight to g4, hoping White captures and opens your h-file rook.",
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Qd6 — Develop the queen to d6, improving piece coordination.",
+      "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. g3 — Push the pawn to g3 to support your pawn structure.",
       "17": "9... Qxg3+ — Capture on g3 with the queen with check."
     }
@@ -725,11 +727,11 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
+      "13": "7... Ng4 — White castled their king directly into your attack. Continue your plan with knight to g4, hoping White captures and opens your h-file rook.",
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Qd6 — Develop the queen to d6, improving piece coordination.",
+      "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
       "17": "9... Qh2# — Deliver checkmate on h2!"
     }
@@ -791,11 +793,11 @@ export const staffordGambitSub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... Bc5 — Let's develop our bishop to c5.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
+      "13": "7... Ng4 — White castled their king directly into your attack. Continue your plan with knight to g4, hoping White captures and opens your h-file rook.",
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Qd6 — Develop the queen to d6, improving piece coordination.",
+      "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
       "17": "9... Qh2# — Deliver checkmate on h2!"
     }
@@ -867,10 +869,6 @@ export const staffordGambitSub1Lines = [
     }
   }
 ];
-
-/* ============================================================
-   STAFFORD GAMBIT – 5. NC3 SYSTEM (18 VARIATIONS)
-   ============================================================ */
 
 export const staffordGambitSub2Lines = [
   {
@@ -1496,14 +1494,11 @@ export const staffordGambitSub2Lines = [
       "18": "10. Qh5 — Develop the queen to h5, improving piece coordination.",
       "19": "10... Nxe4+ — Capture on e4 with the knight with check.",
       "20": "11. Kh1 — Place the king on h1 to consolidate the repertoire position.",
-      "21": "11... Ng3+ — Play knight to g3 with check, seizing the initiative."
+      "21": "11... Ng3+ — Play knight to g3 with check, seizing the initiative.",
+      "22": "If White throws in the counter-sacrifice 9.Bxf7+, do not take the bishop. Playing 9...Kxf7 opens your king to Qf3+ and gives up your advantage. Step safely to 9...Kf8 instead; against 10.Qh5, 10...Nxe4+ and 11...Ng3+ deliver a royal fork winning White’s queen."
     }
   }
 ];
-
-/* ============================================================
-   STAFFORD GAMBIT – 5. E5 SYSTEM (8 VARIATIONS)
-   ============================================================ */
 
 export const staffordGambitSub3Lines = [
   {
@@ -1564,13 +1559,13 @@ export const staffordGambitSub3Lines = [
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ne4 — White is attacking our knight, not even giving us a chance to develop our bishop. It's best here to put our knight in the center to e4, threatening bishop to c5.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
+      "11": "6... Bc5 — White is continuing to attack our knight, but this is a blunder. Let's play bishop to c5 anyway, sacrificing our knight.",
       "12": "7. dxe4 — Capture on e4 with the d-pawn.",
-      "13": "7... Bxf2+ — Capture on f2 with the bishop with check.",
+      "13": "7... Bxf2+ — White took the bait and lost the game. Black to move and win the queen. Can you find it? Hint: it's bishop f2.",
       "14": "8. Ke2 — Develop the king to e2, improving piece coordination.",
-      "15": "8... Bg4+ — Play bishop to g4 with check, seizing the initiative.",
+      "15": "8... Bg4+ — White didn't take the bait? Fine. Bishop g4, checking with the other bishop.",
       "16": "9. Kxf2 — Capture on f2 with the king.",
-      "17": "9... Qxd1 — Capture on d1 with the queen.",
+      "17": "9... Qxd1 — With the king out of the way, let's take the queen with queen d1.",
       "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
       "19": "10... Qxc2+ — Capture on c2 with the queen with check.",
       "20": "11. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
@@ -1601,7 +1596,7 @@ export const staffordGambitSub3Lines = [
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ne4 — White is attacking our knight, not even giving us a chance to develop our bishop. It's best here to put our knight in the center to e4, threatening bishop to c5.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
+      "11": "6... Bc5 — White is continuing to attack our knight, but this is a blunder. Let's play bishop to c5 anyway, sacrificing our knight.",
       "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
       "13": "7... Bxe3 — Capture on e3 with the bishop.",
       "14": "8. fxe3 — Capture on e3 with the f-pawn.",
@@ -1636,11 +1631,11 @@ export const staffordGambitSub3Lines = [
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ne4 — White is attacking our knight, not even giving us a chance to develop our bishop. It's best here to put our knight in the center to e4, threatening bishop to c5.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
+      "11": "6... Bc5 — White is continuing to attack our knight, but this is a blunder. Let's play bishop to c5 anyway, sacrificing our knight.",
       "12": "7. dxe4 — Capture on e4 with the d-pawn.",
-      "13": "7... Bxf2+ — Capture on f2 with the bishop with check.",
+      "13": "7... Bxf2+ — White took the bait and lost the game. Black to move and win the queen. Can you find it? Hint: it's bishop f2.",
       "14": "8. Kxf2 — Capture on f2 with the king.",
-      "15": "8... Qxd1 — Capture on d1 with the queen.",
+      "15": "8... Qxd1 — With the king out of the way, let's take the queen with queen d1.",
       "16": "9. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
       "17": "9... Rf8 — Place the rook on f8 to consolidate the repertoire position."
     }
@@ -1696,13 +1691,13 @@ export const staffordGambitSub3Lines = [
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ne4 — White is attacking our knight, not even giving us a chance to develop our bishop. It's best here to put our knight in the center to e4, threatening bishop to c5.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
+      "11": "6... Bc5 — White is continuing to attack our knight, but this is a blunder. Let's play bishop to c5 anyway, sacrificing our knight.",
       "12": "7. dxe4 — Capture on e4 with the d-pawn.",
-      "13": "7... Bxf2+ — Capture on f2 with the bishop with check.",
+      "13": "7... Bxf2+ — White took the bait and lost the game. Black to move and win the queen. Can you find it? Hint: it's bishop f2.",
       "14": "8. Ke2 — Develop the king to e2, improving piece coordination.",
-      "15": "8... Bg4+ — Play bishop to g4 with check, seizing the initiative.",
+      "15": "8... Bg4+ — White didn't take the bait? Fine. Bishop g4, checking with the other bishop.",
       "16": "9. Kxf2 — Capture on f2 with the king.",
-      "17": "9... Qxd1 — Capture on d1 with the queen.",
+      "17": "9... Qxd1 — With the king out of the way, let's take the queen with queen d1.",
       "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
       "19": "10... Qxc2+ — Capture on c2 with the queen with check.",
       "20": "11. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
@@ -1733,13 +1728,13 @@ export const staffordGambitSub3Lines = [
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ne4 — White is attacking our knight, not even giving us a chance to develop our bishop. It's best here to put our knight in the center to e4, threatening bishop to c5.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
+      "11": "6... Bc5 — White is continuing to attack our knight, but this is a blunder. Let's play bishop to c5 anyway, sacrificing our knight.",
       "12": "7. dxe4 — Capture on e4 with the d-pawn.",
-      "13": "7... Bxf2+ — Capture on f2 with the bishop with check.",
+      "13": "7... Bxf2+ — White took the bait and lost the game. Black to move and win the queen. Can you find it? Hint: it's bishop f2.",
       "14": "8. Ke2 — Develop the king to e2, improving piece coordination.",
-      "15": "8... Bg4+ — Play bishop to g4 with check, seizing the initiative.",
+      "15": "8... Bg4+ — White didn't take the bait? Fine. Bishop g4, checking with the other bishop.",
       "16": "9. Kxf2 — Capture on f2 with the king.",
-      "17": "9... Qxd1 — Capture on d1 with the queen.",
+      "17": "9... Qxd1 — With the king out of the way, let's take the queen with queen d1.",
       "18": "10. h3 — Push the pawn to h3 to support your pawn structure.",
       "19": "10... Qxc1 — Capture on c1 with the queen."
     }
@@ -1768,7 +1763,7 @@ export const staffordGambitSub3Lines = [
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ne4 — White is attacking our knight, not even giving us a chance to develop our bishop. It's best here to put our knight in the center to e4, threatening bishop to c5.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
+      "11": "6... Bc5 — White is continuing to attack our knight, but this is a blunder. Let's play bishop to c5 anyway, sacrificing our knight.",
       "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
       "13": "7... Bxe3 — Capture on e3 with the bishop.",
       "14": "8. fxe3 — Capture on e3 with the f-pawn.",
@@ -1778,10 +1773,6 @@ export const staffordGambitSub3Lines = [
     }
   }
 ];
-
-/* ============================================================
-   STAFFORD GAMBIT – SIDELINES & DEVIATIONS (8 VARIATIONS)
-   ============================================================ */
 
 export const staffordGambitSub4Lines = [
   {
@@ -2039,7 +2030,8 @@ export const staffordGambitSub4Lines = [
       "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
       "13": "7... Nxg3 — Capture on g3 with the knight.",
       "14": "8. hxg3 — Capture on g3 with the h-pawn.",
-      "15": "8... Qxh1 — Capture on h1 with the queen."
+      "15": "8... Qxh1 — Capture on h1 with the queen.",
+      "16": "Defending e4 with 5.f3 weakens White’s kingside diagonal. Reroute with 5...Nh5; if White develops with 6.Nc3 instead of stopping the check, 6...Qh4+ forces 7.g3, and 7...Nxg3 8.hxg3 Qxh1 wins the corner rook."
     }
   }
 ];

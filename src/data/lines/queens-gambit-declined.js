@@ -16,11 +16,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r1b2rk1/ppp1q1p1/5n1p/3Ppp2/2P1p3/4P3/PP1NBPPP/R2Q1RK1 w - - 4 14",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -57,11 +57,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnbq1rk1/ppp1bppp/4pn2/3p4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R b KQ - 2 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -83,11 +83,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2q1rk1/pp1nbppp/2p2n2/3p4/3P1B2/2NQPN2/PP3PPP/R4RK1 w - - 3 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -118,11 +118,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2q1rk1/pb2bppp/1pn1pn2/2pp4/2PP4/PPNBPN2/5PPP/R1BQ1RK1 w - - 1 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -151,11 +151,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r1bqk2r/pp3ppp/2n1pb2/2p5/2PP4/4BN2/PP3PPP/R2QKB1R w KQkq - 2 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. e4 — Advance the pawn to e4 to contest central space.",
       "7": "4... dxe4 — Capture on e4 with the d-pawn.",
@@ -182,11 +182,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rn1qk2r/pp2bppp/2p2n2/3p4/3P1B2/2NQPN2/PP3PPP/R3K2R b KQkq - 2 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -214,11 +214,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnbqk2r/ppp2pp1/4pb1p/3p4/2PP4/2N2N2/PP2PPPP/R2QKB1R w KQkq - 0 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -241,11 +241,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r4rk1/pbpnqpp1/1p2p2p/8/2BP4/2P1PN2/P3QPPP/R4RK1 w - - 4 14",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -282,11 +282,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2q1rk1/pb2bppp/1pn1pn2/2pp4/2PP4/1PN1PN2/PB2BPPP/R2Q1RK1 w - - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -315,11 +315,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2q1rk1/pp1n1ppp/3b1n2/2pP4/6b1/2N2N2/PP2BPPP/R1BQ1RK1 w - - 5 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. e4 — Advance the pawn to e4 to contest central space.",
       "7": "4... dxe4 — Capture on e4 with the d-pawn.",
@@ -352,11 +352,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnb2rk1/ppp1qpp1/4p2p/3p4/2PP4/2n1PN2/PPQ2PPP/R3KB1R w KQ - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -385,11 +385,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rn2k1nr/pp2bppp/1qp5/3p1b2/3P1B2/1QN2N2/PP2PPPP/R3KB1R w KQkq - 4 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -414,11 +414,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2qk2r/pp1nb1pp/2p1b2n/3p1p1P/3P1BP1/2N1P3/PP2BP2/R2QK1NR w KQkq - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -449,11 +449,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2qk1nr/pp1nb2p/2p2p2/3pB1p1/3P4/2NQP1N1/PP3PPP/R3K2R w KQkq - 0 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -486,11 +486,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rn1qk2r/pp2bp1p/2p2np1/3p1b2/3P1B2/2N1P3/PP1Q1PPP/R3KBNR w KQkq - 3 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -517,11 +517,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2qk1nr/pp1nbp2/2p1b3/3p2pp/3P2P1/2NBP1BP/PP3P2/R2QK1NR w KQkq - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -552,11 +552,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2qk1nr/pp1nbppp/2p1b3/3p4/3P1BP1/2N1P2P/PP3P2/R2QKBNR w KQkq - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -583,11 +583,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r2qk1nr/pp1nbpp1/2p1b2p/3p2P1/3P1B1P/2N1P3/PP3P2/R2QKBNR w KQkq - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -616,11 +616,11 @@ export const queensGambitDeclinedSub1Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r3k2r/pp1nbppp/1qp2nb1/3p4/3P1B2/2N1P1N1/PP1QBPPP/R3K2R w KQkq - 9 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
@@ -640,10 +640,6 @@ export const queensGambitDeclinedSub1Lines = [
   }
 ];
 
-/* ============================================================
-   QUEEN'S GAMBIT DECLINED – 3. NF3 SYSTEM (10 VARIATIONS)
-   ============================================================ */
-
 export const queensGambitDeclinedSub2Lines = [
   {
     "id": "queens-gambit-declined-3-nf3-01",
@@ -658,7 +654,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "With the upcoming bishop to b7 and pawn to c5, we'll put even more pressure on White's center and achieve a comfortable position.",
     "previewFEN": "r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP4/5NP1/PPQ1PPBP/RNBR2K1 w - - 0 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -690,7 +686,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "We attack the bishop on f4, after which our development will be completed and we'll have a comfortable position.",
     "previewFEN": "r1bq1rk1/pp1nbppp/2p1p3/3p3n/2PP1B2/2N2NP1/PP2PPBP/R2Q1RK1 w - - 4 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -722,7 +718,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "With the upcoming rook to c8 and pawn to c5, we'll put even more pressure on White's center and achieve a comfortable position.",
     "previewFEN": "r2q1rk1/pb1nbppp/1pp1pn2/3p4/2PP4/1PN2NP1/PB2PPBP/R2Q1RK1 w - - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -756,7 +752,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "With the upcoming bishop to b7 and pawn to c5, we'll put even more pressure on White's center and achieve a comfortable position.",
     "previewFEN": "r1bq1rk1/p2nbppp/1pp1pn2/3p4/2PP4/2N2NP1/PPQ1PPBP/R1B2RK1 w - - 0 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -788,7 +784,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "With the upcoming rook to c8 and pawn to c5, we'll put even more pressure on White's center and achieve a comfortable position.",
     "previewFEN": "r2q1rk1/pb1nbppp/1pp1pn2/3p4/2PP4/1P3NP1/PB1NPPBP/R2Q1RK1 w - - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -822,7 +818,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r1bq1rk1/pp1nbppp/2p1p3/2Pp3n/3P1B2/2NBPN2/PP3PPP/R2QK2R w KQ - 0 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -853,7 +849,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r1bq1rk1/pppnbppp/4pn2/3p4/2PP1B2/2N1PN2/PP3PPP/R2QKB1R w KQ - 3 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -880,7 +876,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnb2rk1/ppp1qpp1/7p/3p4/3P4/2P1PN2/P4PPP/R2QKB1R w KQ - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -915,7 +911,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnbq1rk1/pp2bpp1/4p2p/2p5/2BP4/2N1PNP1/PP3PP1/R2QK2R w KQ - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -950,7 +946,7 @@ export const queensGambitDeclinedSub2Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r1b2rk1/pp1nqpp1/2p1p2p/3p4/2PP4/2RBPN2/PP3PPP/3QK2R w K - 1 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -976,10 +972,6 @@ export const queensGambitDeclinedSub2Lines = [
   }
 ];
 
-/* ============================================================
-   QUEEN'S GAMBIT DECLINED – SIDELINES & DEVIATIONS (8 VARIATIONS)
-   ============================================================ */
-
 export const queensGambitDeclinedSub3Lines = [
   {
     "id": "queens-gambit-declined-sidelines-01",
@@ -994,7 +986,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "We've brought our king to safety, achieving a comfortable position. The next thing is to complete our development.",
     "previewFEN": "rnbq1rk1/pp3ppp/2pb1n2/3p4/3P4/2NBPN2/PP3PPP/R1BQK2R w KQ - 4 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -1024,7 +1016,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r1bq1rk1/p1pnbppp/1p2pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQ1RK1 w - - 0 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -1053,7 +1045,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r4rk1/pp1n1ppp/2pq1n2/3p4/3P4/2NQPN2/PP3PPP/R4RK1 w - - 3 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -1090,7 +1082,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r4rk1/pp1nqppp/2p2n2/3p4/3P4/2NQPN2/PP3PPP/R4RK1 w - - 3 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -1127,7 +1119,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "r1bqk1nr/2p2ppp/n3p3/2Pp4/8/8/P3PPPP/RN1QKBNR w KQkq - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -1158,7 +1150,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnbqkbnr/2p2ppp/1p2p3/2Pp4/1p1P4/P7/4PPPP/RNBQKBNR w KQkq - 0 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -1183,7 +1175,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnbq1rk1/ppp1bppp/4pn2/3p4/2PP4/P1N2N2/1P2PPPP/R1BQKB1R w KQ - 5 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
@@ -1208,7 +1200,7 @@ export const queensGambitDeclinedSub3Lines = [
     "fullAnnotation": "White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",
     "previewFEN": "rnb1k1nr/ppp2ppp/3qp3/3p4/2PP4/8/PP2PPPP/RN1QKBNR w KQkq - 0 5",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — White opens with the queen's pawn and takes central space. We should answer with pawn to d5 and fight for the same centre immediately. Do not give White a free classical setup.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — White challenges the d5-pawn and enters Queen's Gambit territory. We should stay solid with pawn to e6 and keep the central structure under control. This is the foundation of the whole repertoire.",

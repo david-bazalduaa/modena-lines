@@ -16,7 +16,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "We're slightly better here because Black has a very bad bishop and a clear target on c6.",
     "previewFEN": "r1b2rk1/p4pp1/2pqp2p/8/3P4/5N2/PP3PPP/2RQ1RK1 b - - 1 15",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -61,7 +61,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "We just take the queen on the next move and Black can resign.",
     "previewFEN": "r1b1kb1r/pp3pp1/4p2p/1B1p4/3qP3/8/PP3PPP/RN1Q1RK1 b kq - 1 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -98,7 +98,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Next we will castle, with an interesting fight. Black has the advantage of the bishop pair, but we can be optimistic thanks to our space advantage and better development.",
     "previewFEN": "rnb2rk1/pp3pp1/3ppq1p/8/1b1PP3/2N2N2/PP2BPPP/2RQK2R b K - 1 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -133,7 +133,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "We are much better. Wherever Black retreats his knight, our next move is pushing the pawn to f4, which puts Black under a lot of pressure.",
     "previewFEN": "r3kb1r/pppb1pp1/2np1q1p/3Pp3/4P3/2PB4/PP2NPPP/RN1Q1RK1 b kq - 0 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -166,7 +166,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "We are a queen up and it would be fair for Black to resign here. Unfortunately, you will probably not see this line too often, but it's still nice to hope for it.",
     "previewFEN": "r1b1kb1r/pp3pp1/2pp3p/1B6/3QP3/8/PP3PPP/RN3RK1 b kq - 0 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -205,7 +205,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnbqk2r/pp1p1ppp/1n2p3/2b1P3/2P3Q1/8/PP1B1PPP/RN2KBNR b KQkq - 1 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -235,7 +235,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r1bqkb1r/pp1n1pp1/2n1p2p/2ppP3/3P4/2PBB3/PP2NPPP/RN1QK2R b KQkq - 2 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -265,7 +265,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnb2rk1/pp2bppp/3ppq2/2pP4/4P3/2N2N2/PPP1BPPP/R2QK2R b KQ - 5 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -295,7 +295,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r1b1kb1r/pp1p1ppp/n3qn2/1Np1P1B1/3p1P2/5N2/PPP3PP/R2QKB1R b KQkq - 3 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -327,7 +327,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Further, we want to play pawn to a5 followed by pawn to b4, as well as queen to b3, threatening pawn to b5 or c5. We shouldn’t be afraid of Black playing pawn to f5, because if Black pushes pawns it will only further weaken their king. The main problem in Black’s position is the poorly placed knights. FM Vuk Žegarac",
     "previewFEN": "r1bn1rk1/pp2qppp/1n1p4/3Pp3/P1P5/2N2N2/1P2BPPP/R2Q1RK1 b - - 0 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Black does not allow us to play pawn to e4 to occupy the center and still does not reveal which opening they intend to play. We seize the moment and don’t let the opponent decide, but immediately lead them into the waters of the Trompowsky with the move bishop to g5! The point of this move is to immediately threaten to capture Black’s knight in order to weaken the opponent’s structure.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -368,7 +368,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "We’ve transposed into the position that arises after Black plays pawn to d6 on move 7.",
     "previewFEN": "r1b2rk1/pp2qppp/1nnpp3/8/2PP4/2N2N2/PP2BPPP/R2Q1RK1 b - - 3 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Black does not allow us to play pawn to e4 to occupy the center and still does not reveal which opening they intend to play. We seize the moment and don’t let the opponent decide, but immediately lead them into the waters of the Trompowsky with the move bishop to g5! The point of this move is to immediately threaten to capture Black’s knight in order to weaken the opponent’s structure.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -405,7 +405,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "The further plan is knight to f3 and bishop to d3, followed by castling, after which we begin expanding on the queenside with our pawns.",
     "previewFEN": "r1b2rk1/pppnqppp/n3p3/1NPpP3/3P1P2/8/PP4PP/2RQKBNR b K - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Black does not allow us to play pawn to e4 to occupy the center and still does not reveal which opening they intend to play. We seize the moment and don’t let the opponent decide, but immediately lead them into the waters of the Trompowsky with the move bishop to g5! The point of this move is to immediately threaten to capture Black’s knight in order to weaken the opponent’s structure.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -442,7 +442,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Next we want to play bishop to e2, castle, and then capture the d4‑pawn. Black is completely suffocated.",
     "previewFEN": "r1b2k1r/pp1pqppp/1nnNp3/4P3/2Pp1P2/5N2/PP4PP/R2QKB1R b KQ - 2 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Black does not allow us to play pawn to e4 to occupy the center and still does not reveal which opening they intend to play. We seize the moment and don’t let the opponent decide, but immediately lead them into the waters of the Trompowsky with the move bishop to g5! The point of this move is to immediately threaten to capture Black’s knight in order to weaken the opponent’s structure.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -479,7 +479,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Our further plan is queenside expansion with pawn to a3 followed by pawn to b4, while at the same time centralizing the rooks on e1 and d1.",
     "previewFEN": "r1b2rk1/pppp1pp1/1nn1p2p/4P3/1qPP4/3B1N2/PPQN1PPP/R4RK1 b - - 1 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Black does not allow us to play pawn to e4 to occupy the center and still does not reveal which opening they intend to play. We seize the moment and don’t let the opponent decide, but immediately lead them into the waters of the Trompowsky with the move bishop to g5! The point of this move is to immediately threaten to capture Black’s knight in order to weaken the opponent’s structure.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -516,7 +516,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "Our idea is to castle short and then continue pressing in the center!",
     "previewFEN": "r1b1kb1r/pppn1pp1/3ppq1p/8/3PP3/2PB1N2/PP3PPP/RN1QK2R b KQkq - 2 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — We should play the bishop to g5, aiming to take on f6 and create doubled pawns!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -545,7 +545,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "From here, continue with the idea of Nbd2, Qe2, Re1, Rad1!",
     "previewFEN": "r3kb1r/pp1b1pp1/1qn1p2p/2PpP3/8/1PPB1N2/P4PPP/RN1Q1RK1 b kq - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — We should play the bishop to g5, aiming to take on f6 and create doubled pawns!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -582,7 +582,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "White gain a lot of space on the kings side and have good chanses for attack!",
     "previewFEN": "rnb2rk1/ppp1qppp/1n1pp3/4P3/2PP4/2NB1N2/PP3PPP/R2QK2R b KQ - 3 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — We should play the bishop to g5, aiming to take on f6 and create doubled pawns!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -615,7 +615,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "This is the best moment to trade the dark-squared bishops, because Black's castled king will be weaker.",
     "previewFEN": "r1b2rk1/pppnqppp/1n2p3/4N3/2PP4/2NB4/PP3PPP/R2Q1RK1 b - - 2 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — We should play the bishop to g5, aiming to take on f6 and create doubled pawns!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -651,7 +651,7 @@ export const trompowskyAttackSub1Lines = [
     "fullAnnotation": "White center is very strong, black king side pieces is not develop yet, white is clear better! b4, Ke2, Rac1, Rd1!",
     "previewFEN": "r1b2rk1/pppp1ppp/n1n1p3/4P3/2PP4/P2B1N2/1P1N1PPP/R2K3R b - - 4 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — We should play the bishop to g5, aiming to take on f6 and create doubled pawns!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -679,10 +679,6 @@ export const trompowskyAttackSub1Lines = [
   }
 ];
 
-/* ============================================================
-   TROMPOWSKY ATTACK – 2...D5 SYSTEM (9 VARIATIONS)
-   ============================================================ */
-
 export const trompowskyAttackSub2Lines = [
   {
     "id": "trompowsky-attack-2-d5-01",
@@ -697,7 +693,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r1b2rk1/p2nqppp/1p2p3/2ppP3/5P2/2PBP3/PP1N2PP/R2Q1RK1 b - - 0 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -735,7 +731,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rn1qkb1r/ppp2ppp/5p2/3p4/3P4/3QP3/PPP2PPP/RN2K1NR b KQkq - 0 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -761,7 +757,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r2qk2r/pp3ppp/2n1bp2/1Qb5/3p4/2N1P3/PPP2PPP/2KR1BNR b kq - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -793,7 +789,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnbqkb1r/ppp1pppp/8/3p4/3PnB2/4P3/PPP2PPP/RN1QKBNR b KQkq - 2 4",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -815,7 +811,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r2qkb1r/pp1n1p1p/4pp2/2pp4/3P4/4P3/PPP1NPPP/RN1Q1RK1 b kq - 1 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -845,7 +841,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r2qk2r/pp3p1p/2n1bp2/1Bbpp3/8/2N1PQ2/PPP2PPP/2KR2NR b kq - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -877,7 +873,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r1bqk2r/pp3p1p/2n1pp2/1Bb5/2p5/4PN2/PP1N1PPP/R2QK2R b KQkq - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -909,7 +905,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r1b1kb1r/pp3p1p/2n1pp2/qBPp4/8/P1N1P3/1PP2PPP/R2QK1NR b KQkq - 0 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -939,7 +935,7 @@ export const trompowskyAttackSub2Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnbqk2r/pp3ppp/5p2/2bp4/8/2N1P3/PPP2PPP/R2QKBNR b KQkq - 1 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -953,10 +949,6 @@ export const trompowskyAttackSub2Lines = [
     }
   }
 ];
-
-/* ============================================================
-   TROMPOWSKY ATTACK – 2...NE4 SYSTEM (8 VARIATIONS)
-   ============================================================ */
 
 export const trompowskyAttackSub3Lines = [
   {
@@ -972,11 +964,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rn1qkb1r/ppp2pp1/4pn1p/3p4/3P1BPP/2NQPP2/PPP5/R3K1NR b KQkq - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... Bf5 — Develop the bishop to f5, improving piece coordination.",
@@ -1006,11 +998,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnbqk2r/ppp2ppp/3bp3/3p4/3P1B2/4PN2/PPPQ1PPP/R3KB1R b KQkq - 2 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -1034,11 +1026,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnb1kb1r/pp1ppppp/5n2/2q5/4PB2/5P2/PPPQ2PP/RN2KBNR b KQkq - 0 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
       "6": "4. f3 — Push the pawn to f3 to support your pawn structure.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1062,11 +1054,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r1b2rk1/pp1nbppp/1q1p1n2/2pP4/2P2P2/3B4/PP2N1PP/RNBQK2R b KQ - 0 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
       "6": "4. f3 — Push the pawn to f3 to support your pawn structure.",
       "7": "4... Qa5+ — Play queen to a5 with check, seizing the initiative.",
@@ -1102,11 +1094,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r2qkb1r/pp2pppp/2n5/3pNb2/3P1B2/8/PPPQ1PPP/R3KB1R b KQkq - 2 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... c5 — Advance the pawn to c5 to contest central space.",
@@ -1134,11 +1126,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rn1qkb1r/ppp2ppp/3np3/3p1b2/3P1B2/2N1PP2/PPP1Q1PP/R3KBNR b KQkq - 1 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... Bf5 — Develop the bishop to f5, improving piece coordination.",
@@ -1162,11 +1154,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnbq1rk1/pp2ppbp/3p1np1/2pP4/P1N1PBP1/2P2P2/1P5P/R2QKBNR b KQ - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
       "6": "4. f3 — Push the pawn to f3 to support your pawn structure.",
       "7": "4... Qa5+ — Play queen to a5 with check, seizing the initiative.",
@@ -1198,11 +1190,11 @@ export const trompowskyAttackSub3Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnb1k2r/pp2bppp/3p1n2/2pP4/2P2B2/5P2/PP1N2PP/R3KBNR b KQkq - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "4": "3. Bf4 — When Black’s knight jumps to e4 to attack your bishop, retreat to f4, where the bishop exerts long-term pressure just as in the London or Jobava London.",
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
       "6": "4. f3 — Push the pawn to f3 to support your pawn structure.",
       "7": "4... Qa5+ — Play queen to a5 with check, seizing the initiative.",
@@ -1223,10 +1215,6 @@ export const trompowskyAttackSub3Lines = [
   }
 ];
 
-/* ============================================================
-   TROMPOWSKY ATTACK – SIDELINES & DEVIATIONS (6 VARIATIONS)
-   ============================================================ */
-
 export const trompowskyAttackSub4Lines = [
   {
     "id": "trompowsky-attack-sidelines-01",
@@ -1241,7 +1229,7 @@ export const trompowskyAttackSub4Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r2qk2r/pp2nppp/4bp2/1Qbp4/8/2N1P3/PPP2PPP/2KR1BNR b kq - 7 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
@@ -1273,13 +1261,13 @@ export const trompowskyAttackSub4Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "2kr2r1/pp1b1pbp/1q1ppn2/3P1p2/1pP5/P1NBP3/2Q1NPPP/1R3RK1 b - - 0 15",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
       "4": "3. Bxf6 — Capture on f6 with the bishop.",
       "5": "3... gxf6 — Capture on f6 with the g-pawn.",
-      "6": "4. d5 — Advance the pawn to d5 to contest central space.",
+      "6": "4. d5 — After 2...c5 3.Bxf6 gxf6 brings Black’s g-pawn toward the center and prepares ...Bh6, claim central space immediately by pushing your d-pawn to d5.",
       "7": "4... Qb6 — Develop the queen to b6, improving piece coordination.",
       "8": "5. Qc1 — Develop the queen to c1, improving piece coordination.",
       "9": "5... f5 — Push the pawn to f5 to support your pawn structure.",
@@ -1317,7 +1305,7 @@ export const trompowskyAttackSub4Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "rnb1k2r/pp1p1ppp/1q3p2/2bQ4/8/4P3/PPP2PPP/RN2KBNR b KQkq - 2 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
@@ -1343,13 +1331,13 @@ export const trompowskyAttackSub4Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "2kr3r/pp1bppbp/1q1p4/2pPnp2/2P5/2N1P2N/PPQ1BPPP/R4RK1 b - - 8 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
       "4": "3. Bxf6 — Capture on f6 with the bishop.",
       "5": "3... gxf6 — Capture on f6 with the g-pawn.",
-      "6": "4. d5 — Advance the pawn to d5 to contest central space.",
+      "6": "4. d5 — After 2...c5 3.Bxf6 gxf6 brings Black’s g-pawn toward the center and prepares ...Bh6, claim central space immediately by pushing your d-pawn to d5.",
       "7": "4... Qb6 — Develop the queen to b6, improving piece coordination.",
       "8": "5. Qc1 — Develop the queen to c1, improving piece coordination.",
       "9": "5... f5 — Push the pawn to f5 to support your pawn structure.",
@@ -1381,13 +1369,13 @@ export const trompowskyAttackSub4Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "3r1rk1/pp1b1pbp/1q1ppn2/2pP1p2/2P5/1PNBP3/P1Q1NPPP/3R1RK1 b - - 0 14",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
       "4": "3. Bxf6 — Capture on f6 with the bishop.",
       "5": "3... gxf6 — Capture on f6 with the g-pawn.",
-      "6": "4. d5 — Advance the pawn to d5 to contest central space.",
+      "6": "4. d5 — After 2...c5 3.Bxf6 gxf6 brings Black’s g-pawn toward the center and prepares ...Bh6, claim central space immediately by pushing your d-pawn to d5.",
       "7": "4... Qb6 — Develop the queen to b6, improving piece coordination.",
       "8": "5. Qc1 — Develop the queen to c1, improving piece coordination.",
       "9": "5... f5 — Push the pawn to f5 to support your pawn structure.",
@@ -1423,7 +1411,7 @@ export const trompowskyAttackSub4Lines = [
     "fullAnnotation": "Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
     "previewFEN": "r1bq1rk1/ppp2pbp/3p1np1/5p2/2PP4/2N1P1P1/PP2NPBP/R2Q1RK1 b - - 4 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Our repertoire starts with d4 to fight for the center and open the bishop.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. Bg5 — Knight to f6 is Black's most common reply, and it allows us to introduce the Trompowsky Attack. The whole point of the opening is to be ready to give up the bishop for a knight at the right moment, to get a better pawn structure and a complex strategic battle. So let's immediately make that clear by attacking the knight.",
       "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",

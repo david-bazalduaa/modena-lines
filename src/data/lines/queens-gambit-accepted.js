@@ -16,7 +16,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "This is the main tabiya of the Queen's Gambit Accepted. We will go for the rare setup of taking on d4 immediately, creating an isolated queen's pawn, and follow up with bishop to e7 and castling short.",
     "previewFEN": "rnbqkb1r/pp3ppp/4pn2/2p5/2BP4/4PN2/PP3PPP/RNBQK2R w KQkq - 0 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -42,7 +42,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Followed by the b8-knight to d7, pawn to h6, and rook to c8, with a nice positional battle around the isolated queen's pawn.",
     "previewFEN": "rn1q1rk1/1b2bppp/p3pn2/1p4B1/3P4/1BN2N2/PP3PPP/R2QR1K1 w - - 2 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -80,7 +80,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "White has nothing better than this when we transpose back to the 8.Nc3 lines.",
     "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 b - - 4 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -113,7 +113,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "With an equal position and chances for both sides.",
     "previewFEN": "r2q1rk1/1b1nbppp/p3pn2/1p6/1P1N4/PBN1P3/1B3PPP/R2Q1RK1 w - - 4 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -153,7 +153,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Here we will follow up with ...Nbd7, ...Rc8, Rfd8, and ...Qb6 with a comfortable position.",
     "previewFEN": "rn1q1rk1/1b2bppp/p3pn2/1p6/3N4/1PN1P3/PB2BPPP/R2Q1RK1 w - - 2 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -191,7 +191,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rn1qkb1r/1bp2ppp/p3p3/8/PpBPn3/5N2/NP3PPP/R1BQ1RK1 w kq - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -224,7 +224,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1b1kb1r/ppp2ppp/2n5/4n3/2p5/5NP1/PP2PPBP/RNB1K2R w kq - 0 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -255,7 +255,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbq1rk1/1p2bppp/p3pn2/8/P1BP4/2N2N2/1P3PPP/R1BQ1RK1 w - - 3 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -288,7 +288,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r2qkb1r/1bpn1ppp/p3pn2/1p6/3PP3/2NQ1N2/PP3PPP/R1B1KB1R w KQkq - 2 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -319,7 +319,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rn1qkb1r/1b3ppp/p3pn2/2p5/PpBP4/4PN2/NP3PPP/R1BQ1RK1 w kq - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -352,7 +352,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnb1kb1r/pp2pppp/8/q1p5/2pPn2B/4PN2/PP3PPP/RN1QKB1R w KQkq - 1 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -379,7 +379,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "3qk2r/1bp1bppp/nn2p3/4P3/2pP4/2N2N2/1P2BPPP/2BQ1RK1 w k - 4 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -418,7 +418,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "3q1rk1/2p2ppp/bnn1p3/4P3/1bpP4/2N2N2/1P1BBPPP/3Q1RK1 w - - 4 14",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -459,7 +459,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1b1kb1r/ppp2ppp/8/4P3/2p3n1/6P1/PP2PPBP/RNBK3R w kq - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -490,7 +490,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bqkb1r/ppp2ppp/2n2n2/8/2pp4/5NP1/PP2PPBP/RNBQ1RK1 w kq - 0 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -517,7 +517,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rn1qkb1r/1b3ppp/p3pn2/2p5/PpBP4/4PN2/1P3PPP/RNBQ1RK1 w kq - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -550,7 +550,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbqk2r/1pp2ppp/p3pn2/8/PbBP4/2N2N2/1P3PPP/R1BQ1RK1 w kq - 2 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -581,7 +581,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bqkb1r/1p1n1ppp/p3pn2/2p5/2QP1B2/4PN2/PP3PPP/RN2KB1R w KQkq - 0 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -610,7 +610,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "1n1q1rk1/1bp1bppp/rn2p3/4P3/2pP4/2N1BN2/1P2BPPP/R2Q1RK1 w - - 0 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -649,7 +649,7 @@ export const queensGambitAcceptedSub1Lines = [
     "fullAnnotation": "White has nothing better than this when we transpose back to the 8.Nc3 lines.",
     "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 b - - 4 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -671,10 +671,6 @@ export const queensGambitAcceptedSub1Lines = [
   }
 ];
 
-/* ============================================================
-   QUEEN'S GAMBIT ACCEPTED – 3. E4 SYSTEM (12 VARIATIONS)
-   ============================================================ */
-
 export const queensGambitAcceptedSub2Lines = [
   {
     "id": "queens-gambit-accepted-3-e4-01",
@@ -689,11 +685,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r2q1rk1/pp3ppp/2nbb3/3Np3/4P3/4BN2/PP3PPP/R2Q1RK1 w - - 7 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. d5 — Advance the pawn to d5 to contest central space.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -726,11 +722,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r4rk1/ppp2ppp/4b3/8/4P3/1PP1B3/5PPP/R2R2K1 w - - 1 16",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -771,11 +767,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bnk2r/ppp2ppp/8/8/2B1P3/8/PP3PPP/RN2K2R w KQkq - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -806,11 +802,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnb1kbnr/ppp2ppp/8/8/2BpP3/8/PP3PPP/RNB1K1NR w KQkq - 0 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Bxc4 — Capture on c4 with the bishop.",
       "7": "4... Qxd4 — Capture on d4 with the queen.",
@@ -831,11 +827,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "2kr3r/ppp2ppp/5n2/8/2R1P3/2N2P2/PP4PP/2K4R w - - 1 15",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -874,11 +870,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r3kbnr/ppp2ppp/2n1b3/4P3/2p1P3/5N2/PP3PPP/RNBK1B1R w kq - 3 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. dxe5 — Capture on e5 with the d-pawn.",
       "7": "4... Qxd1+ — Capture on d1 with the queen with check.",
@@ -901,11 +897,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bqk2r/ppp2ppp/2n5/3nP3/2Bp4/5N2/PP1N1PPP/R2Q1RK1 w kq - 1 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -934,11 +930,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbr2k1/ppp1nppp/8/8/2BNP3/8/PP3PPP/RN3RK1 w - - 3 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -969,11 +965,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bq1rk1/ppp1nppp/2n5/8/QbpNP3/2N1B3/PP3PPP/R3KB1R w KQ - 5 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -1000,11 +996,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbqk1nr/ppp2ppp/8/4p3/3PP3/2b2N2/P2N1PPP/R1BQKB1R w KQkq - 0 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -1027,11 +1023,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1b1k2r/p4ppp/n1p2n2/2b5/1p2P3/N1N2P2/PP2B1PP/R1B1K2R w KQkq - 0 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -1066,11 +1062,11 @@ export const queensGambitAcceptedSub2Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r4rk1/ppp2ppp/4b3/n7/4P3/2P1B3/P3BPPP/R2R2K1 w - - 3 15",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Advance the pawn to e4 to contest central space.",
+      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
@@ -1098,10 +1094,6 @@ export const queensGambitAcceptedSub2Lines = [
   }
 ];
 
-/* ============================================================
-   QUEEN'S GAMBIT ACCEPTED – 3. E3 SYSTEM (7 VARIATIONS)
-   ============================================================ */
-
 export const queensGambitAcceptedSub3Lines = [
   {
     "id": "queens-gambit-accepted-3-e3-01",
@@ -1116,7 +1108,7 @@ export const queensGambitAcceptedSub3Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rn3rk1/1b2bppp/p3pn2/1p6/3N4/1PN1P3/PB2BPPP/R4RK1 w - - 2 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1155,7 +1147,7 @@ export const queensGambitAcceptedSub3Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r2q1rk1/1p1bbpp1/p1n1pn1p/8/P1BP3B/2N2N2/1P3PPP/R2QR1K1 w - - 2 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1194,7 +1186,7 @@ export const queensGambitAcceptedSub3Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQ1RK1 w - - 3 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1225,7 +1217,7 @@ export const queensGambitAcceptedSub3Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbq1rk1/1p2bppp/p3pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 w - - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1258,7 +1250,7 @@ export const queensGambitAcceptedSub3Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbq1rk1/1p2bppp/p3pn2/8/2BP1B2/2N5/PP2NPPP/R2Q1RK1 w - - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1291,7 +1283,7 @@ export const queensGambitAcceptedSub3Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rn1q1rk1/1b2bppp/p3pn2/1p6/3P1B2/1BN2N2/PP3PPP/R2QR1K1 w - - 2 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1328,7 +1320,7 @@ export const queensGambitAcceptedSub3Lines = [
     "fullAnnotation": "White has nothing better than this when we transpose back to the 8.Nc3 lines.",
     "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 b - - 4 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1350,10 +1342,6 @@ export const queensGambitAcceptedSub3Lines = [
   }
 ];
 
-/* ============================================================
-   QUEEN'S GAMBIT ACCEPTED – SIDELINES & DEVIATIONS (12 VARIATIONS)
-   ============================================================ */
-
 export const queensGambitAcceptedSub4Lines = [
   {
     "id": "queens-gambit-accepted-sidelines-01",
@@ -1368,7 +1356,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "We will follow up with knight to e7 and then to g6, attacking the weak pawn on e5. White is behind in development and is worse.",
     "previewFEN": "2kr1bnr/ppp2ppp/2n1b3/4P3/2p1P3/2N2N2/PP3PPP/R1BK1B1R w - - 3 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1398,7 +1386,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbq1rk1/pp3ppp/3b1n2/3Pp3/2B5/2N2N2/PP3PPP/R1BQK2R w KQ - 3 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1429,7 +1417,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bq1rk1/ppp2ppp/2nb1n2/8/2BP4/2N2N2/PP3PPP/R1BQ1RK1 w - - 5 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1460,7 +1448,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "2kr1b1r/ppp1nppp/2n1b3/4P3/2p5/2N1PN2/PP3PPP/R1B1KB1R w KQ - 1 9",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1491,7 +1479,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbqkb1r/pp3ppp/8/3Np3/2B1n3/8/PP3PPP/R1BQK1NR w KQkq - 0 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1520,7 +1508,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1b2rk1/ppp2ppp/2nb1n2/8/2BP4/2N2N2/PP3PPP/R1B2RK1 w - - 5 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1553,7 +1541,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1b1kbnr/ppp2ppp/2n5/8/2pp4/5NP1/PP2PPBP/RNB1K2R w KQkq - 2 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1580,7 +1568,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnbqk1nr/ppp2ppp/8/2b5/2pN4/6P1/PP2PP1P/RNBQKB1R w KQkq - 1 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1605,7 +1593,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r3kbnr/ppp2ppp/2n5/4P3/2p3b1/5NP1/PP2PP1P/RNBK1B1R w kq - 3 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1632,7 +1620,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bqkb1r/ppp2ppp/5n2/4n3/8/8/PPQ1PPPP/RNB1KBNR w KQkq - 2 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1659,7 +1647,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "r1bqkbnr/ppp2ppp/1n6/3Pp3/2Q5/8/PP2PPPP/RNB1KBNR w KQkq - 1 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
@@ -1684,7 +1672,7 @@ export const queensGambitAcceptedSub4Lines = [
     "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
     "previewFEN": "rnb2rk1/1p3ppp/p2qpn2/8/2BP4/2N2N2/PP3PPP/R2Q1RK1 w - - 0 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
       "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",

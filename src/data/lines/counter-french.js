@@ -16,7 +16,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "rnb2rk1/ppp2ppp/3bp3/6Bq/3P4/3B1N2/PPP1QPPP/2KR3R b - - 9 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -50,7 +50,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1b2rk1/ppp2ppp/2nbp3/7q/3P1B2/2PB1N2/PP1Q1PPP/R4RK1 b - - 6 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -88,7 +88,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r2q1rk1/pp1bbppp/4pn2/8/3B4/2PB1N2/PP2QPPP/2KR3R b - - 6 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -126,7 +126,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "rnbq1r2/p4pkp/1pp1p1p1/8/3PB3/2P2N2/PPQ2PPP/2KR3R b - - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -166,7 +166,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r2q1rk1/ppp1bppp/2b1p3/3nP3/6Q1/2NB4/PPP2PPP/R1B1R1K1 b - - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -204,7 +204,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "rnb1r1k1/ppp2p2/3bpqpB/8/3PQ3/3B1N2/PPP2PPP/2KR3R b - - 2 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -240,7 +240,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r2q1rk1/pbp1bppp/1p2pn2/8/3P1B2/2PB1N2/PP2QPPP/2KR3R b - - 3 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -276,7 +276,7 @@ export const counterFrenchSub1Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1bq1rk1/pppnbppp/4p3/8/3P4/3B1N2/PPPBQPPP/2KR3R b - - 9 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -299,10 +299,6 @@ export const counterFrenchSub1Lines = [
   }
 ];
 
-/* ============================================================
-   COUNTER THE FRENCH – 3...BB4 SYSTEM (8 VARIATIONS)
-   ============================================================ */
-
 export const counterFrenchSub2Lines = [
   {
     "id": "counter-french-3-bb4-01",
@@ -317,7 +313,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r3k3/pp3p2/4p3/4Pn2/P4P2/2RB4/2P3bP/2B1K3 b q - 0 22",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -375,7 +371,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "rnbqk2r/pp2nppp/4p3/2ppP3/3P2Q1/P1P5/2P2PPP/R1B1KBNR b KQkq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -403,7 +399,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1bnk2r/ppq1np1p/4p1p1/1P1pP3/5PQ1/3B1N2/2PB2PP/R4RK1 b kq - 2 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -445,7 +441,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r3kr2/ppqbnp1Q/2n1p3/3pP1N1/5P2/P1pB4/2P3PP/1RB1K2R b Kq - 7 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -487,7 +483,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r4rk1/p2qn1pp/np2p3/3pPp2/3P1N1P/P1P3Q1/5PP1/R1B2RK1 b - - 1 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -531,7 +527,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1b3k1/pp3r1p/2n1p1p1/q2p1n2/2pP4/P1P2N2/2PBBPPP/R2Q1RK1 b - - 3 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -577,7 +573,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1b1k1r1/ppq1np2/2n1p3/3pP3/5P2/P1pQ4/2P1N1PP/R1B1KB1R b KQq - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -615,7 +611,7 @@ export const counterFrenchSub2Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "rnb1k1r1/ppq1np1Q/4p3/3pP3/3p4/P1P5/2P1NPPP/R1B1KB1R b KQq - 2 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -638,10 +634,6 @@ export const counterFrenchSub2Lines = [
   }
 ];
 
-/* ============================================================
-   COUNTER THE FRENCH – 3...NF6 SYSTEM (7 VARIATIONS)
-   ============================================================ */
-
 export const counterFrenchSub3Lines = [
   {
     "id": "counter-french-3-nf6-01",
@@ -656,7 +648,7 @@ export const counterFrenchSub3Lines = [
     "fullAnnotation": "The further plan is to play our rook to f3 and then to h3, launching an attack on the black king. Black cannot advance on the queenside because of our knight and the excellent pair of bishops that dominate both sides of the board! With very precise play, we have managed to completely neutralize Black’s position. I hope you will enjoy this course and that you will be able to win all your games in the French Defense! FM Vuk Žegarac",
     "previewFEN": "r1b1r1k1/ppqnbp1p/4p1pQ/3pP3/NP1B1P2/2PB4/P5PP/R4RK1 b - - 3 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -703,7 +695,7 @@ export const counterFrenchSub3Lines = [
     "fullAnnotation": "Now we play rook to b4 followed by rook takes on b2, and Black has no counterplay left. They are simply down a piece in the endgame.",
     "previewFEN": "r1b2rk1/p4ppp/4p3/1P1pP3/R4P2/2N5/1p4PP/4KB1R b K - 1 21",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -760,7 +752,7 @@ export const counterFrenchSub3Lines = [
     "fullAnnotation": "This is a transposition into 1.e4 e6 2.d4 d5 3.Nc3 Nf6 4.e5 Nfd7 5.f4 c5 6.Nf3 cxd4 7.Nxd4 Nc6 8.Be3 Bc5 9.Qd2. Don't let Black fool you with different move orders!",
     "previewFEN": "r1bqk2r/pp1n1ppp/2n1p3/2bpP3/3N1P2/2N1B3/PPPQ2PP/R3KB1R b KQkq - 2 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -793,7 +785,7 @@ export const counterFrenchSub3Lines = [
     "fullAnnotation": "Black cannot defend against bxc5, after which we will easily reach a winning position by exchanging pieces and converting our huge material advantage.",
     "previewFEN": "2b1kb1r/4nppp/1q6/1pnpPp2/1P3N2/2P1BN2/6PP/Q3KB1R b Kk - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -840,7 +832,7 @@ export const counterFrenchSub3Lines = [
     "fullAnnotation": "Black no longer has a good move because we have multiple threats, starting with capturing on f6 with our knight. When Black opens the e‑file, we give check with our rook from e1, and then we capture on f6 after Black defends against the check by playing the bishop to e7.",
     "previewFEN": "r1bqk3/6Q1/p1n1pr2/1pbN2N1/5P2/P7/1PP3PP/1K1R3R b - - 0 22",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -899,7 +891,7 @@ export const counterFrenchSub3Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1b2rk1/ppB1bppp/6n1/2p5/4B3/5N2/PPP2PPP/2KR3R b - - 7 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -941,7 +933,7 @@ export const counterFrenchSub3Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r2q1rk1/1b1n1ppp/p1n1p3/bp1pP3/5P2/PNNBBR2/1PPQ2PP/2KR4 b - - 2 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -974,10 +966,6 @@ export const counterFrenchSub3Lines = [
   }
 ];
 
-/* ============================================================
-   COUNTER THE FRENCH – SIDELINES & DEVIATIONS (7 VARIATIONS)
-   ============================================================ */
-
 export const counterFrenchSub4Lines = [
   {
     "id": "counter-french-sidelines-01",
@@ -992,7 +980,7 @@ export const counterFrenchSub4Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1b1k2r/pp3ppp/2n2n2/1B6/5N2/8/PPP2PPP/2KR2NR b kq - 2 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1028,7 +1016,7 @@ export const counterFrenchSub4Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "5knr/p1N1bppp/8/2p5/8/8/PP3PPP/n1BK2NR b - - 1 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1070,7 +1058,7 @@ export const counterFrenchSub4Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r2q1k1r/5ppp/p1pNbb2/2P5/3p4/5N2/PPP1QPPP/R4RK1 b - - 1 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1112,7 +1100,7 @@ export const counterFrenchSub4Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1bq4/pp2nk2/4p1nQ/2ppPp2/3P3P/P1PB4/2P2PP1/R3K2R b KQ - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1158,7 +1146,7 @@ export const counterFrenchSub4Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "r1bq1knQ/ppp3p1/2n1p3/3pPrN1/5P2/P1P5/2P3PP/R1B1K2R b KQ - 0 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1202,7 +1190,7 @@ export const counterFrenchSub4Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "rnb1kb1r/pp3qpp/2p1pp2/8/3P1B2/3B1N2/PPP1QPPP/2KR3R b kq - 3 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1238,7 +1226,7 @@ export const counterFrenchSub4Lines = [
     "fullAnnotation": "Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
     "previewFEN": "rnbq2kr/pp1nb1p1/2p1p2p/3pP2Q/3P3P/2N2R2/PPP2PP1/R1B1KB2 b Q - 5 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — In this course you will learn how to deal with the French Defense using the most principled moves! We begin the game with pawn to e4, ambitiously claiming the center and giving our queen and bishop room to breathe.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. d4 — Instead of the more natural pawn to e5, which activates the queen and bishop and directly fights for the e5 and d4 squares, or the aggressive pawn to c5 that leads into Sicilian structures, Black chooses pawn to e6, which allows us to take over the center. The point of this move is to prepare a counterattack in the center with pawn to d5. The French Defense is known for offering excellent attacking chances for the opponent but also carries serious drawbacks, especially concerning the passive light‑squared bishop. We are not afraid of the challenge and seize the center with our d‑pawn.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",

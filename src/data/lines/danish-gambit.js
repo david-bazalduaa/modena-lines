@@ -16,7 +16,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "We're up 4.2 on the eval bar and have a 77% winrate from here",
     "previewFEN": "rnb1k1nr/pppp1pBp/8/2b5/2B1P2q/5Q2/P4PPP/RN2K1NR b KQkq - 2 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -45,7 +45,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbq1b1r/pppp1k1p/5p2/8/8/2N2Q2/PB3PPP/R3K1NR b KQ - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -55,7 +55,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
       "12": "7. Bxf7+ — Capture on f7 with the bishop with check.",
       "13": "7... Kxf7 — Capture on f7 with the king.",
@@ -79,7 +79,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbq1rk1/pppp1pQp/8/8/2B1n3/5N2/PB3PPP/R3K2R b KQ - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -89,13 +89,13 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Black is giving us a check right away. Let's use it as an excuse to develop another piece with knight to c3.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
+      "12": "7. Qb3 — Now we get to set up a powerful attack. Queen to b3 both attacks Black's bishop and sets up a battery on the f7 pawn.",
       "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
-      "14": "8. Qxc3 — Capture on c3 with the queen.",
+      "14": "8. Qxc3 — Black took our knight, so it's best to take back with our queen here, setting up a strong attack on the dark squares. Queen takes c3.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "16": "9. Nf3 — Let's continue developing with knight to f3.",
       "17": "9... Nxe4 — Capture on e4 with the knight.",
       "18": "10. Qxg7# — Deliver checkmate on g7!"
     }
@@ -113,7 +113,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "Remember, these are sacrifices! So we don't take back. Now for pawn sacrifice #2, pawn to c3.",
     "previewFEN": "rnbqk1nr/ppp4p/3p2p1/8/4P3/2Q5/PP3PPP/RNB1K1NR b KQ - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -145,7 +145,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb3nr/ppQ2kp1/7p/4p3/4P3/b7/P4PPP/RN2K2R b KQ - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -181,7 +181,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "r1bqk1nr/pppp1pBp/2n5/2b5/2B1P3/5N2/P4PPP/RN1QK2R b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -209,17 +209,18 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "Remember, these are sacrifices! So we don't take back. Now for pawn sacrifice #2, pawn to c3.",
     "previewFEN": "r1b1kbnr/ppp2ppp/2n5/3q4/3P4/5N2/PP3PPP/RNBQKB1R b KQkq - 2 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
       "4": "3. c3 — Remember, these are sacrifices! So we don't take back. Now for pawn sacrifice #2, pawn to c3.",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. exd5 — Capture on d5 with the e-pawn.",
+      "6": "4. exd5 — Black ignores c3 and counter-offers a center pawn with 3...d5. Take with pawn takes d5.",
       "7": "4... Qxd5 — Capture on d5 with the queen.",
       "8": "5. cxd4 — Capture on d4 with the c-pawn.",
       "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "10": "6. Nf3 — After 5.cxd4 Nc6, defend your d4-pawn with knight to f3. Black declined your gambit, so your plan is to continue developing and castle kingside.",
+      "11": "If Black refuses the second pawn and counters in the center, recapture cleanly and develop with tempo."
     }
   },
   {
@@ -235,7 +236,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "r1b1kb1B/ppppqp1p/2n5/8/2B5/8/P3QPPP/R3K1NR b KQq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -245,7 +246,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Ng8 — Develop the knight to g8, improving piece coordination.",
@@ -259,7 +260,8 @@ export const danishGambitSub1Lines = [
       "21": "11... Nge7 — Develop the knight to e7, improving piece coordination.",
       "22": "12. fxe7 — Capture on e7 with the f-pawn.",
       "23": "12... Qxe7 — Capture on e7 with the queen.",
-      "24": "13. Bxh8 — Capture on h8 with the bishop."
+      "24": "13. Bxh8 — Capture on h8 with the bishop.",
+      "25": "Pinning the e5-pawn with 6...Qe7? fails to 7.Qe2 Ng8 8.Nc3 Nc6 9.Nd5 Qd8. White breaks through with 10.Nf6+ gxf6 11.exf6+ (discovered check) and wins the h8-rook with 13.Bxh8."
     }
   },
   {
@@ -275,7 +277,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb1kb1r/ppppqppp/8/8/2B5/2N5/PB3PPP/R2Q1RK1 b kq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -307,7 +309,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "Remember, these are sacrifices! So we don't take back. Now for pawn sacrifice #2, pawn to c3.",
     "previewFEN": "rnb1kb1r/ppppqppp/8/8/2B1n3/2N5/PP2NPPP/R1BQ1RK1 b kq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -335,7 +337,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "Remember, these are sacrifices! So we don't take back. Now for pawn sacrifice #2, pawn to c3.",
     "previewFEN": "rnb1kbnr/pppp1ppp/5q2/8/2B1P3/2N5/PP3PPP/R1BQK1NR b KQkq - 0 5",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -359,7 +361,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbqk1nr/pppp1ppp/8/8/2B1P3/2B5/P4PPP/R2QK1NR b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -369,7 +371,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Black is giving us a check right away. Let's use it as an excuse to develop another piece with knight to c3.",
       "11": "6... Bxc3+ — Capture on c3 with the bishop with check.",
       "12": "7. Bxc3 — Capture on c3 with the bishop."
     }
@@ -387,7 +389,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbqkbnr/pppp1ppp/8/4P3/2B5/5N2/PB3PPP/RN1QK2R b KQkq - 2 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -397,7 +399,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Ng8 — Place the knight on g8 to consolidate the repertoire position.",
       "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position."
     }
@@ -415,7 +417,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb1k1nr/pppp1ppp/6q1/8/2B5/1QB5/P3NPPP/R4RK1 b kq - 2 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -425,15 +427,16 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Black is giving us a check right away. Let's use it as an excuse to develop another piece with knight to c3.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "12": "7. Ne2 — Develop the knight to e2, improving piece coordination.",
+      "12": "7. Ne2 — OK this is going to sound crazy but let's play yet another gambit. Let's develop our knight from g1 to e2 losing our e4 pawn.",
       "13": "7... Qxe4 — Capture on e4 with the queen.",
-      "14": "8. Qb3 — Develop the queen to b3, improving piece coordination.",
+      "14": "8. Qb3 — Now we can play queen b3, attacking Black's bishop and setting up our strong battery.",
       "15": "8... Bxc3+ — Capture on c3 with the bishop with check.",
-      "16": "9. Bxc3 — Capture on c3 with the bishop.",
+      "16": "9. Bxc3 — In this case, let's take with our bishop to keep the threat on both the f7 and g7 pawns.",
       "17": "9... Qg6 — Place the queen on g6 to consolidate the repertoire position.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks."
+      "18": "10. O-O — This is just a brutal position for Black. Take a moment and look at the board. All our pieces are out, and pointed directly at Black's weakest pawns. From here, we can simply castle kingside.",
+      "19": "How does Black even play this position? It is impossible. The computer thinks that despite being a few pawns down, our position is so good we actually have a +3 point advantage. White wins over 80% of the time from here."
     }
   },
   {
@@ -449,7 +452,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbqkbnr/pppp2pp/5p2/8/2B1P3/2N5/PB3PPP/R2QK1NR b KQkq - 1 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -475,7 +478,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rn1k2r1/pppb1pPp/8/3N4/1bp5/8/PB3PPP/2KR2NR b - - 6 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -485,19 +488,20 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. exf6 — Capture on f6 with the e-pawn.",
+      "12": "7. exf6 — This was Black's only move. Let's take their knight with pawn to f6.",
       "13": "7... dxc4 — Capture on c4 with the d-pawn.",
-      "14": "8. Qxd8+ — Capture on d8 with the queen with check.",
+      "14": "8. Qxd8+ — OK now we trade queens! Queen takes d8. This makes black lose the right to castle.",
       "15": "8... Kxd8 — Capture on d8 with the king.",
-      "16": "9. fxg7 — Capture on g7 with the f-pawn.",
+      "16": "9. fxg7 — Let's continue with our pawn attack. Pawn takes g7.",
       "17": "9... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
       "19": "10... Rg8 — Develop the rook to g8, improving piece coordination.",
-      "20": "11. O-O-O+ — Castle queenside to activate the rook along the central file.",
+      "20": "11. O-O-O+ — After 9.fxg7 Bb4+ 10.Nc3 Rg8, your g7-pawn is under attack one square from becoming a queen. Castle queenside with check to keep the initiative.",
       "21": "11... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
-      "22": "12. Nd5 — Place the knight on d5 to consolidate the repertoire position."
+      "22": "12. Nd5 — With your king unpinned, play knight to d5, attacking Black’s bishop and re-defending your g7-pawn with your b2-bishop.",
+      "23": "Kick the knight before Black settles, trade queens to strip castling rights, and push a pawn to the seventh rank."
     }
   },
   {
@@ -513,7 +517,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb4r/ppp2kpp/5n2/8/4P3/8/PB1N1PPP/R3K1NR b KQ - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -523,15 +527,16 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Bxd5 — Capture on d5 with the bishop.",
+      "10": "6. Bxd5 — Recapture with bishop takes d5. Taking with the pawn blocks your b2-bishop, and taking with the queen invites a queen trade you do not want in a gambit.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Bxf7+ — Capture on f7 with the bishop with check.",
+      "12": "7. Bxf7+ — Against 6...Nf6, sacrifice your bishop on f7 with check to pull Black’s king out.",
       "13": "7... Kxf7 — Capture on f7 with the king.",
-      "14": "8. Qxd8 — Capture on d8 with the queen.",
+      "14": "8. Qxd8 — Play queen takes d8. Black can win your queen back on the next move, so be ready for the reply.",
       "15": "8... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "16": "9. Qd2 — Develop the queen to d2, improving piece coordination.",
+      "16": "9. Qd2 — Black checked with 8...Bb4+ and discovered an attack on your queen. Block with queen to d2 so you keep the right to castle.",
       "17": "9... Bxd2+ — Capture on d2 with the bishop with check.",
-      "18": "10. Nxd2 — Capture on d2 with the knight."
+      "18": "10. Nxd2 — Play knight takes d2. You have kept your right to castle and gained development out of the trade.",
+      "19": "Black’s most respected reply returns a pawn to trade queens. Keep castling rights and enter a clean endgame."
     }
   },
   {
@@ -547,7 +552,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rn1Q1bnr/ppp2kpp/8/4p3/4P1b1/8/PB3PPP/RN2K2R b KQ - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -579,7 +584,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb1k1nr/ppp1qpBp/3p4/8/2B1P3/1Q6/P4PPP/R3K1NR b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -589,7 +594,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Black is giving us a check right away. Let's use it as an excuse to develop another piece with knight to c3.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
       "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
       "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
@@ -611,7 +616,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb1kb1r/pppp1p1p/5p2/8/2B2N2/2B5/P4PPP/RN2K2R b KQkq - 1 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -621,7 +626,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Qb4+ — Play queen to b4 with check, seizing the initiative.",
@@ -647,7 +652,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbq1bkr/ppp3pp/3P4/8/4n3/1Q6/PB3PPP/RN2K1NR b KQ - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -657,7 +662,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
       "12": "7. Bxf7+ — Capture on f7 with the bishop with check.",
       "13": "7... Kxf7 — Capture on f7 with the king.",
@@ -681,7 +686,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "Remember, these are sacrifices! So we don't take back. Now for pawn sacrifice #2, pawn to c3.",
     "previewFEN": "rnbqkbnr/pppp1ppp/8/8/4P3/2PB4/PP3PPP/RNBQK1NR b KQkq - 0 4",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -703,7 +708,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb2bnr/ppk2ppp/8/4B3/2B5/8/P3QPPP/R3K1NR b KQ - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -713,7 +718,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Ng8 — Develop the knight to g8, improving piece coordination.",
@@ -743,7 +748,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb2b1r/pppp1k1p/5p2/8/8/2N2Q2/P4PPP/R3K1NR b KQ - 1 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -753,7 +758,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
       "12": "7. Bxf7+ — Capture on f7 with the bishop with check.",
       "13": "7... Kxf7 — Capture on f7 with the king.",
@@ -779,7 +784,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbk2r1/ppp2p1p/5B2/8/2p5/8/P4PPP/RN2K1NR b KQ - 2 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -789,17 +794,18 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. exf6 — Capture on f6 with the e-pawn.",
+      "12": "7. exf6 — This was Black's only move. Let's take their knight with pawn to f6.",
       "13": "7... dxc4 — Capture on c4 with the d-pawn.",
-      "14": "8. Qxd8+ — Capture on d8 with the queen with check.",
+      "14": "8. Qxd8+ — OK now we trade queens! Queen takes d8. This makes black lose the right to castle.",
       "15": "8... Kxd8 — Capture on d8 with the king.",
-      "16": "9. fxg7 — Capture on g7 with the f-pawn.",
+      "16": "9. fxg7 — Let's continue with our pawn attack. Pawn takes g7.",
       "17": "9... Bxg7 — Capture on g7 with the bishop.",
-      "18": "10. Bxg7 — Capture on g7 with the bishop.",
+      "18": "10. Bxg7 — Black totally forgot about our bishop on b2! Bishop takes g7 and the game is essentially over.",
       "19": "10... Rg8 — Place the rook on g8 to consolidate the repertoire position.",
-      "20": "11. Bf6+ — Play bishop to f6 with check, seizing the initiative."
+      "20": "11. Bf6+ — Let's toss in a check because why not. Bishop to f6 check.",
+      "21": "Black's position is just destroyed. No two-ways around it. Good job."
     }
   },
   {
@@ -815,7 +821,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "r1b3N1/ppp1kpPp/n7/8/2p5/8/P4PPP/3RK1NR b K - 0 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -825,9 +831,9 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. exf6 — Capture on f6 with the e-pawn.",
+      "12": "7. exf6 — This was Black's only move. Let's take their knight with pawn to f6.",
       "13": "7... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "14": "8. Bc3 — Develop the bishop to c3, improving piece coordination.",
       "15": "8... Bxc3+ — Capture on c3 with the bishop with check.",
@@ -857,7 +863,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "r1bq1rk1/ppp2ppp/2np1n2/8/2B1P3/2Q2N2/PB3PPP/R3R1K1 b - - 1 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -867,17 +873,18 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Black is giving us a check right away. Let's use it as an excuse to develop another piece with knight to c3.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
+      "12": "7. Qb3 — Now we get to set up a powerful attack. Queen to b3 both attacks Black's bishop and sets up a battery on the f7 pawn.",
       "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
-      "14": "8. Qxc3 — Capture on c3 with the queen.",
+      "14": "8. Qxc3 — Black took our knight, so it's best to take back with our queen here, setting up a strong attack on the dark squares. Queen takes c3.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "16": "9. Nf3 — Let's continue developing with knight to f3.",
       "17": "9... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "18": "10. O-O — Now is a good time to castle kingside ourselves.",
       "19": "10... d6 — Push the pawn to d6 to support your pawn structure.",
-      "20": "11. Rfe1 — Place the rook on e1 to consolidate the repertoire position."
+      "20": "11. Rfe1 — After developing Nf3 and castling kingside, move your f-rook to e1. Your plan is to bring both rooks to the center.",
+      "21": "Black checks to catch up in development. Block with 6.Nc3, hit b4 and f7 with 7.Qb3, and dominate the dark squares."
     }
   },
   {
@@ -893,7 +900,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbq1rk1/pppp1ppp/5n2/8/1QB1P3/2N5/PB3PPP/R3K1NR b KQ - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -903,11 +910,12 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Black is giving us a check right away. Let's use it as an excuse to develop another piece with knight to c3.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
+      "12": "7. Qb3 — Now we get to set up a powerful attack. Queen to b3 both attacks Black's bishop and sets up a battery on the f7 pawn.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Qxb4 — Capture on b4 with the queen."
+      "14": "8. Qxb4 — Um, hello? Black just hung their bishop. Queen takes on b4.",
+      "15": "Well that was easy."
     }
   },
   {
@@ -923,7 +931,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rn1qkbnr/ppp3p1/3pp2p/4N2Q/4P3/8/PB3PPP/RN2K2R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -955,7 +963,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb1kbnr/pp1pqppp/2p5/4P3/2B1N3/8/PB2QPPP/R3K1NR b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -965,7 +973,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Ng8 — Develop the knight to g8, improving piece coordination.",
@@ -987,7 +995,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "r1bqk1r1/ppppbpPp/2n5/8/2B5/8/PB2QPPP/3RK1NR b Kq - 2 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -997,7 +1005,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Ng8 — Develop the knight to g8, improving piece coordination.",
@@ -1027,7 +1035,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "r1bq1rk1/pppp1pQp/2n5/8/2B1n3/5N2/PB3PPP/R4RK1 b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -1037,17 +1045,18 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Black is giving us a check right away. Let's use it as an excuse to develop another piece with knight to c3.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
+      "12": "7. Qb3 — Now we get to set up a powerful attack. Queen to b3 both attacks Black's bishop and sets up a battery on the f7 pawn.",
       "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
-      "14": "8. Qxc3 — Capture on c3 with the queen.",
+      "14": "8. Qxc3 — Black took our knight, so it's best to take back with our queen here, setting up a strong attack on the dark squares. Queen takes c3.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "16": "9. Nf3 — Let's continue developing with knight to f3.",
       "17": "9... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "18": "10. O-O — Now is a good time to castle kingside ourselves.",
       "19": "10... Nxe4 — Capture on e4 with the knight.",
-      "20": "11. Qxg7# — Deliver checkmate on g7!"
+      "20": "11. Qxg7# — Checkmate in 1: can you find it? Yup, it's queen to g7.",
+      "21": "Oh hi there mr. king."
     }
   },
   {
@@ -1063,7 +1072,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnbqkb1r/pppp1ppp/8/4P2Q/2B5/8/PB3PPP/RN2K1NR b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -1073,9 +1082,10 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Nh5 — Place the knight on h5 to consolidate the repertoire position.",
-      "12": "7. Qxh5 — Capture on h5 with the queen."
+      "12": "7. Qxh5 — A blunder from black! Can you find the best move? Hint: Queen takes h5.",
+      "13": "Well done! Black really did not want to move their knight back, and for that they just lost the piece altogether."
     }
   },
   {
@@ -1091,7 +1101,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "r1b1k1nB/ppppqp1p/2n5/8/2B5/8/P3QPPP/R3K1NR b KQq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -1101,7 +1111,7 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Ng8 — Develop the knight to g8, improving piece coordination.",
@@ -1131,7 +1141,7 @@ export const danishGambitSub1Lines = [
     "fullAnnotation": "OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
     "previewFEN": "rnb1k3/ppN2prp/8/8/2p5/8/P4PPP/3RK1NR b Kq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -1141,9 +1151,9 @@ export const danishGambitSub1Lines = [
       "7": "4... cxb2 — Capture on b2 with the c-pawn.",
       "8": "5. Bxb2 — OK, we lost 3 pawns in 4 moves. This is like shooting yourself in the foot 3 times at the start of a marathon. But it turns out that when played right, our foot with holes in it is faster than our opponent's. Bishop takes b2, setting up 2 extremely powerful bishops along the diagonals, piercing our opponent's position..",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "10": "6. e5 — Black is trying to catch up in development. Let's not let them. Pawn to e5 kicking away the knight.",
       "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. exf6 — Capture on f6 with the e-pawn.",
+      "12": "7. exf6 — This was Black's only move. Let's take their knight with pawn to f6.",
       "13": "7... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "14": "8. Bc3 — Develop the bishop to c3, improving piece coordination.",
       "15": "8... Bxc3+ — Capture on c3 with the bishop with check.",
@@ -1160,10 +1170,6 @@ export const danishGambitSub1Lines = [
   }
 ];
 
-/* ============================================================
-   DANISH GAMBIT – 2...F6 SYSTEM (15 VARIATIONS)
-   ============================================================ */
-
 export const danishGambitSub2Lines = [
   {
     "id": "danish-gambit-2-f6-01",
@@ -1178,7 +1184,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Checkmate.",
     "previewFEN": "rnbq1bnr/pppp2pp/6k1/5Q2/2B1P3/8/PPP2PPP/RNB1K1NR b KQ - 4 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1207,7 +1213,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "We're up 12.4 on the eval bar and have a 97% winrate from here",
     "previewFEN": "rnb1kbnQ/pppp3p/6p1/8/8/5B2/PPP2PqP/RNB1K1NR b KQq - 1 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1238,7 +1244,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnbqkb1Q/ppp1n2p/3p2pB/8/4P3/8/PPP2PPP/RN2KBNR b KQq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1266,7 +1272,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnbq2nQ/ppppbk1p/6p1/8/2B1P3/8/PPP2PPP/RNB1K1NR b KQ - 2 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1294,7 +1300,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnbq1bnr/ppp3pp/5k2/3B2Q1/4P3/8/PPP2PPP/RNB1K1NR b KQ - 4 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1326,7 +1332,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnb1kb1Q/pppp3p/5npB/8/8/8/PPP1BPqP/RN2K1NR b KQq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1358,7 +1364,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rn1q1bnr/ppp2Qkp/6p1/3B4/4P3/8/PPP2PPP/RNB1K1NR b KQ - 2 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1390,7 +1396,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnb1kb1Q/ppppn2p/6p1/8/8/2N2N2/PPq1BPPP/R1B1K2R b KQq - 3 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1422,7 +1428,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnb1k1n1/pppp2bp/6p1/8/4P3/2N5/PPP2PPP/R1B1KBNR b KQq - 1 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1452,7 +1458,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnbq1bnr/ppp2B1p/6p1/4Q2k/4P3/8/PPP2PPP/RNB1K1NR b KQ - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1486,7 +1492,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnbqkb1Q/ppp1n2p/6pB/3p4/4P3/8/PPP2PPP/RN2KBNR b KQq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1514,7 +1520,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "r1bqkb1Q/ppppn2p/2n3pB/8/4P3/8/PPP2PPP/RN2KBNR b KQq - 2 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1542,7 +1548,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnb1k1Q1/ppppq1bp/6p1/8/4P3/8/PPP2PPP/RNB1KBNR b KQq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1570,7 +1576,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rn1q1bnr/ppp2kpp/4Q3/3B4/4P3/8/PPP2PPP/RNB1K1NR b KQ - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1600,7 +1606,7 @@ export const danishGambitSub2Lines = [
     "fullAnnotation": "Now let's play queen captures the pawn on e5",
     "previewFEN": "rnb1k1Q1/pppp3p/6p1/8/1b6/2N5/PPq1BPPP/R1B1K1NR b KQq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1621,10 +1627,6 @@ export const danishGambitSub2Lines = [
   }
 ];
 
-/* ============================================================
-   DANISH GAMBIT – SIDELINES & DEVIATIONS (8 VARIATIONS)
-   ============================================================ */
-
 export const danishGambitSub3Lines = [
   {
     "id": "danish-gambit-sidelines-01",
@@ -1639,7 +1641,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "We're up 4.1 on the eval bar and have a 70% winrate from here",
     "previewFEN": "r1bqk1nr/pppp1ppp/8/3Pp3/3bP3/5N2/PP3PPP/RNBQKB1R b KQkq - 1 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1666,7 +1668,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "We're up 4.3 on the eval bar and have a 73% winrate from here",
     "previewFEN": "r1bqkbnr/p2p1ppp/2p5/1p1Pp3/4P3/2P5/PPB2PPP/RNBQK1NR b KQkq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1695,7 +1697,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "Black has declined our gambit, but they did so poorly. Let's play pawn to d5, attacking their knight.",
     "previewFEN": "r1bqkb1r/pppp1ppp/5n2/3PN2P/4Pn2/8/PPP2PP1/RNBQKB1R b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1723,7 +1725,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "Now let's play pawn captures the pawn on e5",
     "previewFEN": "rnq1k2r/p1p1bppp/1p3n2/3Np1B1/4P3/1Q6/PPP2PPP/3RKB1R b Kkq - 7 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -1757,7 +1759,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "Now let's play pawn captures the pawn on e5",
     "previewFEN": "rn1qkb1r/p4ppp/1pp2n2/4p3/2B1P3/1QN1B3/PPP2PPP/R3K2R b KQkq - 3 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -1789,7 +1791,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "Now let's play pawn captures the pawn on e5",
     "previewFEN": "r2qkbnr/p1p2ppp/1pn5/1B2p3/4P3/1QN5/PPP2PPP/R1B1K2R b KQkq - 3 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -1819,7 +1821,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "Let's first look at a couple of ways Black can decline the pawn on d4. Against Black's pawn to d5, we need only open the d-file and trade queens to get into an endgame with a modest advantage.",
     "previewFEN": "r1bk1bnr/ppp2ppp/2n5/4P3/4pB2/2N5/PPP2PPP/R3KBNR b KQ - 3 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1845,7 +1847,7 @@ export const danishGambitSub3Lines = [
     "fullAnnotation": "Let's first look at a couple of ways Black can decline the pawn on d4. Against Black's pawn to d5, we need only open the d-file and trade queens to get into an endgame with a modest advantage.",
     "previewFEN": "rnbk2nr/ppp3pp/5p2/4P1B1/1b2p3/2N5/PPP2PPP/2KR1BNR b - - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Let's learn the Danish Gambit! You will sacrifice a pawn, and then another one, and then ANOTHER one. Yes, a 3 pawn sacrifice in your first 4 moves. In return you'll get a huge attack on your opponent. Let's begin with moving the King's pawn to e4.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — Now for pawn sacrifice #1. Pawn to d4.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",

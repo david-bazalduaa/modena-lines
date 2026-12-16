@@ -269,13 +269,13 @@ export const nimzoLarsenSub1Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. Nf3 — Time for another piece to join the attack on Black's e5-pawn.",
       "5": "3... e4 — Advance the pawn to e4 to contest central space.",
-      "6": "4. Nd4 — Develop the knight to d4, improving piece coordination.",
+      "6": "4. Nd4 — No need for anything fancy against 3...e4. Centralize your knight and let Black’s overextension become a weakness.",
       "7": "4... Nxd4 — Capture on d4 with the knight.",
       "8": "5. Bxd4 — Capture on d4 with the bishop.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
       "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. c4 — Advance the pawn to c4 to contest central space.",
+      "12": "7. c4 — Once you grasp the ideas of 1.b3, the moves often play themselves: after 4...Nxd4 5.Bxd4 d5 6.e3 Nf6, strike in the center with 7.c4.",
       "13": "7... c5 — Advance the pawn to c5 to contest central space.",
       "14": "8. Bxf6 — Capture on f6 with the bishop.",
       "15": "8... Qxf6 — Capture on f6 with the queen.",
@@ -311,7 +311,7 @@ export const nimzoLarsenSub1Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. Nf3 — Time for another piece to join the attack on Black's e5-pawn.",
       "5": "3... e4 — Advance the pawn to e4 to contest central space.",
-      "6": "4. Nd4 — Develop the knight to d4, improving piece coordination.",
+      "6": "4. Nd4 — No need for anything fancy against 3...e4. Centralize your knight and let Black’s overextension become a weakness.",
       "7": "4... d5 — Advance the pawn to d5 to contest central space.",
       "8": "5. Nxc6 — Capture on c6 with the knight.",
       "9": "5... bxc6 — Capture on c6 with the b-pawn.",
@@ -349,7 +349,7 @@ export const nimzoLarsenSub1Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. Nf3 — Time for another piece to join the attack on Black's e5-pawn.",
       "5": "3... e4 — Advance the pawn to e4 to contest central space.",
-      "6": "4. Nd4 — Develop the knight to d4, improving piece coordination.",
+      "6": "4. Nd4 — No need for anything fancy against 3...e4. Centralize your knight and let Black’s overextension become a weakness.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
@@ -378,7 +378,7 @@ export const nimzoLarsenSub1Lines = [
     "category": "Main Line",
     "eco": "1. b3 e5 2. Bb2 Nc6 3. Nf3 e4 4. Nd4 Nxd4 5. Bxd4 d5",
     "pgn": "1. b3 e5 2. Bb2 Nc6 3. Nf3 e4 4. Nd4 Nxd4 5. Bxd4 d5 6. e3 Nf6 7. c4 c6 8. Nc3 Be7 9. cxd5 cxd5 10. Bb5+ Bd7 11. Bxd7+ Qxd7 12. O-O O-O 13. Rc1 Rfc8 14. d3 exd3 15. Qxd3",
-    "fullAnnotation": "It's time to fianchetto the bishop and unleash its power down the long diagonal. The bonus is that it attacks the e5 pawn.",
+    "fullAnnotation": "Let Black’s overextended pawns become targets, trade dark-squared bishops with tempo, and isolate d5.",
     "previewFEN": "r1r3k1/pp1qbppp/5n2/3p4/3B4/1PNQP3/P4PPP/2R2RK1 b - - 0 15",
     "annotations": {
       "0": "1. b3 — Prepare a hypermodern queenside fianchetto on the long dark diagonal.",
@@ -387,29 +387,30 @@ export const nimzoLarsenSub1Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. Nf3 — Time for another piece to join the attack on Black's e5-pawn.",
       "5": "3... e4 — Advance the pawn to e4 to contest central space.",
-      "6": "4. Nd4 — Develop the knight to d4, improving piece coordination.",
+      "6": "4. Nd4 — No need for anything fancy against 3...e4. Centralize your knight and let Black’s overextension become a weakness.",
       "7": "4... Nxd4 — Capture on d4 with the knight.",
       "8": "5. Bxd4 — Capture on d4 with the bishop.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
       "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. c4 — Advance the pawn to c4 to contest central space.",
+      "12": "7. c4 — Once you grasp the ideas of 1.b3, the moves often play themselves: after 4...Nxd4 5.Bxd4 d5 6.e3 Nf6, strike in the center with 7.c4.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
       "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
       "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
       "16": "9. cxd5 — Capture on d5 with the c-pawn.",
       "17": "9... cxd5 — Capture on d5 with the c-pawn.",
-      "18": "10. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
+      "18": "10. Bb5+ — After 8.Nc3 Be7 9.cxd5 cxd5, develop your f1-bishop in one go while gaining a valuable tempo on Black’s king, then exchange bishops with 11.Bxd7+.",
       "19": "10... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "20": "11. Bxd7+ — Capture on d7 with the bishop with check.",
       "21": "11... Qxd7 — Capture on d7 with the queen.",
       "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
       "23": "12... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "24": "13. Rc1 — Develop the rook to c1, improving piece coordination.",
+      "24": "13. Rc1 — A fundamental rule of chess: rooks thrive on open files, so place your rook on c1.",
       "25": "13... Rfc8 — Develop the rook to c8, improving piece coordination.",
-      "26": "14. d3 — Push the pawn to d3 to support your pawn structure.",
+      "26": "14. d3 — Expose the weakness in Black’s overextended pawn structure with this central break. After 14...exd3 15.Qxd3, Black is left with an isolated d5-pawn while your d4-bishop controls the board.",
       "27": "14... exd3 — Capture on d3 with the e-pawn.",
-      "28": "15. Qxd3 — Capture on d3 with the queen."
+      "28": "15. Qxd3 — Capture on d3 with the queen.",
+      "29": "Let Black’s overextended pawns become targets, trade dark-squared bishops with tempo, and isolate d5."
     }
   },
   {
@@ -431,13 +432,13 @@ export const nimzoLarsenSub1Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. Nf3 — Time for another piece to join the attack on Black's e5-pawn.",
       "5": "3... e4 — Advance the pawn to e4 to contest central space.",
-      "6": "4. Nd4 — Develop the knight to d4, improving piece coordination.",
+      "6": "4. Nd4 — No need for anything fancy against 3...e4. Centralize your knight and let Black’s overextension become a weakness.",
       "7": "4... Nxd4 — Capture on d4 with the knight.",
       "8": "5. Bxd4 — Capture on d4 with the bishop.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
       "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. c4 — Advance the pawn to c4 to contest central space.",
+      "12": "7. c4 — Once you grasp the ideas of 1.b3, the moves often play themselves: after 4...Nxd4 5.Bxd4 d5 6.e3 Nf6, strike in the center with 7.c4.",
       "13": "7... dxc4 — Capture on c4 with the d-pawn.",
       "14": "8. Bxc4 — Capture on c4 with the bishop.",
       "15": "8... Bd6 — Develop the bishop to d6, improving piece coordination.",
@@ -462,7 +463,7 @@ export const nimzoLarsenSub1Lines = [
     "category": "Main Line",
     "eco": "1. b3 e5 2. Bb2 Nc6 3. Nf3 e4 4. Nd4 Nf6 5. e3 Bc5",
     "pgn": "1. b3 e5 2. Bb2 Nc6 3. Nf3 e4 4. Nd4 Nf6 5. e3 Bc5 6. Nxc6 dxc6 7. d4 Bd6 8. c4 O-O 9. Nc3 Re8 10. Be2 Bf5 11. h3 Qd7 12. g4 Bg6 13. g5",
-    "fullAnnotation": "It's time to fianchetto the bishop and unleash its power down the long diagonal. The bonus is that it attacks the e5 pawn.",
+    "fullAnnotation": "Instead of committing to queenside castling early, play the quiet 11.h3. Natural moves like 11...Qd7? walk straight into 12.g4 Bg6 13.g5!, leaving Black’s f6-knight with no escape square.",
     "previewFEN": "r3r1k1/pppq1ppp/2pb1nb1/6P1/2PPp3/1PN1P2P/PB2BP2/R2QK2R b KQ - 0 13",
     "annotations": {
       "0": "1. b3 — Prepare a hypermodern queenside fianchetto on the long dark diagonal.",
@@ -471,7 +472,7 @@ export const nimzoLarsenSub1Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. Nf3 — Time for another piece to join the attack on Black's e5-pawn.",
       "5": "3... e4 — Advance the pawn to e4 to contest central space.",
-      "6": "4. Nd4 — Develop the knight to d4, improving piece coordination.",
+      "6": "4. Nd4 — No need for anything fancy against 3...e4. Centralize your knight and let Black’s overextension become a weakness.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
@@ -489,14 +490,11 @@ export const nimzoLarsenSub1Lines = [
       "21": "11... Qd7 — Develop the queen to d7, improving piece coordination.",
       "22": "12. g4 — Push the pawn to g4 to support your pawn structure.",
       "23": "12... Bg6 — Place the bishop on g6 to consolidate the repertoire position.",
-      "24": "13. g5 — Push the pawn to g5 to support your pawn structure."
+      "24": "13. g5 — Push the pawn to g5 to support your pawn structure.",
+      "25": "Instead of committing to queenside castling early, play the quiet 11.h3. Natural moves like 11...Qd7? walk straight into 12.g4 Bg6 13.g5!, leaving Black’s f6-knight with no escape square."
     }
   }
 ];
-
-/* ============================================================
-   NIMZO-LARSEN ATTACK – 1...D5 SYSTEM (10 VARIATIONS)
-   ============================================================ */
 
 export const nimzoLarsenSub2Lines = [
   {
@@ -564,7 +562,7 @@ export const nimzoLarsenSub2Lines = [
       "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
+      "8": "5. d4 — 4...Be7 is a bit timid from Black. Cover the center with 5.d4 and clear the b1-h7 diagonal for your bishop on d3.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
       "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "11": "6... c5 — Advance the pawn to c5 to contest central space.",
@@ -778,27 +776,28 @@ export const nimzoLarsenSub2Lines = [
       "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
+      "8": "5. d4 — 4...Be7 is a bit timid from Black. Cover the center with 5.d4 and clear the b1-h7 diagonal for your bishop on d3.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
       "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "11": "6... b6 — Push the pawn to b6 to support your pawn structure.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "14": "8. Ne5 — Develop the knight to e5, improving piece coordination.",
+      "14": "8. Ne5 — After 6.Bd3 b6 7.O-O Bb7, play the thematic move in these structures: plant your knight on the central e5-square.",
       "15": "8... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "16": "9. f4 — Push the pawn to f4 to support your pawn structure.",
+      "16": "9. f4 — Knight to e5 is usually followed up by f4, which strengthens your center control and clearly indicates your aggressive intentions.",
       "17": "9... c5 — Advance the pawn to c5 to contest central space.",
       "18": "10. Nd2 — Develop the knight to d2, improving piece coordination.",
       "19": "10... Rc8 — Develop the rook to c8, improving piece coordination.",
       "20": "11. Qf3 — Develop the queen to f3, improving piece coordination.",
       "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Qh3 — Develop the queen to h3, improving piece coordination.",
+      "22": "12. Qh3 — Bring your queen into the attack via f3 to h3, putting direct pressure on Black’s soft h7-point.",
       "23": "12... Ne4 — Develop the knight to e4, improving piece coordination.",
       "24": "13. Nxe4 — Capture on e4 with the knight.",
       "25": "13... dxe4 — Capture on e4 with the d-pawn.",
-      "26": "14. Bc4 — Develop the bishop to c4, improving piece coordination.",
+      "26": "14. Bc4 — Black blocks your bishop’s diagonal with 12...Ne4, but after 13.Nxe4 dxe4 your d3-bishop finds a fresh diagonal on c4 to target the light squares.",
       "27": "14... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "28": "15. f5 — Push the pawn to f5 to support your pawn structure."
+      "28": "15. f5 — Unlock your c4-bishop’s full potential and target Black’s soft f7-point. Pressure on the a2-g8 diagonal and the opening f-file leaves Black in serious danger.",
+      "29": "Punish Black’s solid ...e6 and ...Be7 setup with a Colle-Zukertort assault backed by the b2-bishop."
     }
   },
   {
@@ -931,10 +930,6 @@ export const nimzoLarsenSub2Lines = [
   }
 ];
 
-/* ============================================================
-   NIMZO-LARSEN ATTACK – 1...G6 SYSTEM (5 VARIATIONS)
-   ============================================================ */
-
 export const nimzoLarsenSub3Lines = [
   {
     "id": "nimzo-larsen-attack-1-g6-01",
@@ -955,7 +950,7 @@ export const nimzoLarsenSub3Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
@@ -993,15 +988,15 @@ export const nimzoLarsenSub3Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. e4 — Advance the pawn to e4 to contest central space.",
+      "10": "6. e4 — After 5.Nbd2 d6, Black is willingly giving you the full center. Accept the space with 6.e4.",
       "11": "6... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. dxe5 — Capture on e5 with the d-pawn.",
+      "14": "8. dxe5 — Black strikes back with 7...e5 in King’s Indian spirit. Trade on e5 once, then castle against 8...Ng4.",
       "15": "8... dxe5 — Capture on e5 with the d-pawn.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
       "17": "9... Re8 — Develop the rook to e8, improving piece coordination.",
@@ -1031,7 +1026,7 @@ export const nimzoLarsenSub3Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
@@ -1073,11 +1068,11 @@ export const nimzoLarsenSub3Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. e4 — Advance the pawn to e4 to contest central space.",
+      "10": "6. e4 — After 5.Nbd2 d6, Black is willingly giving you the full center. Accept the space with 6.e4.",
       "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
       "12": "7. d5 — Advance the pawn to d5 to contest central space.",
       "13": "7... Nb8 — Develop the knight to b8, improving piece coordination.",
@@ -1113,7 +1108,7 @@ export const nimzoLarsenSub3Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
@@ -1136,10 +1131,6 @@ export const nimzoLarsenSub3Lines = [
   }
 ];
 
-/* ============================================================
-   NIMZO-LARSEN ATTACK – SIDELINES & DEVIATIONS (6 VARIATIONS)
-   ============================================================ */
-
 export const nimzoLarsenSub4Lines = [
   {
     "id": "nimzo-larsen-attack-sidelines-01",
@@ -1160,11 +1151,11 @@ export const nimzoLarsenSub4Lines = [
       "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. e4 — Advance the pawn to e4 to contest central space.",
+      "10": "6. e4 — After 5.Nbd2 d6, Black is willingly giving you the full center. Accept the space with 6.e4.",
       "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
       "12": "7. d5 — Advance the pawn to d5 to contest central space.",
       "13": "7... Ne5 — Develop the knight to e5, improving piece coordination.",
@@ -1206,7 +1197,7 @@ export const nimzoLarsenSub4Lines = [
       "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
@@ -1226,7 +1217,8 @@ export const nimzoLarsenSub4Lines = [
       "23": "12... Rd8 — Develop the rook to d8, improving piece coordination.",
       "24": "13. b5 — Push the pawn to b5 to support your pawn structure.",
       "25": "13... Na5 — Place the knight on a5 to consolidate the repertoire position.",
-      "26": "14. Bxf7+ — Capture on f7 with the bishop with check."
+      "26": "14. Bxf7+ — Capture on f7 with the bishop with check.",
+      "27": "After winning tempos against Black’s queen and lining up 12.Rc1 opposite c7, routine moves like 12...Rd8? blunder into 13.b5 Na5 14.Bxf7+!, winning Black’s queen via the discovered attack along the c-file."
     }
   },
   {
@@ -1248,25 +1240,26 @@ export const nimzoLarsenSub4Lines = [
       "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
+      "6": "4. d4 — Black opts for a King’s Indian setup and refuses to cover the center with pawns, so grab the center with 4.d4.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. e4 — Advance the pawn to e4 to contest central space.",
+      "10": "6. e4 — After 5.Nbd2 d6, Black is willingly giving you the full center. Accept the space with 6.e4.",
       "11": "6... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. dxe5 — Capture on e5 with the d-pawn.",
+      "14": "8. dxe5 — Black strikes back with 7...e5 in King’s Indian spirit. Trade on e5 once, then castle against 8...Ng4.",
       "15": "8... Ng4 — Develop the knight to g4, improving piece coordination.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
       "17": "9... Ngxe5 — Capture on e5 with the knight.",
       "18": "10. Nxe5 — Capture on e5 with the knight.",
       "19": "10... Nxe5 — Capture on e5 with the knight.",
-      "20": "11. f4 — Push the pawn to f4 to support your pawn structure.",
+      "20": "11. f4 — After 9...Ngxe5 10.Nxe5 Nxe5, show your intentions with 11.f4: you want to trade the dark-squared bishops because Black’s g7-bishop is the key defender of their kingside.",
       "21": "11... Nxd3 — Capture on d3 with the knight.",
       "22": "12. Bxg7 — Capture on g7 with the bishop.",
       "23": "12... Kxg7 — Capture on g7 with the king.",
-      "24": "13. cxd3 — Capture on d3 with the c-pawn."
+      "24": "13. cxd3 — You have a potential attack with pawn to f5 next, and your knight is clearly better than the c8-bishop, which has no target. Play queen to f3, f4 to f5, and rook from a1 to e1 for a harmonious position.",
+      "25": "Take d4 and e4 when Black does not contest the center, then trade off the key g7-defender with 11.f4."
     }
   },
   {
@@ -1292,7 +1285,7 @@ export const nimzoLarsenSub4Lines = [
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "10": "6. e4 — Advance the pawn to e4 to contest central space.",
+      "10": "6. e4 — After 5.Nbd2 d6, Black is willingly giving you the full center. Accept the space with 6.e4.",
       "11": "6... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "13": "7... c5 — Advance the pawn to c5 to contest central space.",
@@ -1328,17 +1321,17 @@ export const nimzoLarsenSub4Lines = [
       "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "10": "6. e4 — Advance the pawn to e4 to contest central space.",
+      "10": "6. e4 — After 5.Nbd2 d6, Black is willingly giving you the full center. Accept the space with 6.e4.",
       "11": "6... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. dxe5 — Capture on e5 with the d-pawn.",
+      "14": "8. dxe5 — Black strikes back with 7...e5 in King’s Indian spirit. Trade on e5 once, then castle against 8...Ng4.",
       "15": "8... Ng4 — Develop the knight to g4, improving piece coordination.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
       "17": "9... Ngxe5 — Capture on e5 with the knight.",
       "18": "10. Nxe5 — Capture on e5 with the knight.",
       "19": "10... Nxe5 — Capture on e5 with the knight.",
-      "20": "11. f4 — Push the pawn to f4 to support your pawn structure.",
+      "20": "11. f4 — After 9...Ngxe5 10.Nxe5 Nxe5, show your intentions with 11.f4: you want to trade the dark-squared bishops because Black’s g7-bishop is the key defender of their kingside.",
       "21": "11... Nf3+ — Play knight to f3 with check, seizing the initiative.",
       "22": "12. Qxf3 — Capture on f3 with the queen.",
       "23": "12... Bxb2 — Capture on b2 with the bishop.",

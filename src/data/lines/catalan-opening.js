@@ -16,7 +16,7 @@ export const catalanOpeningSub1Lines = [
     "fullAnnotation": "We're enjoying a pleasant spatial advantage.",
     "previewFEN": "r1bq1rk1/ppp1bppp/2n1pn2/8/2NP4/5NP1/PP2PPBP/R1BQ1RK1 b - - 0 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Hello everybody and welcome to my course! My name is Mieszko Miś and I am an International Master coming from Poland. In this project, I would like to share with you my passion for one of my beloved and favourite openings of all time - the Catalan. Characterised by a strong and persistent bishop on g2, this opening blends positional soundness with dynamism perfectly. I have played it throughout my whole career with great success against players of all levels, so I know what to expect from your opponents. I hope my practical approach taken straight from tournament games will be a great guide for you through this fascinating opening. I wish you many wins with the Catalan!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — We enter the famous Queen's Gambit - or so it seems, as very soon we'll reveal our real plan!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -47,7 +47,7 @@ export const catalanOpeningSub1Lines = [
     "fullAnnotation": "It's impossible to control everything and Black is lost.",
     "previewFEN": "r2qr1k1/pb2bppp/1n3n2/1Npp1N2/5B2/6P1/PP2PPBP/2RQ1RK1 b - - 5 14",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Hello everybody and welcome to my course! My name is Mieszko Miś and I am an International Master coming from Poland. In this project, I would like to share with you my passion for one of my beloved and favourite openings of all time - the Catalan. Characterised by a strong and persistent bishop on g2, this opening blends positional soundness with dynamism perfectly. I have played it throughout my whole career with great success against players of all levels, so I know what to expect from your opponents. I hope my practical approach taken straight from tournament games will be a great guide for you through this fascinating opening. I wish you many wins with the Catalan!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — We enter the famous Queen's Gambit - or so it seems, as very soon we'll reveal our real plan!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -90,7 +90,7 @@ export const catalanOpeningSub1Lines = [
     "fullAnnotation": "If Black wants to avoid losing the bishop, it needs to be dropped back. Then we capture on d5, creating an isolani. Our position is super pleasant and easy to play.",
     "previewFEN": "r1bqr1k1/pp3ppp/2p2n2/3pb3/2P5/5NP1/PPQ1PPBP/R1BR2K1 b - - 1 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Hello everybody and welcome to my course! My name is Mieszko Miś and I am an International Master coming from Poland. In this project, I would like to share with you my passion for one of my beloved and favourite openings of all time - the Catalan. Characterised by a strong and persistent bishop on g2, this opening blends positional soundness with dynamism perfectly. I have played it throughout my whole career with great success against players of all levels, so I know what to expect from your opponents. I hope my practical approach taken straight from tournament games will be a great guide for you through this fascinating opening. I wish you many wins with the Catalan!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — We enter the famous Queen's Gambit - or so it seems, as very soon we'll reveal our real plan!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -129,7 +129,7 @@ export const catalanOpeningSub1Lines = [
     "fullAnnotation": "Our pieces are much more active. One possible maneuver is knight to c4 and then to d6. We are also planning a queenside pawn expansion.",
     "previewFEN": "r4rk1/pbq2ppp/1pp1pn2/2P1N3/3P4/6P1/PPQ2PBP/R2R2K1 b - - 2 17",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Hello everybody and welcome to my course! My name is Mieszko Miś and I am an International Master coming from Poland. In this project, I would like to share with you my passion for one of my beloved and favourite openings of all time - the Catalan. Characterised by a strong and persistent bishop on g2, this opening blends positional soundness with dynamism perfectly. I have played it throughout my whole career with great success against players of all levels, so I know what to expect from your opponents. I hope my practical approach taken straight from tournament games will be a great guide for you through this fascinating opening. I wish you many wins with the Catalan!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — We enter the famous Queen's Gambit - or so it seems, as very soon we'll reveal our real plan!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -178,7 +178,7 @@ export const catalanOpeningSub1Lines = [
     "fullAnnotation": "The other rook is coming to d1. With a fluid center, activity is the most relevant factor and that favours us.",
     "previewFEN": "2rq1rk1/p2nbppp/bp3n2/2pp4/2PP4/1P3NP1/PBQN1PBP/R3R1K1 b - - 1 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Hello everybody and welcome to my course! My name is Mieszko Miś and I am an International Master coming from Poland. In this project, I would like to share with you my passion for one of my beloved and favourite openings of all time - the Catalan. Characterised by a strong and persistent bishop on g2, this opening blends positional soundness with dynamism perfectly. I have played it throughout my whole career with great success against players of all levels, so I know what to expect from your opponents. I hope my practical approach taken straight from tournament games will be a great guide for you through this fascinating opening. I wish you many wins with the Catalan!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — We enter the famous Queen's Gambit - or so it seems, as very soon we'll reveal our real plan!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -219,7 +219,7 @@ export const catalanOpeningSub1Lines = [
     "fullAnnotation": "Not even double, but a triple attack! K.O.",
     "previewFEN": "rn1qk2r/pnp1bppp/1p2p3/4N3/3P4/5QP1/PP3P1P/RNB1R1K1 b kq - 1 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Hello everybody and welcome to my course! My name is Mieszko Miś and I am an International Master coming from Poland. In this project, I would like to share with you my passion for one of my beloved and favourite openings of all time - the Catalan. Characterised by a strong and persistent bishop on g2, this opening blends positional soundness with dynamism perfectly. I have played it throughout my whole career with great success against players of all levels, so I know what to expect from your opponents. I hope my practical approach taken straight from tournament games will be a great guide for you through this fascinating opening. I wish you many wins with the Catalan!",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — We enter the famous Queen's Gambit - or so it seems, as very soon we'll reveal our real plan!",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",

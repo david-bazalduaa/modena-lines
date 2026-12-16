@@ -1998,10 +1998,6 @@ export const blackE4E5Sub1Lines = [
   }
 ];
 
-/* ============================================================
-   1. E4 E5 REPERTOIRE – SIDELINES & DEVIATIONS (23 VARIATIONS)
-   ============================================================ */
-
 export const blackE4E5Sub2Lines = [
   {
     "id": "black-e4-e5-sidelines-01",
@@ -2729,7 +2725,7 @@ export const blackE4E5Sub2Lines = [
       "2": "2. d3 — Push the pawn to d3 to support your pawn structure.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "5": "3... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action."
     }
   }
 ];

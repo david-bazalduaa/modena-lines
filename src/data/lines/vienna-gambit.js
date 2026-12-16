@@ -16,7 +16,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "As you can see, Black is unable to start an equal fight after losing time by moving the same piece twice in the early game. The advantage in development must be used with active moves.",
     "previewFEN": "rnb1kbnr/pp2Pppp/8/8/5p2/5N2/PPPPQ1PP/R1B1KB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -51,7 +51,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "The same attacking pattern works fine even if Black brings more resources into the game.",
     "previewFEN": "r1b2bnr/ppPk1ppp/2n5/8/3P1p2/5N2/PPP1Q1PP/R1B1KB1R b KQ - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -88,7 +88,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "We end up a clear piece up, as the 'f4-pawn' should be captured very soon. We have all the flexibility to castle short or long.",
     "previewFEN": "r1b1k2r/ppppnp1p/8/6N1/3P1p2/8/PPP3PP/R1B1KB1R b KQkq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -129,7 +129,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Here is why Black shouldn't try to fight on equal terms if they have lost a tempo in the early game. In this line, for the first time, we see the famous 'Adidas' piece formation that works to devastating effect.",
     "previewFEN": "r1bq1bnr/pppp2pp/2n2P2/3N4/3PQ2k/4B3/PPP1B1PP/R3K2R b KQ - 4 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -172,7 +172,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "To sum up, every element of the game is better for us: king safety and development, space, and piece coordination. We should use the hole on 'c7' with a Knight and bring the second rook to e3 via h3 to checkmate the opponent easily.",
     "previewFEN": "r1bk1b1r/pp1p1ppp/1q1P1n2/1N6/5B2/8/PPP1Q1PP/2KR1B1R b - - 2 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -215,7 +215,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnb1kbnr/pp4pp/2p5/4B3/8/2N2N2/PPP3PP/2KR1B1R b kq - 1 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -227,7 +227,7 @@ export const viennaGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
+      "12": "7. Qe2 — Taking the e5-pawn is Black’s best reaction after undermining the center with 5...d6. One of the main elements of this course is using the e-file, so bring the queen to e2 to keep queens on.",
       "13": "7... f6 — Push the pawn to f6 to support your pawn structure.",
       "14": "8. dxe5 — Capture on e5 with the d-pawn.",
       "15": "8... fxe5 — Capture on e5 with the f-pawn.",
@@ -253,7 +253,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqkb1r/pp2nppp/8/3pN2Q/5B2/8/PPP3PP/2KR1B1R b kq - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -293,7 +293,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnbqr1k1/ppp1bppp/8/4Q3/8/2N2N2/PPPPB1PP/R1B2RK1 b - - 6 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -327,7 +327,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqk2r/1pppnppp/1pn5/3PP1B1/8/5N2/PPP3PP/R2QKB1R b KQkq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -363,7 +363,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rn1k2nr/ppp3pp/3b4/8/2N2B2/2N5/PPP3PP/2KR3R b - - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -403,7 +403,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnbq1rk1/pp2nppp/1b1p4/6NQ/2BP1B2/2N5/PPP3PP/R3K2R b KQ - 1 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -439,7 +439,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bq1rk1/ppppnpp1/2n5/4P1NQ/3P1B2/2P5/P1P3PP/R3K2R b KQ - 3 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -461,7 +461,8 @@ export const viennaGambitSub1Lines = [
       "19": "10... Kxh7 — Capture on h7 with the king.",
       "20": "11. Ng5+ — Play knight to g5 with check, seizing the initiative.",
       "21": "11... Kg8 — Place the king on g8 to consolidate the repertoire position.",
-      "22": "12. Qh5 — Place the queen on h5 to consolidate the repertoire position."
+      "22": "12. Qh5 — Place the queen on h5 to consolidate the repertoire position.",
+      "23": "Once Black trades on c3 and castles into your bishops on d3 and f4, 10.Bxh7+ Kxh7 11.Ng5+ Kg8 12.Qh5 launches a direct mating attack on the kingside."
     }
   },
   {
@@ -477,7 +478,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rn2kbnr/ppp2ppp/8/3N4/8/5PB1/PPP1B2P/R3K2R b KQkq - 0 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -519,7 +520,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bq1rk1/ppp1bppp/5n2/3PN3/1n3B2/2N2Q2/PPP3PP/2KR1B1R b - - 4 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -531,7 +532,7 @@ export const viennaGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
+      "12": "7. Qe2 — Taking the e5-pawn is Black’s best reaction after undermining the center with 5...d6. One of the main elements of this course is using the e-file, so bring the queen to e2 to keep queens on.",
       "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
       "14": "8. d5 — Advance the pawn to d5 to contest central space.",
       "15": "8... Nb4 — Develop the knight to b4, improving piece coordination.",
@@ -557,7 +558,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "Nn1k1b1r/pp3ppp/8/4p2q/5pb1/3P1N2/PPP1K1PP/R1B1QB1R b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -593,7 +594,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bq1rk1/pp2bppp/1np2n2/8/3P1B2/1BN2N2/PPP3PP/R3QRK1 b - - 7 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -605,7 +606,7 @@ export const viennaGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
+      "12": "7. Qe2 — Taking the e5-pawn is Black’s best reaction after undermining the center with 5...d6. One of the main elements of this course is using the e-file, so bring the queen to e2 to keep queens on.",
       "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
       "14": "8. Qxe5 — Capture on e5 with the queen.",
       "15": "8... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -613,11 +614,12 @@ export const viennaGambitSub1Lines = [
       "17": "9... c6 — Push the pawn to c6 to support your pawn structure.",
       "18": "10. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "20": "11. O-O — After regaining the f4-pawn with Bxf4 and developing Bc4 to target f7, castle short to put your rook on the open f-file.",
       "21": "11... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "22": "12. Qe1 — Develop the queen to e1, improving piece coordination.",
       "23": "12... Nb6 — Place the knight on b6 to consolidate the repertoire position.",
-      "24": "13. Bb3 — Place the bishop on b3 to consolidate the repertoire position."
+      "24": "13. Bb3 — Keep the bishop on the same diagonal to target the king. The game is balanced, with slightly better chances for you thanks to the semi-open f-file and the e5-square: bring the second rook in, plant a knight on e5, and pressure f7.",
+      "25": "Chase the knight back to g8, control the e-file with 7.Qe2, and castle onto the open f-file."
     }
   },
   {
@@ -633,7 +635,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bq1bnr/pppp1k1p/8/4P2Q/3n1B2/2N5/PPP3PP/R3K2R b KQ - 1 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -669,7 +671,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2qk1nr/ppp2ppp/2n5/1B1pP3/1b1P1Bb1/2N2N2/PPP3PP/R2Q1RK1 b kq - 4 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -701,7 +703,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rn2kbnr/ppp2ppp/8/3NN3/3P1pb1/8/PPP3PP/R1B1KB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -713,7 +715,7 @@ export const viennaGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
+      "12": "7. Qe2 — Taking the e5-pawn is Black’s best reaction after undermining the center with 5...d6. One of the main elements of this course is using the e-file, so bring the queen to e2 to keep queens on.",
       "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "14": "8. Qxe5+ — Capture on e5 with the queen with check.",
       "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
@@ -735,7 +737,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rn1q1rk1/pppbnppp/8/4P3/2B2B2/2Q2N2/PPP3PP/3RK2R b K - 2 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -747,7 +749,7 @@ export const viennaGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
+      "12": "7. Qe2 — Taking the e5-pawn is Black’s best reaction after undermining the center with 5...d6. One of the main elements of this course is using the e-file, so bring the queen to e2 to keep queens on.",
       "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "14": "8. Bxf4 — Capture on f4 with the bishop.",
       "15": "8... Ne7 — Develop the knight to e7, improving piece coordination.",
@@ -775,7 +777,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2qkbnr/pppn1ppp/4b3/1Q6/5B2/2N2N2/PPP3PP/R3KB1R b KQkq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -787,7 +789,7 @@ export const viennaGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
+      "12": "7. Qe2 — Taking the e5-pawn is Black’s best reaction after undermining the center with 5...d6. One of the main elements of this course is using the e-file, so bring the queen to e2 to keep queens on.",
       "13": "7... Be6 — Develop the bishop to e6, improving piece coordination.",
       "14": "8. d5 — Advance the pawn to d5 to contest central space.",
       "15": "8... Bxd5 — Capture on d5 with the bishop.",
@@ -811,7 +813,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r3k2r/ppp2ppp/2n1b3/3n4/3P4/2P2N2/P1PB2PP/2K1RB1R b kq - 4 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -823,7 +825,7 @@ export const viennaGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
+      "12": "7. Qe2 — Taking the e5-pawn is Black’s best reaction after undermining the center with 5...d6. One of the main elements of this course is using the e-file, so bring the queen to e2 to keep queens on.",
       "13": "7... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "14": "8. Qxe5+ — Capture on e5 with the queen with check.",
       "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
@@ -853,7 +855,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2q1bnr/pppk1ppp/3P4/3PN3/3n1pb1/2N5/PPP1Q1PP/R1B1KB1R b KQ - 2 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -887,7 +889,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqkbnr/ppp3pp/2np4/1B2P3/5B2/2N2N2/PPP3PP/R2QK2R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -919,7 +921,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqkbnr/pppp1p1p/2n5/4P3/2BP1B2/2N2Q2/PPP3PP/R3K2R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -951,7 +953,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1b1k1nr/ppp1bppp/2n5/qN6/3P1B2/2P2N2/PP2Q1PP/R3KB1R b KQkq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -987,7 +989,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnbk1bnr/pp4pp/2pPN1q1/2N2p2/3P1p2/8/PPP1Q1PP/R1B1KB1R b KQ - 5 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1025,7 +1027,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rn1q1b1r/ppp1nk2/4b2p/3pP3/3P1BpP/2NB4/PPP3P1/R2Q1RK1 b - - 4 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1063,7 +1065,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnbqkbnr/ppp2p1p/3p4/4P3/2BP1B2/2N2Q2/PPP3PP/R3K2R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1095,7 +1097,7 @@ export const viennaGambitSub1Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqkbnr/pppp1p1p/2n5/4P3/2BP1B2/2N2Q2/PPP3PP/R3K2R b KQkq - 2 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1116,10 +1118,6 @@ export const viennaGambitSub1Lines = [
   }
 ];
 
-/* ============================================================
-   VIENNA GAMBIT – 3...D6 SYSTEM (10 VARIATIONS)
-   ============================================================ */
-
 export const viennaGambitSub2Lines = [
   {
     "id": "vienna-gambit-3-d6-01",
@@ -1134,13 +1132,13 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "1r1q1rk1/p1p1bppp/2p2n2/4p3/4P3/2NP1Q1P/PPP3P1/R1B2R1K b - - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "8": "5. h3 — Push the pawn to h3 to support your pawn structure.",
       "9": "5... Bxf3 — Capture on f3 with the bishop.",
@@ -1172,23 +1170,24 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2qk2r/ppp1bppp/2b2n2/4N3/4P3/2NP4/PPP3PP/R1BQK2R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
+      "8": "5. Bb5 — Against 4...Nc6, keep fighting for the central squares by developing the light-squared bishop to its best square on b5, pinning the knight.",
       "9": "5... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
+      "10": "6. d3 — Once Black blocks the pin with the bishop and your light-squared bishop is out, open the diagonal for the second bishop by moving the d-pawn.",
       "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Bxc6 — Capture on c6 with the bishop.",
+      "12": "7. Bxc6 — Developing with 6...Be7 is popular but a mistake. Play against the e5-pawn by eliminating its defender first, taking the c6-knight with the bishop.",
       "13": "7... Bxc6 — Capture on c6 with the bishop.",
       "14": "8. fxe5 — Capture on e5 with the f-pawn.",
       "15": "8... dxe5 — Capture on e5 with the d-pawn.",
-      "16": "9. Nxe5 — Capture on e5 with the knight."
+      "16": "9. Nxe5 — After 8.fxe5 dxe5, collect the free pawn in the center with the knight. Finish development by castling short, play Qf3 and Be3, and use your central pawn majority and semi-open f-file.",
+      "17": "Develop 4.Nf3 and 5.Bb5 to pressure e5, then punish natural moves like 6...Be7 by winning the central pawn."
     }
   },
   {
@@ -1204,13 +1203,13 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2q1rk1/ppp1bppp/2np1nb1/8/3PPBP1/2NB1N1P/PPP1Q3/2KR3R b - - 4 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... exf4 — Capture on f4 with the e-pawn.",
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
@@ -1240,15 +1239,15 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2qkb1r/ppp2ppp/2np1n2/1B2p3/4PP2/2N2Q1P/PPPP2P1/R1B1K2R b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
+      "8": "5. Bb5 — Against 4...Nc6, keep fighting for the central squares by developing the light-squared bishop to its best square on b5, pinning the knight.",
       "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "10": "6. h3 — Push the pawn to h3 to support your pawn structure.",
       "11": "6... Bxf3 — Capture on f3 with the bishop.",
@@ -1268,13 +1267,13 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2q1rk1/pp2bppp/2p2n2/4p3/2BnP3/P1NP3P/1PP3P1/R1BQ1RK1 b - - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... Be7 — Develop the bishop to e7, improving piece coordination.",
       "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
@@ -1306,17 +1305,17 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r3kb1r/pp1q1ppp/3p1n2/2p5/3pPP2/3P4/PPP1N1PP/R1BQ1RK1 b kq - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
+      "8": "5. Bb5 — Against 4...Nc6, keep fighting for the central squares by developing the light-squared bishop to its best square on b5, pinning the knight.",
       "9": "5... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
+      "10": "6. d3 — Once Black blocks the pin with the bishop and your light-squared bishop is out, open the diagonal for the second bishop by moving the d-pawn.",
       "11": "6... Nd4 — Develop the knight to d4, improving piece coordination.",
       "12": "7. Bxd7+ — Capture on d7 with the bishop with check.",
       "13": "7... Qxd7 — Capture on d7 with the queen.",
@@ -1340,17 +1339,17 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2q1rk1/1ppbbppp/p1np1n2/8/3PPB2/2N2N2/PPP1B1PP/R2Q1RK1 b - - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
+      "8": "5. Bb5 — Against 4...Nc6, keep fighting for the central squares by developing the light-squared bishop to its best square on b5, pinning the knight.",
       "9": "5... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
+      "10": "6. d3 — Once Black blocks the pin with the bishop and your light-squared bishop is out, open the diagonal for the second bishop by moving the d-pawn.",
       "11": "6... exf4 — Capture on f4 with the e-pawn.",
       "12": "7. Bxf4 — Capture on f4 with the bishop.",
       "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
@@ -1374,13 +1373,13 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bq1rk1/ppp1bppp/3p1n2/4pP2/2P1P1P1/2N2N2/PPP4P/R1BQK2R b KQ - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... Be7 — Develop the bishop to e7, improving piece coordination.",
       "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
@@ -1406,13 +1405,13 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2q1rk1/ppp1bppp/2np1n2/8/3PP1b1/P1NBBN2/1PP3PP/R2QK2R b KQ - 2 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... exf4 — Capture on f4 with the e-pawn.",
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
@@ -1438,13 +1437,13 @@ export const viennaGambitSub2Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnb2b1r/ppp1kp1p/3p4/7N/3PPp2/8/PPP3PP/R1B1KB1R b KQ - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "6": "4. Nf3 — If Black ignores the pawn capture and stabilizes the center with a pawn chain, develop the second knight and put more pressure on the pawn on e5.",
       "7": "4... exf4 — Capture on f4 with the e-pawn.",
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... Nh5 — Develop the knight to h5, improving piece coordination.",
@@ -1461,10 +1460,6 @@ export const viennaGambitSub2Lines = [
   }
 ];
 
-/* ============================================================
-   VIENNA GAMBIT – 3...D5 SYSTEM (7 VARIATIONS)
-   ============================================================ */
-
 export const viennaGambitSub3Lines = [
   {
     "id": "vienna-gambit-3-d5-01",
@@ -1479,25 +1474,26 @@ export const viennaGambitSub3Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bq1rk1/ppp1b1pp/2n2p2/3pP2Q/3P4/2PB4/P1P1N1PP/R1B1K2R b KQ - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
+      "6": "4. fxe5 — Black’s most critical response is to counterattack the center with pawn to d5. Capture the unprotected e5-pawn.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
+      "8": "5. Qf3 — After trading e-pawns, both sides fight for the initiative in the center. Attack the knight immediately by bringing your queen to an active square.",
       "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Capture on c3 with the b-pawn.",
+      "10": "6. bxc3 — Trading knights works in your favor. Recapture with the b-pawn to build a strong pawn chain in the center, then follow with 7.d4.",
       "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
       "12": "7. d4 — Advance the pawn to d4 to contest central space.",
       "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
       "14": "8. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Ne2 — Develop the knight to e2, improving piece coordination.",
+      "16": "9. Ne2 — Continue kingside development by bringing out the knight, followed by castling short. You get strong king placement and active kingside chances.",
       "17": "9... f6 — Push the pawn to f6 to support your pawn structure.",
-      "18": "10. Qh5 — Place the queen on h5 to consolidate the repertoire position."
+      "18": "10. Qh5 — If Black tries to undermine the center with the f-pawn after castling short, counterattack with the queen to the h5-square, using the bishop pair to build direct threats against the enemy king.",
+      "19": "Capture 4.fxe5, attack the knight with 5.Qf3, and build a kingside attack if Black castles short."
     }
   },
   {
@@ -1513,17 +1509,17 @@ export const viennaGambitSub3Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rn1q1rk1/p1p1bppp/1p2b3/3pP3/3P1N2/2P2Q2/P1P3PP/1RB1KB1R b K - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
+      "6": "4. fxe5 — Black’s most critical response is to counterattack the center with pawn to d5. Capture the unprotected e5-pawn.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
+      "8": "5. Qf3 — After trading e-pawns, both sides fight for the initiative in the center. Attack the knight immediately by bringing your queen to an active square.",
       "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Capture on c3 with the b-pawn.",
+      "10": "6. bxc3 — Trading knights works in your favor. Recapture with the b-pawn to build a strong pawn chain in the center, then follow with 7.d4.",
       "11": "6... Be6 — Develop the bishop to e6, improving piece coordination.",
       "12": "7. Rb1 — Develop the rook to b1, improving piece coordination.",
       "13": "7... b6 — Push the pawn to b6 to support your pawn structure.",
@@ -1547,15 +1543,15 @@ export const viennaGambitSub3Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "2kr1b1r/ppp2ppp/2b5/4P3/4p3/2P1B1P1/PPP1N2P/R3KR2 b Q - 3 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
+      "6": "4. fxe5 — Black’s most critical response is to counterattack the center with pawn to d5. Capture the unprotected e5-pawn.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
+      "8": "5. Qf3 — After trading e-pawns, both sides fight for the initiative in the center. Attack the knight immediately by bringing your queen to an active square.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
@@ -1587,15 +1583,15 @@ export const viennaGambitSub3Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqkb1r/ppp5/2n3Q1/4Pp2/8/2pP4/P1P3PP/R1B1K1NR b KQkq - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
+      "6": "4. fxe5 — Black’s most critical response is to counterattack the center with pawn to d5. Capture the unprotected e5-pawn.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
+      "8": "5. Qf3 — After trading e-pawns, both sides fight for the initiative in the center. Attack the knight immediately by bringing your queen to an active square.",
       "9": "5... f5 — Push the pawn to f5 to support your pawn structure.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
@@ -1609,7 +1605,8 @@ export const viennaGambitSub3Lines = [
       "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
       "20": "11. Bxg6+ — Capture on g6 with the bishop with check.",
       "21": "11... hxg6 — Capture on g6 with the h-pawn.",
-      "22": "12. Qxg6+ — Capture on g6 with the queen with check."
+      "22": "12. Qxg6+ — Capture on g6 with the queen with check.",
+      "23": "If Black grabs the c3-pawn and ignores the weakened kingside dark squares, 9.Be2 prepares 10.Bh5+ g6 11.Bxg6+ hxg6 12.Qxg6+ for a decisive attack with queen, bishop, and e5-pawn."
     }
   },
   {
@@ -1625,17 +1622,17 @@ export const viennaGambitSub3Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnb1kb1r/ppp2ppp/8/4P3/4p3/2P3P1/P1PP2BP/R1B1K1NR b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
+      "6": "4. fxe5 — Black’s most critical response is to counterattack the center with pawn to d5. Capture the unprotected e5-pawn.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
+      "8": "5. Qf3 — After trading e-pawns, both sides fight for the initiative in the center. Attack the knight immediately by bringing your queen to an active square.",
       "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Capture on c3 with the b-pawn.",
+      "10": "6. bxc3 — Trading knights works in your favor. Recapture with the b-pawn to build a strong pawn chain in the center, then follow with 7.d4.",
       "11": "6... Qh4+ — Play queen to h4 with check, seizing the initiative.",
       "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
       "13": "7... Qe4+ — Play queen to e4 with check, seizing the initiative.",
@@ -1657,17 +1654,17 @@ export const viennaGambitSub3Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r2qkb1r/pp3ppp/2n1b3/1BppP3/8/2P2NQ1/P1PP2PP/R1B1K2R b KQkq - 5 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
+      "6": "4. fxe5 — Black’s most critical response is to counterattack the center with pawn to d5. Capture the unprotected e5-pawn.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
+      "8": "5. Qf3 — After trading e-pawns, both sides fight for the initiative in the center. Attack the knight immediately by bringing your queen to an active square.",
       "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Capture on c3 with the b-pawn.",
+      "10": "6. bxc3 — Trading knights works in your favor. Recapture with the b-pawn to build a strong pawn chain in the center, then follow with 7.d4.",
       "11": "6... c5 — Advance the pawn to c5 to contest central space.",
       "12": "7. Qg3 — Develop the queen to g3, improving piece coordination.",
       "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1689,15 +1686,15 @@ export const viennaGambitSub3Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r3kb1r/pppq2pp/2n1b3/4Pp2/2Pp4/3P1BQ1/P1P3PP/R1B1K1NR b KQkq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. f4 — Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
+      "6": "4. fxe5 — Black’s most critical response is to counterattack the center with pawn to d5. Capture the unprotected e5-pawn.",
       "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
+      "8": "5. Qf3 — After trading e-pawns, both sides fight for the initiative in the center. Attack the knight immediately by bringing your queen to an active square.",
       "9": "5... f5 — Push the pawn to f5 to support your pawn structure.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
@@ -1714,10 +1711,6 @@ export const viennaGambitSub3Lines = [
   }
 ];
 
-/* ============================================================
-   VIENNA GAMBIT – SIDELINES & DEVIATIONS (5 VARIATIONS)
-   ============================================================ */
-
 export const viennaGambitSub4Lines = [
   {
     "id": "vienna-gambit-sidelines-01",
@@ -1732,7 +1725,7 @@ export const viennaGambitSub4Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqk1nr/ppppnppp/8/3PP3/3Q4/2P2N2/P1P3PP/R1B1KB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1766,7 +1759,7 @@ export const viennaGambitSub4Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqkbnr/pppp1ppp/6n1/4P3/3P4/2N2N2/PPP3PP/R1BQKB1R b KQkq - 2 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1794,7 +1787,7 @@ export const viennaGambitSub4Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "r1bqkbnr/ppp2ppp/2n5/6N1/2Bp4/2N5/PPP3PP/R1BQ1RK1 b kq - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1828,7 +1821,7 @@ export const viennaGambitSub4Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnbqkr2/ppp2pQp/8/3pP3/4n3/2PP4/P1P3PP/R1B1KBNR b KQq - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1858,7 +1851,7 @@ export const viennaGambitSub4Lines = [
     "fullAnnotation": "Once we see the enemy knight enter the game to fight for the same e4 and d5 squares, it's time for brave moves! We push the 'f2-pawn' to attack the enemy central pawn on e5. We're about to create the first threat, and the show begins...",
     "previewFEN": "rnb1k2r/pppp1ppp/8/4P3/8/6N1/PPPP1KPq/R1BQ1BR1 b kq - 1 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Welcome to the Vienna Gambit course! Learn the key ideas of the Vienna Gambit. Win a tempo early, boost piece activity, and use a pawn sacrifice to open lines. Attack a vulnerable King and crush opponents with a simple, practical plan - GM approved.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. Nc3 — We start piece development with the queenside Knight to take control of the central squares e4 and d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",

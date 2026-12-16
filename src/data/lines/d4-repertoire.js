@@ -16,7 +16,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "The Queen's Gambit Declined (QGD). Black's idea is to recapture on d5 with their pawn, maintaining their foothold in the center. Now I think the best recommendation from a repertoire perspective is knight to c3. Knight to f3 is the other best move, but after Black's knight goes to f6, I don't want to recommend the Catalan, and I don't like the position after we follow up with knight to c3 because Black has so many options.",
     "previewFEN": "r1bqk2r/p4ppp/4p3/1B6/3bP3/P4N2/5PPP/R2QK2R b KQkq - 0 14",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -58,7 +58,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "If Black tries to develop their bishop with a pawn push to b6, a typical idea when we have an isolated a-pawn is to push it to a4 and then a5. We could trade our isolani off, and even pushing on to a6, hitting their b7-bishop, could be good.",
     "previewFEN": "r1bq1rk1/pp1n1ppp/2p1pn2/8/2PP4/P1P2N2/4BPPP/R1BQK2R b KQ - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -93,7 +93,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "This is the Queen's Gambit Accepted (QGA), a good opening. Black's best strategy is to let us regain the pawn, but Black will be able to develop with a solid position. Pawn to e4 is the most ambitious move, but the positions aren't that easy to play after Black's knight to f6, and their pawn to e5 can be awkward for us as well. Pawn to e3 is fine, but gives Black the extra option of pawn to e5. So the easiest move is knight to f3, ruling out pawn to e5, and preparing pawn to e3 followed by bishop takes on c4.",
     "previewFEN": "rnbqk2r/ppp2ppp/4pn2/8/1bBP4/2N1PN2/PP3PPP/R1BQK2R b KQkq - 2 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... dxc4 — Capture on c4 with the d-pawn.",
@@ -119,7 +119,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "This is the Queen's Gambit Accepted (QGA), a good opening. Black's best strategy is to let us regain the pawn, but Black will be able to develop with a solid position. Pawn to e4 is the most ambitious move, but the positions aren't that easy to play after Black's knight to f6, and their pawn to e5 can be awkward for us as well. Pawn to e3 is fine, but gives Black the extra option of pawn to e5. So the easiest move is knight to f3, ruling out pawn to e5, and preparing pawn to e3 followed by bishop takes on c4.",
     "previewFEN": "r2qkb1r/1b1n1ppp/p3pn2/8/Pp1N4/1P2P3/1B1NBPPP/R2Q1RK1 b kq - 0 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... dxc4 — Capture on c4 with the d-pawn.",
@@ -157,7 +157,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "This is the Queen's Gambit Accepted (QGA), a good opening. Black's best strategy is to let us regain the pawn, but Black will be able to develop with a solid position. Pawn to e4 is the most ambitious move, but the positions aren't that easy to play after Black's knight to f6, and their pawn to e5 can be awkward for us as well. Pawn to e3 is fine, but gives Black the extra option of pawn to e5. So the easiest move is knight to f3, ruling out pawn to e5, and preparing pawn to e3 followed by bishop takes on c4.",
     "previewFEN": "rnbqkbnr/ppp2ppp/4p3/8/2pP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... dxc4 — Capture on c4 with the d-pawn.",
@@ -179,21 +179,21 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
     "previewFEN": "r3kb1r/5ppp/pqp1pn2/3p1b2/Q2P1B2/2N1P3/PP2BPPP/R4RK1 b kq - 1 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... c6 — Push the pawn to c6 to support your pawn structure.",
-      "4": "3. cxd5 — Capture on d5 with the c-pawn.",
+      "4": "3. cxd5 — The Exchange Slav keeps White’s repertoire super clean while retaining the first-move edge.",
       "5": "3... cxd5 — Capture on d5 with the c-pawn.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "6": "4. Bf4 — Move-order nuance: develop Bf4 before Nc3 so Black cannot answer with a quick ...e5 break.",
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Once 5.e3 reinforces d4, bring the knight to its ideal square on c3.",
       "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
       "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
       "13": "7... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "14": "8. Nf3 — After Black plays ...Bf5 and ...e6, their bishop is cut off from the queenside — giving White easy pressure with Qb3 and Rc1.",
       "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
       "16": "9. Qb3 — Develop the queen to b3, improving piece coordination.",
       "17": "9... Na5 — Develop the knight to a5, improving piece coordination.",
@@ -219,21 +219,21 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
     "previewFEN": "rnbqr3/ppp1k1Q1/4p3/3nP1N1/3P4/2P5/P4PPP/R1B1K2R b KQ - 0 17",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. cxd5 — Capture on d5 with the c-pawn.",
+      "4": "3. cxd5 — 2...Nf6? fails to keep a pawn on d5. Take immediately — if 3...Qxd5 4.Nc3 gains free tempo.",
       "5": "3... Nxd5 — Capture on d5 with the knight.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. e4 — Advance the pawn to e4 to contest central space.",
+      "8": "5. e4 — After 4.Nf3 e6, establish the ideal two-pawn center with tempo against Black’s d5-knight.",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
+      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Advance the pawn to e5 to contest central space.",
+      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
       "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
       "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
       "17": "9... Kxh7 — Capture on h7 with the king.",
@@ -267,7 +267,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
     "previewFEN": "r3r1k1/ppp2ppp/2nq1n2/8/3P1Nb1/P2BP3/2Q2PPP/R1B2RK1 b - - 10 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -307,21 +307,22 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "This is the Queen's Gambit Accepted (QGA), a good opening. Black's best strategy is to let us regain the pawn, but Black will be able to develop with a solid position. Pawn to e4 is the most ambitious move, but the positions aren't that easy to play after Black's knight to f6, and their pawn to e5 can be awkward for us as well. Pawn to e3 is fine, but gives Black the extra option of pawn to e5. So the easiest move is knight to f3, ruling out pawn to e5, and preparing pawn to e3 followed by bishop takes on c4.",
     "previewFEN": "rnbqkbnr/pp3Bpp/2p5/8/4P3/5N2/PP3PPP/RNBQK2R b KQkq - 0 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... dxc4 — Capture on c4 with the d-pawn.",
       "4": "3. Nf3 — This is the Queen's Gambit Accepted (QGA), a good opening. Black's best strategy is to let us regain the pawn, but Black will be able to develop with a solid position. Pawn to e4 is the most ambitious move, but the positions aren't that easy to play after Black's knight to f6, and their pawn to e5 can be awkward for us as well. Pawn to e3 is fine, but gives Black the extra option of pawn to e5. So the easiest move is knight to f3, ruling out pawn to e5, and preparing pawn to e3 followed by bishop takes on c4.",
       "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. d5 — Advance the pawn to d5 to contest central space.",
+      "6": "4. d5 — Club players constantly block their c-pawn with 3...Nc6?. Gain central space immediately with tempo.",
       "7": "4... Nb8 — Develop the knight to b8, improving piece coordination.",
-      "8": "5. e4 — Advance the pawn to e4 to contest central space.",
+      "8": "5. e4 — Now that Black’s knight retreated back to b8, seize maximum central space while threatening Bxc4.",
       "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
       "10": "6. Bxc4 — Capture on c4 with the bishop.",
       "11": "6... exd5 — Capture on d5 with the e-pawn.",
       "12": "7. Bxd5 — Capture on d5 with the bishop.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. Bxf7+ — Capture on f7 with the bishop with check."
+      "14": "8. Bxf7+ — Always scan for checks: after 7...c6?, 8.Bxf7+! deflects the king from the d8-queen and wins Black’s queen on the spot!",
+      "15": "Regain c4 effortlessly with e3 and Bxc4 — or punish slow moves like 3...Nc6 with d5."
     }
   },
   {
@@ -337,7 +338,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
     "previewFEN": "r3kb1r/ppp2ppp/2n5/8/2P5/P3BB1P/1P3PP1/3RK2R b Kkq - 0 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... e5 — Advance the pawn to e5 to contest central space.",
@@ -377,7 +378,7 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
     "previewFEN": "rn2kbnr/ppp1pppp/8/3q1b2/3P4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 4",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... Bf5 — Develop the bishop to f5, improving piece coordination.",
@@ -399,11 +400,11 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
     "previewFEN": "rnb1kb1r/ppp1pppp/5n2/3q4/3P4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 4",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. cxd5 — Capture on d5 with the c-pawn.",
+      "4": "3. cxd5 — 2...Nf6? fails to keep a pawn on d5. Take immediately — if 3...Qxd5 4.Nc3 gains free tempo.",
       "5": "3... Qxd5 — Capture on d5 with the queen.",
       "6": "4. Nc3 — Place the knight on c3 to consolidate the repertoire position."
     }
@@ -421,17 +422,17 @@ export const d4RepertoireSub1Lines = [
     "fullAnnotation": "Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
     "previewFEN": "r3kb1r/pp1q1ppp/4p3/1B1pPb2/4nB2/1QN1P3/PP3PPP/R3K2R b KQkq - 2 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. c4 — Black stops our pawn to e4 in the classical way. Now the most testing way to play is the Queen's Gambit with pawn to c4. This puts pressure on Black's center and threatens to trade a wing pawn for a center pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
       "3": "2... c6 — Push the pawn to c6 to support your pawn structure.",
-      "4": "3. cxd5 — Capture on d5 with the c-pawn.",
+      "4": "3. cxd5 — The Exchange Slav keeps White’s repertoire super clean while retaining the first-move edge.",
       "5": "3... cxd5 — Capture on d5 with the c-pawn.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "6": "4. Bf4 — Move-order nuance: develop Bf4 before Nc3 so Black cannot answer with a quick ...e5 break.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Once 5.e3 reinforces d4, bring the knight to its ideal square on c3.",
       "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
       "13": "7... Qd7 — Develop the queen to d7, improving piece coordination.",
@@ -445,10 +446,6 @@ export const d4RepertoireSub1Lines = [
     }
   }
 ];
-
-/* ============================================================
-   1. D4 REPERTOIRE – 1...NF6 SYSTEM (12 VARIATIONS)
-   ============================================================ */
 
 export const d4RepertoireSub2Lines = [
   {
@@ -464,7 +461,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1bqnrk1/ppp1n1bp/3p2p1/3Pp3/P1P1Pp2/2N2P2/1P1NBBPP/R2QK2R b KQ - 1 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",
@@ -502,7 +499,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1bq1rk1/pp3ppp/2n2n2/2bp4/8/2NBPN1P/PP3PP1/R1BQ1RK1 b - - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -536,7 +533,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnbq1rk1/pp3p1p/6p1/2pB4/4P3/2P5/P2Q1PPP/R3K1NR b KQ - 0 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",
@@ -574,7 +571,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "An inaccuracy because black lets us pin this knight with Bg5. But first it's most accurate to clarify matters by trading on d5. 4.Bg5 would be less accurate because after 4...Be7, if we then play cxd5, black can recapture with their knight, offering a bishop trade. We have more space, so we want to keep minor pieces on the board.",
     "previewFEN": "rnbqk2r/pp2bppp/2p2n2/3p2B1/3P4/2NBP3/PP3PPP/R2QK1NR b KQkq - 2 7",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -582,7 +579,7 @@ export const d4RepertoireSub2Lines = [
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. cxd5 — An inaccuracy because black lets us pin this knight with Bg5. But first it's most accurate to clarify matters by trading on d5. 4.Bg5 would be less accurate because after 4...Be7, if we then play cxd5, black can recapture with their knight, offering a bishop trade. We have more space, so we want to keep minor pieces on the board.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
+      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
       "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
       "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
       "11": "6... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
@@ -602,7 +599,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnb1k2r/pppp1ppp/2n5/8/N1P1PP2/4B1P1/PP4R1/R2QKB1q b Qkq - 3 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e5 — Advance the pawn to e5 to contest central space.",
@@ -638,7 +635,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rr4k1/2qnppbp/3p2p1/2pP4/P3P3/5NP1/1PQB1PKP/RR6 b - - 1 17",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
@@ -686,7 +683,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnbqkb1r/ppp1pppp/3p1n2/8/2PP4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 3",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -706,7 +703,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnbq1rk1/pppp2pp/4pn2/8/2PPP3/2PB4/P1Q3PP/R1B1K1NR b KQ - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -740,7 +737,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnb3k1/pp3pbp/1q1p2p1/3P2B1/2B5/7P/PP1N1PP1/R3Q1K1 b - - 0 16",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
@@ -786,7 +783,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnbqr1k1/pp3pbp/5np1/8/2BN4/2N2P2/PP3BPP/R2Q1RK1 b - - 0 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",
@@ -826,7 +823,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1bq1rk1/pp2bppp/2n1pn2/8/2BP4/P1N2N2/1P3PPP/R1BQR1K1 b - - 2 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
@@ -862,7 +859,7 @@ export const d4RepertoireSub2Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnbqr1k1/pppp1ppp/2n5/8/NbP1PP2/3B1N2/PP3KPP/R1BQ3R b - - 10 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... e5 — Advance the pawn to e5 to contest central space.",
@@ -885,10 +882,6 @@ export const d4RepertoireSub2Lines = [
   }
 ];
 
-/* ============================================================
-   1. D4 REPERTOIRE – SIDELINES & DEVIATIONS (13 VARIATIONS)
-   ============================================================ */
-
 export const d4RepertoireSub3Lines = [
   {
     "id": "d4-repertoire-sidelines-01",
@@ -903,7 +896,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "The Queen's Gambit Declined (QGD). Black's idea is to recapture on d5 with their pawn, maintaining their foothold in the center. Now I think the best recommendation from a repertoire perspective is knight to c3. Knight to f3 is the other best move, but after Black's knight goes to f6, I don't want to recommend the Catalan, and I don't like the position after we follow up with knight to c3 because Black has so many options.",
     "previewFEN": "r1b1r1k1/pp1nqpp1/2p4p/8/3P1N2/3BP3/PPQ2PPP/R4RK1 b - - 0 14",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -911,11 +904,11 @@ export const d4RepertoireSub3Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. cxd5 — An inaccuracy because black lets us pin this knight with Bg5. But first it's most accurate to clarify matters by trading on d5. 4.Bg5 would be less accurate because after 4...Be7, if we then play cxd5, black can recapture with their knight, offering a bishop trade. We have more space, so we want to keep minor pieces on the board.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
+      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
       "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
+      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
+      "12": "7. Bd3 — Let's develop our bishop to d3.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
       "14": "8. Nge2 — Develop the knight to e2, improving piece coordination.",
       "15": "8... Nbd7 — Develop the knight to d7, improving piece coordination.",
@@ -945,7 +938,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "The Queen's Gambit Declined (QGD). Black's idea is to recapture on d5 with their pawn, maintaining their foothold in the center. Now I think the best recommendation from a repertoire perspective is knight to c3. Knight to f3 is the other best move, but after Black's knight goes to f6, I don't want to recommend the Catalan, and I don't like the position after we follow up with knight to c3 because Black has so many options.",
     "previewFEN": "r2q1rk1/pp3ppp/2n2n2/2bp3b/5B2/2N1PN1P/PP2BPP1/R2Q1RK1 b - - 2 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -983,7 +976,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "The Queen's Gambit Declined (QGD). Black's idea is to recapture on d5 with their pawn, maintaining their foothold in the center. Now I think the best recommendation from a repertoire perspective is knight to c3. Knight to f3 is the other best move, but after Black's knight goes to f6, I don't want to recommend the Catalan, and I don't like the position after we follow up with knight to c3 because Black has so many options.",
     "previewFEN": "r1b1k1nr/pp3ppp/2n5/8/8/4BN2/PP3PPP/R3KB1R b KQkq - 0 12",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -991,9 +984,9 @@ export const d4RepertoireSub3Lines = [
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
       "6": "4. cxd5 — Capture on d5 with the c-pawn.",
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
+      "8": "5. Nf3 — Let's continue our development with knight to f3.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. dxc5 — Capture on c5 with the d-pawn.",
+      "10": "6. dxc5 — Now is a good time to take with pawn to c5.",
       "11": "6... d4 — Advance the pawn to d4 to contest central space.",
       "12": "7. Na4 — Develop the knight to a4, improving piece coordination.",
       "13": "7... Bxc5 — Capture on c5 with the bishop.",
@@ -1021,7 +1014,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "The Queen's Gambit Declined (QGD). Black's idea is to recapture on d5 with their pawn, maintaining their foothold in the center. Now I think the best recommendation from a repertoire perspective is knight to c3. Knight to f3 is the other best move, but after Black's knight goes to f6, I don't want to recommend the Catalan, and I don't like the position after we follow up with knight to c3 because Black has so many options.",
     "previewFEN": "rnb2rk1/pp3ppp/2p1pq2/8/2PP4/5N2/PP1Q1PPP/2KR1B1R b - - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1055,7 +1048,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1bk2nr/pppp1ppp/2n5/3NP1Q1/8/5N2/q1P1PPPP/3RKB1R b K - 3 11",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. dxe5 — Capture on e5 with the d-pawn.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -1091,7 +1084,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1b1kb1r/ppp3p1/2np1q1p/8/8/2N1PN2/PPP2PPP/R2QKB1R b KQkq - 0 8",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. dxe5 — Capture on e5 with the d-pawn.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -1121,13 +1114,13 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1bqkb1r/pp2pppp/2n2n2/3p4/3P1B2/4P3/PP3PPP/RN1QKBNR w KQkq - 1 6",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
       "4": "3. cxd5 — Capture on d5 with the c-pawn.",
       "5": "3... cxd5 — Capture on d5 with the c-pawn.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "6": "4. Bf4 — Move-order nuance: develop Bf4 before Nc3 so Black cannot answer with a quick ...e5 break.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position."
@@ -1146,17 +1139,17 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1b2rk1/pp3ppp/2nqpn2/3p4/3P1P2/2NBPN2/PP4PP/R2QK2R b KQ - 2 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... c6 — Push the pawn to c6 to support your pawn structure.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
       "4": "3. cxd5 — Capture on d5 with the c-pawn.",
       "5": "3... cxd5 — Capture on d5 with the c-pawn.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
+      "6": "4. Bf4 — Move-order nuance: develop Bf4 before Nc3 so Black cannot answer with a quick ...e5 break.",
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
+      "10": "6. Nc3 — Once 5.e3 reinforces d4, bring the knight to its ideal square on c3.",
       "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
       "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
@@ -1180,7 +1173,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnbqk1nr/ppp1ppbp/3p2p1/8/2PPP3/2N5/PP3PPP/R1BQKBNR b KQkq - 1 4",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... g6 — Push the pawn to g6 to support your pawn structure.",
       "2": "2. c4 — Advance the pawn to c4 to contest central space.",
       "3": "2... Bg7 — Develop the bishop to g7, improving piece coordination.",
@@ -1202,7 +1195,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 0 5",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... d6 — Push the pawn to d6 to support your pawn structure.",
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1226,7 +1219,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r3r3/ppp2k1p/2nb2p1/5b2/3PN3/2PB1P2/PP4PP/R3K1NR b KQ - 0 13",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... f5 — Push the pawn to f5 to support your pawn structure.",
       "2": "2. e4 — Advance the pawn to e4 to contest central space.",
       "3": "2... fxe4 — Capture on e4 with the f-pawn.",
@@ -1266,7 +1259,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "rn1qkb1r/p1pp1ppp/1p2p3/4P3/2PPN3/5N2/PP2BPPP/n1BQ1K1R b kq - 0 10",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... b6 — Push the pawn to b6 to support your pawn structure.",
       "2": "2. e4 — Advance the pawn to e4 to contest central space.",
       "3": "2... Bb7 — Develop the bishop to b7, improving piece coordination.",
@@ -1300,7 +1293,7 @@ export const d4RepertoireSub3Lines = [
     "fullAnnotation": "Complete practical 1. d4 weapon covering Queen's Gambit Accepted, Slav, Triangle, and Indian setups.",
     "previewFEN": "r1bq1k1Q/1p1nr3/p2p1nB1/2pP4/2P5/2N4P/PP4P1/R4RK1 b - - 2 19",
     "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
+      "0": "1. d4 — Welcome to my course! I'm Life Master Theo Slade, and I have a peak USCF rating of 2318. I've made a living giving chess lessons since I graduated high school in 2019; you can find more info about me on my website, theoslade.com. In this course, I'll cover 1.d4, which is a solid move. Notice how it's protected by our queen, and we stop pawn to e5, Black's most aggressive move.",
       "1": "1... c5 — Advance the pawn to c5 to contest central space.",
       "2": "2. d5 — Advance the pawn to d5 to contest central space.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",

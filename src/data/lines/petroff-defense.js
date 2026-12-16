@@ -309,7 +309,7 @@ export const petroffDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d3 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d3 Nf6 6. Bg5 Be7 7. Nc3 O-O",
-    "fullAnnotation": "The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
+    "fullAnnotation": "Kick the knight first, regain e4 cleanly, and finish effortless development with ...Be7 and ...O-O.",
     "previewFEN": "rnbq1rk1/ppp1bppp/3p1n2/6B1/8/2NP1N2/PPP2PPP/R2QKB1R w KQ - 5 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -321,11 +321,12 @@ export const petroffDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nxe4 — We take the pawn in the center and regain the material.",
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
+      "9": "5... Nf6 — Against 5.d3, do not hesitate to drop the knight straight back to f6, then play 6...Be7 and 7...O-O with zero weaknesses.",
       "10": "6. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
       "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks."
+      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "14": "Kick the knight first, regain e4 cleanly, and finish effortless development with ...Be7 and ...O-O."
     }
   },
   {
@@ -833,7 +834,7 @@ export const petroffDefenseSub1Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nxe4 — We take the pawn in the center and regain the material.",
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
+      "9": "5... Nf6 — Against 5.d3, do not hesitate to drop the knight straight back to f6, then play 6...Be7 and 7...O-O with zero weaknesses.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... d5 — Advance the pawn to d5 to contest central space.",
       "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
@@ -1547,10 +1548,6 @@ export const petroffDefenseSub1Lines = [
   }
 ];
 
-/* ============================================================
-   PETROFF DEFENSE – 3. BC4 SYSTEM (11 VARIATIONS)
-   ============================================================ */
-
 export const petroffDefenseSub2Lines = [
   {
     "id": "petroff-defense-3-bc4-01",
@@ -1590,7 +1587,7 @@ export const petroffDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 4. Nxe5 d5 5. Qf3 Be6",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 4. Nxe5 d5 5. Qf3 Be6 6. Bb3 Qg5 7. Nd3 Nc6",
-    "fullAnnotation": "The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
+    "fullAnnotation": "Grab the e4-pawn and seize the initiative when White goes hunting on f7.",
     "previewFEN": "r3kb1r/ppp2ppp/2n1b3/3p2q1/4n3/1B1N1Q2/PPPP1PPP/RNB1K2R w KQkq - 6 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1602,11 +1599,12 @@ export const petroffDefenseSub2Lines = [
       "6": "4. Nxe5 — Capture on e5 with the knight.",
       "7": "4... d5 — White is threatening f7. We defend and, simultaneously, win a tempo by attacking the bishop.",
       "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "9": "5... Be6 — Develop the bishop to e6, improving piece coordination.",
+      "9": "5... Be6 — White threatens mate on f7 with 5.Qf3 — cover f7 while developing the light-squared bishop cleanly.",
       "10": "6. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "11": "6... Qg5 — Develop the queen to g5, improving piece coordination.",
+      "11": "6... Qg5 — Develop the queen with tempo against the e5-knight, then play 7...Nc6 threatening ...Nd4 with a big lead in development.",
       "12": "7. Nd3 — Place the knight on d3 to consolidate the repertoire position.",
-      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "14": "Grab the e4-pawn and seize the initiative when White goes hunting on f7."
     }
   },
   {
@@ -1886,10 +1884,6 @@ export const petroffDefenseSub2Lines = [
   }
 ];
 
-/* ============================================================
-   PETROFF DEFENSE – SIDELINES & DEVIATIONS (16 VARIATIONS)
-   ============================================================ */
-
 export const petroffDefenseSub3Lines = [
   {
     "id": "petroff-defense-sidelines-01",
@@ -1909,7 +1903,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. dxe5 — Capture on e5 with the d-pawn.",
       "7": "4... d5 — Advance the pawn to d5 to contest central space.",
       "8": "5. exd6 — Capture on d6 with the e-pawn.",
@@ -1942,7 +1936,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. Qe2 — Develop the queen to e2, improving piece coordination.",
       "7": "4... d5 — Advance the pawn to d5 to contest central space.",
       "8": "5. Nxe5 — Capture on e5 with the knight.",
@@ -1963,7 +1957,7 @@ export const petroffDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bd3 d5 5. Nxe5 Nd7",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. Bd3 d5 5. Nxe5 Nd7 6. Nxd7 Bxd7 7. O-O Be7",
-    "fullAnnotation": "The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
+    "fullAnnotation": "Anchor your e4-knight with ...d5, trade cleanly via ...Nd7, and shield the e-file.",
     "previewFEN": "r2qk2r/pppbbppp/8/3p4/3Pn3/3B4/PPP2PPP/RNBQ1RK1 w kq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1971,15 +1965,16 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... d5 — Advance the pawn to d5 to contest central space.",
+      "7": "4... d5 — Reinforce the e4-knight and stake out a solid central foothold.",
       "8": "5. Nxe5 — Capture on e5 with the knight.",
-      "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
+      "9": "5... Nd7 — Develop the queenside knight and challenge White’s active e5-knight at once.",
       "10": "6. Nxd7 — Capture on d7 with the knight.",
       "11": "6... Bxd7 — Capture on d7 with the bishop.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "13": "7... Be7 — After trading knights on d7, develop accurately to e7 — shielding the king along the open e-file before castling.",
+      "14": "Anchor your e4-knight with ...d5, trade cleanly via ...Nd7, and shield the e-file."
     }
   },
   {
@@ -2000,7 +1995,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "7": "4... d5 — Advance the pawn to d5 to contest central space.",
       "8": "5. Bb3 — Develop the bishop to b3, improving piece coordination.",
@@ -2027,9 +2022,9 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... d5 — Advance the pawn to d5 to contest central space.",
+      "7": "4... d5 — Reinforce the e4-knight and stake out a solid central foothold.",
       "8": "5. dxe5 — Capture on e5 with the d-pawn.",
       "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
@@ -2054,11 +2049,11 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... d5 — Advance the pawn to d5 to contest central space.",
+      "7": "4... d5 — Reinforce the e4-knight and stake out a solid central foothold.",
       "8": "5. Nxe5 — Capture on e5 with the knight.",
-      "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
+      "9": "5... Nd7 — Develop the queenside knight and challenge White’s active e5-knight at once.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
       "11": "6... Nxe5 — Capture on e5 with the knight.",
       "12": "7. dxe5 — Capture on e5 with the d-pawn.",
@@ -2085,7 +2080,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. dxe5 — Capture on e5 with the d-pawn.",
       "7": "4... d5 — Advance the pawn to d5 to contest central space.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
@@ -2112,11 +2107,11 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... d5 — Advance the pawn to d5 to contest central space.",
+      "7": "4... d5 — Reinforce the e4-knight and stake out a solid central foothold.",
       "8": "5. Nxe5 — Capture on e5 with the knight.",
-      "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
+      "9": "5... Nd7 — Develop the queenside knight and challenge White’s active e5-knight at once.",
       "10": "6. Nxf7 — Capture on f7 with the knight.",
       "11": "6... Kxf7 — Capture on f7 with the king.",
       "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative.",
@@ -2141,11 +2136,11 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
+      "5": "3... Nxe4 — Capture White’s central pawn immediately while e5 stays protected.",
       "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... d5 — Advance the pawn to d5 to contest central space.",
+      "7": "4... d5 — Reinforce the e4-knight and stake out a solid central foothold.",
       "8": "5. Nxe5 — Capture on e5 with the knight.",
-      "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
+      "9": "5... Nd7 — Develop the queenside knight and challenge White’s active e5-knight at once.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... Nxc3 — Capture on c3 with the knight.",
       "12": "7. bxc3 — Capture on c3 with the b-pawn.",
@@ -2174,7 +2169,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action.",
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... d5 — Advance the pawn to d5 to contest central space.",
       "8": "5. exd5 — Capture on d5 with the e-pawn.",
@@ -2203,7 +2198,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action.",
       "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "7": "4... h6 — Push the pawn to h6 to support your pawn structure.",
       "8": "5. Bxf6 — Capture on f6 with the bishop.",
@@ -2234,7 +2229,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action.",
       "6": "4. Be2 — Develop the bishop to e2, improving piece coordination.",
       "7": "4... d5 — Advance the pawn to d5 to contest central space.",
       "8": "5. exd5 — Capture on d5 with the e-pawn.",
@@ -2261,7 +2256,7 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action.",
       "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "7": "4... h6 — Push the pawn to h6 to support your pawn structure.",
       "8": "5. Bh4 — Develop the bishop to h4, improving piece coordination.",
@@ -2280,7 +2275,7 @@ export const petroffDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. d3 Nc6 4. g3 d5 5. exd5 Nxd5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. d3 Nc6 4. g3 d5 5. exd5 Nxd5 6. Bg2 Bd6 7. O-O O-O",
-    "fullAnnotation": "The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
+    "fullAnnotation": "Defend e5 first, then take over the center with ...d5 and plant a dominant knight there.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2nb4/3np3/8/3P1NP1/PPP2PBP/RNBQ1RK1 w - - 4 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2288,15 +2283,16 @@ export const petroffDefenseSub3Lines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... Nf6 — The Petroff Defense is a rock-solid opening: we play symmetrically and don't create weaknesses in our territory. In most of the lines, we'll have no weaknesses, and our pieces will be developed to comfortable squares, which will make our game plan pretty easy.",
       "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
+      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action.",
       "6": "4. g3 — Push the pawn to g3 to support your pawn structure.",
-      "7": "4... d5 — Advance the pawn to d5 to contest central space.",
+      "7": "4... d5 — Strike in the center immediately once White plays a slow move like 4.g3.",
       "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... Nxd5 — Capture on d5 with the knight.",
+      "9": "5... Nxd5 — Recapture with the knight onto an ideal central outpost.",
       "10": "6. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
+      "11": "6... Bd6 — Gelfand’s practical preference: overprotect e5 so it never drops in tactics, castle short, and enjoy an effortless game.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks."
+      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "14": "Defend e5 first, then take over the center with ...d5 and plant a dominant knight there."
     }
   },
   {

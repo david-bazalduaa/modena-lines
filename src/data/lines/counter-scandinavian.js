@@ -16,7 +16,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "We win the queen.",
     "previewFEN": "2kr1b1r/pppnpppp/5nb1/3P4/1qN3P1/P1N1B2P/1PP2P2/R2QKB1R b KQ - 0 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -61,7 +61,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "We have a huge advantage because of more space and a lead in development.",
     "previewFEN": "r3kb1r/pppn1ppp/1q2pnb1/8/3P1BP1/2N1N2P/PPP2PB1/R2Q1RK1 b kq - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -102,7 +102,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "Black cannot defend the queenside.",
     "previewFEN": "r3kb1r/pppnpppp/6b1/3N4/3P1BP1/7P/PqP2PB1/R2QK2R b KQkq - 0 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -145,7 +145,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "And there are no safe squares left for her majesty.",
     "previewFEN": "r3kb1r/pppnpppp/5nb1/8/1qNP2P1/P1N4P/1PP2P2/R1BQKB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -180,7 +180,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "We enjoy a huge advantage in space and the black queen is in danger. The black position can collapse at any moment.",
     "previewFEN": "rn2k2r/ppp2ppp/q3pn2/7P/1bNPb1P1/2N4R/PPP2P2/R1BQKB2 b Qkq - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -219,7 +219,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qk2r/pp3ppp/2p1pnb1/4N3/3P2PP/2P5/P1P2PB1/R1BQ1RK1 b kq - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -257,7 +257,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qkb1r/pp3ppb/4p1P1/3pN3/3P1B2/P7/1PP2PB1/R2QK2R b KQkq - 0 18",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -307,7 +307,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kbnr/pp2pppp/2p5/q7/3P2b1/2N2N1P/PPP2PP1/R1BQKB1R b KQkq - 0 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -333,7 +333,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r1bq1rk1/1ppn1ppp/p7/3R2N1/2B5/8/PPP1QPPP/2K4R b - - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -373,7 +373,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/pppbbppp/2n5/1B1Q4/5B2/5N2/PPP2PPP/3R1RK1 b - - 2 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -411,7 +411,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kbnr/pp2pppp/2P5/1B3b2/1P6/2N5/1PP2PPP/q1BQK1NR b Kkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -443,7 +443,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/pp2q1pb/2p1Bn2/6P1/3P4/2N5/PPPBQP2/R3K2R b KQkq - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -489,7 +489,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/ppp1pppp/1qn2n2/1NP5/6b1/5N2/PP1B1PPP/R2QKB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -523,7 +523,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qkb1r/pp3ppp/2p1pn2/8/3P4/P1N1BQ1P/1PP2PP1/R3KB1R b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -555,7 +555,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kbnr/pR3ppp/2p1p3/5b2/2BP4/q1N2N2/P1PBQPPP/4K2R b Kkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -589,7 +589,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/pp2pppp/2p2n2/q4b2/2BP4/2N2N2/PPPB1PPP/R2QK2R b KQkq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -617,7 +617,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/ppp1pppp/8/8/3P2n1/5NN1/PPP2PP1/R1BQKB1q b Qkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -649,7 +649,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/ppq3p1/2p1pnpp/8/2BP2PP/2N5/PPPBQP2/R3K2R b KQkq - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -689,7 +689,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/1ppb1ppp/p1n5/3Q2N1/B7/8/PPP2PPP/3R1RK1 b - - 2 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -731,7 +731,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "2kr1b1r/pp1n1ppp/2p1pq2/5bB1/2BP4/5N2/PPP1QPPP/2KR3R b - - 5 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -769,7 +769,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/ppq2ppp/2p3b1/4Pp2/2B3P1/2B5/PPP1Q2P/2KR3R b kq - 1 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -813,7 +813,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "2kr3r/pppn1ppp/1q2pn2/5b2/2BP4/P1B2N2/1PP1QPPP/2KRR3 b - - 6 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -851,7 +851,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/ppqnpppp/2pn4/7P/2NP1BP1/5Q2/PPP2P2/R3KB1R b KQkq - 3 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -893,7 +893,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/p4ppp/1pp1pq2/8/3P4/1Q5P/PPPB1PP1/2KR1B1R b kq - 1 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -931,7 +931,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn3rk1/ppp1bppp/2q1pn2/5b2/N1PP1B2/5N2/PP2BPPP/R2Q1RK1 b - - 5 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -967,7 +967,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/ppN1pppp/2p2n2/1q6/6b1/P4N2/1PPB1PPP/R2QK2R b KQkq - 1 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1003,7 +1003,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/ppq1pppp/2p2nb1/6NP/2BP4/2N5/PPPB1P2/R2QK2R b KQkq - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1041,7 +1041,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/pp2p1pp/2p5/4NN2/3P2nq/8/PPPBQPP1/R3KB2 b Qkq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1081,7 +1081,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/ppp1pppp/5n2/qN1Pn3/6b1/2P1BN2/PP3PPP/R2QKB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1115,7 +1115,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn3k1r/pp3Qpp/2pq1n2/8/2BP2P1/8/PPP2P1P/R3K2R b KQ - 1 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1161,7 +1161,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/ppqnpppp/2p2n2/6P1/2NPb2P/2N4R/PPP2P2/R1BQKB2 b Qkq - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1199,7 +1199,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r4k1r/ppqnR3/2p1Qpp1/8/3P1b2/8/PPP2PPP/R5K1 b - - 1 19",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1251,7 +1251,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/ppq2ppp/4p1b1/3N4/2B3nP/5N2/PPPBQP2/R3K2R b KQkq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1291,7 +1291,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/ppq2ppp/2p1pnb1/4N3/2BP2PP/2N5/PP1BQP2/2R1K2R b Kkq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1331,7 +1331,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2k1bnr/ppp1pppp/8/q2P1b2/Bn6/P1N5/1PP2PPP/R1BQK1NR b KQ - 4 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1361,7 +1361,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r1bq1rk1/ppp1bpp1/4p2p/3n4/3P3P/3B1N2/PPPBQPP1/2KR3R b - - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1401,7 +1401,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/ppq1pppp/2p5/3nN3/3P2PP/7R/PPPBQP2/R3KB2 b Qkq - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1441,7 +1441,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/ppqn1pp1/2p1p1b1/6Np/3P2nP/2NB1Q2/PPPB1P2/2KR3R b kq - 3 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1483,7 +1483,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "2k2b1r/pp3ppp/4p3/8/4Pq2/2B5/PPP1QP1P/1K1R4 b - - 0 19",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1535,7 +1535,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2k2r/pp2bppp/1qp1pnb1/8/2BP3N/2N5/PPPBQPPP/2KRR3 b kq - 9 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1571,7 +1571,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/ppp1bppp/4bn2/3pN1B1/3P4/3B4/PPP1QPPP/2KRR3 b - - 3 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1611,7 +1611,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3k1nr/pp1nbppp/1qp1p3/5b2/2BP4/2N2N2/PPPBQPPP/2KRR3 b kq - 7 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1645,7 +1645,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "We have a nice grip on the center, and we are prepared to go for knight to e5 and pawn to h4 and start launching our attack on the Black King.",
     "previewFEN": "r1bq1rk1/pppnbppp/4pn2/6B1/3P4/2NB1N2/PPP1QPPP/2KR3R b - - 7 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — Our best move is capturing on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1678,7 +1678,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "Later, we can either trap the black bishop by playing pawn to h5 if we get the chance, or trade it with knight takes on g6, followed by queen to d3, with a great position.",
     "previewFEN": "rn1qkb1r/pp3ppp/2p1pnb1/4N3/3P2PP/2N5/PPP2PB1/R1BQK2R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — Our best move is capturing on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1713,7 +1713,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "We have a stable edge, and we can consider castling on either side.",
     "previewFEN": "rn1qkb1r/pp3ppp/2p1pn2/8/3P4/2NBBQ1P/PPP2PP1/R3K2R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — Our best move is capturing on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1746,7 +1746,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "The Black King in the center will be hunted, and we can look to play rook to e1 or rook to d1 to prevent Black from castling, along with developing our bishop to g5.",
     "previewFEN": "r2qkb1r/pppb1ppp/2n5/1B1Q4/8/5N2/PPP2PPP/R1B2RK1 b kq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — Our best move is capturing on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1781,7 +1781,7 @@ export const counterScandinavianMainLines = [
     "fullAnnotation": "All our pawns are defended, and we enjoy a healthy extra pawn. We can continue with simple developing moves like knight to f3, bishop to e2, and castling short.",
     "previewFEN": "r2qk1nr/pQ1n1ppp/3pp3/5b2/3P4/2P5/PP3PPP/R1B1KBNR b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — Our best move is capturing on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1803,10 +1803,6 @@ export const counterScandinavianMainLines = [
   }
 ];
 
-/* ============================================================
-   COUNTER THE SCANDINAVIAN – SIDELINES & GAMBITS (38 VARIATIONS)
-   ============================================================ */
-
 export const counterScandinavianSidelineLines = [
   {
     "id": "counter-scandinavian-sidelines-01",
@@ -1821,7 +1817,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "We're winning as the attack will be decisive. The main threat is bringing the queen to a7.",
     "previewFEN": "2kr1b1r/1pp1pppp/p4nb1/4B3/2q3P1/P1N1Q2P/1PP2PB1/R4RK1 b - - 4 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1851,7 +1847,7 @@ export const counterScandinavianSidelineLines = [
       "27": "14... Qc4 — Develop the queen to c4, improving piece coordination.",
       "28": "15. Be5 — Attack the rook with bishop to e5.",
       "29": "15... Rd8 — Place the rook on d8 to consolidate the repertoire position.",
-      "30": "16. Qe3 — Place the queen on e3 to consolidate the repertoire position.",
+      "30": "16. Qe3 — Play Qe3.",
       "31": "We're winning as the attack will be decisive. The main threat is bringing the queen to a7."
     }
   },
@@ -1868,7 +1864,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "We have sacrificed a pawn, but in positions with opposite-side castling, speed often matters more than material. We're clearly better here as our attack is much faster and Black is still behind in development.",
     "previewFEN": "2kr1b1r/1pp2pp1/p1n2p1p/2qN4/8/1P3QPP/P1P2PB1/R2R2K1 b - - 1 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1913,7 +1909,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "The black king is helpless and we will checkmate it soon.",
     "previewFEN": "r2k1b1r/pp1Bpppp/4P3/3Q4/P4q2/8/1PP2PPP/R3K2R b KQ - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -1960,7 +1956,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "We threaten pawn to g5, winning a piece, and Black has no way to avoid being pushed back everywhere.",
     "previewFEN": "r3kb1r/ppq2ppp/1np1pn2/4N2P/P2Pb1PR/2N5/1PP2P2/R1BQKB2 b Qkq - 2 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2001,7 +1997,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "We're better as the black pieces have difficulties getting out. The knight on d7 has no active squares and the bishop on c8 is blocked by it.",
     "previewFEN": "r1bq1rk1/pp1nppbp/2p2np1/P7/2NP1B2/2N3P1/1PP2PBP/R2QK2R b KQ - 4 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2040,7 +2036,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kbnr/ppp1pppp/8/6Nq/3P4/2N3Rb/PPP1BP2/R1BQK3 b Qkq - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2074,7 +2070,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/pp1nbppp/2p1pnb1/8/2PP1BP1/2N2N1P/PP2QPB1/3R1RK1 b - - 7 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2114,7 +2110,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "2kr1bnr/ppp1pppp/8/q2Pn3/3N4/2N5/PPPB1PPP/R2Q1RK1 b - - 4 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2148,7 +2144,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "2kr1b1r/1pp1pppp/2n3b1/P2q4/1p1P2P1/5NBP/1P3PB1/R2Q1RK1 b - - 0 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2194,7 +2190,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r1bk1bnr/ppp1pppp/2n5/1N6/3P1B2/5B2/PPP2PqP/R2QK1NR b KQ - 1 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2224,7 +2220,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/pbp1bppp/1pn1pn2/8/2PP3P/P1N1BN2/1PQ2PP1/2KR1B1R b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2260,7 +2256,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r4rk1/p4pp1/2pq3p/4p2b/8/3P1N1P/PPP1QPP1/R4RK1 b - - 2 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... c6 — Push the pawn to c6 to support your pawn structure.",
@@ -2304,7 +2300,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qkb1r/p4ppp/2p1pn2/8/3P4/8/PPP1NPPP/RNBQ1RK1 b kq - 1 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2334,7 +2330,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rnb1kb1r/ppp1pppp/5n2/3q4/3P4/2N5/PPP2PPP/R1BQKBNR b KQkq - 1 4",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2356,7 +2352,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1q1rk1/ppp1bppp/4pn2/8/2PP1B2/2NQ1N2/PP3PPP/2KR3R b - - 6 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2390,7 +2386,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/pppnbppp/4pn2/8/2PP1B2/2N2N2/PP2QPPP/R4RK1 b - - 5 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2426,7 +2422,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r1b1kbnr/ppp1pppp/8/1B1P4/5q2/2N5/PPP2PPP/R2QK1NR b KQkq - 1 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2456,7 +2452,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qkb1r/1p3ppp/1np1p3/p7/P2P4/2P3QP/1P3PP1/RNB1KB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2490,7 +2486,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rnq1kb1r/ppp2ppb/1n2p3/4N2P/2PP3P/1QN5/PP3P2/R1B1KB1R b KQkq - 0 12",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2528,7 +2524,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/1ppnpppp/p2q4/3Pn3/3QNBb1/6P1/PPP2PBP/R3K1NR b KQkq - 6 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2562,7 +2558,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r1bq1rk1/ppp1ppbp/1nn3p1/8/2PP4/2N1BN1P/PP2BPP1/R2QK2R b KQ - 6 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2594,7 +2590,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r3kb1r/p2npppp/2B5/8/4nB2/7P/PPP2PP1/R3K2R b KQkq - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2634,7 +2630,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/p4ppp/2pbpn2/7b/2PP4/2N2N1P/PP3PP1/R1BQ1RK1 b - - 2 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2670,7 +2666,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rnR1kb1r/pp1qpppp/5n2/1B6/3P4/8/PPP2PPP/RNBbK1NR b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2698,7 +2694,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r1bk1b1r/pp2pppp/2n5/3N4/8/5N2/PPP2PPP/R1B1KB1R b KQ - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2732,7 +2728,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1q1rk1/ppp1bppp/4pn2/8/2PP1B2/2NQ1N1P/PP3PP1/2KR3R b - - 6 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2768,7 +2764,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn2kb1r/pp2pppp/2p2n2/1N6/3q1B2/5Q1P/PPP2PP1/R3KB1R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2800,7 +2796,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qk2r/pppbbppp/4pn2/8/2PP4/2N2N2/PP2BPPP/R1BQ1RK1 b kq - 3 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2832,7 +2828,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qkb1r/pQp2ppp/4p1b1/2Pn4/3P2P1/5N1P/PP3P2/RNB1KB1R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2866,7 +2862,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1k1b1r/pp3Qpp/2p1p3/1B2q3/4n1PP/4B3/PPP2P2/2KR3R b - - 1 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2908,7 +2904,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rnb1kbnr/ppp1pp1p/6p1/1N6/3P4/2B5/PqP2PPP/R2QKBNR b KQkq - 1 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -2936,7 +2932,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2qkb1r/pQp2ppp/n1n1p3/8/2PP4/P4N2/1P3PPP/RNB1K2R b KQkq - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -2970,7 +2966,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "rn1qk2r/p1p1bppp/1p2p3/3n4/3P4/1Q4PP/PPP2PB1/RNB1K2R b KQkq - 2 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -3002,7 +2998,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "2kr1b1r/p3pppp/2p2n2/q7/3P2b1/2NQ1N2/PPP2PPP/R1B1K2R b KQ - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -3034,7 +3030,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2qkb1r/pppnpppp/5n2/3P1b2/2PP4/8/PP2BPPP/RNBQK1NR b KQkq - 0 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -3060,7 +3056,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r1bqkb1r/1pp1pppp/p4n2/3P4/1nP5/2N2N2/PP3PPP/R1BQKB1R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -3092,7 +3088,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2qk1nr/p3ppbp/p1p3p1/P7/3P1B2/2N2Q1P/1PP2PP1/R3K2R b KQkq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... Qxd5 — Capture on d5 with the queen.",
@@ -3132,7 +3128,7 @@ export const counterScandinavianSidelineLines = [
     "fullAnnotation": "In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
     "previewFEN": "r2q1rk1/pp3pp1/2nb3p/1B2p3/4P1b1/2P2N2/PP3PPP/R1BQ1RK1 b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — Black players usually adopt the Scandinavian Defense to put pressure on our center, and they often want to castle queenside and crush us on the d-file. We have to play actively to make use of the lead in development we get because Black moves the queen twice in the opening.",
       "1": "1... d5 — Advance the pawn to d5 to contest central space.",
       "2": "2. exd5 — In the Scandinavian Defense, Black immediately attacks our center. The disadvantage he accepts is that he either loses time if he recaptures with his queen, or he has to (temporarily) sacrifice a pawn. Capture on d5.",
       "3": "2... c6 — Push the pawn to c6 to support your pawn structure.",

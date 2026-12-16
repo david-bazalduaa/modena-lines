@@ -16,7 +16,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We keep tempting our opponent into playing for a win, hoping he will take too much risk, which will lead to his loss. Otherwise, we are happy here with a draw.",
     "previewFEN": "r1bq4/ppppkp2/2n5/4r3/2n2P1Q/8/PPP3PP/2KR2NR b - - 3 20",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -71,7 +71,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "Black again didn't do anything wrong and played a really accurate game, neutralizing our poisonous opening, so we resort to just taking a perpetual.",
     "previewFEN": "r1bq1k1Q/pppp1p2/2n5/4r3/2n2P2/8/PPP3PP/2KR2NR b - - 5 21",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -128,7 +128,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "In this line Black eventually made a mistake and ended up with a borderline losing position.",
     "previewFEN": "r1bq1k2/pppprp1p/8/8/2Q5/5P2/PPP3PP/2KR2NR b - - 0 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -173,7 +173,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "Heavy pieces on an open file after a sacrificed piece make such a big difference!",
     "previewFEN": "r2qr1k1/ppp2pp1/2np4/2b3P1/4n2Q/P1N5/1PPB1PP1/2KR3R b - - 1 16",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -220,7 +220,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We do not do that much here and yet end up with a beautiful positional advantage. It is a classic example of a \"two results\" position.",
     "previewFEN": "3rr1k1/ppp2ppp/5n2/2b1p3/2B1P1b1/P1N2P2/1PPB2PP/2KR3R b - - 0 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -263,7 +263,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1bq1rk1/ppp1bppp/2np1n2/8/4P2P/2N1Q3/PPPB1PP1/2KR1BNR b - - 0 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -293,7 +293,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1b1k1nr/p1Np1ppp/1p6/2b1n3/4P3/8/PPP2PPP/R1B1KBNR b KQkq - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -309,7 +309,8 @@ export const centerGameSub1Lines = [
       "13": "7... Qe5 — Develop the queen to e5, improving piece coordination.",
       "14": "8. Qxe5+ — Capture on e5 with the queen with check.",
       "15": "8... Nxe5 — Capture on e5 with the knight.",
-      "16": "9. Nxc7+ — Capture on c7 with the knight with check."
+      "16": "9. Nxc7+ — Capture on c7 with the knight with check.",
+      "17": "Club players love 4...b6 and 5...Bc5 to kick the e3-queen. Swing to 6.Qg3 targeting g7: if Black defends with 6...Qf6?, 7.Nd5 hits both queen and c7, and after 7...Qe5 8.Qxe5+ Nxe5 9.Nxc7+ you win a full rook."
     }
   },
   {
@@ -325,7 +326,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r2q1rk1/1pp2pp1/2npbn1p/2b4P/p3P1P1/P1N2P2/1PPB4/2KRQBNR b - - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -335,21 +336,22 @@ export const centerGameSub1Lines = [
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
+      "10": "6. Bd2 — After meeting 4...Bb4+ with 5.Nc3 and seeing 5...d6, stick to the exact same model with 6.Bd2, choosing simplicity over complication before castling long.",
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
       "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. f3 — Push the pawn to f3 to support your pawn structure.",
+      "14": "8. f3 — Once both sides castle on opposite wings, play 8.f3 to prepare your kingside pawn storm while taking control of the g4-square.",
       "15": "8... Be6 — Develop the bishop to e6, improving piece coordination.",
       "16": "9. h4 — Push the pawn to h4 to support your pawn structure.",
       "17": "9... a5 — Push the pawn to a5 to support your pawn structure.",
-      "18": "10. h5 — Push the pawn to h5 to support your pawn structure.",
+      "18": "10. h5 — Black pushes 9...a5 to start a queenside attack, but your kingside attack is faster. Stay undisturbed and keep marching your h-pawn forward to h5.",
       "19": "10... a4 — Push the pawn to a4 to support your pawn structure.",
-      "20": "11. a3 — Push the pawn to a3 to support your pawn structure.",
+      "20": "11. a3 — Black pushes 10...a4 aiming for ...a3 right next to your king. Stop it immediately with 11.a3, kicking the b4-bishop at the same time.",
       "21": "11... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "22": "12. Qe1 — Develop the queen to e1, improving piece coordination.",
       "23": "12... h6 — Push the pawn to h6 to support your pawn structure.",
-      "24": "13. g4 — Push the pawn to g4 to support your pawn structure."
+      "24": "13. g4 — After retreating 12.Qe1 against 11...Bc5, Black stops h6 with 12...h6. Break Black’s kingside defense with the adjacent pawn push 13.g4 for a pleasant attacking edge.",
+      "25": "Castle long on autopilot, control g4 with 8.f3, stop Black’s a-pawn with 11.a3, and break through with 13.g4."
     }
   },
   {
@@ -365,7 +367,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1bq1rk1/pppp1p2/2n2n1p/2b3p1/Q3P3/2N2NB1/PPP2PPP/R3KB1R b KQ - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -397,7 +399,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1b1nrk1/p1pp1ppp/2n5/1Bp1P1B1/8/5N2/PPP3PP/2KR3R b - - 1 14",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -439,7 +441,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r2q1rk1/ppp1bppp/2npbn2/8/4PN2/2N1Q3/PPPB1PPP/2KR1B1R b - - 11 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -471,7 +473,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r2qk1nr/p1p2p1p/1pnpb1p1/1B1N4/4PQ2/5N2/PPP2PPP/R3K2R b KQkq - 3 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -507,7 +509,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r3kb1r/pppbqppp/2np1n2/1B6/4P3/2N1Q2N/PPPB1PPP/2KR3R b kq - 5 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -539,7 +541,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1b2rk1/pp1pbppp/2n4n/2pNP3/5B2/5N1P/PPP2PP1/R3KB1R b KQ - 2 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -575,7 +577,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r3k1nr/pbpp1pBp/1pn5/3N4/4q3/8/P3Q1PP/R3K1NR b KQkq - 1 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -615,7 +617,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1bqr1k1/ppp1bppp/2np1n2/7P/4P3/2N1Q3/PPPB1PP1/2KR1BNR b - - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -647,7 +649,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1b1r1k1/ppp1nppp/2np1q2/5P2/1b2P1P1/2N1Q3/PPPB3P/2KR1BNR b - - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -681,7 +683,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1b1qr1k/ppp1n1b1/2n3p1/6Qp/2B1P3/2B5/PPP2PP1/2KR2NR b - - 1 15",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -695,21 +697,22 @@ export const centerGameSub1Lines = [
       "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
       "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. h4 — Push the pawn to h4 to support your pawn structure.",
+      "14": "8. h4 — Because Black put the knight on e7 rather than f6, it is easier to break open the kingside. After 7.O-O-O O-O, launch the standard pawn push 8.h4 to open the h-file and mate.",
       "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. h5 — Push the pawn to h5 to support your pawn structure.",
+      "16": "9. h5 — Black counterstrikes in the center with the popular 8...d5. Stay swift and go all-in with 9.h5.",
       "17": "9... d4 — Advance the pawn to d4 to contest central space.",
-      "18": "10. Qg3 — Develop the queen to g3, improving piece coordination.",
+      "18": "10. Qg3 — Black forks your queen and knight with 9...d4, playing straight into your hands. Step to g3 and focus purely on checkmate, recapturing 11.Bxc3 after 10...dxc3.",
       "19": "10... dxc3 — Capture on c3 with the d-pawn.",
       "20": "11. Bxc3 — Capture on c3 with the bishop.",
       "21": "11... Qe8 — Develop the queen to e8, improving piece coordination.",
-      "22": "12. hxg6 — Capture on g6 with the h-pawn.",
+      "22": "12. hxg6 — After Black’s queen hides on the awkward square e8 to leave the d-file, open the kingside immediately with 12.hxg6.",
       "23": "12... fxg6 — Capture on g6 with the f-pawn.",
-      "24": "13. Bc4+ — Play bishop to c4 with check, seizing the initiative.",
+      "24": "13. Bc4+ — Recapturing 12...hxg6 would let you stack up on the h-file for quick mate. Against 12...fxg6, bring another piece into the attack with check using 13.Bc4+.",
       "25": "13... Kh8 — Develop the king to h8, improving piece coordination.",
       "26": "14. Qh4 — Develop the queen to h4, improving piece coordination.",
       "27": "14... h5 — Push the pawn to h5 to support your pawn structure.",
-      "28": "15. Qg5 — Place the queen on g5 to consolidate the repertoire position."
+      "28": "15. Qg5 — After 13...Kh8 14.Qh4 forces 14...h5, the finishing move 15.Qg5 threatens unavoidable mate and wins on the spot.",
+      "29": "March h4-h5 against Black’s fianchetto, invite the 9...d4 fork with 10.Qg3, and crash through on the h-file."
     }
   },
   {
@@ -725,7 +728,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r1bqr1k1/pppp1ppp/2n2n2/2b3B1/4PP2/P1N5/1PP1Q1PP/2KR1BNR b - - 0 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -759,7 +762,7 @@ export const centerGameSub1Lines = [
     "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
     "previewFEN": "r3k1nr/ppp2ppp/1bnpbq2/1Q6/4P3/P1N2N2/1PPB1PPP/2KR1B1R b kq - 6 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... exd4 — Capture on d4 with the e-pawn.",
@@ -782,10 +785,6 @@ export const centerGameSub1Lines = [
   }
 ];
 
-/* ============================================================
-   CENTER GAME – 2...NC6 SYSTEM (4 VARIATIONS)
-   ============================================================ */
-
 export const centerGameSub2Lines = [
   {
     "id": "center-game-2-nc6-01",
@@ -800,7 +799,7 @@ export const centerGameSub2Lines = [
     "fullAnnotation": "We end up in a totally winning position up a healthy knight after Black's unfortunate knight move to d4.",
     "previewFEN": "r1bqkbnr/pppp1ppp/8/1B1Pp3/4P3/2P5/PP3PPP/RNBQK1NR b KQkq - 0 5",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -825,7 +824,7 @@ export const centerGameSub2Lines = [
     "fullAnnotation": "This move is not very strong, but it does appear tempting for Black. Especially when driven by an \"avoiding theory\" mindset, this move may occur to our opponents, and the data confirms that. We will go ahead here with the most effective choice, pawn to d5.",
     "previewFEN": "r2qk2r/p2bnpbp/1p1Q1np1/3Pp3/4P3/2N2N2/PP3PPP/R1B1KB1R b KQkq - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -861,7 +860,7 @@ export const centerGameSub2Lines = [
     "fullAnnotation": "This move is not very strong, but it does appear tempting for Black. Especially when driven by an \"avoiding theory\" mindset, this move may occur to our opponents, and the data confirms that. We will go ahead here with the most effective choice, pawn to d5.",
     "previewFEN": "r1b1k2r/pp1p1pp1/8/3nN2p/7P/8/PPP2PP1/R3KB1R b KQkq - 0 13",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -901,7 +900,7 @@ export const centerGameSub2Lines = [
     "fullAnnotation": "This move is not very strong, but it does appear tempting for Black. Especially when driven by an \"avoiding theory\" mindset, this move may occur to our opponents, and the data confirms that. We will go ahead here with the most effective choice, pawn to d5.",
     "previewFEN": "r1bq1rk1/pp1nbppp/3p1n2/3Pp3/6PP/2N1BP2/PPPQ4/2KR1BNR b - - 0 11",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
@@ -926,10 +925,6 @@ export const centerGameSub2Lines = [
   }
 ];
 
-/* ============================================================
-   CENTER GAME – SIDELINES & DEVIATIONS (8 VARIATIONS)
-   ============================================================ */
-
 export const centerGameSub3Lines = [
   {
     "id": "center-game-sidelines-01",
@@ -944,7 +939,7 @@ export const centerGameSub3Lines = [
     "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
     "previewFEN": "rn2kbnr/p3qppp/1pp5/4p3/2B1P3/1QN1B3/PPP2PPP/R3K2R b KQkq - 1 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -976,7 +971,7 @@ export const centerGameSub3Lines = [
     "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
     "previewFEN": "rnbqrbk1/pp3ppp/2pp1n2/8/3NP3/1PN3P1/PBP2PBP/R2Q1RK1 b - - 1 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
@@ -1010,7 +1005,7 @@ export const centerGameSub3Lines = [
     "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
     "previewFEN": "r1bq1rk1/ppp1bppp/2np4/2B1P3/5P2/2N5/PPP1Q1PP/2KR1BNR b - - 0 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1039,10 +1034,10 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 Nf6 3. dxe5 Nxe4 4. Qe2 d5 5. exd6 Bf5",
     "pgn": "1. e4 e5 2. d4 Nf6 3. dxe5 Nxe4 4. Qe2 d5 5. exd6 Bf5 6. Nc3 Bxd6 7. Nxe4",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "Against the mistimed 2...Nf6, capture 3.dxe5 Nxe4 and pin the knight along the e-file with 4.Qe2. Many opponents forget en passant and try 4...d5??, allowing 5.exd6 Bf5 6.Nc3 Bxd6 7.Nxe4, winning a clean piece on move seven.",
     "previewFEN": "rn1qk2r/ppp2ppp/3b4/5b2/4N3/8/PPP1QPPP/R1B1KBNR b KQkq - 0 7",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
@@ -1054,7 +1049,8 @@ export const centerGameSub3Lines = [
       "9": "5... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... Bxd6 — Capture on d6 with the bishop.",
-      "12": "7. Nxe4 — Capture on e4 with the knight."
+      "12": "7. Nxe4 — Capture on e4 with the knight.",
+      "13": "Against the mistimed 2...Nf6, capture 3.dxe5 Nxe4 and pin the knight along the e-file with 4.Qe2. Many opponents forget en passant and try 4...d5??, allowing 5.exd6 Bf5 6.Nc3 Bxd6 7.Nxe4, winning a clean piece on move seven."
     }
   },
   {
@@ -1070,7 +1066,7 @@ export const centerGameSub3Lines = [
     "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
     "previewFEN": "r2k2nr/pppbbppp/2n5/4P3/4pB2/2N5/PPP2PPP/2KR1BNR b - - 7 8",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
@@ -1100,7 +1096,7 @@ export const centerGameSub3Lines = [
     "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
     "previewFEN": "r1bqkb1r/pppp2pp/5p2/4n3/4P3/1B6/PPP2PPP/RNBQ1RK1 b kq - 6 9",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
@@ -1132,7 +1128,7 @@ export const centerGameSub3Lines = [
     "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
     "previewFEN": "rnb1kbnr/pp1p1ppp/2p5/3Nq3/3pPB2/3B4/PPP2PPP/R2QK1NR b KQkq - 1 6",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Qf6 — Develop the queen to f6, improving piece coordination.",
@@ -1158,7 +1154,7 @@ export const centerGameSub3Lines = [
     "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
     "previewFEN": "r1b1k1nr/1pppbppp/2n2q2/6B1/3p4/N2B1N2/PPP2PPP/R2QR1K1 b kq - 4 10",
     "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
+      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
       "1": "1... e5 — Advance the pawn to e5 to contest central space.",
       "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
       "3": "2... Qh4 — Develop the queen to h4, improving piece coordination.",
