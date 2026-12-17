@@ -286,12 +286,29 @@ export function renderDashboard(onSelectCourse, activeColorFilter = 'white', onS
   // Event delegation on grid container: single listener instead of N*2 listeners + instant hover prefetch
   $grid.off('click.courseSelect mouseenter.coursePrefetch touchstart.coursePrefetch');
 
-  $grid.on('mouseenter.coursePrefetch touchstart.coursePrefetch', '.course-card', function () {
+  $grid.on('mouseenter.coursePrefetch', '.course-card', function () {
     const idx = $(this).data('course-index');
     if (idx !== undefined && courseList[idx]) {
       prefetchCourse(courseList[idx]);
     }
   });
+
+  // Use passive touchstart so mobile scrolling is never delayed by non-passive jQuery touch listeners
+  const gridEl = $grid[0];
+  if (gridEl) {
+    if (gridEl._passivePrefetchHandler) {
+      gridEl.removeEventListener('touchstart', gridEl._passivePrefetchHandler);
+    }
+    gridEl._passivePrefetchHandler = (evt) => {
+      const card = evt.target && evt.target.closest ? evt.target.closest('.course-card') : null;
+      if (!card) return;
+      const idx = Number(card.getAttribute('data-course-index'));
+      if (!Number.isNaN(idx) && courseList[idx]) {
+        prefetchCourse(courseList[idx]);
+      }
+    };
+    gridEl.addEventListener('touchstart', gridEl._passivePrefetchHandler, { passive: true });
+  }
 
   $grid.on('click.courseSelect', '.course-card, .view-course-btn', function (e) {
     e.stopPropagation();

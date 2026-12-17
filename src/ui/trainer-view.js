@@ -265,7 +265,7 @@ export class TrainerView {
       return;
     }
 
-    // All lines in this pool/module completed — restart review loop cleanly
+    // All lines in this pool/module completed; restart review loop cleanly
     this.completedInLoop.clear();
     this.initLineQueue();
     if (this.currentMode === 'learn') {
@@ -1747,17 +1747,7 @@ export class TrainerView {
       }
     }
 
-    if (this.currentMode === 'learn' && this.isAllMasteredReviewPass && this.moveIndex === 0) {
-      const bannerHtml = `
-        <div class="module-mastered-banner">
-          <span class="module-mastered-badge">Module Mastered</span>
-          <span>All lines in this chapter are completed! Reviewing line. Switch to <strong>Recall</strong> or <strong>Sharpen</strong> mode for active recall testing.</span>
-        </div>
-      `;
-      $('#commentary-text').html(bannerHtml + stripEmojis(commentary));
-    } else {
-      $('#commentary-text').html(stripEmojis(commentary));
-    }
+    $('#commentary-text').html(stripEmojis(commentary));
 
     const commentaryScroll = document.getElementById('commentary-scroll-container');
     if (commentaryScroll) {

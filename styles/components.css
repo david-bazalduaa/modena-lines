@@ -2318,6 +2318,9 @@ body.modal-open {
 .lc-coach-summary-box {
   max-height: 150px;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  overscroll-behavior: contain;
   padding: 0.75rem 0.9rem;
   border-radius: var(--radius-md, 14px);
   background: var(--bg-surface, #E0E5EC);
