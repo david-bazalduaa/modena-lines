@@ -129,11 +129,11 @@ export class ModeDialogModal {
       ? (totalCount > 0 ? Math.round((learnedCount / totalCount) * 100) : 0)
       : (learnedCount >= 1 ? 100 : 0);
 
-    const title = isArena ? 'Arena Mode Locked' : 'Drill Mode Locked';
-    const subtitle = isArena ? 'Master Survival Challenge' : 'Randomized Blind Recall';
+    const title = isArena ? 'Spar Mode Locked' : 'Sharpen Mode Locked';
+    const subtitle = isArena ? 'Full Chapter Survival' : 'Blind Tactical Streak';
     const message = isArena
-      ? `Complete 100% of all lines in this sub-course to unlock Arena Mode. You have ${remaining} ${remaining === 1 ? 'line' : 'lines'} remaining.`
-      : 'Complete at least 1 line in Learn Mode to unlock Drill Mode and start randomized streak practice.';
+      ? `Complete 100% of all lines in this chapter to unlock Spar Mode. You have ${remaining} ${remaining === 1 ? 'line' : 'lines'} remaining.`
+      : 'Complete at least 1 line in Study Mode to unlock Sharpen Mode and start blind tactical streaks.';
 
     this.open({
       icon: isArena ? 'shield-lock' : 'lock',
@@ -144,7 +144,7 @@ export class ModeDialogModal {
         label: isArena ? `Mastery Progress (${learnedCount}/${totalCount})` : `Unlock Progress (${Math.min(learnedCount, 1)}/1)`,
         percent: pct
       },
-      primaryLabel: 'Go to Learn Mode',
+      primaryLabel: 'Go to Study Mode',
       secondaryLabel: 'Close',
       onPrimary: onGoToLearn,
       onSecondary: null
@@ -152,7 +152,7 @@ export class ModeDialogModal {
   }
 
   /**
-   * Opens a Neumorphic modal when a Drill/Arena survival streak ends.
+   * Opens a Neumorphic modal when a Sharpen/Spar survival streak ends.
    * @param {Object} opts
    * @param {number} opts.finalScore
    * @param {number} [opts.bestStreak=0]
@@ -169,10 +169,10 @@ export class ModeDialogModal {
       icon: 'flame',
       title: 'Streak Ended',
       subtitle,
-      message: 'Your streak has been reset to 0 after that mistake. Ready to jump straight into a fresh survival run or review in Learn Mode?',
+      message: 'Your streak has been reset to 0 after that mistake. Ready to jump straight into a fresh run or review in Study Mode?',
       progress: null,
       primaryLabel: 'Start New Streak',
-      secondaryLabel: 'Back to Learn',
+      secondaryLabel: 'Back to Study',
       onPrimary: onRetry,
       onSecondary: onBackToLearn,
       reopenOnTap: true

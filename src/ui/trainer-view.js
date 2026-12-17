@@ -278,7 +278,7 @@ export class TrainerView {
       this.loadLine(poolLines[0], this.currentMode);
     }
     this.showToast(
-      this.currentMode === 'practice' ? 'Starting fresh practice pass!' : 'Module Mastered! Starting review pass.',
+      this.currentMode === 'practice' ? 'Starting fresh Recall pass!' : 'Chapter Mastered! Starting review pass.',
       'success'
     );
   }
@@ -330,10 +330,10 @@ export class TrainerView {
           this.renderModeDeckPanel();
         }
         const finishMsg = this.currentMode === 'practice'
-          ? "Practice Session Completed! You have practiced all your unlocked repertoire lines."
-          : "Sub-Course Module Mastered! You have completed all repertoire lines in this module.";
+          ? "Recall Session Completed! You have reviewed all your studied repertoire lines."
+          : "Chapter Mastered! You have completed all repertoire lines in this chapter.";
         $('#commentary-text').html(`<strong>${finishMsg}</strong>`);
-        this.showToast(this.currentMode === 'practice' ? "Practice Session Completed!" : "Sub-Course Module Mastered!", 'success');
+        this.showToast(this.currentMode === 'practice' ? "Recall Session Completed!" : "Chapter Mastered!", 'success');
       }
     }, 2000);
   }
@@ -629,10 +629,10 @@ export class TrainerView {
     this.closeModePopover();
 
     const modeLabels = {
-      learn: 'Learn',
-      practice: 'Practice',
-      drill: 'Drill',
-      arena: 'Arena'
+      learn: 'Study',
+      practice: 'Recall',
+      drill: 'Sharpen',
+      arena: 'Spar'
     };
     $('#bottom-mode-label').text(modeLabels[selectedMode] || 'Mode');
     $('#coach-mode-badge').text(modeLabels[selectedMode] || 'Active');
@@ -767,9 +767,9 @@ export class TrainerView {
 
     this.initLineQueue();
 
-    // Synchronize UI labels for default Learn mode
-    $('#bottom-mode-label').text('Learn');
-    $('#coach-mode-badge').text(this.isAllMasteredReviewPass ? 'Review Pass' : 'Active Recall');
+    // Synchronize UI labels for default Study mode
+    $('#bottom-mode-label').text('Study');
+    $('#coach-mode-badge').text(this.isAllMasteredReviewPass ? 'Review Pass' : 'Study');
 
     // Mount and load the initial resolved line FIRST so currentLine is set
     this.loadLine(subCourse.lines[targetIndex], 'learn');
@@ -795,7 +795,7 @@ export class TrainerView {
     const poolLines = this.getActivePoolLines();
 
     if (this.currentMode === 'practice' && poolLines.length === 0) {
-      $select.html('<option value="" disabled selected>No learned lines unlocked</option>');
+      $select.html('<option value="" disabled selected>No studied lines unlocked</option>');
       return;
     }
 
@@ -836,10 +836,10 @@ export class TrainerView {
     }, this.currentMode, true);
 
     const modeLabels = {
-      learn: 'Learn',
-      practice: 'Practice',
-      drill: 'Drill',
-      arena: 'Arena'
+      learn: 'Study',
+      practice: 'Recall',
+      drill: 'Sharpen',
+      arena: 'Spar'
     };
     $('#bottom-mode-label').text(modeLabels[this.currentMode] || 'Mode');
     $('#coach-mode-badge').text(modeLabels[this.currentMode] || 'Active');
@@ -854,21 +854,21 @@ export class TrainerView {
     this.currentLine = null;
     this.rebindBoard('start');
 
-    $('#active-line-category').text('PRACTICE MODE');
-    $('#active-line-title').text('No Learned Lines Available');
-    $('#line-name').text('No Learned Lines Yet');
-    $('#line-eco').text('Practice Mode Locked');
-    $('#line-description').text('Practice Mode is dedicated to perfecting lines you have already discovered in Learn Mode.');
+    $('#active-line-category').text('RECALL MODE');
+    $('#active-line-title').text('No Studied Lines Available');
+    $('#line-name').text('No Studied Lines Yet');
+    $('#line-eco').text('Recall Mode Locked');
+    $('#line-description').text('Recall Mode is dedicated to testing lines you have already completed in Study Mode.');
 
-    $('#turn-indicator').html('<span class="turn-dot white"></span><span>Complete lines in Learn Mode to unlock Practice!</span>');
+    $('#turn-indicator').html('<span class="turn-dot white"></span><span>Complete lines in Study Mode to unlock Recall!</span>');
 
     const emptyStateHtml = `
       <div class="empty-state-card practice-empty-state">
         <span class="empty-state-icon">📖</span>
-        <h4>No Learned Lines Yet</h4>
-        <p>Complete lines in Learn Mode to unlock them for Practice!</p>
+        <h4>No Studied Lines Yet</h4>
+        <p>Complete lines in Study Mode to unlock them for Recall!</p>
         <button id="btn-switch-to-learn" class="card-action-btn primary" style="width: auto; padding: 0.5rem 1.2rem; margin-top: 0.4rem;">
-          Switch to Learn Mode &rarr;
+          Switch to Study Mode &rarr;
         </button>
       </div>
     `;
@@ -895,8 +895,8 @@ export class TrainerView {
     $('#stat-accuracy').text('100%');
     $('#stat-attempts').text('0');
 
-    $('#move-history').html('<span class="empty-history">Practice mode requires at least one completed line in Learn Mode.</span>');
-    $('#line-step-tree').html('<p class="card-body-text" style="font-style: italic;">No learned variations in this sub-course yet.</p>');
+    $('#move-history').html('<span class="empty-history">Recall mode requires at least one completed line in Study Mode.</span>');
+    $('#line-step-tree').html('<p class="card-body-text" style="font-style: italic;">No studied variations in this chapter yet.</p>');
     $('#btn-prev').prop('disabled', true);
     $('#btn-next').prop('disabled', true);
   }
@@ -956,7 +956,7 @@ export class TrainerView {
           const lineUnit = this.streakScore === 1 ? 'Line' : 'Lines';
           this.showToast(`Blind Streak Active! Current Streak: ${this.streakScore} ${lineUnit}`, 'success');
         } else {
-          this.showToast(`Drill started: ${stripEmojis(this.currentLine.name || 'Opening Line')}`, 'success');
+          this.showToast(`Line loaded: ${stripEmojis(this.currentLine.name || 'Opening Line')}`, 'success');
         }
       }
 
@@ -1037,9 +1037,9 @@ export class TrainerView {
       this.drillDeckController.startDeck(activePool, userProgress);
       const progressInfo = this.drillDeckController.getProgressInfo();
       if (progressInfo.isFallback) {
-        this.showToast('Exploration Mode: No mastered lines yet. Shuffling all sub-course lines!', 'warning');
+        this.showToast('Exploration Mode: No mastered lines yet. Shuffling all chapter lines!', 'warning');
       } else if (!this.isMobileViewport()) {
-        this.showToast(`Drill Mode Started • Round 1 (${progressInfo.total} Mastered Lines)`, 'success');
+        this.showToast(`Sharpen Mode Started • Round 1 (${progressInfo.total} Mastered Lines)`, 'success');
       }
     } else {
       const lines = activePool ? (activePool.lines || []) : [];
@@ -1066,7 +1066,7 @@ export class TrainerView {
     if (this.currentMode === 'drill') {
       const drillItem = this.drillDeckController.popNextLine(activePool, userProgress);
       if (!drillItem || !drillItem.line) {
-        this.showToast('No lines available for Drill Mode!', 'error');
+        this.showToast('No lines available for Sharpen Mode!', 'error');
         this.isBlindStreak = false;
         this.currentMode = 'learn';
         this.renderModeDeckPanel();
@@ -1440,7 +1440,7 @@ export class TrainerView {
       const hasNextLine = nextIndex >= 0;
       const modalTitle = hasNextLine
         ? 'Line Mastered!'
-        : (this.currentMode === 'practice' ? 'Practice Complete!' : 'Module Mastered!');
+        : (this.currentMode === 'practice' ? 'Recall Complete!' : 'Chapter Mastered!');
 
       if (this.lineCompletePopupTimer) clearTimeout(this.lineCompletePopupTimer);
       this.lineCompletePopupTimer = setTimeout(() => {
@@ -1453,7 +1453,7 @@ export class TrainerView {
           evalData: this.evalBar ? this.evalBar.lastEval : null,
           accuracy,
           hasNextLine,
-          nextLabel: hasNextLine ? 'Next Line' : (this.currentMode === 'practice' ? 'Practice Again' : 'Review Module'),
+          nextLabel: hasNextLine ? 'Next Line' : (this.currentMode === 'practice' ? 'Recall Again' : 'Review Chapter'),
           onNextLine: () => this.advanceToNextLine(),
           onChangeMode: () => this.openModePopover(),
           onReplay: () => this.resetDrill()
@@ -1588,23 +1588,23 @@ export class TrainerView {
     if (this.isBlindStreak) {
       if (this.currentMode === 'drill') {
         const progressInfo = this.drillDeckController.getProgressInfo();
-        $('#active-line-category').text(`DRILL MODE • ${progressInfo.label}`);
+        $('#active-line-category').text(`SHARPEN MODE • ${progressInfo.label}`);
         $('#active-line-title').text(
           progressInfo.isFallback
             ? 'Exploration Round (0 Mastered Lines)'
             : 'Mastered Deck Shuffle'
         );
         if ($mobileStreakBar.length) {
-          $('#mobile-streak-mode').text(`Drill · R${progressInfo.round} (${progressInfo.index}/${progressInfo.total})`);
+          $('#mobile-streak-mode').text(`Sharpen · R${progressInfo.round} (${progressInfo.index}/${progressInfo.total})`);
           $('#mobile-streak-count').text(`${this.streakScore}`);
           $('#mobile-streak-best').text(`Best ${bestStreak}`);
           $mobileStreakBar.removeClass('hidden');
         }
       } else {
-        $('#active-line-category').text('ARENA MODE');
-        $('#active-line-title').text('Master Survival Challenge');
+        $('#active-line-category').text('SPAR MODE');
+        $('#active-line-title').text('Full Chapter Survival');
         if ($mobileStreakBar.length) {
-          $('#mobile-streak-mode').text('Arena · Survival');
+          $('#mobile-streak-mode').text('Spar · Survival');
           $('#mobile-streak-count').text(`${this.streakScore}`);
           $('#mobile-streak-best').text(`Best ${bestStreak}`);
           $mobileStreakBar.removeClass('hidden');
@@ -1630,8 +1630,8 @@ export class TrainerView {
         });
         $('#stat-lines').text(`${subCompletedCount}/${subCourseLines.length}`);
       } else if (this.currentMode === 'practice') {
-        $('#active-line-category').text('PRACTICE MODE');
-        $('#active-line-title').text(stripEmojis(this.currentLine ? this.currentLine.name : 'Perfect Learned Lines'));
+        $('#active-line-category').text('RECALL MODE');
+        $('#active-line-title').text(stripEmojis(this.currentLine ? this.currentLine.name : 'Recall Studied Lines'));
         
         const learnedLines = this.getLearnedLines();
         const completedLearnedCount = this.completedInLoop.size;
@@ -1730,7 +1730,7 @@ export class TrainerView {
       if (this.currentMode === 'drill') {
         const progressInfo = this.drillDeckController.getProgressInfo();
         if (progressInfo.isFallback) {
-          commentary = `Drilling in <strong>Exploration Mode</strong> (no mastered lines yet). Master lines in Learn Mode to unlock advanced randomized recall!`;
+          commentary = `Sharpening in <strong>Exploration Mode</strong> (no mastered lines yet). Master lines in Study Mode to unlock randomized tactical streaks!`;
         } else {
           commentary = `Round ${progressInfo.round} • Line ${progressInfo.index} of ${progressInfo.total} (Non-repeating shuffle). Complete ${sideLabel} move without mistakes!`;
         }
@@ -1751,7 +1751,7 @@ export class TrainerView {
       const bannerHtml = `
         <div class="module-mastered-banner">
           <span class="module-mastered-badge">Module Mastered</span>
-          <span>All lines in this module are completed! Reviewing line. Switch to <strong>Practice</strong> or <strong>Drill</strong> mode for active recall testing.</span>
+          <span>All lines in this chapter are completed! Reviewing line. Switch to <strong>Recall</strong> or <strong>Sharpen</strong> mode for active recall testing.</span>
         </div>
       `;
       $('#commentary-text').html(bannerHtml + stripEmojis(commentary));
@@ -1777,17 +1777,17 @@ export class TrainerView {
     this.renderStepTree();
 
     const modeLabels = {
-      learn: this.isAllMasteredReviewPass ? 'Review Pass' : 'Active Recall',
-      practice: 'Practice',
-      drill: 'Drill Streak',
-      arena: 'Arena Survival'
+      learn: this.isAllMasteredReviewPass ? 'Review Pass' : 'Study',
+      practice: 'Recall',
+      drill: 'Sharpen Streak',
+      arena: 'Spar Survival'
     };
-    $('#coach-mode-badge').text(modeLabels[this.currentMode] || 'Active Recall');
+    $('#coach-mode-badge').text(modeLabels[this.currentMode] || 'Study');
     const bottomLabels = {
-      learn: 'Learn',
-      practice: 'Practice',
-      drill: 'Drill',
-      arena: 'Arena'
+      learn: 'Study',
+      practice: 'Recall',
+      drill: 'Sharpen',
+      arena: 'Spar'
     };
     $('#bottom-mode-label').text(bottomLabels[this.currentMode] || 'Mode');
 
@@ -1800,7 +1800,7 @@ export class TrainerView {
     $history.empty();
 
     if (this.moveIndex === 0) {
-      $history.html('<span class="empty-history">No moves played yet. Start drilling!</span>');
+      $history.html('<span class="empty-history">No moves played yet. Make the first move!</span>');
       return;
     }
 

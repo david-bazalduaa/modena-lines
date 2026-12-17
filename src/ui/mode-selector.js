@@ -30,43 +30,43 @@ export function renderModeDeck(containerId, course, userProgress, onSelectMode, 
   const defaultBadges = {
     learn: 'Discovered',
     practice: `${learnedCount}/${totalCount}`,
-    drill: isDrillUnlocked ? 'Unlocked' : 'Learn 1 line',
+    drill: isDrillUnlocked ? 'Unlocked' : 'Study 1 line',
     arena: isArenaUnlocked ? 'Unlocked' : 'Need 100%'
   };
 
   const modes = [
     {
       id: 'learn',
-      title: 'Learn',
+      title: 'Study',
       iconSvg: `<svg class="mode-icon-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>`,
-      desc: 'Discover new lines',
+      desc: 'Explore new lines',
       cssClass: 'learn-mode',
       unlocked: true,
       defaultBadge: defaultBadges.learn
     },
     {
       id: 'practice',
-      title: 'Practice',
+      title: 'Recall',
       iconSvg: `<svg class="mode-icon-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>`,
-      desc: 'Perfect learned lines',
+      desc: 'Recall studied lines',
       cssClass: 'practice-mode',
       unlocked: true,
       defaultBadge: defaultBadges.practice
     },
     {
       id: 'drill',
-      title: 'Drill',
+      title: 'Sharpen',
       iconSvg: `<svg class="mode-icon-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg>`,
-      desc: 'Blind streak test',
+      desc: 'Blind tactical streak',
       cssClass: 'drill-mode',
       unlocked: isDrillUnlocked,
       defaultBadge: defaultBadges.drill
     },
     {
       id: 'arena',
-      title: 'Arena',
+      title: 'Spar',
       iconSvg: `<svg class="mode-icon-svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><line x1="9.5" y1="9" x2="14.5" y2="14"></line><line x1="14.5" y1="9" x2="9.5" y2="14"></line></svg>`,
-      desc: 'Master survival',
+      desc: 'Full chapter survival',
       cssClass: 'arena-mode',
       unlocked: isArenaUnlocked,
       defaultBadge: defaultBadges.arena
