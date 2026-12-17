@@ -37,6 +37,7 @@ export function describeEvalAdvantage(evalData) {
 const REOPEN_IGNORE_SELECTOR = [
   '#app-header',
   '#line-complete-overlay',
+  '#mode-dialog-overlay',
   '#mode-popover-overlay',
   '#auth-modal-overlay',
   '#support-modal-overlay',
@@ -94,6 +95,14 @@ export class LineCompleteModal {
     if (!target || typeof target.closest !== 'function') return;
 
     // Only reopen when interacting inside #study-view and NOT on navigation/action controls
+    if (typeof document !== 'undefined') {
+      const modePopover = document.getElementById('mode-popover-overlay');
+      const modeDialog = document.getElementById('mode-dialog-overlay');
+      if ((modePopover && !modePopover.classList.contains('hidden')) ||
+          (modeDialog && !modeDialog.classList.contains('hidden'))) {
+        return;
+      }
+    }
     if (!target.closest('#study-view')) return;
     if (target.closest(REOPEN_IGNORE_SELECTOR)) return;
 
@@ -123,7 +132,8 @@ export class LineCompleteModal {
 
     $('#btn-lc-mode').off('click.lineComplete').on('click.lineComplete', () => {
       const cb = this.callbacks.onChangeMode;
-      this.close();
+      // Preserve payload & tap-to-reopen so canceling Choose Mode does not strand the user on the final move
+      this.dismiss();
       if (typeof cb === 'function') cb();
     });
 
