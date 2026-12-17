@@ -4,253 +4,6 @@
 
 export const centerGameSub1Lines = [
   {
-    "id": "center-game-2-exd4-01",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – Creative perpetual",
-    "shortName": "Creative perpetual",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 Bxc3 9. Bxc3 Nxe4 10. Qf4 Re7 11. Bxg7 Kxg7 12. f3 Nd6 13. Qg5+ Kh8 14. Qf6+ Kg8 15. Qg5+ Kf8 16. Qh6+ Ke8 17. Qxh7 Re5 18. f4 Nxc4 19. Qh8+ Ke7 20. Qh4+",
-    "fullAnnotation": "We keep tempting our opponent into playing for a win, hoping he will take too much risk, which will lead to his loss. Otherwise, we are happy here with a draw.",
-    "previewFEN": "r1bq4/ppppkp2/2n5/4r3/2n2P1Q/8/PPP3PP/2KR2NR b - - 3 20",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — We will now develop the knight to its best square to begin the optimal piece placement. Note that we refrain from developing the other knight just yet, as it is unclear if it will be better on f3 or e2.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Black is pinning our knight and asking some questions of the e4 pawn, but we have a very simple remedy, just bringing the bishop to d2, preparing to castle queenside.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Now it is time to bring our king to safety, and by castling long we make it clear that serious tactical play lies ahead.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. Bc4 — This move is our very pointed line meant to put maximum pressure on Black's kingside and center. By moving the bishop to c4, we take a look at the f7 pawn, which in many cases turns into a serious weakness in Black's camp.",
-      "15": "8... Bxc3 — Capture on c3 with the bishop.",
-      "16": "9. Bxc3 — Now we have no choice but to take Bc3. Note how beautifully pointed the 2 bishops are against the Black kingside.",
-      "17": "9... Nxe4 — Capture on e4 with the knight.",
-      "18": "10. Qf4 — The move queen to f4 now creates a direct threat of checkmate in 2 moves. It turns out it is not easy for Black to parry those threats completely. We have full compensation for the pawn.",
-      "19": "10... Re7 — Develop the rook to e7, improving piece coordination.",
-      "20": "11. Bxg7 — This was Black's best move. Sometimes, when our opponent is playing correctly all the way, we should lower our expectations and take the position into drawish territory. By sacrificing the bishop on g7 now, we still retain some practical attacking value and will be able to capitalize against opponents who will now get too confident and try to push this position for a win.",
-      "21": "11... Kxg7 — Capture on g7 with the king.",
-      "22": "12. f3 — Pawn to f3 kicks the knight out of the central square e4, giving us access to the g5 checking square, which will send the Black king on an unpleasant journey.",
-      "23": "12... Nd6 — Develop the knight to d6, improving piece coordination.",
-      "24": "13. Qg5+ — We now have to resort to perpetual check as Black has played properly all the way and there is too much risk if we try to win this position. We are down the sacrificed bishop on 7 and Black hasn't made a serious error.",
-      "25": "13... Kh8 — Develop the king to h8, improving piece coordination.",
-      "26": "14. Qf6+ — We now have no choice but to keep giving perpetual check. Black has again done everything right, so this is not the time to go all out.",
-      "27": "14... Kg8 — Develop the king to g8, improving piece coordination.",
-      "28": "15. Qg5+ — And again we have to keep going with queen to g5.",
-      "29": "15... Kf8 — Develop the king to f8, improving piece coordination.",
-      "30": "16. Qh6+ — Now Black may be signaling he is playing for a win, so we keep chasing the king.",
-      "31": "16... Ke8 — Develop the king to e8, improving piece coordination.",
-      "32": "17. Qxh7 — The king has escaped the first round of perpetuation, but put itself in serious danger in the process. We are down a piece but have full compensation due to the king's dangerous setup. We snap up the free pawn on h7 now.",
-      "33": "17... Re5 — Develop the rook to e5, improving piece coordination.",
-      "34": "18. f4 — Mate was threatened, so Black creates space for the king. Our opponent is making a serious effort to win the game after all, but we are still in control and begin asking him some unpleasant questions with pawn to f4.",
-      "35": "18... Nxc4 — Capture on c4 with the knight.",
-      "36": "19. Qh8+ — Black still plays correctly and we resort to a second round of perpetual checks.",
-      "37": "19... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "38": "20. Qh4+ — And now the only move we have is queen to h4, giving check.",
-      "39": "We keep tempting our opponent into playing for a win, hoping he will take too much risk, which will lead to his loss. Otherwise, we are happy here with a draw."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-02",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – A creative perpetual",
-    "shortName": "A creative perpetual",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 Bxc3 9. Bxc3 Nxe4 10. Qf4 Re7 11. Bxg7 Kxg7 12. f3 Nd6 13. Qg5+ Kh8 14. Qf6+ Kg8 15. Qg5+ Kf8 16. Qh6+ Ke8 17. Qxh7 Re5 18. f4 Nxc4 19. Qh8+ Ke7 20. Qh4+ Kf8 21. Qh8+",
-    "fullAnnotation": "Black again didn't do anything wrong and played a really accurate game, neutralizing our poisonous opening, so we resort to just taking a perpetual.",
-    "previewFEN": "r1bq1k1Q/pppp1p2/2n5/4r3/2n2P2/8/PPP3PP/2KR2NR b - - 5 21",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — We will now develop the knight to its best square to begin the optimal piece placement. Note that we refrain from developing the other knight just yet, as it is unclear if it will be better on f3 or e2.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Black is pinning our knight and asking some questions of the e4 pawn, but we have a very simple remedy, just bringing the bishop to d2, preparing to castle queenside.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Now it is time to bring our king to safety, and by castling long we make it clear that serious tactical play lies ahead.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. Bc4 — This move is our very pointed line meant to put maximum pressure on Black's kingside and center. By moving the bishop to c4, we take a look at the f7 pawn, which in many cases turns into a serious weakness in Black's camp.",
-      "15": "8... Bxc3 — Capture on c3 with the bishop.",
-      "16": "9. Bxc3 — Now we have no choice but to take Bc3. Note how beautifully pointed the 2 bishops are against the Black kingside.",
-      "17": "9... Nxe4 — Capture on e4 with the knight.",
-      "18": "10. Qf4 — The move queen to f4 now creates a direct threat of checkmate in 2 moves. It turns out it is not easy for Black to parry those threats completely. We have full compensation for the pawn.",
-      "19": "10... Re7 — Develop the rook to e7, improving piece coordination.",
-      "20": "11. Bxg7 — This was Black's best move. Sometimes, when our opponent is playing correctly all the way, we should lower our expectations and take the position into drawish territory. By sacrificing the bishop on g7 now, we still retain some practical attacking value and will be able to capitalize against opponents who will now get too confident and try to push this position for a win.",
-      "21": "11... Kxg7 — Capture on g7 with the king.",
-      "22": "12. f3 — Pawn to f3 kicks the knight out of the central square e4, giving us access to the g5 checking square, which will send the Black king on an unpleasant journey.",
-      "23": "12... Nd6 — Develop the knight to d6, improving piece coordination.",
-      "24": "13. Qg5+ — We now have to resort to perpetual check as Black has played properly all the way and there is too much risk if we try to win this position. We are down the sacrificed bishop on 7 and Black hasn't made a serious error.",
-      "25": "13... Kh8 — Develop the king to h8, improving piece coordination.",
-      "26": "14. Qf6+ — We now have no choice but to keep giving perpetual check. Black has again done everything right, so this is not the time to go all out.",
-      "27": "14... Kg8 — Develop the king to g8, improving piece coordination.",
-      "28": "15. Qg5+ — And again we have to keep going with queen to g5.",
-      "29": "15... Kf8 — Develop the king to f8, improving piece coordination.",
-      "30": "16. Qh6+ — Now Black may be signaling he is playing for a win, so we keep chasing the king.",
-      "31": "16... Ke8 — Develop the king to e8, improving piece coordination.",
-      "32": "17. Qxh7 — The king has escaped the first round of perpetuation, but put itself in serious danger in the process. We are down a piece but have full compensation due to the king's dangerous setup. We snap up the free pawn on h7 now.",
-      "33": "17... Re5 — Develop the rook to e5, improving piece coordination.",
-      "34": "18. f4 — Mate was threatened, so Black creates space for the king. Our opponent is making a serious effort to win the game after all, but we are still in control and begin asking him some unpleasant questions with pawn to f4.",
-      "35": "18... Nxc4 — Capture on c4 with the knight.",
-      "36": "19. Qh8+ — Black still plays correctly and we resort to a second round of perpetual checks.",
-      "37": "19... Ke7 — Develop the king to e7, improving piece coordination.",
-      "38": "20. Qh4+ — And now the only move we have is queen to h4, giving check.",
-      "39": "20... Kf8 — We keep tempting our opponent into playing for a win, hoping he will take too much risk, which will lead to his loss. Otherwise, we are happy here with a draw.",
-      "40": "21. Qh8+ — Black is trying to escape, but we catch the king and force it to repeat moves with queen to h8.",
-      "41": "Black again didn't do anything wrong and played a really accurate game, neutralizing our poisonous opening, so we resort to just taking a perpetual."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-03",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – Consistency in creating threats",
-    "shortName": "Consistency in creating threats",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 Bxc3 9. Bxc3 Nxe4 10. Qf4 Re7 11. Bxg7 Kxg7 12. f3 Ne5 13. Qxe4 Nxc4 14. Qg4+ Kf8 15. Qxc4",
-    "fullAnnotation": "In this line Black eventually made a mistake and ended up with a borderline losing position.",
-    "previewFEN": "r1bq1k2/pppprp1p/8/8/2Q5/5P2/PPP3PP/2KR2NR b - - 0 15",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — We will now develop the knight to its best square to begin the optimal piece placement. Note that we refrain from developing the other knight just yet, as it is unclear if it will be better on f3 or e2.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Black is pinning our knight and asking some questions of the e4 pawn, but we have a very simple remedy, just bringing the bishop to d2, preparing to castle queenside.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Now it is time to bring our king to safety, and by castling long we make it clear that serious tactical play lies ahead.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. Bc4 — This move is our very pointed line meant to put maximum pressure on Black's kingside and center. By moving the bishop to c4, we take a look at the f7 pawn, which in many cases turns into a serious weakness in Black's camp.",
-      "15": "8... Bxc3 — Capture on c3 with the bishop.",
-      "16": "9. Bxc3 — Now we have no choice but to take Bc3. Note how beautifully pointed the 2 bishops are against the Black kingside.",
-      "17": "9... Nxe4 — Capture on e4 with the knight.",
-      "18": "10. Qf4 — The move queen to f4 now creates a direct threat of checkmate in 2 moves. It turns out it is not easy for Black to parry those threats completely. We have full compensation for the pawn.",
-      "19": "10... Re7 — Develop the rook to e7, improving piece coordination.",
-      "20": "11. Bxg7 — This was Black's best move. Sometimes, when our opponent is playing correctly all the way, we should lower our expectations and take the position into drawish territory. By sacrificing the bishop on g7 now, we still retain some practical attacking value and will be able to capitalize against opponents who will now get too confident and try to push this position for a win.",
-      "21": "11... Kxg7 — Capture on g7 with the king.",
-      "22": "12. f3 — Pawn to f3 kicks the knight out of the central square e4, giving us access to the g5 checking square, which will send the Black king on an unpleasant journey.",
-      "23": "12... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "24": "13. Qxe4 — An annoying-looking move, which kicks our bishop and brings the other knight to the defense against our attack. We simply take the other knight, defend the bishop, and brace for an extended offensive against the Black king.",
-      "25": "13... Nxc4 — Capture on c4 with the knight.",
-      "26": "14. Qg4+ — Now we will first give a cautious check to ask the Black king where it wants to settle, and act accordingly afterwards. So let's play queen to g4, giving check, here.",
-      "27": "14... Kf8 — Place the king on f8 to consolidate the repertoire position.",
-      "28": "15. Qxc4 — After this retreat, the h7 pawn will be undefended and we will try to take advantage of that. Mainly, the difference in king safety here gives us a nice edge.",
-      "29": "In this line Black eventually made a mistake and ended up with a borderline losing position."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-04",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – Open file taken",
-    "shortName": "Open file taken",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 d6 9. Nf3 Be6 10. Bxe6 Rxe6 11. Ng5 Re8 12. a3 Bc5 13. Qg3 h6 14. h4 hxg5 15. hxg5 Nxe4 16. Qh4",
-    "fullAnnotation": "Heavy pieces on an open file after a sacrificed piece make such a big difference!",
-    "previewFEN": "r2qr1k1/ppp2pp1/2np4/2b3P1/4n2Q/P1N5/1PPB1PP1/2KR3R b - - 1 16",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — We will now develop the knight to its best square to begin the optimal piece placement. Note that we refrain from developing the other knight just yet, as it is unclear if it will be better on f3 or e2.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Black is pinning our knight and asking some questions of the e4 pawn, but we have a very simple remedy, just bringing the bishop to d2, preparing to castle queenside.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Now it is time to bring our king to safety, and by castling long we make it clear that serious tactical play lies ahead.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. Bc4 — This move is our very pointed line meant to put maximum pressure on Black's kingside and center. By moving the bishop to c4, we take a look at the f7 pawn, which in many cases turns into a serious weakness in Black's camp.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Nf3 — This move prepares to develop Black's bishop to e6, to interfere with our powerful bishop on c4. We simply bring our knight into action, looking at the square g5. So knight to f3 now.",
-      "17": "9... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "18": "10. Bxe6 — Black is determined to trade our strong light-squared bishop, and we do not mind here; we simply snap on e6.",
-      "19": "10... Rxe6 — Capture on e6 with the rook.",
-      "20": "11. Ng5 — This is much better than taking with the pawn, as we would then have ideas of striking with pawn to e5. Now we simply kick the rook with knight to g5.",
-      "21": "11... Re8 — Develop the rook to e8, improving piece coordination.",
-      "22": "12. a3 — The rook politely goes back, and we ask the black bishop what it's up to with pawn to a3.",
-      "23": "12... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "24": "13. Qg3 — The bishop kicks our queen, so we place it on the nice square g3, opposite the black king. We will be launching an attack any second now.",
-      "25": "13... h6 — Push the pawn to h6 to support your pawn structure.",
-      "26": "14. h4 — Black is hoping to get our powerful knight away from the kingside, or at least off the unpleasant g5 square. But we will have none of that and simply support the knight with pawn to h4, hoping to open the h-file at some point.",
-      "27": "14... hxg5 — Capture on g5 with the h-pawn.",
-      "28": "15. hxg5 — This is actually a massive mistake from Black, and it is useful to see how we exploit it. We first recapture with hg5, opening the h-file.",
-      "29": "15... Nxe4 — Capture on e4 with the knight.",
-      "30": "16. Qh4 — Black is panicking at this point and he knows what's coming. We place our queen on h4 with the clear intention of mating on h8.",
-      "31": "Heavy pieces on an open file after a sacrificed piece make such a big difference!"
-    }
-  },
-  {
-    "id": "center-game-2-exd4-05",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – Subtle but permanent edge",
-    "shortName": "Subtle but permanent edge",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 d6 9. Nf3 Bg4 10. a3 Bc5 11. Qd3 Ne5 12. Nxe5 dxe5 13. Qxd8 Raxd8 14. f3",
-    "fullAnnotation": "We do not do that much here and yet end up with a beautiful positional advantage. It is a classic example of a \"two results\" position.",
-    "previewFEN": "3rr1k1/ppp2ppp/5n2/2b1p3/2B1P1b1/P1N2P2/1PPB2PP/2KR3R b - - 0 14",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — We will now develop the knight to its best square to begin the optimal piece placement. Note that we refrain from developing the other knight just yet, as it is unclear if it will be better on f3 or e2.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Black is pinning our knight and asking some questions of the e4 pawn, but we have a very simple remedy, just bringing the bishop to d2, preparing to castle queenside.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Now it is time to bring our king to safety, and by castling long we make it clear that serious tactical play lies ahead.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. Bc4 — This move is our very pointed line meant to put maximum pressure on Black's kingside and center. By moving the bishop to c4, we take a look at the f7 pawn, which in many cases turns into a serious weakness in Black's camp.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Nf3 — This move prepares to develop Black's bishop to e6, to interfere with our powerful bishop on c4. We simply bring our knight into action, looking at the square g5. So knight to f3 now.",
-      "17": "9... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "18": "10. a3 — This is another natural move for Black; he is pinning our knight and developing the bishop. We will now chase the other bishop by playing pawn to a3, trying to put more pressure on Black's position.",
-      "19": "10... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "20": "11. Qd3 — This is the most natural move; the bishop is kicking our queen. We will move over to d3 now with the queen, inviting Black to capture the poisoned f2 pawn. If Black were to do that, we would play rook to f1, followed by bishop to g5, putting very unpleasant pressure on the kingside.",
-      "21": "11... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "22": "12. Nxe5 — This is the most popular move here for Black, and we will take this opportunity to achieve a slight but permanent advantage in a simplified position by first capturing on e5.",
-      "23": "12... dxe5 — Capture on e5 with the d-pawn.",
-      "24": "13. Qxd8 — The better capture for Black. If he were to take with the rook instead, then pawn to f3 would first kick the black bishop off g4, and then we would follow up with pawn to f4, kicking the rook, with a very dangerous initiative to follow. Now we simply snap off the queen on d8 and go into a better endgame.",
-      "25": "13... Raxd8 — Capture on d8 with the rook.",
-      "26": "14. f3 — Now we need to make the strategic move, pawn to f3, fixing our central and kingside pawn structure. We have a healthy slight positional advantage due to better piece placement. Notably, the Black knight on f6 is dominated by our pawn chain.",
-      "27": "We do not do that much here and yet end up with a beautiful positional advantage. It is a classic example of a \"two results\" position."
-    }
-  },
-  {
     "id": "center-game-2-exd4-06",
     "courseId": "center-game",
     "subCourseId": "center-game-2-exd4",
@@ -260,7 +13,7 @@ export const centerGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 d6 5. Nc3 Nf6",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 d6 5. Nc3 Nf6 6. Bd2 Be7 7. O-O-O O-O 8. h4",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
+    "fullAnnotation": "8. h4 claims key space on h4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/ppp1bppp/2np1n2/8/4P2P/2N1Q3/PPPB1PP1/2KR1BNR b - - 0 8",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -277,7 +30,8 @@ export const centerGameSub1Lines = [
       "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
       "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. h4 — Push the pawn to h4 to support your pawn structure."
+      "14": "8. h4 — Push the pawn to h4 to support your pawn structure.",
+      "15": "8. h4 claims key space on h4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -314,47 +68,6 @@ export const centerGameSub1Lines = [
     }
   },
   {
-    "id": "center-game-2-exd4-08",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – 4. Qe3 Bb4+ 5. Nc3 Line (8)",
-    "shortName": "4. Qe3 Bb4+ 5. Nc3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Bb4+ 5. Nc3 d6",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Bb4+ 5. Nc3 d6 6. Bd2 Nf6 7. O-O-O O-O 8. f3 Be6 9. h4 a5 10. h5 a4 11. a3 Bc5 12. Qe1 h6 13. g4",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-    "previewFEN": "r2q1rk1/1pp2pp1/2npbn1p/2b4P/p3P1P1/P1N2P2/1PPB4/2KRQBNR b - - 0 13",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Bd2 — After meeting 4...Bb4+ with 5.Nc3 and seeing 5...d6, stick to the exact same model with 6.Bd2, choosing simplicity over complication before castling long.",
-      "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. f3 — Once both sides castle on opposite wings, play 8.f3 to prepare your kingside pawn storm while taking control of the g4-square.",
-      "15": "8... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "16": "9. h4 — Push the pawn to h4 to support your pawn structure.",
-      "17": "9... a5 — Push the pawn to a5 to support your pawn structure.",
-      "18": "10. h5 — Black pushes 9...a5 to start a queenside attack, but your kingside attack is faster. Stay undisturbed and keep marching your h-pawn forward to h5.",
-      "19": "10... a4 — Push the pawn to a4 to support your pawn structure.",
-      "20": "11. a3 — Black pushes 10...a4 aiming for ...a3 right next to your king. Stop it immediately with 11.a3, kicking the b4-bishop at the same time.",
-      "21": "11... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "22": "12. Qe1 — Develop the queen to e1, improving piece coordination.",
-      "23": "12... h6 — Push the pawn to h6 to support your pawn structure.",
-      "24": "13. g4 — After retreating 12.Qe1 against 11...Bc5, Black stops h6 with 12...h6. Break Black’s kingside defense with the adjacent pawn push 13.g4 for a pleasant attacking edge.",
-      "25": "Castle long on autopilot, control g4 with 8.f3, stop Black’s a-pawn with 11.a3, and break through with 13.g4."
-    }
-  },
-  {
     "id": "center-game-2-exd4-09",
     "courseId": "center-game",
     "subCourseId": "center-game-2-exd4",
@@ -364,7 +77,7 @@ export const centerGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nf6 4. Nf3 Nc6 5. Qa4 Bc5",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nf6 4. Nf3 Nc6 5. Qa4 Bc5 6. Nc3 O-O 7. Bg5 h6 8. Bh4 g5 9. Bg3",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
+    "fullAnnotation": "9. Bg3 places the bishop on an active diagonal from g3. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/pppp1p2/2n2n1p/2b3p1/Q3P3/2N2NB1/PPP2PPP/R3KB1R b KQ - 1 9",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -383,49 +96,8 @@ export const centerGameSub1Lines = [
       "13": "7... h6 — Push the pawn to h6 to support your pawn structure.",
       "14": "8. Bh4 — Develop the bishop to h4, improving piece coordination.",
       "15": "8... g5 — Push the pawn to g5 to support your pawn structure.",
-      "16": "9. Bg3 — Place the bishop on g3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-10",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – 5. Nc3 b6 6. e5 Line (10)",
-    "shortName": "5. Nc3 b6 6. e5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 b6",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 b6 6. e5 Bc5 7. Qg5 Qe7 8. Bf4 O-O 9. O-O-O Ne8 10. Nf3 Qxg5 11. Bxg5 Bxf2 12. Ne4 Bc5 13. Nxc5 bxc5 14. Bb5",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-    "previewFEN": "r1b1nrk1/p1pp1ppp/2n5/1Bp1P1B1/8/5N2/PPP3PP/2KR3R b - - 1 14",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — We will now develop the knight to its best square to begin the optimal piece placement. Note that we refrain from developing the other knight just yet, as it is unclear if it will be better on f3 or e2.",
-      "9": "5... b6 — Push the pawn to b6 to support your pawn structure.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. Qg5 — Develop the queen to g5, improving piece coordination.",
-      "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "14": "8. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. O-O-O — Castle queenside to activate the rook along the central file.",
-      "17": "9... Ne8 — Develop the knight to e8, improving piece coordination.",
-      "18": "10. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "19": "10... Qxg5 — Capture on g5 with the queen.",
-      "20": "11. Bxg5 — Capture on g5 with the bishop.",
-      "21": "11... Bxf2 — Capture on f2 with the bishop.",
-      "22": "12. Ne4 — Develop the knight to e4, improving piece coordination.",
-      "23": "12... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "24": "13. Nxc5 — Capture on c5 with the knight.",
-      "25": "13... bxc5 — Capture on c5 with the b-pawn.",
-      "26": "14. Bb5 — Place the bishop on b5 to consolidate the repertoire position."
+      "16": "9. Bg3 — Place the bishop on g3 to consolidate the repertoire position.",
+      "17": "9. Bg3 places the bishop on an active diagonal from g3. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -438,7 +110,7 @@ export const centerGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 d6 4. Nc3 Nc6 5. Qe3 Nf6",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 d6 4. Nc3 Nc6 5. Qe3 Nf6 6. Bd2 Be6 7. O-O-O Be7 8. Nh3 O-O 9. Nf4",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
+    "fullAnnotation": "9. Nf4 puts immediate pressure on Black's bishop on e6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2q1rk1/ppp1bppp/2npbn2/8/4PN2/2N1Q3/PPPB1PPP/2KR1B1R b - - 11 9",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -457,7 +129,8 @@ export const centerGameSub1Lines = [
       "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
       "14": "8. Nh3 — Develop the knight to h3, improving piece coordination.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Nf4 — Place the knight on f4 to consolidate the repertoire position."
+      "16": "9. Nf4 — Place the knight on f4 to consolidate the repertoire position.",
+      "17": "9. Nf4 puts immediate pressure on Black's bishop on e6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -470,7 +143,7 @@ export const centerGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 b6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 b6 5. Nc3 Bc5 6. Qg3 g6 7. Nd5 Bd6 8. Bf4 Bxf4 9. Qxf4 d6 10. Nf3 Be6 11. Bb5",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
+    "fullAnnotation": "11. Bb5 puts immediate pressure on Black's knight on c6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qk1nr/p1p2p1p/1pnpb1p1/1B1N4/4PQ2/5N2/PPP2PPP/R3K2R b KQkq - 3 11",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -493,7 +166,8 @@ export const centerGameSub1Lines = [
       "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
       "18": "10. Nf3 — Develop the knight to f3, improving piece coordination.",
       "19": "10... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "20": "11. Bb5 — Place the bishop on b5 to consolidate the repertoire position."
+      "20": "11. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
+      "21": "11. Bb5 puts immediate pressure on Black's knight on c6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -506,7 +180,7 @@ export const centerGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Qe7 5. Nc3 Nf6",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Qe7 5. Nc3 Nf6 6. Bd2 d6 7. O-O-O Be6 8. Bb5 Bd7 9. Nh3",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
+    "fullAnnotation": "9. Nh3 develops the knight flexibly to h3 eyeing key central squares, backed by king safety on c1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r3kb1r/pppbqppp/2np1n2/1B6/4P3/2N1Q2N/PPPB1PPP/2KR3R b kq - 5 9",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -525,7 +199,8 @@ export const centerGameSub1Lines = [
       "13": "7... Be6 — Develop the bishop to e6, improving piece coordination.",
       "14": "8. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "15": "8... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
-      "16": "9. Nh3 — Place the knight on h3 to consolidate the repertoire position."
+      "16": "9. Nh3 — Place the knight on h3 to consolidate the repertoire position.",
+      "17": "9. Nh3 develops the knight flexibly to h3 eyeing key central squares, backed by king safety on c1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -538,7 +213,7 @@ export const centerGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 c5 4. Qe5+ Qe7 5. Qxe7+ Bxe7",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 c5 4. Qe5+ Qe7 5. Qxe7+ Bxe7 6. Nc3 Nf6 7. e5 Ng4 8. Nf3 Nc6 9. Bf4 O-O 10. h3 Nh6 11. Nd5",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
+    "fullAnnotation": "11. Nd5 puts immediate pressure on Black's bishop on e7, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b2rk1/pp1pbppp/2n4n/2pNP3/5B2/5N1P/PPP2PP1/R3KB1R b KQ - 2 11",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -561,158 +236,8 @@ export const centerGameSub1Lines = [
       "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
       "18": "10. h3 — Push the pawn to h3 to support your pawn structure.",
       "19": "10... Nh6 — Place the knight on h6 to consolidate the repertoire position.",
-      "20": "11. Nd5 — Place the knight on d5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-15",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – 5. Nc3 Bb7 6. Bd2 Line (15)",
-    "shortName": "5. Nc3 Bb7 6. Bd2 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 b6 5. Nc3 Bb7",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 b6 5. Nc3 Bb7 6. Bd2 Bc5 7. Qg3 Qf6 8. Nd5 Qxb2 9. Bc3 Qxc2 10. Bd3 Bxf2+ 11. Qxf2 Qxd3 12. Bxg7 Qxe4+ 13. Qe2",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-    "previewFEN": "r3k1nr/pbpp1pBp/1pn5/3N4/4q3/8/P3Q1PP/R3K1NR b KQkq - 1 13",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... b6 — Push the pawn to b6 to support your pawn structure.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. Qg3 — Develop the queen to g3, improving piece coordination.",
-      "13": "7... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "14": "8. Nd5 — Develop the knight to d5, improving piece coordination.",
-      "15": "8... Qxb2 — Capture on b2 with the queen.",
-      "16": "9. Bc3 — Develop the bishop to c3, improving piece coordination.",
-      "17": "9... Qxc2 — Capture on c2 with the queen.",
-      "18": "10. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "19": "10... Bxf2+ — Capture on f2 with the bishop with check.",
-      "20": "11. Qxf2 — Capture on f2 with the queen.",
-      "21": "11... Qxd3 — Capture on d3 with the queen.",
-      "22": "12. Bxg7 — Capture on g7 with the bishop.",
-      "23": "12... Qxe4+ — Capture on e4 with the queen with check.",
-      "24": "13. Qe2 — Place the queen on e2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-16",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – 4. Qe3 Be7 5. Nc3 Line (16)",
-    "shortName": "4. Qe3 Be7 5. Nc3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Be7 5. Nc3 Nf6",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Be7 5. Nc3 Nf6 6. Bd2 O-O 7. O-O-O d6 8. h4 Re8 9. h5",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-    "previewFEN": "r1bqr1k1/ppp1bppp/2np1n2/7P/4P3/2N1Q3/PPPB1PP1/2KR1BNR b - - 0 9",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. h4 — Push the pawn to h4 to support your pawn structure.",
-      "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position.",
-      "16": "9. h5 — Push the pawn to h5 to support your pawn structure."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-17",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – 4. Qe3 Qf6 5. Nc3 Line (17)",
-    "shortName": "4. Qe3 Qf6 5. Nc3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Qf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Qf6 5. Nc3 Bb4 6. Bd2 Nge7 7. O-O-O O-O 8. f4 d6 9. f5 Re8 10. g4",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-    "previewFEN": "r1b1r1k1/ppp1nppp/2np1q2/5P2/1b2P1P1/2N1Q3/PPPB3P/2KR1BNR b - - 0 10",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. f4 — Push the pawn to f4 to support your pawn structure.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. f5 — Push the pawn to f5 to support your pawn structure.",
-      "17": "9... Re8 — Place the rook on e8 to consolidate the repertoire position.",
-      "18": "10. g4 — Push the pawn to g4 to support your pawn structure."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-18",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – 4. Qe3 g6 5. Nc3 Line (18)",
-    "shortName": "4. Qe3 g6 5. Nc3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 g6 5. Nc3 Bg7",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 g6 5. Nc3 Bg7 6. Bd2 Nge7 7. O-O-O O-O 8. h4 d5 9. h5 d4 10. Qg3 dxc3 11. Bxc3 Qe8 12. hxg6 fxg6 13. Bc4+ Kh8 14. Qh4 h5 15. Qg5",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-    "previewFEN": "r1b1qr1k/ppp1n1b1/2n3p1/6Qp/2B1P3/2B5/PPP2PP1/2KR2NR b - - 1 15",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Our queen is under attack and we bring it to the somewhat counterintuitive square e3, where it is difficult for Black to attack it, and easy for us to reroute to some dangerous squares like 3 later on.",
-      "7": "4... g6 — Push the pawn to g6 to support your pawn structure.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. h4 — Because Black put the knight on e7 rather than f6, it is easier to break open the kingside. After 7.O-O-O O-O, launch the standard pawn push 8.h4 to open the h-file and mate.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. h5 — Black counterstrikes in the center with the popular 8...d5. Stay swift and go all-in with 9.h5.",
-      "17": "9... d4 — Advance the pawn to d4 to contest central space.",
-      "18": "10. Qg3 — Black forks your queen and knight with 9...d4, playing straight into your hands. Step to g3 and focus purely on checkmate, recapturing 11.Bxc3 after 10...dxc3.",
-      "19": "10... dxc3 — Capture on c3 with the d-pawn.",
-      "20": "11. Bxc3 — Capture on c3 with the bishop.",
-      "21": "11... Qe8 — Develop the queen to e8, improving piece coordination.",
-      "22": "12. hxg6 — After Black’s queen hides on the awkward square e8 to leave the d-file, open the kingside immediately with 12.hxg6.",
-      "23": "12... fxg6 — Capture on g6 with the f-pawn.",
-      "24": "13. Bc4+ — Recapturing 12...hxg6 would let you stack up on the h-file for quick mate. Against 12...fxg6, bring another piece into the attack with check using 13.Bc4+.",
-      "25": "13... Kh8 — Develop the king to h8, improving piece coordination.",
-      "26": "14. Qh4 — Develop the queen to h4, improving piece coordination.",
-      "27": "14... h5 — Push the pawn to h5 to support your pawn structure.",
-      "28": "15. Qg5 — After 13...Kh8 14.Qh4 forces 14...h5, the finishing move 15.Qg5 threatens unavoidable mate and wins on the spot.",
-      "29": "March h4-h5 against Black’s fianchetto, invite the 9...d4 fork with 10.Qg3, and crash through on the h-file."
+      "20": "11. Nd5 — Place the knight on d5 to consolidate the repertoire position.",
+      "21": "11. Nd5 puts immediate pressure on Black's bishop on e7, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -725,7 +250,7 @@ export const centerGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nb4 5. Qe2 Nf6",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nb4 5. Qe2 Nf6 6. a3 Nc6 7. Nc3 Bc5 8. Bg5 O-O 9. O-O-O Re8 10. f4",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
+    "fullAnnotation": "10. f4 claims key space on f4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqr1k1/pppp1ppp/2n2n2/2b3B1/4PP2/P1N5/1PP1Q1PP/2KR1BNR b - - 0 10",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -746,41 +271,8 @@ export const centerGameSub1Lines = [
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
       "16": "9. O-O-O — Castle queenside to activate the rook along the central file.",
       "17": "9... Re8 — Place the rook on e8 to consolidate the repertoire position.",
-      "18": "10. f4 — Push the pawn to f4 to support your pawn structure."
-    }
-  },
-  {
-    "id": "center-game-2-exd4-20",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-exd4",
-    "side": "white",
-    "name": "Center Game (2...exd4) – 3. Qxd4 Qf6 4. Qc4 Line (20)",
-    "shortName": "3. Qxd4 Qf6 4. Qc4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Qf6 4. Qc4 Nc6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Qf6 4. Qc4 Nc6 5. Nc3 Bb4 6. Bd2 d6 7. a3 Be6 8. Qb5 Bc5 9. Nf3 Bb6 10. O-O-O",
-    "fullAnnotation": "We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-    "previewFEN": "r3k1nr/ppp2ppp/1bnpbq2/1Q6/4P3/P1N2N2/1PPB1PPP/2KR1B1R b kq - 6 10",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — We will now just recapture the pawn with the queen. The position is open and our focus is to dominate the sensitive squares around the center and kingside to launch a very unpleasant pressurizing attack against the Black king.",
-      "5": "3... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "6": "4. Qc4 — Develop the queen to c4, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "14": "8. Qb5 — Develop the queen to b5, improving piece coordination.",
-      "15": "8... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "17": "9... Bb6 — Place the bishop on b6 to consolidate the repertoire position.",
-      "18": "10. O-O-O — Castle queenside to activate the rook along the central file."
+      "18": "10. f4 — Push the pawn to f4 to support your pawn structure.",
+      "19": "10. f4 claims key space on f4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];
@@ -821,7 +313,7 @@ export const centerGameSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. d4 Nc6 3. d5 Nce7 4. Nf3 d6 5. c4 Nf6",
     "pgn": "1. e4 e5 2. d4 Nc6 3. d5 Nce7 4. Nf3 d6 5. c4 Nf6 6. Nc3 g6 7. c5 Bg7 8. cxd6 cxd6 9. Qa4+ Bd7 10. Qb4 b6 11. Qxd6",
-    "fullAnnotation": "This move is not very strong, but it does appear tempting for Black. Especially when driven by an \"avoiding theory\" mindset, this move may occur to our opponents, and the data confirms that. We will go ahead here with the most effective choice, pawn to d5.",
+    "fullAnnotation": "11. Qxd6 lands a devastating queen fork against Black's knight on e7 and knight on f6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r2qk2r/p2bnpbp/1p1Q1np1/3Pp3/4P3/2N2N2/PP3PPP/R1B1KB1R b KQkq - 0 11",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -844,47 +336,8 @@ export const centerGameSub2Lines = [
       "17": "9... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "18": "10. Qb4 — Develop the queen to b4, improving piece coordination.",
       "19": "10... b6 — Push the pawn to b6 to support your pawn structure.",
-      "20": "11. Qxd6 — Capture on d6 with the queen."
-    }
-  },
-  {
-    "id": "center-game-2-nc6-03",
-    "courseId": "center-game",
-    "subCourseId": "center-game-2-nc6",
-    "side": "white",
-    "name": "Center Game (2...Nc6) – 4. Nf3 Ng6 5. h4 Line (3)",
-    "shortName": "4. Nf3 Ng6 5. h4 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. d4 Nc6 3. d5 Nce7 4. Nf3 Ng6 5. h4 h5",
-    "pgn": "1. e4 e5 2. d4 Nc6 3. d5 Nce7 4. Nf3 Ng6 5. h4 h5 6. Nc3 Nf6 7. Bg5 Bb4 8. Qd3 Bxc3+ 9. Qxc3 Nxe4 10. Bxd8 Nxc3 11. Bxc7 Nxd5 12. Bxe5 Nxe5 13. Nxe5",
-    "fullAnnotation": "This move is not very strong, but it does appear tempting for Black. Especially when driven by an \"avoiding theory\" mindset, this move may occur to our opponents, and the data confirms that. We will go ahead here with the most effective choice, pawn to d5.",
-    "previewFEN": "r1b1k2r/pp1p1pp1/8/3nN2p/7P/8/PPP2PP1/R3KB1R b KQkq - 0 13",
-    "annotations": {
-      "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. d4 — We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d5 — This move is not very strong, but it does appear tempting for Black. Especially when driven by an \"avoiding theory\" mindset, this move may occur to our opponents, and the data confirms that. We will go ahead here with the most effective choice, pawn to d5.",
-      "5": "3... Nce7 — Develop the knight to e7, improving piece coordination.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Ng6 — Develop the knight to g6, improving piece coordination.",
-      "8": "5. h4 — Push the pawn to h4 to support your pawn structure.",
-      "9": "5... h5 — Push the pawn to h5 to support your pawn structure.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "14": "8. Qd3 — Develop the queen to d3, improving piece coordination.",
-      "15": "8... Bxc3+ — Capture on c3 with the bishop with check.",
-      "16": "9. Qxc3 — Capture on c3 with the queen.",
-      "17": "9... Nxe4 — Capture on e4 with the knight.",
-      "18": "10. Bxd8 — Capture on d8 with the bishop.",
-      "19": "10... Nxc3 — Capture on c3 with the knight.",
-      "20": "11. Bxc7 — Capture on c7 with the bishop.",
-      "21": "11... Nxd5 — Capture on d5 with the knight.",
-      "22": "12. Bxe5 — Capture on e5 with the bishop.",
-      "23": "12... Nxe5 — Capture on e5 with the knight.",
-      "24": "13. Nxe5 — Capture on e5 with the knight."
+      "20": "11. Qxd6 — Capture on d6 with the queen.",
+      "21": "11. Qxd6 lands a devastating queen fork against Black's knight on e7 and knight on f6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -897,7 +350,7 @@ export const centerGameSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. d4 Nc6 3. d5 Nb8 4. Nc3 d6 5. Be3 Nf6",
     "pgn": "1. e4 e5 2. d4 Nc6 3. d5 Nb8 4. Nc3 d6 5. Be3 Nf6 6. f3 Be7 7. Qd2 O-O 8. O-O-O c6 9. g4 cxd5 10. exd5 Nbd7 11. h4",
-    "fullAnnotation": "This move is not very strong, but it does appear tempting for Black. Especially when driven by an \"avoiding theory\" mindset, this move may occur to our opponents, and the data confirms that. We will go ahead here with the most effective choice, pawn to d5.",
+    "fullAnnotation": "11. h4 claims key space on h4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/pp1nbppp/3p1n2/3Pp3/6PP/2N1BP2/PPPQ4/2KR1BNR b - - 0 11",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -920,7 +373,8 @@ export const centerGameSub2Lines = [
       "17": "9... cxd5 — Capture on d5 with the c-pawn.",
       "18": "10. exd5 — Capture on d5 with the e-pawn.",
       "19": "10... Nbd7 — Place the knight on d7 to consolidate the repertoire position.",
-      "20": "11. h4 — Push the pawn to h4 to support your pawn structure."
+      "20": "11. h4 — Push the pawn to h4 to support your pawn structure.",
+      "21": "11. h4 claims key space on h4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];
@@ -936,7 +390,7 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 d6 3. Nf3 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5",
     "pgn": "1. e4 e5 2. d4 d6 3. Nf3 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Qb3 b6 7. Bc4 Qe7 8. Nc3 c6 9. Be3",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "9. Be3 places the bishop on an active diagonal from e3, backed by the bishop pair and a lead in development (3 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn2kbnr/p3qppp/1pp5/4p3/2B1P3/1QN1B3/PPP2PPP/R3K2R b KQkq - 1 9",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -955,7 +409,8 @@ export const centerGameSub3Lines = [
       "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
       "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
       "15": "8... c6 — Push the pawn to c6 to support your pawn structure.",
-      "16": "9. Be3 — Place the bishop on e3 to consolidate the repertoire position."
+      "16": "9. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
+      "17": "9. Be3 places the bishop on an active diagonal from e3, backed by the bishop pair and a lead in development (3 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -968,7 +423,7 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 d6 3. Nf3 exd4 4. Nxd4 Nf6 5. Nc3 Be7",
     "pgn": "1. e4 e5 2. d4 d6 3. Nf3 exd4 4. Nxd4 Nf6 5. Nc3 Be7 6. g3 O-O 7. Bg2 Re8 8. O-O Bf8 9. b3 c6 10. Bb2",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "10. Bb2 places the bishop on an active diagonal from b2, backed by a lead in development (4 vs 1 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqrbk1/pp3ppp/2pp1n2/8/3NP3/1PN3P1/PBP2PBP/R2Q1RK1 b - - 1 10",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -989,7 +444,8 @@ export const centerGameSub3Lines = [
       "15": "8... Bf8 — Develop the bishop to f8, improving piece coordination.",
       "16": "9. b3 — Push the pawn to b3 to support your pawn structure.",
       "17": "9... c6 — Push the pawn to c6 to support your pawn structure.",
-      "18": "10. Bb2 — Place the bishop on b2 to consolidate the repertoire position."
+      "18": "10. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
+      "19": "10. Bb2 places the bishop on an active diagonal from b2, backed by a lead in development (4 vs 1 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1002,7 +458,7 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 Nf6 3. dxe5 Nxe4 4. Qe2 Nc5 5. Nc3 Nc6",
     "pgn": "1. e4 e5 2. d4 Nf6 3. dxe5 Nxe4 4. Qe2 Nc5 5. Nc3 Nc6 6. f4 Be7 7. Be3 O-O 8. O-O-O d6 9. Bxc5",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "9. Bxc5 eliminates Black's knight on c5, saddling Black with structural weaknesses after ...dxc5. Stay active on the open lines after ...dxc5.",
     "previewFEN": "r1bq1rk1/ppp1bppp/2np4/2B1P3/5P2/2N5/PPP1Q1PP/2KR1BNR b - - 0 9",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -1021,7 +477,8 @@ export const centerGameSub3Lines = [
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
       "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
       "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Bxc5 — Capture on c5 with the bishop."
+      "16": "9. Bxc5 — Capture on c5 with the bishop.",
+      "17": "9. Bxc5 eliminates Black's knight on c5, saddling Black with structural weaknesses after ...dxc5. Stay active on the open lines after ...dxc5."
     }
   },
   {
@@ -1063,7 +520,7 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 d5 3. dxe5 dxe4 4. Qxd8+ Kxd8 5. Nc3 Nc6",
     "pgn": "1. e4 e5 2. d4 d5 3. dxe5 dxe4 4. Qxd8+ Kxd8 5. Nc3 Nc6 6. Bg5+ Be7 7. O-O-O+ Bd7 8. Bf4",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "8. Bf4 seizes the initiative as Black's king lost castling on d8 (4... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling.",
     "previewFEN": "r2k2nr/pppbbppp/2n5/4P3/4pB2/2N5/PPP2PPP/2KR1BNR b - - 7 8",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -1080,7 +537,8 @@ export const centerGameSub3Lines = [
       "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
       "12": "7. O-O-O+ — Castle queenside to activate the rook along the central file.",
       "13": "7... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
-      "14": "8. Bf4 — Place the bishop on f4 to consolidate the repertoire position."
+      "14": "8. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
+      "15": "8. Bf4 seizes the initiative as Black's king lost castling on d8 (4... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling."
     }
   },
   {
@@ -1093,7 +551,7 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 f6 3. Bc4 Nc6 4. Nf3 exd4 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. d4 f6 3. Bc4 Nc6 4. Nf3 exd4 5. Nxd4 Nxd4 6. Qxd4 Ne7 7. O-O Nc6 8. Qd1 Ne5 9. Bb3",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "9. Bb3 places the bishop on an active diagonal from b3, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/pppp2pp/5p2/4n3/4P3/1B6/PPP2PPP/RNBQ1RK1 b kq - 6 9",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -1112,7 +570,8 @@ export const centerGameSub3Lines = [
       "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
       "14": "8. Qd1 — Develop the queen to d1, improving piece coordination.",
       "15": "8... Ne5 — Place the knight on e5 to consolidate the repertoire position.",
-      "16": "9. Bb3 — Place the bishop on b3 to consolidate the repertoire position."
+      "16": "9. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
+      "17": "9. Bb3 places the bishop on an active diagonal from b3, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1125,7 +584,7 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 Qf6 3. Nc3 exd4 4. Nd5 Qe5 5. Bd3 c6",
     "pgn": "1. e4 e5 2. d4 Qf6 3. Nc3 exd4 4. Nd5 Qe5 5. Bd3 c6 6. Bf4",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "6. Bf4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession while maintaining damaged Black pawns on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "rnb1kbnr/pp1p1ppp/2p5/3Nq3/3pPB2/3B4/PPP2PPP/R2QK1NR b KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -1138,7 +597,8 @@ export const centerGameSub3Lines = [
       "7": "4... Qe5 — Develop the queen to e5, improving piece coordination.",
       "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
-      "10": "6. Bf4 — Place the bishop on f4 to consolidate the repertoire position."
+      "10": "6. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
+      "11": "6. Bf4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession while maintaining damaged Black pawns on the d-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1151,7 +611,7 @@ export const centerGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 Qh4 3. Nf3 Qxe4+ 4. Be2 exd4 5. O-O Nc6",
     "pgn": "1. e4 e5 2. d4 Qh4 3. Nf3 Qxe4+ 4. Be2 exd4 5. O-O Nc6 6. Re1 Be7 7. Na3 a6 8. Bxa6 Qg6 9. Bd3 Qf6 10. Bg5",
-    "fullAnnotation": "We will now play the rare pawn move to d4, entering what's known as the Central Gambit. This has a lot of surprise value and is a very sharp and unpleasant weapon to face, especially if Black is unprepared.",
+    "fullAnnotation": "10. Bg5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession while maintaining damaged Black pawns on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k1nr/1pppbppp/2n2q2/6B1/3p4/N2B1N2/PPP2PPP/R2QR1K1 b kq - 4 10",
     "annotations": {
       "0": "1. e4 — This course focuses on giving us a tricky and rare way to surprise those of our opponents who subscribe to the traditional pawn to e5 in reply to our pawn to e4. That reply is so massively popular that we definitely need a good way to play against it. This course gives you just that: a detailed guide to the Central Gambit with pawn to d4 on move 2, a surprising resource that puts immediate pressure on Black's position and avoids mainstream theory.",
@@ -1172,7 +632,8 @@ export const centerGameSub3Lines = [
       "15": "8... Qg6 — Develop the queen to g6, improving piece coordination.",
       "16": "9. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "17": "9... Qf6 — Place the queen on f6 to consolidate the repertoire position.",
-      "18": "10. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
+      "18": "10. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
+      "19": "10. Bg5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession while maintaining damaged Black pawns on the d-file. Follow up with rapid development and central control."
     }
   }
 ];

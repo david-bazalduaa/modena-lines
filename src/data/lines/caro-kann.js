@@ -13,7 +13,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. O-O Nge7 9. Nc3 Nf5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Nf5 develops the knight flexibly to f5 eyeing key central squares, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp3ppp/2n1p3/3pPn2/3P2b1/2N2N2/PP2BPPP/R1BQ1RK1 w kq - 4 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -33,7 +33,8 @@ export const caroKannAdvanceLines = [
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
       "15": "8... Nge7 — Our dark-squared bishop will go to e7 later on, but for now let's use that square for our knight to maneuver itself into the game!",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... Nf5 — The idea with our last move was to bring our knight to the ideal square, from where it pressures White's central pawn on d4..."
+      "17": "9... Nf5 — The idea with our last move was to bring our knight to the ideal square, from where it pressures White's central pawn on d4...",
+      "18": "9... Nf5 develops the knight flexibly to f5 eyeing key central squares, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -46,7 +47,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. Nf3 d5 3. e5 c5 4. d4 cxd4 5. Nxd4 Nc6",
     "pgn": "1. e4 c6 2. Nf3 d5 3. e5 c5 4. d4 cxd4 5. Nxd4 Nc6 6. Nxc6 bxc6 7. Bd3 Ba6 8. O-O Bxd3 9. Qxd3 e6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "9... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/p4ppp/2p1p3/3pP3/8/3Q4/PPP2PPP/RNB2RK1 w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -66,7 +67,8 @@ export const caroKannAdvanceLines = [
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
       "15": "8... Bxd3 — Capture on d3 with the bishop.",
       "16": "9. Qxd3 — Capture on d3 with the queen.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure."
+      "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
+      "18": "9... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -79,7 +81,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Qxd4 Nc6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Qxd4 Nc6 6. Bb5 e6 7. O-O Ne7 8. Bg5 h6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... h6 puts immediate pressure on White's bishop on g5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkb1r/pp2npp1/2n1p2p/1B1pP1B1/3Q4/5N2/PPP2PPP/RN3RK1 w kq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -97,7 +99,8 @@ export const caroKannAdvanceLines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Ne7 — Now we will bring our knight out first to e7, and later on use that same square for our bishop.",
       "14": "8. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
-      "15": "8... h6 — White pins our knight to try to make it difficult for us to continue to develop, but we can just hit that piece right away."
+      "15": "8... h6 — White pins our knight to try to make it difficult for us to continue to develop, but we can just hit that piece right away.",
+      "16": "8... h6 puts immediate pressure on White's bishop on g5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -110,7 +113,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. f4 d5 3. e5 c5 4. Nf3 Nc6 5. Bb5 Bg4",
     "pgn": "1. e4 c6 2. f4 d5 3. e5 c5 4. Nf3 Nc6 5. Bb5 Bg4 6. O-O e6 7. h3 Bxf3 8. Qxf3 Ne7",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "8... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp2nppp/2n1p3/1BppP3/5P2/5Q1P/PPPP2P1/RNB2RK1 w kq - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -128,7 +131,8 @@ export const caroKannAdvanceLines = [
       "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
       "13": "7... Bxf3 — Capture on f3 with the bishop.",
       "14": "8. Qxf3 — Capture on f3 with the queen.",
-      "15": "8... Ne7 — Place the knight on e7 to consolidate the repertoire position."
+      "15": "8... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
+      "16": "8... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -141,7 +145,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. Be3 Nd7",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. Be3 Nd7 6. Bb5 Ne7 7. Nf3 Nf5 8. Bd4 Qa5+",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... Qa5+ lands a devastating queen fork against White's king on e1 and bishop on b5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1kb1r/pp1n1ppp/4p3/qBPpPn2/3B4/5N2/PPP2PPP/RN1QK2R w KQkq - 8 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -159,7 +163,8 @@ export const caroKannAdvanceLines = [
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... Nf5 — Now we'll go for a very typical knight jump, which will pressure White's strong dark-squared bishop.",
       "14": "8. Bd4 — Place the bishop on d4 to consolidate the repertoire position.",
-      "15": "8... Qa5+ — From here we have a nice move that will force our opponent's knight to a bad square. We give a queen check!"
+      "15": "8... Qa5+ — From here we have a nice move that will force our opponent's knight to a bad square. We give a queen check!",
+      "16": "8... Qa5+ lands a devastating queen fork against White's king on e1 and bishop on b5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -172,7 +177,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 cxd4 6. cxd4 Bf5 7. Nc3 e6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/pp3ppp/2n1p3/1B1pPb2/3P4/2N5/PP3PPP/R1BQK1NR w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -188,7 +193,8 @@ export const caroKannAdvanceLines = [
       "10": "6. cxd4 — Capture on d4 with the c-pawn.",
       "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
+      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
+      "14": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -201,7 +207,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. Nf3 d5 3. e5 c5 4. c3 Nc6",
     "pgn": "1. e4 c6 2. Nf3 d5 3. e5 c5 4. c3 Nc6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkbnr/pp2pppp/2n5/2ppP3/8/2P2N2/PP1P1PPP/RNBQKB1R w KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -211,40 +217,8 @@ export const caroKannAdvanceLines = [
       "4": "3. e5 — Advance the pawn to e5 to contest central space.",
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
       "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-08",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 4...e6 5. Nf3 Bxc5 Line (8)",
-    "shortName": "4...e6 5. Nf3 Bxc5 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. Nf3 Bxc5",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. Nf3 Bxc5 6. Bd3 Nc6 7. O-O f6 8. exf6 Nxf6 9. Bg5 O-O",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1bq1rk1/pp4pp/2n1pn2/2bp2B1/8/3B1N2/PPP2PPP/RN1Q1RK1 w - - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White occupies the center with the pawn to d4, and we build our center with the pawn to d5!",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. dxc5 — Capture on c5 with the d-pawn.",
-      "7": "4... e6 — Our opponents will also sometimes take the \"free\" pawn, but we'll either win it back or have compensation for it.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bxc5 — Capture on c5 with the bishop.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... f6 — Push the pawn to f6 to support your pawn structure.",
-      "14": "8. exf6 — Capture on f6 with the e-pawn.",
-      "15": "8... Nxf6 — Capture on f6 with the knight.",
-      "16": "9. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks."
+      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "8": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -257,7 +231,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. a3 Bxc5",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. a3 Bxc5 6. b4 Bb6 7. Bb2 Nh6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "7... Nh6 develops the knight flexibly to h6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/pp3ppp/1b2p2n/3pP3/1P6/P7/1BP2PPP/RN1QKBNR w KQkq - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -273,42 +247,8 @@ export const caroKannAdvanceLines = [
       "10": "6. b4 — Push the pawn to b4 to support your pawn structure.",
       "11": "6... Bb6 — Develop the bishop to b6, improving piece coordination.",
       "12": "7. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
-      "13": "7... Nh6 — Place the knight on h6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-10",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 6...Ne7 7. b4 Nf5 Line (10)",
-    "shortName": "6...Ne7 7. b4 Nf5 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. Be3 Nd7",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. Be3 Nd7 6. Bb5 Ne7 7. b4 Nf5 8. Nf3 Nxe3 9. fxe3 Be7 10. O-O O-O",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1bq1rk1/pp1nbppp/4p3/1BPpP3/1P6/4PN2/P1P3PP/RN1Q1RK1 w - - 3 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White occupies the center with the pawn to d4, and we build our center with the pawn to d5!",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. dxc5 — Capture on c5 with the d-pawn.",
-      "7": "4... e6 — Our opponents will also sometimes take the \"free\" pawn, but we'll either win it back or have compensation for it.",
-      "8": "5. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "9": "5... Nd7 — Now we'll play a knight move to target both of White's advanced pawns.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "11": "6... Ne7 — By pinning our knight, White stops us from taking either of their pawns. Let's just keep our development going by bringing our other knight into the game.",
-      "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
-      "13": "7... Nf5 — Develop the knight to f5, improving piece coordination.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... Nxe3 — Capture on e3 with the knight.",
-      "16": "9. fxe3 — Capture on e3 with the f-pawn.",
-      "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks."
+      "13": "7... Nh6 — Place the knight on h6 to consolidate the repertoire position.",
+      "14": "7... Nh6 develops the knight flexibly to h6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -321,7 +261,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. Nf3 cxd4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "4... cxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after Nxd4.",
     "previewFEN": "rnbqkbnr/pp2pppp/8/3pP3/3p4/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -331,7 +271,8 @@ export const caroKannAdvanceLines = [
       "4": "3. e5 — Advance the pawn to e5 to contest central space.",
       "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
       "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "7": "4... cxd4 — If White just goes ahead with their development, we can chop down their center right away."
+      "7": "4... cxd4 — If White just goes ahead with their development, we can chop down their center right away.",
+      "8": "4... cxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after Nxd4."
     }
   },
   {
@@ -524,7 +465,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. Nf3 d5 3. e5 Bg4 4. d4 e6 5. Be2 c5",
     "pgn": "1. e4 c6 2. Nf3 d5 3. e5 Bg4 4. d4 e6 5. Be2 c5 6. c3 Nc6 7. O-O Nge7 8. h3 Bxf3 9. Bxf3 cxd4 10. cxd4 Nf5",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "10... Nf5 develops the knight flexibly to f5 eyeing key central squares, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp3ppp/2n1p3/3pPn2/3P4/5B1P/PP3PP1/RNBQ1RK1 w kq - 1 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -546,7 +487,8 @@ export const caroKannAdvanceLines = [
       "16": "9. Bxf3 — Capture on f3 with the bishop.",
       "17": "9... cxd4 — Capture on d4 with the c-pawn.",
       "18": "10. cxd4 — Capture on d4 with the c-pawn.",
-      "19": "10... Nf5 — Place the knight on f5 to consolidate the repertoire position."
+      "19": "10... Nf5 — Place the knight on f5 to consolidate the repertoire position.",
+      "20": "10... Nf5 develops the knight flexibly to f5 eyeing key central squares, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -559,7 +501,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. f4 d5 3. e5 Bf5 4. Nf3 e6 5. d4 c5",
     "pgn": "1. e4 c6 2. f4 d5 3. e5 Bf5 4. Nf3 e6 5. d4 c5 6. c3 Nc6 7. Bb5 a6 8. Bxc6+ bxc6 9. O-O Qb6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "9... Qb6 centralizes the queen on b6, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/5ppp/pqp1p3/2ppPb2/3P1P2/2P2N2/PP4PP/RNBQ1RK1 w kq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -579,40 +521,8 @@ export const caroKannAdvanceLines = [
       "14": "8. Bxc6+ — Capture on c6 with the bishop with check.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Qb6 — Place the queen on b6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-19",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 4...e6 5. a3 Bxc5 Line (19)",
-    "shortName": "4...e6 5. a3 Bxc5 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. a3 Bxc5",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 e6 5. a3 Bxc5 6. b4 Bb6 7. Bb2 Nh6 8. Nf3 Ng4 9. Bd4 Nc6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-    "previewFEN": "r1bqk2r/pp3ppp/1bn1p3/3pP3/1P1B2n1/P4N2/2P2PPP/RN1QKB1R w KQkq - 7 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — The most popular way of playing for White, as they look to build up a strong pawn center right away!",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — This is a testing idea! White grabs a bunch of space in the center, hoping to squeeze us in the long run. Let's immediately target our opponent's pawn chain!",
-      "6": "4. dxc5 — Capture on c5 with the d-pawn.",
-      "7": "4... e6 — Our opponents will also sometimes take the \"free\" pawn, but we'll either win it back or have compensation for it.",
-      "8": "5. a3 — Push the pawn to a3 to support your pawn structure.",
-      "9": "5... Bxc5 — Capture on c5 with the bishop.",
-      "10": "6. b4 — Push the pawn to b4 to support your pawn structure.",
-      "11": "6... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "12": "7. Bb2 — Develop the bishop to b2, improving piece coordination.",
-      "13": "7... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "16": "9. Bd4 — Place the bishop on d4 to consolidate the repertoire position.",
-      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "17": "9... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
+      "18": "9... Qb6 centralizes the queen on b6, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -692,80 +602,6 @@ export const caroKannAdvanceLines = [
     }
   },
   {
-    "id": "caro-kann-advance-22",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – B2 Snatch",
-    "shortName": "B2 Snatch",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6 8. Nf3 Qxb2 9. Qa4 Rb8 10. Qxc6+ Bd7",
-    "fullAnnotation": "We're up 3.7 on the eval bar",
-    "previewFEN": "1r2kbnr/p2bpppp/2Q5/2ppP3/3P4/2P2N2/Pq1B1PPP/RN2K2R w KQk - 1 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "9": "5... Qa5 — White pins our knight? Let's pin White's pawn. Queen to a5. Now White has to decide what to do with their bishop.",
-      "10": "6. Bxc6+ — Capture on c6 with the bishop with check.",
-      "11": "6... bxc6 — Of course we take back. Pawn takes on c6.",
-      "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "13": "7... Qb6 — White is threatening a discovered attack on our queen. We need to retreat, while still keeping the defense of our c5 pawn. Let's do so with queen to b6.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... Qxb2 — Let's play Qxb2 to win material.",
-      "16": "9. Qa4 — Develop the queen to a4, improving piece coordination.",
-      "17": "9... Rb8 — Let's develop the rook to b8 to bring the rook into the game.",
-      "18": "10. Qxc6+ — Capture on c6 with the queen with check.",
-      "19": "10... Bd7 — Let's move the bishop to d7 to get out of check.",
-      "20": "We're up 3.7 on the eval bar"
-    }
-  },
-  {
-    "id": "caro-kann-advance-23",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – D4 Takedown",
-    "shortName": "D4 Takedown",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Bb5 e6 8. h3 Bxf3 9. Qxf3 Ne7 10. Bg5 Qb6 11. Bxc6+ Nxc6",
-    "fullAnnotation": "We're up 2.3 on the eval bar and have a 74% winrate from here",
-    "previewFEN": "r3kb1r/pp3ppp/1qn1p3/3pP1B1/3P4/5Q1P/PP3PP1/RN2K2R w KQkq - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... cxd4 — We're going to get this position a LOT. Let's slightly clarify the situation with pawn takes pawn on d4.",
-      "10": "6. cxd4 — Capture on d4 with the c-pawn.",
-      "11": "6... Bg4 — The d4 pawn is now White's biggest weakness. Our game plan: attack this pawn with everything we have. Let's develop our bishop to g4, pinning the knight to remove a defender of the d4 pawn.",
-      "12": "7. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "13": "7... e6 — Let's play e6 to prepare to develop the bishop.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Bxf3 — Let's play Bxf3 to take the knight.",
-      "16": "9. Qxf3 — Capture on f3 with the queen.",
-      "17": "9... Ne7 — Let's move the knight to e7 to put the knight on a more active square.",
-      "18": "10. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "19": "10... Qb6 — Let's move the queen to b6 to put the queen on a more active square.",
-      "20": "11. Bxc6+ — Capture on c6 with the bishop with check.",
-      "21": "11... Nxc6 — Let's play Nxc6 to take the bishop.",
-      "22": "We're up 2.3 on the eval bar and have a 74% winrate from here"
-    }
-  },
-  {
     "id": "caro-kann-advance-24",
     "courseId": "caro-kann",
     "subCourseId": "caro-kann-advance",
@@ -775,7 +611,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. h3 Bxf3 9. Bxf3 Qb6 10. Be3 Qxb2 11. Nd2 Bb4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "11... Bb4 puts immediate pressure on White's knight on d2, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "r3k1nr/pp3ppp/2n1p3/3pP3/1b1P4/4BB1P/Pq1N1PP1/R2QK2R w KQkq - 2 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -799,7 +635,8 @@ export const caroKannAdvanceLines = [
       "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
       "19": "10... Qxb2 — Capture on b2 with the queen.",
       "20": "11. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "21": "11... Bb4 — Place the bishop on b4 to consolidate the repertoire position."
+      "21": "11... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
+      "22": "11... Bb4 puts immediate pressure on White's knight on d2, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -812,7 +649,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Nf3 Bg4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Nf3 Bg4 6. Bb5 Qa5+ 7. Nc3 e6 8. a3 Bxc5 9. b4 Bxb4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Bxb4 eliminates White's pawn on b4, saddling White with structural weaknesses after axb4. Stay active on the open lines after axb4.",
     "previewFEN": "r3k1nr/pp3ppp/2n1p3/qB1pP3/1b4b1/P1N2N2/2P2PPP/R1BQK2R w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -832,81 +669,8 @@ export const caroKannAdvanceLines = [
       "14": "8. a3 — Push the pawn to a3 to support your pawn structure.",
       "15": "8... Bxc5 — Capture on c5 with the bishop.",
       "16": "9. b4 — Push the pawn to b4 to support your pawn structure.",
-      "17": "9... Bxb4 — Capture on b4 with the bishop."
-    }
-  },
-  {
-    "id": "caro-kann-advance-26",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 11...e6 12. Nf3 Ne7 Line (26)",
-    "shortName": "11...e6 12. Nf3 Ne7 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6 8. b3 cxd4 9. cxd4 Qxd4 10. Bc3 Qxd1+ 11. Kxd1 e6 12. Nf3 Ne7",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1b1kb1r/p3nppp/2p1p3/3pP3/8/1PB2N2/P4PPP/RN1K3R w kq - 2 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "9": "5... Qa5 — White pins our knight? Let's pin White's pawn. Queen to a5. Now White has to decide what to do with their bishop.",
-      "10": "6. Bxc6+ — Capture on c6 with the bishop with check.",
-      "11": "6... bxc6 — Of course we take back. Pawn takes on c6.",
-      "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "13": "7... Qb6 — White is threatening a discovered attack on our queen. We need to retreat, while still keeping the defense of our c5 pawn. Let's do so with queen to b6.",
-      "14": "8. b3 — Push the pawn to b3 to support your pawn structure.",
-      "15": "8... cxd4 — Capture on d4 with the c-pawn.",
-      "16": "9. cxd4 — Capture on d4 with the c-pawn.",
-      "17": "9... Qxd4 — Capture on d4 with the queen.",
-      "18": "10. Bc3 — Develop the bishop to c3, improving piece coordination.",
-      "19": "10... Qxd1+ — Capture on d1 with the queen with check.",
-      "20": "11. Kxd1 — Capture on d1 with the king.",
-      "21": "11... e6 — Push the pawn to e6 to support your pawn structure.",
-      "22": "12. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "23": "12... Ne7 — Place the knight on e7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-27",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 7...Bg4 8. Be2 e6 Line (27)",
-    "shortName": "7...Bg4 8. Be2 e6 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4 6. cxd4 h5 7. Nf3 Bg4 8. Be2 e6 9. O-O Qb6 10. Kh1 Nh6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r3kb1r/pp3pp1/1qn1p2n/3pP2p/3P1Pb1/5N2/PP2B1PP/RNBQ1R1K w kq - 4 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. cxd4 — Capture on d4 with the c-pawn.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "18": "10. Kh1 — Place the king on h1 to consolidate the repertoire position.",
-      "19": "10... Nh6 — Place the knight on h6 to consolidate the repertoire position."
+      "17": "9... Bxb4 — Capture on b4 with the bishop.",
+      "18": "9... Bxb4 eliminates White's pawn on b4, saddling White with structural weaknesses after axb4. Stay active on the open lines after axb4."
     }
   },
   {
@@ -919,7 +683,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be3 e6 8. h3 Bxf3",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the c-file after gxf3.",
     "previewFEN": "r2qkbnr/pp3ppp/2n1p3/3pP3/3P4/4Bb1P/PP3PP1/RN1QKB1R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -937,7 +701,8 @@ export const caroKannAdvanceLines = [
       "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
       "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Bxf3 — Capture on f3 with the bishop."
+      "15": "8... Bxf3 — Capture on f3 with the bishop.",
+      "16": "8... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the c-file after gxf3."
     }
   },
   {
@@ -950,7 +715,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. h3 Bxf3 8. Qxf3 Nxd4 9. Qd3 Nc6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by a clean extra pawn and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/pp2pppp/2n5/3pP3/8/3Q3P/PP3PP1/RNB1KB1R w KQkq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -970,46 +735,8 @@ export const caroKannAdvanceLines = [
       "14": "8. Qxf3 — Capture on f3 with the queen.",
       "15": "8... Nxd4 — Capture on d4 with the knight.",
       "16": "9. Qd3 — Place the queen on d3 to consolidate the repertoire position.",
-      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-30",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 5...e6 6. Bxc6+ bxc6 Line (30)",
-    "shortName": "5...e6 6. Bxc6+ bxc6 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6 6. Bxc6+ bxc6 7. b4 a5 8. c3 axb4 9. cxb4 Qh4 10. Bd2 Qe4+ 11. Qe2 Qxg2 12. Qf3 Qg6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1b1kbnr/5ppp/2p1p1q1/2PpP3/1P6/5Q2/P2B1P1P/RN2K1NR w KQkq - 2 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. dxc5 — Capture on c5 with the d-pawn.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Bxc6+ — Capture on c6 with the bishop with check.",
-      "11": "6... bxc6 — Capture on c6 with the b-pawn.",
-      "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
-      "13": "7... a5 — Push the pawn to a5 to support your pawn structure.",
-      "14": "8. c3 — Push the pawn to c3 to support your pawn structure.",
-      "15": "8... axb4 — Capture on b4 with the a-pawn.",
-      "16": "9. cxb4 — Capture on b4 with the c-pawn.",
-      "17": "9... Qh4 — Develop the queen to h4, improving piece coordination.",
-      "18": "10. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "19": "10... Qe4+ — Play queen to e4 with check, seizing the initiative.",
-      "20": "11. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "21": "11... Qxg2 — Capture on g2 with the queen.",
-      "22": "12. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "23": "12... Qg6 — Place the queen on g6 to consolidate the repertoire position."
+      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "18": "9... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by a clean extra pawn and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1022,7 +749,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. Nf3 Bg4 7. Be2 e6 8. Be3 Nf5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... Nf5 puts immediate pressure on White's bishop on e3, forcing a retreat or concession while maintaining damaged White pawns on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "r2qkb1r/pp3ppp/2n1p3/2PpPn2/5Pb1/4BN2/PPP1B1PP/RN1QK2R w KQkq - 2 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1040,79 +767,8 @@ export const caroKannAdvanceLines = [
       "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
       "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
       "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "15": "8... Nf5 — Place the knight on f5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-32",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 7...Qb6 8. Qb3 Bg7 Line (32)",
-    "shortName": "7...Qb6 8. Qb3 Bg7 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Be3 Nh6",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Be3 Nh6 6. Bxh6 gxh6 7. Nf3 Qb6 8. Qb3 Bg7 9. Nbd2 cxd4 10. Qxb6 axb6 11. cxd4 f6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1b1k2r/1p2p1bp/1pn2p1p/3pP3/3P4/5N2/PP1N1PPP/R3KB1R w KQkq - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "9": "5... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "10": "6. Bxh6 — Capture on h6 with the bishop.",
-      "11": "6... gxh6 — Capture on h6 with the g-pawn.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "14": "8. Qb3 — Develop the queen to b3, improving piece coordination.",
-      "15": "8... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "16": "9. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... cxd4 — Capture on d4 with the c-pawn.",
-      "18": "10. Qxb6 — Capture on b6 with the queen.",
-      "19": "10... axb6 — Capture on b6 with the a-pawn.",
-      "20": "11. cxd4 — Capture on d4 with the c-pawn.",
-      "21": "11... f6 — Push the pawn to f6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "caro-kann-advance-33",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 9...Qa5 10. Bxc6+ Nxc6 Line (33)",
-    "shortName": "9...Qa5 10. Bxc6+ Nxc6 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Bb5 e6 8. O-O Ne7 9. Bg5 Qa5 10. Bxc6+ Nxc6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r3kb1r/pp3ppp/2n1p3/q2pP1B1/3P2b1/5N2/PP3PPP/RN1Q1RK1 w kq - 0 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... cxd4 — We're going to get this position a LOT. Let's slightly clarify the situation with pawn takes pawn on d4.",
-      "10": "6. cxd4 — Capture on d4 with the c-pawn.",
-      "11": "6... Bg4 — The d4 pawn is now White's biggest weakness. Our game plan: attack this pawn with everything we have. Let's develop our bishop to g4, pinning the knight to remove a defender of the d4 pawn.",
-      "12": "7. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "13": "7... e6 — Let's play e6 to prepare to develop the bishop.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "16": "9. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "17": "9... Qa5 — Develop the queen to a5, improving piece coordination.",
-      "18": "10. Bxc6+ — Capture on c6 with the bishop with check.",
-      "19": "10... Nxc6 — Capture on c6 with the knight."
+      "15": "8... Nf5 — Place the knight on f5 to consolidate the repertoire position.",
+      "16": "8... Nf5 puts immediate pressure on White's bishop on e3, forcing a retreat or concession while maintaining damaged White pawns on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1125,7 +781,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Nf3 Bg4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Nf3 Bg4 6. Be2 e6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "6... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/pp3ppp/2n1p3/2PpP3/6b1/5N2/PPP1BPPP/RNBQK2R w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1139,50 +795,8 @@ export const caroKannAdvanceLines = [
       "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
       "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "10": "6. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "caro-kann-advance-35",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 10...Be7 11. h3 Bxf3 Line (35)",
-    "shortName": "10...Be7 11. h3 Bxf3 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. O-O Nge7 9. Nc3 Nf5 10. Be3 Be7 11. h3 Bxf3 12. Bxf3 O-O 13. Rc1 f6 14. exf6 Bxf6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r2q1rk1/pp4pp/2n1pb2/3p1n2/3P4/2N1BB1P/PP3PP1/2RQ1RK1 w - - 0 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... cxd4 — We're going to get this position a LOT. Let's slightly clarify the situation with pawn takes pawn on d4.",
-      "10": "6. cxd4 — Capture on d4 with the c-pawn.",
-      "11": "6... Bg4 — The d4 pawn is now White's biggest weakness. Our game plan: attack this pawn with everything we have. Let's develop our bishop to g4, pinning the knight to remove a defender of the d4 pawn.",
-      "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "13": "7... e6 — Let's play pawn to e6. This move opens up our bishop, and also opens up the e7 square for our knight on the next move. Right now our knight is kind of trapped at home.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nge7 — Let's starting routing our knight to his new home. First, knight to e7.",
-      "16": "9. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "17": "9... Nf5 — The idea with our last move was to bring our knight to the ideal square, from where it pressures White's central pawn on d4...",
-      "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "19": "10... Be7 — Now let's finish our minor piece development.",
-      "20": "11. h3 — Push the pawn to h3 to support your pawn structure.",
-      "21": "11... Bxf3 — Capture on f3 with the bishop.",
-      "22": "12. Bxf3 — Capture on f3 with the bishop.",
-      "23": "12... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "24": "13. Rc1 — Develop the rook to c1, improving piece coordination.",
-      "25": "13... f6 — Push the pawn to f6 to support your pawn structure.",
-      "26": "14. exf6 — Capture on f6 with the e-pawn.",
-      "27": "14... Bxf6 — Capture on f6 with the bishop."
+      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
+      "12": "6... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1195,7 +809,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. h3 Bxf3 8. gxf3 Qb6 9. Nc3 e6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by targetable doubled pawns on White's f-file and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/pp3ppp/1qn1p3/3pP3/3P4/2N2P1P/PP3P2/R1BQKB1R w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1215,7 +829,8 @@ export const caroKannAdvanceLines = [
       "14": "8. gxf3 — Capture on f3 with the g-pawn.",
       "15": "8... Qb6 — Develop the queen to b6, improving piece coordination.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure."
+      "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
+      "18": "9... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by targetable doubled pawns on White's f-file and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1228,7 +843,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. h3 Bxf3 9. Bxf3 Qb6 10. O-O Qxd4 11. Qxd4 Nxd4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "11... Nxd4 puts immediate pressure on White's bishop on f3, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "r3kbnr/pp3ppp/4p3/3pP3/3n4/5B1P/PP3PP1/RNB2RK1 w kq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1252,7 +867,8 @@ export const caroKannAdvanceLines = [
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
       "19": "10... Qxd4 — Capture on d4 with the queen.",
       "20": "11. Qxd4 — Capture on d4 with the queen.",
-      "21": "11... Nxd4 — Capture on d4 with the knight."
+      "21": "11... Nxd4 — Capture on d4 with the knight.",
+      "22": "11... Nxd4 puts immediate pressure on White's bishop on f3, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1265,7 +881,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6 8. Nf3 Qxb2 9. Na3 Qxa3 10. O-O c4 11. Qc2 e6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... Qxb2 forked White's rook on a1 and bishop on d2, leaving Black up a clean bishop and pawns after 11... e6. Consolidate around e6 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kbnr/p4ppp/2p1p3/3pP3/2pP4/q1P2N2/P1QB1PPP/R4RK1 w kq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1289,7 +905,8 @@ export const caroKannAdvanceLines = [
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
       "19": "10... c4 — Advance the pawn to c4 to contest central space.",
       "20": "11. Qc2 — Place the queen on c2 to consolidate the repertoire position.",
-      "21": "11... e6 — Push the pawn to e6 to support your pawn structure."
+      "21": "11... e6 — Push the pawn to e6 to support your pawn structure.",
+      "22": "8... Qxb2 forked White's rook on a1 and bishop on d2, leaving Black up a clean bishop and pawns after 11... e6. Consolidate around e6 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1302,7 +919,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Be3 Nh6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Be3 Nh6 6. Bb5 Nf5 7. Bxc6+ bxc6 8. dxc5 Nh4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... Nh4 develops the knight flexibly to h4 eyeing key central squares, backed by the bishop pair and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/p3pppp/2p5/2PpP3/7n/2P1B3/PP3PPP/RN1QK1NR w KQkq - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1320,7 +937,8 @@ export const caroKannAdvanceLines = [
       "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
       "13": "7... bxc6 — Capture on c6 with the b-pawn.",
       "14": "8. dxc5 — Capture on c5 with the d-pawn.",
-      "15": "8... Nh4 — Place the knight on h4 to consolidate the repertoire position."
+      "15": "8... Nh4 — Place the knight on h4 to consolidate the repertoire position.",
+      "16": "8... Nh4 develops the knight flexibly to h4 eyeing key central squares, backed by the bishop pair and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1333,7 +951,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. a3 Bxf3 9. Bxf3 Qb6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Qb6 centralizes the queen on b6, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/pp3ppp/1qn1p3/3pP3/3P4/P4B2/1P3PPP/RNBQK2R w KQkq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1353,7 +971,8 @@ export const caroKannAdvanceLines = [
       "14": "8. a3 — Push the pawn to a3 to support your pawn structure.",
       "15": "8... Bxf3 — Capture on f3 with the bishop.",
       "16": "9. Bxf3 — Capture on f3 with the bishop.",
-      "17": "9... Qb6 — Place the queen on b6 to consolidate the repertoire position."
+      "17": "9... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
+      "18": "9... Qb6 centralizes the queen on b6, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1366,7 +985,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6 6. b4 a5 7. c3 axb4 8. cxb4 Bd7 9. Bxc6 Bxc6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Bxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/1p3ppp/2b1p3/2PpP3/1P6/8/P4PPP/RNBQK1NR w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1386,7 +1005,8 @@ export const caroKannAdvanceLines = [
       "14": "8. cxb4 — Capture on b4 with the c-pawn.",
       "15": "8... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "16": "9. Bxc6 — Capture on c6 with the bishop.",
-      "17": "9... Bxc6 — Capture on c6 with the bishop."
+      "17": "9... Bxc6 — Capture on c6 with the bishop.",
+      "18": "9... Bxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1399,7 +1019,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. h3 Bxf3 9. Bxf3 Qb6 10. Nc3 Qxd4 11. Qxd4 Nxd4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "11... Nxd4 puts immediate pressure on White's bishop on f3, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "r3kbnr/pp3ppp/4p3/3pP3/3n4/2N2B1P/PP3PP1/R1B1K2R w KQkq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1423,7 +1043,8 @@ export const caroKannAdvanceLines = [
       "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
       "19": "10... Qxd4 — Capture on d4 with the queen.",
       "20": "11. Qxd4 — Capture on d4 with the queen.",
-      "21": "11... Nxd4 — Capture on d4 with the knight."
+      "21": "11... Nxd4 — Capture on d4 with the knight.",
+      "22": "11... Nxd4 puts immediate pressure on White's bishop on f3, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1436,7 +1057,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. a3 e6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. a3 e6 6. b4 a5 7. Bb2 axb4 8. axb4 Rxa1 9. Bxa1 Nxb4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Nxb4 recaptures on b4 to keep the structure healthy, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2bqkbnr/1p3ppp/4p3/2PpP3/1n6/8/2P2PPP/BN1QKBNR w Kk - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1456,7 +1077,8 @@ export const caroKannAdvanceLines = [
       "14": "8. axb4 — Capture on b4 with the a-pawn.",
       "15": "8... Rxa1 — Capture on a1 with the rook.",
       "16": "9. Bxa1 — Capture on a1 with the bishop.",
-      "17": "9... Nxb4 — Capture on b4 with the knight."
+      "17": "9... Nxb4 — Capture on b4 with the knight.",
+      "18": "9... Nxb4 recaptures on b4 to keep the structure healthy, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1469,7 +1091,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. Bb5 e6 6. Be3 Ne7 7. c3 Nf5 8. Bd4 Bd7",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... Bd7 places the bishop on an active diagonal from d7, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp1b1ppp/2n1p3/1BPpPn2/3B4/2P5/PP3PPP/RN1QK1NR w KQkq - 3 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1487,7 +1109,8 @@ export const caroKannAdvanceLines = [
       "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
       "13": "7... Nf5 — Develop the knight to f5, improving piece coordination.",
       "14": "8. Bd4 — Place the bishop on d4 to consolidate the repertoire position.",
-      "15": "8... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
+      "15": "8... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
+      "16": "8... Bd7 places the bishop on an active diagonal from d7, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1500,7 +1123,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4 6. cxd4 h5 7. Nf3 Bg4 8. h3 Bxf3 9. gxf3 Nh6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Nh6 develops the knight flexibly to h6 eyeing key central squares, backed by a lead in development (2 vs 0 active minor pieces) and targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp2ppp1/2n4n/3pP2p/3P1P2/5P1P/PP6/RNBQKB1R w KQkq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1520,81 +1143,8 @@ export const caroKannAdvanceLines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Bxf3 — Capture on f3 with the bishop.",
       "16": "9. gxf3 — Capture on f3 with the g-pawn.",
-      "17": "9... Nh6 — Place the knight on h6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-46",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 8...Rc8 9. Nc3 e6 Line (46)",
-    "shortName": "8...Rc8 9. Nc3 e6 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4 6. cxd4 h5 7. Nf3 Bg4 8. Bb5 Rc8 9. Nc3 e6 10. O-O Nh6 11. h3 Bxf3 12. Qxf3 Nf5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "2rqkb1r/pp3pp1/2n1p3/1B1pPn1p/3P1P2/2N2Q1P/PP4P1/R1B2RK1 w k - 1 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. cxd4 — Capture on d4 with the c-pawn.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "15": "8... Rc8 — Develop the rook to c8, improving piece coordination.",
-      "16": "9. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "20": "11. h3 — Push the pawn to h3 to support your pawn structure.",
-      "21": "11... Bxf3 — Capture on f3 with the bishop.",
-      "22": "12. Qxf3 — Capture on f3 with the queen.",
-      "23": "12... Nf5 — Place the knight on f5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-47",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 7...a5 8. Bd2 axb4 Line (47)",
-    "shortName": "7...a5 8. Bd2 axb4 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. c3 e6 7. b4 a5 8. Bd2 axb4 9. cxb4 b6 10. b5 Nxe5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1bqkb1r/5ppp/1p2p2n/1PPpn3/5P2/8/P2B2PP/RN1QKBNR w KQkq - 0 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. dxc5 — Capture on c5 with the d-pawn.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
-      "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
-      "13": "7... a5 — Push the pawn to a5 to support your pawn structure.",
-      "14": "8. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "15": "8... axb4 — Capture on b4 with the a-pawn.",
-      "16": "9. cxb4 — Capture on b4 with the c-pawn.",
-      "17": "9... b6 — Push the pawn to b6 to support your pawn structure.",
-      "18": "10. b5 — Push the pawn to b5 to support your pawn structure.",
-      "19": "10... Nxe5 — Capture on e5 with the knight."
+      "17": "9... Nh6 — Place the knight on h6 to consolidate the repertoire position.",
+      "18": "9... Nh6 develops the knight flexibly to h6 eyeing key central squares, backed by a lead in development (2 vs 0 active minor pieces) and targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1607,7 +1157,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. h3 Bxf3 9. Bxf3 Qb6 10. Qb3 Qxb3 11. axb3 Nge7",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "11... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by targetable doubled pawns on White's b-file and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kb1r/pp2nppp/2n1p3/3pP3/3P4/1P3B1P/1P3PP1/RNB1K2R w KQkq - 1 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1631,7 +1181,8 @@ export const caroKannAdvanceLines = [
       "18": "10. Qb3 — Develop the queen to b3, improving piece coordination.",
       "19": "10... Qxb3 — Capture on b3 with the queen.",
       "20": "11. axb3 — Capture on b3 with the a-pawn.",
-      "21": "11... Nge7 — Place the knight on e7 to consolidate the repertoire position."
+      "21": "11... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
+      "22": "11... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by targetable doubled pawns on White's b-file and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1644,7 +1195,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6 8. dxc5 Qxb2 9. Ne2 Rb8",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Rb8 activates the rook on the b-file, backed by the bishop pair and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "1rb1kbnr/p3pppp/2p5/2PpP3/8/2P5/Pq1BNPPP/RN1QK2R w KQk - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1664,7 +1215,8 @@ export const caroKannAdvanceLines = [
       "14": "8. dxc5 — Capture on c5 with the d-pawn.",
       "15": "8... Qxb2 — Capture on b2 with the queen.",
       "16": "9. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "17": "9... Rb8 — Place the rook on b8 to consolidate the repertoire position."
+      "17": "9... Rb8 — Place the rook on b8 to consolidate the repertoire position.",
+      "18": "9... Rb8 activates the rook on the b-file, backed by the bishop pair and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1677,7 +1229,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6 8. Ne2 Qxb2 9. Qa4 Rb8",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Rb8 activates the rook on the b-file, backed by a clean extra pawn and the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "1rb1kbnr/p3pppp/2p5/2ppP3/Q2P4/2P5/Pq1BNPPP/RN2K2R w KQk - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1697,118 +1249,8 @@ export const caroKannAdvanceLines = [
       "14": "8. Ne2 — Develop the knight to e2, improving piece coordination.",
       "15": "8... Qxb2 — Capture on b2 with the queen.",
       "16": "9. Qa4 — Place the queen on a4 to consolidate the repertoire position.",
-      "17": "9... Rb8 — Place the rook on b8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-51",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 6...Bg4 7. Be3 Nf5 Line (51)",
-    "shortName": "6...Bg4 7. Be3 Nf5 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. Nf3 Bg4 7. Be3 Nf5 8. Bf2 g5 9. fxg5 e6 10. Nbd2 Qa5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r3kb1r/pp3p1p/2n1p3/q1PpPnP1/6b1/5N2/PPPN1BPP/R2QKB1R w KQkq - 2 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. dxc5 — Capture on c5 with the d-pawn.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... Nf5 — Develop the knight to f5, improving piece coordination.",
-      "14": "8. Bf2 — Develop the bishop to f2, improving piece coordination.",
-      "15": "8... g5 — Push the pawn to g5 to support your pawn structure.",
-      "16": "9. fxg5 — Capture on g5 with the f-pawn.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
-      "18": "10. Nbd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "19": "10... Qa5 — Place the queen on a5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-52",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 6...a5 7. b5 Nxe5 Line (52)",
-    "shortName": "6...a5 7. b5 Nxe5 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. a3 e6",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. a3 e6 6. b4 a5 7. b5 Nxe5 8. Bb2 f6 9. Bxe5 fxe5 10. Qh5+ g6 11. Qxe5 Nf6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1bqkb1r/1p5p/4pnp1/pPPpQ3/8/P7/2P2PPP/RN2KBNR w KQkq - 1 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. dxc5 — Capture on c5 with the d-pawn.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. a3 — Push the pawn to a3 to support your pawn structure.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. b4 — Push the pawn to b4 to support your pawn structure.",
-      "11": "6... a5 — Push the pawn to a5 to support your pawn structure.",
-      "12": "7. b5 — Push the pawn to b5 to support your pawn structure.",
-      "13": "7... Nxe5 — Capture on e5 with the knight.",
-      "14": "8. Bb2 — Develop the bishop to b2, improving piece coordination.",
-      "15": "8... f6 — Push the pawn to f6 to support your pawn structure.",
-      "16": "9. Bxe5 — Capture on e5 with the bishop.",
-      "17": "9... fxe5 — Capture on e5 with the f-pawn.",
-      "18": "10. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
-      "20": "11. Qxe5 — Capture on e5 with the queen.",
-      "21": "11... Nf6 — Place the knight on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-53",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 11...e6 12. f4 c5 Line (53)",
-    "shortName": "11...e6 12. f4 c5 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6 8. b3 cxd4 9. cxd4 Qxd4 10. Bc3 Qxd1+ 11. Kxd1 e6 12. f4 c5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1b1kbnr/p4ppp/4p3/2ppP3/5P2/1PB5/P5PP/RN1K2NR w kq - 0 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "9": "5... Qa5 — White pins our knight? Let's pin White's pawn. Queen to a5. Now White has to decide what to do with their bishop.",
-      "10": "6. Bxc6+ — Capture on c6 with the bishop with check.",
-      "11": "6... bxc6 — Of course we take back. Pawn takes on c6.",
-      "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "13": "7... Qb6 — White is threatening a discovered attack on our queen. We need to retreat, while still keeping the defense of our c5 pawn. Let's do so with queen to b6.",
-      "14": "8. b3 — Push the pawn to b3 to support your pawn structure.",
-      "15": "8... cxd4 — Capture on d4 with the c-pawn.",
-      "16": "9. cxd4 — Capture on d4 with the c-pawn.",
-      "17": "9... Qxd4 — Capture on d4 with the queen.",
-      "18": "10. Bc3 — Develop the bishop to c3, improving piece coordination.",
-      "19": "10... Qxd1+ — Capture on d1 with the queen with check.",
-      "20": "11. Kxd1 — Capture on d1 with the king.",
-      "21": "11... e6 — Push the pawn to e6 to support your pawn structure.",
-      "22": "12. f4 — Push the pawn to f4 to support your pawn structure.",
-      "23": "12... c5 — Advance the pawn to c5 to contest central space."
+      "17": "9... Rb8 — Place the rook on b8 to consolidate the repertoire position.",
+      "18": "9... Rb8 activates the rook on the b-file, backed by a clean extra pawn and the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1821,7 +1263,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4 6. cxd4 h5 7. Nf3 Bg4 8. Bb5 Rc8 9. h3 Bxf3",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the c-file after gxf3.",
     "previewFEN": "2rqkbnr/pp2ppp1/2n5/1B1pP2p/3P1P2/5b1P/PP4P1/RNBQK2R w KQk - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1841,7 +1283,8 @@ export const caroKannAdvanceLines = [
       "14": "8. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "15": "8... Rc8 — Develop the rook to c8, improving piece coordination.",
       "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
-      "17": "9... Bxf3 — Capture on f3 with the bishop."
+      "17": "9... Bxf3 — Capture on f3 with the bishop.",
+      "18": "9... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the c-file after gxf3."
     }
   },
   {
@@ -1854,7 +1297,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 cxd4 6. cxd4 h5 7. Nf3 Bg4 8. Bb5 Rc8 9. O-O a6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "2rqkbnr/1p2ppp1/p1n5/1B1pP2p/3P1Pb1/5N2/PP4PP/RNBQ1RK1 w k - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1874,7 +1317,8 @@ export const caroKannAdvanceLines = [
       "14": "8. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "15": "8... Rc8 — Develop the rook to c8, improving piece coordination.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... a6 — Push the pawn to a6 to support your pawn structure."
+      "17": "9... a6 — Push the pawn to a6 to support your pawn structure.",
+      "18": "9... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1887,7 +1331,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. c3 e6 7. Be3 f6 8. b4 fxe5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "8... fxe5 eliminates White's pawn on e5, saddling White with structural weaknesses after fxe5. Stay active on the open lines after fxe5.",
     "previewFEN": "r1bqkb1r/pp4pp/2n1p2n/2Ppp3/1P3P2/2P1B3/P5PP/RN1QKBNR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1905,42 +1349,8 @@ export const caroKannAdvanceLines = [
       "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
       "13": "7... f6 — Push the pawn to f6 to support your pawn structure.",
       "14": "8. b4 — Push the pawn to b4 to support your pawn structure.",
-      "15": "8... fxe5 — Capture on e5 with the f-pawn."
-    }
-  },
-  {
-    "id": "caro-kann-advance-57",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 9...Rb8 10. Qxa7 c4 Line (57)",
-    "shortName": "9...Rb8 10. Qxa7 c4 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Qa5 6. Bxc6+ bxc6 7. Bd2 Qb6 8. Nf3 Qxb2 9. Qa4 Rb8 10. Qxa7 c4",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "1rb1kbnr/Q3pppp/2p5/3pP3/2pP4/2P2N2/Pq1B1PPP/RN2K2R w KQk - 0 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "9": "5... Qa5 — White pins our knight? Let's pin White's pawn. Queen to a5. Now White has to decide what to do with their bishop.",
-      "10": "6. Bxc6+ — Capture on c6 with the bishop with check.",
-      "11": "6... bxc6 — Of course we take back. Pawn takes on c6.",
-      "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "13": "7... Qb6 — White is threatening a discovered attack on our queen. We need to retreat, while still keeping the defense of our c5 pawn. Let's do so with queen to b6.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... Qxb2 — Let's play Qxb2 to win material.",
-      "16": "9. Qa4 — Develop the queen to a4, improving piece coordination.",
-      "17": "9... Rb8 — Let's develop the rook to b8 to bring the rook into the game.",
-      "18": "10. Qxa7 — Capture on a7 with the queen.",
-      "19": "10... c4 — Advance the pawn to c4 to contest central space."
+      "15": "8... fxe5 — Capture on e5 with the f-pawn.",
+      "16": "8... fxe5 eliminates White's pawn on e5, saddling White with structural weaknesses after fxe5. Stay active on the open lines after fxe5."
     }
   },
   {
@@ -1953,7 +1363,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Be2 e6 8. O-O Nge7 9. Nc3 Nf5 10. Be3 Be7 11. a3 O-O",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "11... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2q1rk1/pp2bppp/2n1p3/3pPn2/3P2b1/P1N1BN2/1P2BPPP/R2Q1RK1 w - - 1 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1977,7 +1387,8 @@ export const caroKannAdvanceLines = [
       "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
       "19": "10... Be7 — Now let's finish our minor piece development.",
       "20": "11. a3 — Push the pawn to a3 to support your pawn structure.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks."
+      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "22": "11... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1990,7 +1401,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. c3 e6 7. b4 a5 8. Bb5 Bd7 9. Bxc6 Bxc6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Bxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair and a lead in development (2 vs 0 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/1p3ppp/2b1p2n/p1PpP3/1P3P2/2P5/P5PP/RNBQK1NR w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2010,7 +1421,8 @@ export const caroKannAdvanceLines = [
       "14": "8. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "15": "8... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "16": "9. Bxc6 — Capture on c6 with the bishop.",
-      "17": "9... Bxc6 — Capture on c6 with the bishop."
+      "17": "9... Bxc6 — Capture on c6 with the bishop.",
+      "18": "9... Bxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair and a lead in development (2 vs 0 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2023,7 +1435,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. dxc5 Nc6 5. f4 Nh6 6. c3 e6 7. b4 a5 8. b5 Ne7 9. a4 Nef5",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "9... Nef5 develops the knight flexibly to f5 eyeing key central squares, backed by a lead in development (2 vs 0 active minor pieces) and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/1p3ppp/4p2n/pPPpPn2/P4P2/2P5/6PP/RNBQKBNR w KQkq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2043,42 +1455,8 @@ export const caroKannAdvanceLines = [
       "14": "8. b5 — Push the pawn to b5 to support your pawn structure.",
       "15": "8... Ne7 — Develop the knight to e7, improving piece coordination.",
       "16": "9. a4 — Push the pawn to a4 to support your pawn structure.",
-      "17": "9... Nef5 — Place the knight on f5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-advance-61",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-advance",
-    "side": "black",
-    "name": "Caro-Kann Advance – 7...Qb6 8. Qd2 Bg7 Line (61)",
-    "shortName": "7...Qb6 8. Qd2 Bg7 Variation",
-    "category": "Dynamic Counter",
-    "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Be3 Nh6",
-    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Be3 Nh6 6. Bxh6 gxh6 7. Nf3 Qb6 8. Qd2 Bg7 9. Na3 cxd4 10. cxd4 f6",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-    "previewFEN": "r1b1k2r/pp2p1bp/1qn2p1p/3pP3/3P4/N4N2/PP1Q1PPP/R3KB1R w KQkq - 0 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — White once again rejects taking our pawn, and from here we will win lots of games. Knight to c6 immediately, adding more pressure to the d4 pawn.",
-      "8": "5. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "9": "5... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "10": "6. Bxh6 — Capture on h6 with the bishop.",
-      "11": "6... gxh6 — Capture on h6 with the g-pawn.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "14": "8. Qd2 — Develop the queen to d2, improving piece coordination.",
-      "15": "8... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "16": "9. Na3 — Develop the knight to a3, improving piece coordination.",
-      "17": "9... cxd4 — Capture on d4 with the c-pawn.",
-      "18": "10. cxd4 — Capture on d4 with the c-pawn.",
-      "19": "10... f6 — Push the pawn to f6 to support your pawn structure."
+      "17": "9... Nef5 — Place the knight on f5 to consolidate the repertoire position.",
+      "18": "9... Nef5 develops the knight flexibly to f5 eyeing key central squares, backed by a lead in development (2 vs 0 active minor pieces) and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2091,7 +1469,7 @@ export const caroKannAdvanceLines = [
     "category": "Dynamic Counter",
     "eco": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 cxd4 6. cxd4 Bg4 7. Bb5 e6 8. O-O Ne7 9. Bg5 Qa5 10. Qb3 Bxf3",
-    "fullAnnotation": "White chose to push their pawn, bringing us to the caro-kann advanced variation. This is the most popular move by White, probably because they are too scared to take. The truth is they should be scared to play us in general, because we've studied every possible response. Let's play pawn to c5 immediately, trying to destabilize the center.",
+    "fullAnnotation": "10... Bxf3 eliminates White's knight on f3, clearing White's active knight from f3 and simplifying into a favorable structure. Stay active on the c-file after Qxf3.",
     "previewFEN": "r3kb1r/pp2nppp/2n1p3/qB1pP1B1/3P4/1Q3b2/PP3PPP/RN3RK1 w kq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2113,7 +1491,8 @@ export const caroKannAdvanceLines = [
       "16": "9. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "17": "9... Qa5 — Develop the queen to a5, improving piece coordination.",
       "18": "10. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
-      "19": "10... Bxf3 — Capture on f3 with the bishop."
+      "19": "10... Bxf3 — Capture on f3 with the bishop.",
+      "20": "10... Bxf3 eliminates White's knight on f3, clearing White's active knight from f3 and simplifying into a favorable structure. Stay active on the c-file after Qxf3."
     }
   }
 ];
@@ -2228,62 +1607,6 @@ export const caroKannClassicalLines = [
     }
   },
   {
-    "id": "caro-kann-classical-04",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-classical",
-    "side": "black",
-    "name": "Caro-Kann Classical – The main line 3.Nd2",
-    "shortName": "The main line 3.Nd2",
-    "category": "Main Line",
-    "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6",
-    "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6",
-    "fullAnnotation": "After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
-    "previewFEN": "rnbqkb1r/pp2pppp/2p2n2/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White occupies the center with the pawn to d4, and we build our center with the pawn to d5!",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — We have to release the tension in the center to continue developing.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Now there are two main options, bishop to f5 or knight to f6, and we are choosing the more interesting one!",
-      "8": "After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short."
-    }
-  },
-  {
-    "id": "caro-kann-classical-05",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-classical",
-    "side": "black",
-    "name": "Caro-Kann Classical – The main line 5.Ng3",
-    "shortName": "The main line 5.Ng3",
-    "category": "Main Line",
-    "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 h5",
-    "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 h5 6. h4 Bg4 7. Be2 e6 8. Nf3 Bd6",
-    "fullAnnotation": "We can continue with Qc7 and Nbd7, and both options, 0-0 and 0-0-0, are fine.",
-    "previewFEN": "rn1qk2r/pp3pp1/2pbpn2/7p/3P2bP/5NN1/PPP1BPP1/R1BQK2R w KQkq - 2 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White occupies the center with the pawn to d4, and we build our center with the pawn to d5!",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — We have to release the tension in the center to continue developing.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Now there are two main options, bishop to f5 or knight to f6, and we are choosing the more interesting one!",
-      "8": "5. Ng3 — After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
-      "9": "5... h5 — White avoids the main line and the Tartakower Variation. Knight to g3 simply invites pawn to h5, as the knight is badly placed on g3.",
-      "10": "6. h4 — Push the pawn to h4 to support your pawn structure.",
-      "11": "6... Bg4 — White stops our pawn from going to h4. We simply develop with tempo.",
-      "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "13": "7... e6 — We are continuing with pawn to e6, as the bishop has come out of the pawn chain.",
-      "14": "8. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "15": "8... Bd6 — The dark-squared bishop belongs on the most active square.",
-      "16": "We can continue with Qc7 and Nbd7, and both options, 0-0 and 0-0-0, are fine."
-    }
-  },
-  {
     "id": "caro-kann-classical-06",
     "courseId": "caro-kann",
     "subCourseId": "caro-kann-classical",
@@ -2293,7 +1616,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. Nf3 d5 3. Nc3 dxe4",
     "pgn": "1. e4 c6 2. Nf3 d5 3. Nc3 dxe4",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "3... dxe4 eliminates White's pawn on e4, clearing White's active pawn from e4 and simplifying into a favorable structure. Stay active on the open lines after Nxe4.",
     "previewFEN": "rnbqkbnr/pp2pppp/2p5/8/4p3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 0 4",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2301,7 +1624,8 @@ export const caroKannClassicalLines = [
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
       "4": "3. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn."
+      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
+      "6": "3... dxe4 eliminates White's pawn on e4, clearing White's active pawn from e4 and simplifying into a favorable structure. Stay active on the open lines after Nxe4."
     }
   },
   {
@@ -2314,7 +1638,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d3 d5 3. Nd2 e5 4. Ngf3 Bd6 5. g3 Nf6",
     "pgn": "1. e4 c6 2. d3 d5 3. Nd2 e5 4. Ngf3 Bd6 5. g3 Nf6 6. Bg2 O-O 7. O-O Re8",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "7... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqr1k1/pp3ppp/2pb1n2/3pp3/4P3/3P1NP1/PPPN1PBP/R1BQ1RK1 w - - 5 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2330,7 +1654,8 @@ export const caroKannClassicalLines = [
       "10": "6. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Re8 — Place the rook on e8 to consolidate the repertoire position."
+      "13": "7... Re8 — Place the rook on e8 to consolidate the repertoire position.",
+      "14": "7... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2343,7 +1668,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
     "pgn": "1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. Nf3 Bd6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "6... Bd6 places the bishop on an active diagonal from d6, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/pp3ppp/2pb1p2/8/3P4/5N2/PPP2PPP/R1BQKB1R w KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2357,7 +1682,8 @@ export const caroKannClassicalLines = [
       "8": "5. Nxf6+ — After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
       "9": "5... exf6 — White captures on f6, and now we capture with the e-pawn, opening our bishop and speeding up kingside development. Doubled pawns are good for us, as the kingside becomes safer, and the e5 and g5 squares are covered.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "12": "6... Bd6 places the bishop on an active diagonal from d6, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2370,7 +1696,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. Nf3 Bd6 7. Bd3 O-O 8. O-O Bg4 9. Re1 Nd7",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "9... Nd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2q1rk1/pp1n1ppp/2pb1p2/8/3P2b1/3B1N2/PPP2PPP/R1BQR1K1 w - - 8 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2390,7 +1716,8 @@ export const caroKannClassicalLines = [
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
       "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "16": "9. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "17": "9... Nd7 — Place the knight on d7 to consolidate the repertoire position."
+      "17": "9... Nd7 — Place the knight on d7 to consolidate the repertoire position.",
+      "18": "9... Nd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2403,7 +1730,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 h6",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 h6 6. Nxf7 Kxf7 7. Nf3 Be6 8. Bd3 c5 9. Ne5+ Kg8 10. c3 cxd4 11. cxd4 Nc6 12. O-O Qd6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "6... Kxf7 won White's knight on f7, leaving Black up two clean pawns. Consolidate around d6 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r4bkr/pp2p1p1/2nqbn1p/4N3/3P4/3B4/PP3PPP/R1BQ1RK1 w - - 3 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2429,7 +1756,8 @@ export const caroKannClassicalLines = [
       "20": "11. cxd4 — Capture on d4 with the c-pawn.",
       "21": "11... Nc6 — Develop the knight to c6, improving piece coordination.",
       "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "23": "12... Qd6 — Place the queen on d6 to consolidate the repertoire position."
+      "23": "12... Qd6 — Place the queen on d6 to consolidate the repertoire position.",
+      "24": "6... Kxf7 won White's knight on f7, leaving Black up two clean pawns. Consolidate around d6 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -2442,7 +1770,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. Bc4 Bd6 7. Qe2+ Be7 8. Nf3 O-O 9. O-O Re8 10. Re1 Nd7 11. Bf4 Nf8 12. Rad1 Be6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "12... Be6 puts immediate pressure on White's bishop on c4, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "r2qrnk1/pp2bppp/2p1bp2/8/2BP1B2/5N2/PPP1QPPP/3RR1K1 w - - 14 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2468,75 +1796,8 @@ export const caroKannClassicalLines = [
       "20": "11. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "21": "11... Nf8 — Develop the knight to f8, improving piece coordination.",
       "22": "12. Rad1 — Place the rook on d1 to consolidate the repertoire position.",
-      "23": "12... Be6 — Place the bishop on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-classical-12",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-classical",
-    "side": "black",
-    "name": "Caro-Kann Classical – 5. Ng3 e6 6. Nf3 Line (12)",
-    "shortName": "5. Ng3 e6 6. Nf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 e6",
-    "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 e6 6. Nf3 c5 7. c3 Nc6 8. Bb5 Bd7 9. O-O cxd4 10. cxd4 Be7",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-    "previewFEN": "r2qk2r/pp1bbppp/2n1pn2/1B6/3P4/5NN1/PP3PPP/R1BQ1RK1 w kq - 1 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — The most popular way of playing for White, as they look to build up a strong pawn center right away!",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — We have to release the tension in the center to continue developing.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Now there are two main options, bishop to f5 or knight to f6, and we are choosing the more interesting one!",
-      "8": "5. Ng3 — After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... c5 — Advance the pawn to c5 to contest central space.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "15": "8... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... cxd4 — Capture on d4 with the c-pawn.",
-      "18": "10. cxd4 — Capture on d4 with the c-pawn.",
-      "19": "10... Be7 — Place the bishop on e7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-classical-13",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-classical",
-    "side": "black",
-    "name": "Caro-Kann Classical – 6. c3 Bf5 7. Bd3 Line (13)",
-    "shortName": "6. c3 Bf5 7. Bd3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
-    "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bf5 7. Bd3 Bxd3 8. Qxd3 Bd6 9. Ne2 O-O",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-    "previewFEN": "rn1q1rk1/pp3ppp/2pb1p2/8/3P4/2PQ4/PP2NPPP/R1B1K2R w KQ - 3 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — The most popular way of playing for White, as they look to build up a strong pawn center right away!",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — We have to release the tension in the center to continue developing.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Now there are two main options, bishop to f5 or knight to f6, and we are choosing the more interesting one!",
-      "8": "5. Nxf6+ — After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
-      "9": "5... exf6 — White captures on f6, and now we capture with the e-pawn, opening our bishop and speeding up kingside development. Doubled pawns are good for us, as the kingside becomes safer, and the e5 and g5 squares are covered.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... Bxd3 — Capture on d3 with the bishop.",
-      "14": "8. Qxd3 — Capture on d3 with the queen.",
-      "15": "8... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "16": "9. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks."
+      "23": "12... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
+      "24": "12... Be6 puts immediate pressure on White's bishop on c4, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -2549,7 +1810,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 h6",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 h6 6. N5f3 Bf5 7. Bc4 e6 8. Ne2 Be4 9. Ng3 Bxf3",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "9... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the open lines after gxf3.",
     "previewFEN": "rn1qkb1r/pp3pp1/2p1pn1p/8/2BP4/5bN1/PPP2PPP/R1BQK2R w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2569,42 +1830,8 @@ export const caroKannClassicalLines = [
       "14": "8. Ne2 — Develop the knight to e2, improving piece coordination.",
       "15": "8... Be4 — Develop the bishop to e4, improving piece coordination.",
       "16": "9. Ng3 — Place the knight on g3 to consolidate the repertoire position.",
-      "17": "9... Bxf3 — Capture on f3 with the bishop."
-    }
-  },
-  {
-    "id": "caro-kann-classical-15",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-classical",
-    "side": "black",
-    "name": "Caro-Kann Classical – 8. O-O Re8 9. h3 Line (15)",
-    "shortName": "8. O-O Re8 9. h3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
-    "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. Nf3 Bd6 7. Bd3 O-O 8. O-O Re8 9. h3 Nd7 10. c3 Nf8",
-    "fullAnnotation": "White captures on f6, and now we capture with the e-pawn, opening our bishop and speeding up kingside development. Doubled pawns are good for us, as the kingside becomes safer, and the e5 and g5 squares are covered.",
-    "previewFEN": "r1bqrnk1/pp3ppp/2pb1p2/8/3P4/2PB1N1P/PP3PP1/R1BQ1RK1 w - - 1 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — We have to release the tension in the center to continue developing.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Now there are two main options, bishop to f5 or knight to f6, and we are choosing the more interesting one!",
-      "8": "5. Nxf6+ — After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
-      "9": "5... exf6 — White captures on f6, and now we capture with the e-pawn, opening our bishop and speeding up kingside development. Doubled pawns are good for us, as the kingside becomes safer, and the e5 and g5 squares are covered.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Re8 — Develop the rook to e8, improving piece coordination.",
-      "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
-      "17": "9... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nf8 — Place the knight on f8 to consolidate the repertoire position."
+      "17": "9... Bxf3 — Capture on f3 with the bishop.",
+      "18": "9... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the open lines after gxf3."
     }
   },
   {
@@ -2617,7 +1844,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Bd3 Qxd4",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Bd3 Qxd4 6. Nf3 Qd5 7. O-O Nxe4 8. Bxe4 Qxe4 9. Re1 Qd5",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "6... Qd5 forked White's knight on e4 and bishop on d3, leaving Black up a clean bishop and pawns after 9... Qd5. Consolidate around d5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "rnb1kb1r/pp2pppp/2p5/3q4/8/5N2/PPP2PPP/R1BQR1K1 w kq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2637,46 +1864,8 @@ export const caroKannClassicalLines = [
       "14": "8. Bxe4 — Capture on e4 with the bishop.",
       "15": "8... Qxe4 — Capture on e4 with the queen.",
       "16": "9. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "17": "9... Qd5 — Place the queen on d5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-classical-17",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-classical",
-    "side": "black",
-    "name": "Caro-Kann Classical – 9...h5 10. O-O h4 Line (17)",
-    "shortName": "9...h5 10. O-O h4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
-    "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 O-O 8. Qc2 Re8+ 9. Ne2 h5 10. O-O h4 11. h3 Nd7 12. Be3 Nf8",
-    "fullAnnotation": "White captures on f6, and now we capture with the e-pawn, opening our bishop and speeding up kingside development. Doubled pawns are good for us, as the kingside becomes safer, and the e5 and g5 squares are covered.",
-    "previewFEN": "r1bqrnk1/pp3pp1/2pb1p2/8/3P3p/2PBB2P/PPQ1NPP1/R4RK1 w - - 3 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — We have to release the tension in the center to continue developing.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Now there are two main options, bishop to f5 or knight to f6, and we are choosing the more interesting one!",
-      "8": "5. Nxf6+ — After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
-      "9": "5... exf6 — White captures on f6, and now we capture with the e-pawn, opening our bishop and speeding up kingside development. Doubled pawns are good for us, as the kingside becomes safer, and the e5 and g5 squares are covered.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... Bd6 — We are bringing the bishop to the most active square!",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... O-O — Castling is a priority in the opening.",
-      "14": "8. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "15": "8... Re8+ — We have to deal with the h7 pawn, so first we are bringing a rook into the game with tempo.",
-      "16": "9. Ne2 — Develop the knight to e2, improving piece coordination.",
-      "17": "9... h5 — Now we have a few options, such as pawn to h6 or pawn to g6. Pawn to g6 seems logical, but that just invites White to break with pawn to h4. We are choosing the most active option!",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... h4 — White castles kingside and chooses a calmer game, but we are going to attack. Pawn to h4 comes with pawn to h3 as a threat.",
-      "20": "11. h3 — Push the pawn to h3 to support your pawn structure.",
-      "21": "11... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "22": "12. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "23": "12... Nf8 — Place the knight on f8 to consolidate the repertoire position."
+      "17": "9... Qd5 — Place the queen on d5 to consolidate the repertoire position.",
+      "18": "6... Qd5 forked White's knight on e4 and bishop on d3, leaving Black up a clean bishop and pawns after 9... Qd5. Consolidate around d5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -2689,7 +1878,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 h5",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng3 h5 6. Nf3 h4 7. Ne2 Bg4",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rn1qkb1r/pp2ppp1/2p2n2/8/3P2bp/5N2/PPP1NPPP/R1BQKB1R w KQkq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2705,7 +1894,8 @@ export const caroKannClassicalLines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... h4 — Push the pawn to h4 to support your pawn structure.",
       "12": "7. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "14": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2718,7 +1908,7 @@ export const caroKannClassicalLines = [
     "category": "Main Line",
     "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Bc4 Nf6 5. f3 exf3",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Bc4 Nf6 5. f3 exf3",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "5... exf3 eliminates White's pawn on f3, saddling White with structural weaknesses after gxf3. Stay active on the open lines after gxf3.",
     "previewFEN": "rnbqkb1r/pp2pppp/2p2n2/8/2BP4/2N2p2/PPP3PP/R1BQK1NR w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2730,45 +1920,8 @@ export const caroKannClassicalLines = [
       "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. f3 — Push the pawn to f3 to support your pawn structure.",
-      "9": "5... exf3 — Capture on f3 with the e-pawn."
-    }
-  },
-  {
-    "id": "caro-kann-classical-20",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-classical",
-    "side": "black",
-    "name": "Caro-Kann Classical – 9...h5 10. Be3 Nd7 Line (20)",
-    "shortName": "9...h5 10. Be3 Nd7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
-    "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 O-O 8. Qc2 Re8+ 9. Ne2 h5 10. Be3 Nd7 11. O-O-O Nf8",
-    "fullAnnotation": "The middlegame will be very sharp. White will try to create an attack with h3-g4, and then it’s very important for us to play h4. White also has the idea of playing Nf4 - in this case, we can simply respond with bishop takes on f4. On the other hand, our main plan is to play Be6, b5, and a5, creating pressure against White’s king. Queen to d5 may also become possible later.",
-    "previewFEN": "r1bqrnk1/pp3pp1/2pb1p2/7p/3P4/2PBB3/PPQ1NPPP/2KR3R w - - 4 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — We have to release the tension in the center to continue developing.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Now there are two main options, bishop to f5 or knight to f6, and we are choosing the more interesting one!",
-      "8": "5. Nxf6+ — After White's knight takes on f6, we will capture with the e-pawn, continuing with bishop to d6 and castling short.",
-      "9": "5... exf6 — White captures on f6, and now we capture with the e-pawn, opening our bishop and speeding up kingside development. Doubled pawns are good for us, as the kingside becomes safer, and the e5 and g5 squares are covered.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... Bd6 — We are bringing the bishop to the most active square!",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... O-O — Castling is a priority in the opening.",
-      "14": "8. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "15": "8... Re8+ — We have to deal with the h7 pawn, so first we are bringing a rook into the game with tempo.",
-      "16": "9. Ne2 — Develop the knight to e2, improving piece coordination.",
-      "17": "9... h5 — Now we have a few options, such as pawn to h6 or pawn to g6. Pawn to g6 seems logical, but that just invites White to break with pawn to h4. We are choosing the most active option!",
-      "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "19": "10... Nd7 — White is getting ready for queenside castling, and we are developing our knight towards the center.",
-      "20": "11. O-O-O — Castle queenside to activate the rook along the central file.",
-      "21": "11... Nf8 — There is a saying: knight on f8, there is no mate!",
-      "22": "The middlegame will be very sharp. White will try to create an attack with h3-g4, and then it’s very important for us to play h4. White also has the idea of playing Nf4 - in this case, we can simply respond with bishop takes on f4. On the other hand, our main plan is to play Be6, b5, and a5, creating pressure against White’s king. Queen to d5 may also become possible later."
+      "9": "5... exf3 — Capture on f3 with the e-pawn.",
+      "10": "5... exf3 eliminates White's pawn on f3, saddling White with structural weaknesses after gxf3. Stay active on the open lines after gxf3."
     }
   }
 ];
@@ -2784,7 +1937,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nc3 Bg4",
     "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nc3 Bg4 6. Be2 e6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "6... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/pp3ppp/2n1p3/3p4/3P2b1/2N2N2/PPP1BPPP/R1BQK2R w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2798,7 +1951,8 @@ export const caroKannSidelineLines = [
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
       "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "10": "6. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure."
+      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
+      "12": "6... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2811,7 +1965,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb5+ Bd7 5. Bxd7+ Qxd7",
     "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb5+ Bd7 5. Bxd7+ Qxd7 6. Nf3 Nc6 7. O-O e6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/pp1q1ppp/2n1p3/3p4/8/5N2/PPPP1PPP/RNBQ1RK1 w kq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2827,7 +1981,8 @@ export const caroKannSidelineLines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
+      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
+      "14": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2840,7 +1995,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nc3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nf3 Bg4",
     "pgn": "1. e4 c6 2. Nc3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nf3 Bg4",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "5... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkbnr/pp2pppp/2n5/3p4/3P2b1/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 3 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2852,7 +2007,8 @@ export const caroKannSidelineLines = [
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
       "7": "4... Nc6 — Let's develop the knight to c6 to support the center.",
       "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "9": "5... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "9": "5... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "10": "5... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2865,7 +2021,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Nc6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Nc6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkbnr/pp2pppp/2n5/3p4/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2875,7 +2031,8 @@ export const caroKannSidelineLines = [
       "4": "3. exd5 — Capture on d5 with the e-pawn.",
       "5": "3... cxd5 — This time white decides to take our pawn, taking us into the exchanged variation. Let's take back with pawn to d5.",
       "6": "4. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "7": "4... Nc6 — Let's develop the knight to c6 to support the center."
+      "7": "4... Nc6 — Let's develop the knight to c6 to support the center.",
+      "8": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2888,7 +2045,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 Nc6 5. d4 Nf6",
     "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 Nc6 5. d4 Nf6 6. Nf3 Bg4",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "6... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkb1r/pp2pppp/2n2n2/3p4/3P2b1/1B3N2/PPP2PPP/RNBQK2R w KQkq - 3 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2902,7 +2059,8 @@ export const caroKannSidelineLines = [
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "12": "6... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2915,7 +2073,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Bb5 Bg4",
     "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Bb5 Bg4 6. O-O e6 7. h3 Bh5",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "7... Bh5 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkbnr/pp3ppp/2n1p3/1B1p3b/3P4/5N1P/PPP2PP1/RNBQ1RK1 w kq - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2931,7 +2089,8 @@ export const caroKannSidelineLines = [
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
       "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
       "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
-      "13": "7... Bh5 — Place the bishop on h5 to consolidate the repertoire position."
+      "13": "7... Bh5 — Place the bishop on h5 to consolidate the repertoire position.",
+      "14": "7... Bh5 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2944,7 +2103,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. c4 d5 3. cxd5 cxd5 4. exd5 Nf6 5. Nc3 Nxd5",
     "pgn": "1. e4 c6 2. c4 d5 3. cxd5 cxd5 4. exd5 Nf6 5. Nc3 Nxd5 6. d4 g6 7. Bc4 Nb6 8. Bb3 Bg7",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "8... Bg7 places the bishop on an active diagonal from g7, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/pp2ppbp/1n4p1/8/3P4/1BN5/PP3PPP/R1BQK1NR w KQkq - 4 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2962,7 +2121,8 @@ export const caroKannSidelineLines = [
       "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "13": "7... Nb6 — Develop the knight to b6, improving piece coordination.",
       "14": "8. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "15": "8... Bg7 — Place the bishop on g7 to consolidate the repertoire position."
+      "15": "8... Bg7 — Place the bishop on g7 to consolidate the repertoire position.",
+      "16": "8... Bg7 places the bishop on an active diagonal from g7, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2975,7 +2135,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nc3 d5 3. Nf3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
     "pgn": "1. e4 c6 2. Nc3 d5 3. Nf3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. d4 Bd6 7. Bd3 O-O",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/pp3ppp/2pb1p2/8/3P4/3B1N2/PPP2PPP/R1BQK2R w KQ - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2991,7 +2151,8 @@ export const caroKannSidelineLines = [
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "12": "7. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks."
+      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "14": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3004,7 +2165,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkbnr/pp2pppp/2n5/3p4/3P4/5N2/PPP2PPP/RNBQKB1R w KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3014,7 +2175,8 @@ export const caroKannSidelineLines = [
       "4": "3. exd5 — Capture on d5 with the e-pawn.",
       "5": "3... cxd5 — This time white decides to take our pawn, taking us into the exchanged variation. Let's take back with pawn to d5.",
       "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "8": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3027,7 +2189,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. h3 e5 7. dxe5 Nxe5 8. Nf3 Nxd3+ 9. Qxd3 Be7 10. O-O O-O",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "10... O-O secures king safety on g8 and brings the rook into the fight, backed by the bishop pair and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/pp2bppp/5n2/3p4/8/2PQ1N1P/PP3PP1/RNB2RK1 w - - 3 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3049,7 +2211,8 @@ export const caroKannSidelineLines = [
       "16": "9. Qxd3 — Capture on d3 with the queen.",
       "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks."
+      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "20": "10... O-O secures king safety on g8 and brings the rook into the fight, backed by the bishop pair and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3062,7 +2225,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6 6. Nf3 Bg7 7. cxd5 Nxd5 8. Bc4 Nxc3 9. bxc3 Qc7 10. Qb3 O-O",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "10... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb2rk1/ppq1ppbp/6p1/8/2BP4/1QP2N2/P4PPP/R1B1K2R w KQ - 3 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3084,7 +2247,8 @@ export const caroKannSidelineLines = [
       "16": "9. bxc3 — Capture on c3 with the b-pawn.",
       "17": "9... Qc7 — Develop the queen to c7, improving piece coordination.",
       "18": "10. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks."
+      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "20": "10... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3097,7 +2261,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nf3 d5 3. d3 Bg4 4. Be2 e6 5. O-O Bd6",
     "pgn": "1. e4 c6 2. Nf3 d5 3. d3 Bg4 4. Be2 e6 5. O-O Bd6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "5... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qk1nr/pp3ppp/2pbp3/3p4/4P1b1/3P1N2/PPP1BPPP/RNBQ1RK1 w kq - 2 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3109,7 +2273,8 @@ export const caroKannSidelineLines = [
       "6": "4. Be2 — Develop the bishop to e2, improving piece coordination.",
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
       "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "9": "5... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "10": "5... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3150,7 +2315,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Bd3 Bg4",
     "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Bd3 Bg4",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "5... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkbnr/pp2pppp/2n5/3p4/3P2b1/3B1N2/PPP2PPP/RNBQK2R w KQkq - 3 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3162,7 +2327,8 @@ export const caroKannSidelineLines = [
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
       "8": "5. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
-      "9": "5... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "9": "5... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "10": "5... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -3203,7 +2369,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6 9. Ngf3 Bd6 10. Bxd6 Qxd6 11. O-O O-O",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "11... O-O secures king safety on g8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r4rk1/pp3ppp/2nqpn2/3p4/3P2b1/1QPB1N2/PP1N1PPP/R4RK1 w - - 2 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3227,7 +2393,8 @@ export const caroKannSidelineLines = [
       "18": "10. Bxd6 — Capture on d6 with the bishop.",
       "19": "10... Qxd6 — Capture on d6 with the queen.",
       "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks."
+      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "22": "11... O-O secures king safety on g8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3240,7 +2407,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nc3 d5 3. Qf3 dxe4 4. Nxe4 Nf6 5. Bc4 Nbd7",
     "pgn": "1. e4 c6 2. Nc3 d5 3. Qf3 dxe4 4. Nxe4 Nf6 5. Bc4 Nbd7 6. d4 Nb6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "6... Nb6 puts immediate pressure on White's bishop on c4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkb1r/pp2pppp/1np2n2/8/2BPN3/5Q2/PPP2PPP/R1B1K1NR w KQkq - 1 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3254,7 +2421,8 @@ export const caroKannSidelineLines = [
       "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "9": "5... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... Nb6 — Place the knight on b6 to consolidate the repertoire position."
+      "11": "6... Nb6 — Place the knight on b6 to consolidate the repertoire position.",
+      "12": "6... Nb6 puts immediate pressure on White's bishop on c4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -3267,7 +2435,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Bb4 5. a3 Bxc3+",
     "pgn": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Bb4 5. a3 Bxc3+ 6. bxc3 dxe4 7. fxe4 Qh4+ 8. Kd2 Nf6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "8... Nf6 seizes the initiative as White's king lost castling on d2 (8. Kd2). Swing your rooks down the central lines and prevent White from castling or untangling.",
     "previewFEN": "rnb1k2r/pp3ppp/2p1pn2/8/3PP2q/P1P5/2PK2PP/R1BQ1BNR w kq - 3 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3285,42 +2453,8 @@ export const caroKannSidelineLines = [
       "12": "7. fxe4 — Capture on e4 with the f-pawn.",
       "13": "7... Qh4+ — Play queen to h4 with check, seizing the initiative.",
       "14": "8. Kd2 — Place the king on d2 to consolidate the repertoire position.",
-      "15": "8... Nf6 — Place the knight on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-19",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 8...Bxf6 9. Nxd5 Bg7 Line (19)",
-    "shortName": "8...Bxf6 9. Nxd5 Bg7 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6",
-    "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6 6. Nf3 Bg7 7. Bg5 O-O 8. Bxf6 Bxf6 9. Nxd5 Bg7 10. Be2 Nc6",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-    "previewFEN": "r1bq1rk1/pp2ppbp/2n3p1/3N4/2PP4/5N2/PP2BPPP/R2QK2R w KQ - 3 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White occupies the center with the pawn to d4, and we build our center with the pawn to d5!",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... cxd5 — This time white decides to take our pawn, taking us into the exchanged variation. Let's take back with pawn to d5.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... g6 — Push the pawn to g6 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Bxf6 — Capture on f6 with the bishop.",
-      "15": "8... Bxf6 — Capture on f6 with the bishop.",
-      "16": "9. Nxd5 — Capture on d5 with the knight.",
-      "17": "9... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "18": "10. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "19": "10... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "15": "8... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "16": "8... Nf6 seizes the initiative as White's king lost castling on d2 (8. Kd2). Swing your rooks down the central lines and prevent White from castling or untangling."
     }
   },
   {
@@ -3333,7 +2467,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Bb4 5. a3 Bxc3+",
     "pgn": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Bb4 5. a3 Bxc3+ 6. bxc3 dxe4 7. Nh3 Qa5 8. Bb2 e5",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
+    "fullAnnotation": "8... e5 claims key space on e5 and restricts White's counterplay, backed by a clean extra pawn and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb1k1nr/pp3ppp/2p5/q3p3/3Pp3/P1P2P1N/1BP3PP/R2QKB1R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3351,40 +2485,8 @@ export const caroKannSidelineLines = [
       "12": "7. Nh3 — Develop the knight to h3, improving piece coordination.",
       "13": "7... Qa5 — Develop the queen to a5, improving piece coordination.",
       "14": "8. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
-      "15": "8... e5 — Advance the pawn to e5 to contest central space."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-21",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 8...Bxf6 9. cxd5 Bg4 Line (21)",
-    "shortName": "8...Bxf6 9. cxd5 Bg4 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6",
-    "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6 6. Nf3 Bg7 7. Bg5 O-O 8. Bxf6 Bxf6 9. cxd5 Bg4",
-    "fullAnnotation": "Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-    "previewFEN": "rn1q1rk1/pp2pp1p/5bp1/3P4/3P2b1/2N2N2/PP3PPP/R2QKB1R w KQ - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — Opening with the pawn to e4 is the most direct way to start a chess game, and we have many possible responses. We're going to choose the Caro-Kann Defence! It's an opening that is super simple to learn, with clear plans and a solid center. And guess what? It also offers attacking chances in the middlegame!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White occupies the center with the pawn to d4, and we build our center with the pawn to d5!",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... cxd5 — This time white decides to take our pawn, taking us into the exchanged variation. Let's take back with pawn to d5.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... g6 — Push the pawn to g6 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Bxf6 — Capture on f6 with the bishop.",
-      "15": "8... Bxf6 — Capture on f6 with the bishop.",
-      "16": "9. cxd5 — Capture on d5 with the c-pawn.",
-      "17": "9... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "15": "8... e5 — Advance the pawn to e5 to contest central space.",
+      "16": "8... e5 claims key space on e5 and restricts White's counterplay, backed by a clean extra pawn and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3397,7 +2499,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. Bb5+ Bd7 5. Bxd7+ Qxd7",
     "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. Bb5+ Bd7 5. Bxd7+ Qxd7 6. O-O Nc6 7. d4 e6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/pp1q1ppp/2n1p3/3p4/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3413,7 +2515,8 @@ export const caroKannSidelineLines = [
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
       "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
       "12": "7. d4 — Advance the pawn to d4 to contest central space.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
+      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
+      "14": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3426,7 +2529,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 Nf6 5. d4 Bf5",
     "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 Nf6 5. d4 Bf5 6. Nf3 e6 7. O-O Bd6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "7... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qk2r/pp3ppp/3bpn2/3p1b2/3P4/1B3N2/PPP2PPP/RNBQ1RK1 w kq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3442,7 +2545,8 @@ export const caroKannSidelineLines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "13": "7... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "14": "7... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3455,7 +2559,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nc3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nf3 a6",
     "pgn": "1. e4 c6 2. Nc3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nf3 a6 6. Bf4 Bg4 7. Be2 e6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/1p3ppp/p1n1p3/3p4/3P1Bb1/2N2N2/PPP1BPPP/R2QK2R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3471,7 +2575,8 @@ export const caroKannSidelineLines = [
       "10": "6. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "12": "7. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
+      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
+      "14": "7... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3484,7 +2589,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Bb5 Qa5+",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Bb5 Qa5+ 6. Nc3 Bg4 7. O-O e6 8. h3 Bxf3 9. Qxf3 Nf6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "9... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kb1r/pp3ppp/2n1pn2/qB1p4/3P4/2N2Q1P/PPP2PP1/R1B2RK1 w kq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3504,7 +2609,8 @@ export const caroKannSidelineLines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Bxf3 — Capture on f3 with the bishop.",
       "16": "9. Qxf3 — Capture on f3 with the queen.",
-      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "18": "9... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3517,7 +2623,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb5+ Bd7 5. Bxd7+ Qxd7",
     "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb5+ Bd7 5. Bxd7+ Qxd7 6. Nf3 Nc6 7. O-O e6 8. d4 Bd6 9. c3 Nge7",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "9... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by a lead in development (3 vs 1 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3k2r/pp1qnppp/2nbp3/3p4/3P4/2P2N2/PP3PPP/RNBQ1RK1 w kq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3537,7 +2643,8 @@ export const caroKannSidelineLines = [
       "14": "8. d4 — Advance the pawn to d4 to contest central space.",
       "15": "8... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
-      "17": "9... Nge7 — Place the knight on e7 to consolidate the repertoire position."
+      "17": "9... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
+      "18": "9... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by a lead in development (3 vs 1 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3550,7 +2657,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. Nc3 d5 3. Nf3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6",
     "pgn": "1. e4 c6 2. Nc3 d5 3. Nf3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. Bc4 Bd6 7. O-O O-O 8. d4 Bg4",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "8... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rn1q1rk1/pp3ppp/2pb1p2/8/2BP2b1/5N2/PPP2PPP/R1BQ1RK1 w - - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3568,7 +2675,8 @@ export const caroKannSidelineLines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
       "14": "8. d4 — Advance the pawn to d4 to contest central space.",
-      "15": "8... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "15": "8... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "16": "8... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -3581,7 +2689,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Qc7",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Qc7 6. h3 g6 7. Nf3 Bf5 8. Bxf5 gxf5 9. O-O e6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "9... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/ppq2p1p/2n1p3/3p1p2/3P4/2P2N1P/PP3PP1/RNBQ1RK1 w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3601,7 +2709,8 @@ export const caroKannSidelineLines = [
       "14": "8. Bxf5 — Capture on f5 with the bishop.",
       "15": "8... gxf5 — Capture on f5 with the g-pawn.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure."
+      "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
+      "18": "9... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3614,7 +2723,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. f4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. d4 Bf5",
     "pgn": "1. e4 c6 2. f4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. d4 Bf5 6. c3 e6 7. Bd3 Nf6 8. O-O Bd6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "8... Bd6 places the bishop on an active diagonal from d6, backed by a lead in development (4 vs 2 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qk2r/pp3ppp/2nbpn2/3p1b2/3P1P2/2PB1N2/PP4PP/RNBQ1RK1 w kq - 4 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3632,7 +2741,8 @@ export const caroKannSidelineLines = [
       "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "15": "8... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "16": "8... Bd6 places the bishop on an active diagonal from d6, backed by a lead in development (4 vs 2 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3645,7 +2755,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. c4 d5 3. cxd5 cxd5 4. e5 Qa5 5. Nf3 Nc6",
     "pgn": "1. e4 c6 2. c4 d5 3. cxd5 cxd5 4. e5 Qa5 5. Nf3 Nc6 6. Be2 Bg4 7. O-O Bxf3 8. Bxf3 Nxe5",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "8... Nxe5 puts immediate pressure on White's bishop on f3, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "r3kbnr/pp2pppp/8/q2pn3/8/5B2/PP1P1PPP/RNBQ1RK1 w kq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3663,40 +2773,8 @@ export const caroKannSidelineLines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Bxf3 — Capture on f3 with the bishop.",
       "14": "8. Bxf3 — Capture on f3 with the bishop.",
-      "15": "8... Nxe5 — Capture on e5 with the knight."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-31",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 3. d3 Qc7 4. Nc3 Line (31)",
-    "shortName": "3. d3 Qc7 4. Nc3 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. Nf3 d5 3. d3 Qc7 4. Nc3 dxe4 5. dxe4 Nd7",
-    "pgn": "1. e4 c6 2. Nf3 d5 3. d3 Qc7 4. Nc3 dxe4 5. dxe4 Nd7 6. Bc4 b5 7. Bb3 e6 8. O-O Ngf6 9. Qe2 Bd6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-    "previewFEN": "r1b1k2r/p1qn1ppp/2pbpn2/1p6/4P3/1BN2N2/PPP1QPPP/R1B2RK1 w kq - 4 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... d5 — Advance the pawn to d5 to contest central space.",
-      "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... dxe4 — Capture on e4 with the d-pawn.",
-      "8": "5. dxe4 — Capture on e4 with the d-pawn.",
-      "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
-      "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Ngf6 — Develop the knight to f6, improving piece coordination.",
-      "16": "9. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "17": "9... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "15": "8... Nxe5 — Capture on e5 with the knight.",
+      "16": "8... Nxe5 puts immediate pressure on White's bishop on f3, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -3709,7 +2787,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Bb4 5. Bd2 Ne7",
     "pgn": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Bb4 5. Bd2 Ne7 6. a3 Ba5 7. b4 Bb6 8. Be3 e5",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "8... e5 claims key space on e5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/pp2nppp/1bp5/3pp3/1P1PP3/P1N1BP2/2P3PP/R2QKBNR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3727,73 +2805,8 @@ export const caroKannSidelineLines = [
       "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
       "13": "7... Bb6 — Develop the bishop to b6, improving piece coordination.",
       "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "15": "8... e5 — Advance the pawn to e5 to contest central space."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-33",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 3...cxd5 4. cxd5 Nf6 Line (33)",
-    "shortName": "3...cxd5 4. cxd5 Nf6 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. c4 d5 3. exd5 cxd5 4. cxd5 Nf6 5. Nc3 Nxd5",
-    "pgn": "1. e4 c6 2. c4 d5 3. exd5 cxd5 4. cxd5 Nf6 5. Nc3 Nxd5 6. Bc4 Nb6 7. Bb3 Nc6 8. Nf3 Bf5 9. d4 e6",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-    "previewFEN": "r2qkb1r/pp3ppp/1nn1p3/5b2/3P4/1BN2N2/PP3PPP/R1BQK2R w KQkq - 0 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... d5 — Advance the pawn to d5 to contest central space.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... cxd5 — Capture on d5 with the c-pawn.",
-      "6": "4. cxd5 — Capture on d5 with the c-pawn.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Nxd5 — Capture on d5 with the knight.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "16": "9. d4 — Advance the pawn to d4 to contest central space.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-34",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 4...Nf6 5. Qe2 Nxe4 Line (34)",
-    "shortName": "4...Nf6 5. Qe2 Nxe4 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. Nc3 d5 3. Nf3 dxe4 4. Nxe4 Nf6 5. Qe2 Nxe4",
-    "pgn": "1. e4 c6 2. Nc3 d5 3. Nf3 dxe4 4. Nxe4 Nf6 5. Qe2 Nxe4 6. Qxe4 Qa5 7. Bc4 Bf5 8. Qf4 e6 9. O-O Be7",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-    "previewFEN": "rn2k2r/pp2bppp/2p1p3/q4b2/2B2Q2/5N2/PPPP1PPP/R1B2RK1 w kq - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — Advance the pawn to d5 to contest central space.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. Qxe4 — Capture on e4 with the queen.",
-      "11": "6... Qa5 — Develop the queen to a5, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "14": "8. Qf4 — Develop the queen to f4, improving piece coordination.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "15": "8... e5 — Advance the pawn to e5 to contest central space.",
+      "16": "8... e5 claims key space on e5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3806,7 +2819,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. f3 e6 4. e5 c5 5. c3 Nc6",
     "pgn": "1. e4 c6 2. d4 d5 3. f3 e6 4. e5 c5 5. c3 Nc6 6. f4 Qb6 7. Nf3 Nh6 8. Bd3 cxd4 9. cxd4 Bd7 10. Bc2 Nb4 11. Nc3 Nxc2+",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
+    "fullAnnotation": "11... Nxc2+ eliminates White's bishop on c2, clearing White's active bishop from c2 and simplifying into a favorable structure. Stay active on the c-file after Qxc2.",
     "previewFEN": "r3kb1r/pp1b1ppp/1q2p2n/3pP3/3P1P2/2N2N2/PPn3PP/R1BQK2R w KQkq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3830,40 +2843,8 @@ export const caroKannSidelineLines = [
       "18": "10. Bc2 — Develop the bishop to c2, improving piece coordination.",
       "19": "10... Nb4 — Develop the knight to b4, improving piece coordination.",
       "20": "11. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "21": "11... Nxc2+ — Capture on c2 with the knight with check."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-36",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 3...cxd5 4. d4 Nf6 Line (36)",
-    "shortName": "3...cxd5 4. d4 Nf6 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. c4 d5 3. exd5 cxd5 4. d4 Nf6 5. Nc3 g6",
-    "pgn": "1. e4 c6 2. c4 d5 3. exd5 cxd5 4. d4 Nf6 5. Nc3 g6 6. Nf3 Bg7 7. cxd5 Nxd5 8. Bc4 Nxc3 9. bxc3 Qc7",
-    "fullAnnotation": "If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-    "previewFEN": "rnb1k2r/ppq1ppbp/6p1/8/2BP4/2P2N2/P4PPP/R1BQK2R w KQkq - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — If you’re looking for a bulletproof addition to your opening repertoire, the Caro-Kann is a top-tier choice. It has been a popular weapon for casual players and elite grandmasters for a long time. The beauty of it is that the play is quite straightforward from our end, while if White doesn't know what they're doing, they can find themselves drifting into a slightly worse position very quickly! This course will cover the most popular lines that White can throw our way, and will aim to give you a simple path to either an equal or slightly better position. Nothing too explosive, just solid chess that will give you a reliable repertoire for life!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... d5 — Advance the pawn to d5 to contest central space.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... cxd5 — Capture on d5 with the c-pawn.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... g6 — Push the pawn to g6 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "12": "7. cxd5 — Capture on d5 with the c-pawn.",
-      "13": "7... Nxd5 — Capture on d5 with the knight.",
-      "14": "8. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "15": "8... Nxc3 — Capture on c3 with the knight.",
-      "16": "9. bxc3 — Capture on c3 with the b-pawn.",
-      "17": "9... Qc7 — Place the queen on c7 to consolidate the repertoire position."
+      "21": "11... Nxc2+ — Capture on c2 with the knight with check.",
+      "22": "11... Nxc2+ eliminates White's bishop on c2, clearing White's active bishop from c2 and simplifying into a favorable structure. Stay active on the c-file after Qxc2."
     }
   },
   {
@@ -3908,7 +2889,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Nc6 5. Nf3 a6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Nc6 5. Nf3 a6 6. Bd3 Bg4 7. O-O Nxd4 8. Be2 Nxe2+ 9. Qxe2 e6 10. h3 Bxf3",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "10... Bxf3 eliminates White's knight on f3, clearing White's active knight from f3 and simplifying into a favorable structure. Stay active on the open lines after Qxf3.",
     "previewFEN": "r2qkbnr/1p3ppp/p3p3/3p4/8/2N2b1P/PPP1QPP1/R1B2RK1 w kq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3930,44 +2911,8 @@ export const caroKannSidelineLines = [
       "16": "9. Qxe2 — Capture on e2 with the queen.",
       "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
       "18": "10. h3 — Push the pawn to h3 to support your pawn structure.",
-      "19": "10... Bxf3 — Capture on f3 with the bishop."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-39",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 7...e6 8. Bg5 Be7 Line (39)",
-    "shortName": "7...e6 8. Bg5 Be7 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nf6 5. Bd3 Bg4",
-    "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nf6 5. Bd3 Bg4 6. O-O Nc6 7. c3 e6 8. Bg5 Be7 9. Nbd2 O-O 10. Qc2 h6 11. Bh4 Rc8",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-    "previewFEN": "2rq1rk1/pp2bpp1/2n1pn1p/3p4/3P2bB/2PB1N2/PPQN1PPP/R4RK1 w - - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... cxd5 — This time white decides to take our pawn, taking us into the exchanged variation. Let's take back with pawn to d5.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "19": "10... h6 — Push the pawn to h6 to support your pawn structure.",
-      "20": "11. Bh4 — Place the bishop on h4 to consolidate the repertoire position.",
-      "21": "11... Rc8 — Place the rook on c8 to consolidate the repertoire position."
+      "19": "10... Bxf3 — Capture on f3 with the bishop.",
+      "20": "10... Bxf3 eliminates White's knight on f3, clearing White's active knight from f3 and simplifying into a favorable structure. Stay active on the open lines after Qxf3."
     }
   },
   {
@@ -3980,7 +2925,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Nd7 5. Bd3 dxe4",
     "pgn": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Nd7 5. Bd3 dxe4 6. fxe4 e5 7. Nf3 exd4 8. Nxd4 Ne5 9. O-O Qxd4+",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "9... Qxd4+ lands a devastating queen fork against White's king on g1 and knight on c3 to emerge up a full knight. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1kbnr/pp3ppp/2p5/4n3/3qP3/2NB4/PPP3PP/R1BQ1RK1 w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -4000,7 +2945,8 @@ export const caroKannSidelineLines = [
       "14": "8. Nxd4 — Capture on d4 with the knight.",
       "15": "8... Ne5 — Develop the knight to e5, improving piece coordination.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Qxd4+ — Capture on d4 with the queen with check."
+      "17": "9... Qxd4+ — Capture on d4 with the queen with check.",
+      "18": "9... Qxd4+ lands a devastating queen fork against White's king on g1 and knight on c3 to emerge up a full knight. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -4013,7 +2959,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6 6. Nf3 Bg7 7. cxd5 Nxd5 8. Bc4 Nxc3 9. bxc3 Qc7",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "9... Qc7 puts immediate pressure on White's bishop on c4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnb1k2r/ppq1ppbp/6p1/8/2BP4/2P2N2/P4PPP/R1BQK2R w KQkq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -4033,7 +2979,8 @@ export const caroKannSidelineLines = [
       "14": "8. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "15": "8... Nxc3 — Capture on c3 with the knight.",
       "16": "9. bxc3 — Capture on c3 with the b-pawn.",
-      "17": "9... Qc7 — Place the queen on c7 to consolidate the repertoire position."
+      "17": "9... Qc7 — Place the queen on c7 to consolidate the repertoire position.",
+      "18": "9... Qc7 puts immediate pressure on White's bishop on c4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -4046,7 +2993,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. h3 e5 7. dxe5 Nxe5",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "7... Nxe5 puts immediate pressure on White's bishop on d3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkb1r/pp3ppp/5n2/3pn3/8/2PB3P/PP3PP1/RNBQK1NR w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -4062,7 +3009,8 @@ export const caroKannSidelineLines = [
       "10": "6. h3 — Push the pawn to h3 to support your pawn structure.",
       "11": "6... e5 — Advance the pawn to e5 to contest central space.",
       "12": "7. dxe5 — Capture on e5 with the d-pawn.",
-      "13": "7... Nxe5 — Capture on e5 with the knight."
+      "13": "7... Nxe5 — Capture on e5 with the knight.",
+      "14": "7... Nxe5 puts immediate pressure on White's bishop on d3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -4075,7 +3023,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. cxd5 Nxd5",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. cxd5 Nxd5 6. Nc3 Nc6 7. Nf3 Bf5 8. Bc4 e6",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "8... e6 claims key space on e6 and restricts White's counterplay, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp3ppp/2n1p3/3n1b2/2BP4/2N2N2/PP3PPP/R1BQK2R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -4093,44 +3041,8 @@ export const caroKannSidelineLines = [
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "14": "8. Bc4 — Place the bishop on c4 to consolidate the repertoire position.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "caro-kann-exchange-sidelines-44",
-    "courseId": "caro-kann",
-    "subCourseId": "caro-kann-exchange-sidelines",
-    "side": "black",
-    "name": "Caro-Kann Sidelines – 7...e6 8. h3 Bh5 Line (44)",
-    "shortName": "7...e6 8. h3 Bh5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nf6 5. Bd3 Bg4",
-    "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nf6 5. Bd3 Bg4 6. O-O Nc6 7. c3 e6 8. h3 Bh5 9. Bg5 Bd6 10. Nbd2 h6 11. Bh4 Qc7",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-    "previewFEN": "r3k2r/ppq2pp1/2nbpn1p/3p3b/3P3B/2PB1N1P/PP1N1PP1/R2Q1RK1 w kq - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... c6 — OK, not all of that is true, but let's start with playing with pawn to c6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... cxd5 — This time white decides to take our pawn, taking us into the exchanged variation. Let's take back with pawn to d5.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Bh5 — Develop the bishop to h5, improving piece coordination.",
-      "16": "9. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "17": "9... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "18": "10. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "19": "10... h6 — Push the pawn to h6 to support your pawn structure.",
-      "20": "11. Bh4 — Place the bishop on h4 to consolidate the repertoire position.",
-      "21": "11... Qc7 — Place the queen on c7 to consolidate the repertoire position."
+      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
+      "16": "8... e6 claims key space on e6 and restricts White's counterplay, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -4143,7 +3055,7 @@ export const caroKannSidelineLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Nd7 5. Bd3 dxe4",
     "pgn": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Nd7 5. Bd3 dxe4 6. fxe4 e5 7. Nf3 exd4 8. Nxd4 Ne5 9. Nf5 g6",
-    "fullAnnotation": "White is greedy taking the whole center, now we fight back with pawn to d5. White has a choice here - do they take? Do they push? Or do they ignore?",
+    "fullAnnotation": "9... g6 puts immediate pressure on White's knight on f5, forcing a retreat or concession while maintaining open play on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkbnr/pp3p1p/2p3p1/4nN2/4P3/2NB4/PPP3PP/R1BQK2R w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -4163,7 +3075,8 @@ export const caroKannSidelineLines = [
       "14": "8. Nxd4 — Capture on d4 with the knight.",
       "15": "8... Ne5 — Develop the knight to e5, improving piece coordination.",
       "16": "9. Nf5 — Place the knight on f5 to consolidate the repertoire position.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure."
+      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
+      "18": "9... g6 puts immediate pressure on White's knight on f5, forcing a retreat or concession while maintaining open play on the d-file. Follow up with rapid development and central control."
     }
   }
 ];

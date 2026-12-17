@@ -136,38 +136,6 @@ export const scandinavianDefenseSub1Lines = [
     }
   },
   {
-    "id": "scandinavian-defense-2-exd5-05",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bg4 7. h3 Bxf3 Line (5)",
-    "shortName": "6...Bg4 7. h3 Bxf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Be2 Bg4 7. h3 Bxf3 8. Bxf3 e6",
-    "fullAnnotation": "Of course, such positions are generally a bit more pleasant for White, but in practical play it is very difficult to convert them into a real advantage. Our setup is extremely solid.",
-    "previewFEN": "rn2kb1r/pp3ppp/2pqpn2/8/3P4/2N2B1P/PPP2PP1/R1BQK2R w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... Bg4 — The most straightforward development. White places the pieces on natural central squares in a reliable way, controlling key squares and avoiding potential pins against the knight. I believe White retains some chances for an edge and pleasant play, but nothing critical arises. Before playing pawn to e6, we often benefit from developing the bishop to an active square first.",
-      "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
-      "13": "7... Bxf3 — This move is frequently seen in practice. White may try to provoke an exchange of the bishop for a knight, reaching positions with the bishop pair.",
-      "14": "8. Bxf3 — Capture on f3 with the bishop.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "Of course, such positions are generally a bit more pleasant for White, but in practical play it is very difficult to convert them into a real advantage. Our setup is extremely solid."
-    }
-  },
-  {
     "id": "scandinavian-defense-2-exd5-06",
     "courseId": "scandinavian-defense",
     "subCourseId": "scandinavian-defense-2-exd5",
@@ -177,7 +145,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bc4 Bg4 7. O-O e6 8. h3 Bxf3 9. Qxf3 Qxd4 10. Bb3 Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "10... Nbd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks, backed by a clean extra pawn and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kb1r/pp1n1ppp/2p1pn2/8/3q4/1BN2Q1P/PPP2PP1/R1B2RK1 w kq - 2 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -199,7 +167,8 @@ export const scandinavianDefenseSub1Lines = [
       "16": "9. Qxf3 — Capture on f3 with the queen.",
       "17": "9... Qxd4 — Capture on d4 with the queen.",
       "18": "10. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "19": "10... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
+      "19": "10... Nbd7 — Place the knight on d7 to consolidate the repertoire position.",
+      "20": "10... Nbd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks, backed by a clean extra pawn and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -212,7 +181,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4 6. f3 Bf5 7. Bf4 Qb6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Qb6 centralizes the queen on b6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn2kb1r/ppp1pppp/1q3n2/5b2/3P1B2/2N2PP1/PPP4P/R2QKBNR w KQkq - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -228,7 +197,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. f3 — Push the pawn to f3 to support your pawn structure.",
       "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "12": "7. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
-      "13": "7... Qb6 — Place the queen on b6 to consolidate the repertoire position."
+      "13": "7... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
+      "14": "7... Qb6 centralizes the queen on b6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -241,7 +211,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Be2 Nc6 5. Nc3 Qd7",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Be2 Nc6 5. Nc3 Qd7 6. O-O O-O-O 7. d3 e5 8. Be3 f5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "8... f5 claims key space on f5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr1bnr/pppq2pp/2n5/4pp2/6b1/2NPBN2/PPP1BPPP/R2Q1RK1 w - - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -259,7 +229,8 @@ export const scandinavianDefenseSub1Lines = [
       "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
       "13": "7... e5 — Advance the pawn to e5 to contest central space.",
       "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "15": "8... f5 — Push the pawn to f5 to support your pawn structure."
+      "15": "8... f5 — Push the pawn to f5 to support your pawn structure.",
+      "16": "8... f5 claims key space on f5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -272,7 +243,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bc4 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bc4 Nc6 6. d3 a6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... a6 provides useful prophylaxis on the flank, denying White's pieces active outpost squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/1pp1pppp/p1nq1n2/8/2B5/2NP1N2/PPP2PPP/R1BQK2R w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -286,7 +257,8 @@ export const scandinavianDefenseSub1Lines = [
       "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... a6 — Push the pawn to a6 to support your pawn structure."
+      "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
+      "12": "6... a6 provides useful prophylaxis on the flank, denying White's pieces active outpost squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -299,7 +271,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nc3 Qxd4 5. Qxd4 exd4",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nc3 Qxd4 5. Qxd4 exd4 6. Nb5 Bb4+ 7. Bd2 Bxd2+ 8. Kxd2 Kd8 9. Nxd4 Nf6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "9... Nf6 seizes the initiative as White's king lost castling on d2 (8. Kxd2). Swing your rooks along the open d-file and prevent White from castling or untangling.",
     "previewFEN": "rnbk3r/ppp2ppp/5n2/8/3N4/8/PPPK1PPP/R4BNR w - - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -319,7 +291,8 @@ export const scandinavianDefenseSub1Lines = [
       "14": "8. Kxd2 — Capture on d2 with the king.",
       "15": "8... Kd8 — Develop the king to d8, improving piece coordination.",
       "16": "9. Nxd4 — Capture on d4 with the knight.",
-      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "18": "9... Nf6 seizes the initiative as White's king lost castling on d2 (8. Kxd2). Swing your rooks along the open d-file and prevent White from castling or untangling."
     }
   },
   {
@@ -332,7 +305,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. Nf3 Nf6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. Nf3 Nf6 6. O-O Bg4 7. h3 Bxf3 8. Qxf3 O-O-O",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "8... O-O-O secures king safety on c8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr1b1r/ppp1pppp/2nq1n2/8/2B5/2N2Q1P/PPPP1PP1/R1B2RK1 w - - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -350,7 +323,8 @@ export const scandinavianDefenseSub1Lines = [
       "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
       "13": "7... Bxf3 — Capture on f3 with the bishop.",
       "14": "8. Qxf3 — Capture on f3 with the queen.",
-      "15": "8... O-O-O — Castle queenside to activate the rook along the central file."
+      "15": "8... O-O-O — Castle queenside to activate the rook along the central file.",
+      "16": "8... O-O-O secures king safety on c8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -363,7 +337,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d3 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d3 Nc6 6. g3 Bg4 7. Bg2 Nd4",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Nd4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r3kb1r/ppp1pppp/3q1n2/8/3n2b1/2NP1NP1/PPP2PBP/R1BQK2R w KQkq - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -379,7 +353,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. g3 — Push the pawn to g3 to support your pawn structure.",
       "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "12": "7. Bg2 — Place the bishop on g2 to consolidate the repertoire position.",
-      "13": "7... Nd4 — Place the knight on d4 to consolidate the repertoire position."
+      "13": "7... Nd4 — Place the knight on d4 to consolidate the repertoire position.",
+      "14": "7... Nd4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -392,7 +367,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Nc3 Qe6+ 5. Be2 Bxf3",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Nc3 Qe6+ 5. Be2 Bxf3 6. gxf3 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/ppp1pppp/2n1q3/8/8/2N2P2/PPPPBP1P/R1BQK2R w KQkq - 1 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -406,7 +381,8 @@ export const scandinavianDefenseSub1Lines = [
       "8": "5. Be2 — Develop the bishop to e2, improving piece coordination.",
       "9": "5... Bxf3 — Capture on f3 with the bishop.",
       "10": "6. gxf3 — Capture on f3 with the g-pawn.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "12": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -419,7 +395,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d3 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d3 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kbnr/ppp1pppp/2nq4/8/8/2NP4/PPP2PPP/R1BQKBNR w KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -429,7 +405,8 @@ export const scandinavianDefenseSub1Lines = [
       "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
       "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
       "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "8": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -442,7 +419,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bb5+ c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bb5+ c6 6. Ba4 Bg4 7. O-O Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Nbd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kb1r/pp1npppp/2pq1n2/8/B5b1/2N2N2/PPPP1PPP/R1BQ1RK1 w kq - 4 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -458,7 +435,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. Ba4 — Develop the bishop to a4, improving piece coordination.",
       "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
+      "13": "7... Nbd7 — Place the knight on d7 to consolidate the repertoire position.",
+      "14": "7... Nbd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -471,7 +449,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Be2 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Be2 Nc6 6. d4 a6 7. O-O Bf5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Bf5 places the bishop on an active diagonal from f5. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kb1r/1pp1pppp/p1nq1n2/5b2/3P4/2N2N2/PPP1BPPP/R1BQ1RK1 w kq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -487,7 +465,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Bf5 — Place the bishop on f5 to consolidate the repertoire position."
+      "13": "7... Bf5 — Place the bishop on f5 to consolidate the repertoire position.",
+      "14": "7... Bf5 places the bishop on an active diagonal from f5. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -500,7 +479,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Nb5 Qd8",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Nb5 Qd8 6. d4 a6 7. Nc3 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/1pp1pppp/p1n2n2/8/3P4/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -516,7 +495,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
       "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "14": "7... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -529,7 +509,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. c4 Qe4+ 4. Qe2 Qxe2+ 5. Bxe2 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. c4 Qe4+ 4. Qe2 Qxe2+ 5. Bxe2 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kbnr/ppp1pppp/2n5/8/2P5/8/PP1PBPPP/RNB1K1NR w KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -541,7 +521,8 @@ export const scandinavianDefenseSub1Lines = [
       "6": "4. Qe2 — Develop the queen to e2, improving piece coordination.",
       "7": "4... Qxe2+ — Capture on e2 with the queen with check.",
       "8": "5. Bxe2 — Capture on e2 with the bishop.",
-      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "10": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -554,7 +535,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bd3 Bg4 7. O-O Nbd7 8. h3 Bxf3 9. Qxf3 Qxd4",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "9... Qxd4 lands a devastating queen fork against White's knight on c3 and bishop on d3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r3kb1r/pp1npppp/2p2n2/8/3q4/2NB1Q1P/PPP2PP1/R1B2RK1 w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -574,7 +555,8 @@ export const scandinavianDefenseSub1Lines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Bxf3 — Capture on f3 with the bishop.",
       "16": "9. Qxf3 — Capture on f3 with the queen.",
-      "17": "9... Qxd4 — Capture on d4 with the queen."
+      "17": "9... Qxd4 — Capture on d4 with the queen.",
+      "18": "9... Qxd4 lands a devastating queen fork against White's knight on c3 and bishop on d3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -587,7 +569,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Qf3 Nf6 4. Qxd5 Nxd5 5. Bc4 Nb6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Qf3 Nf6 4. Qxd5 Nxd5 5. Bc4 Nb6 6. Bb3 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/ppp1pppp/1nn5/8/8/1B6/PPPP1PPP/RNB1K1NR w KQkq - 4 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -601,7 +583,8 @@ export const scandinavianDefenseSub1Lines = [
       "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "9": "5... Nb6 — Develop the knight to b6, improving piece coordination.",
       "10": "6. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "12": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -614,7 +597,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Be3 Bf5 7. Bd3 Bxd3 8. Qxd3 e6 9. O-O Be7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "9... Be7 places the bishop on an active diagonal from e7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn2k2r/pp2bppp/2pqpn2/8/3P4/2NQBN2/PPP2PPP/R4RK1 w kq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -634,7 +617,8 @@ export const scandinavianDefenseSub1Lines = [
       "14": "8. Qxd3 — Capture on d3 with the queen.",
       "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "17": "9... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
+      "18": "9... Be7 places the bishop on an active diagonal from e7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -675,7 +659,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. dxe5 Qxd1+ 5. Kxd1 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. dxe5 Qxd1+ 5. Kxd1 Nc6 6. f4 f6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... f6 seizes the initiative as White's king lost castling on d1 (5. Kxd1) (more than compensating for the sacrificed pawn). Swing your rooks along the open d-file and prevent White from castling or untangling.",
     "previewFEN": "r1b1kbnr/ppp3pp/2n2p2/4P3/5P2/8/PPP3PP/RNBK1BNR w kq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -689,7 +673,8 @@ export const scandinavianDefenseSub1Lines = [
       "8": "5. Kxd1 — Capture on d1 with the king.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. f4 — Push the pawn to f4 to support your pawn structure.",
-      "11": "6... f6 — Push the pawn to f6 to support your pawn structure."
+      "11": "6... f6 — Push the pawn to f6 to support your pawn structure.",
+      "12": "6... f6 seizes the initiative as White's king lost castling on d1 (5. Kxd1) (more than compensating for the sacrificed pawn). Swing your rooks along the open d-file and prevent White from castling or untangling."
     }
   },
   {
@@ -702,7 +687,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. g3 Bf5 7. Bf4 Qd8",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Qd8 centralizes the queen on d8. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qkb1r/pp2pppp/2p2n2/5b2/3P1B2/2N2NP1/PPP2P1P/R2QKB1R w KQkq - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -718,7 +703,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. g3 — Push the pawn to g3 to support your pawn structure.",
       "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "12": "7. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
-      "13": "7... Qd8 — Place the queen on d8 to consolidate the repertoire position."
+      "13": "7... Qd8 — Place the queen on d8 to consolidate the repertoire position.",
+      "14": "7... Qd8 centralizes the queen on d8. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -731,7 +717,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. d3 Nf6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. d3 Nf6 6. Nf3 a6 7. O-O Bg4",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r3kb1r/1pp1pppp/p1nq1n2/8/2B3b1/2NP1N2/PPP2PPP/R1BQ1RK1 w kq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -747,7 +733,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "14": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -760,7 +747,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bg5 h6 7. Bh4 Bg4 8. Bg3 Qd8",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "8... Qd8 centralizes the queen on d8. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qkb1r/pp2ppp1/2p2n1p/8/3P2b1/2N2NB1/PPP2PPP/R2QKB1R w KQkq - 4 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -778,7 +765,8 @@ export const scandinavianDefenseSub1Lines = [
       "12": "7. Bh4 — Develop the bishop to h4, improving piece coordination.",
       "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "14": "8. Bg3 — Place the bishop on g3 to consolidate the repertoire position.",
-      "15": "8... Qd8 — Place the queen on d8 to consolidate the repertoire position."
+      "15": "8... Qd8 — Place the queen on d8 to consolidate the repertoire position.",
+      "16": "8... Qd8 centralizes the queen on d8. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -791,7 +779,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nf3 exd4 5. Nxd4 Bb4+",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nf3 exd4 5. Nxd4 Bb4+ 6. c3 Bc5 7. Be3 Nf6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb1k2r/ppp2ppp/5n2/2bq4/3N4/2P1B3/PP3PPP/RN1QKB1R w KQkq - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -807,7 +795,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
       "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "12": "7. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "14": "7... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -820,7 +809,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bc4 Bg4 7. h3 Bxf3 8. Qxf3 Qxd4",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "8... Qxd4 lands a devastating queen fork against White's knight on c3 and bishop on c4 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rn2kb1r/pp2pppp/2p2n2/8/2Bq4/2N2Q1P/PPP2PP1/R1B1K2R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -838,7 +827,8 @@ export const scandinavianDefenseSub1Lines = [
       "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
       "13": "7... Bxf3 — Capture on f3 with the bishop.",
       "14": "8. Qxf3 — Capture on f3 with the queen.",
-      "15": "8... Qxd4 — Capture on d4 with the queen."
+      "15": "8... Qxd4 — Capture on d4 with the queen.",
+      "16": "8... Qxd4 lands a devastating queen fork against White's knight on c3 and bishop on c4 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -851,7 +841,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. d3 Nc6 4. Nc3 Qd6 5. Nf3 e5",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. d3 Nc6 4. Nc3 Qd6 5. Nf3 e5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... e5 claims key space on e5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kbnr/ppp2ppp/2nq4/4p3/8/2NP1N2/PPP2PPP/R1BQKB1R w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -863,158 +853,8 @@ export const scandinavianDefenseSub1Lines = [
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... Qd6 — Develop the queen to d6, improving piece coordination.",
       "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "9": "5... e5 — Advance the pawn to e5 to contest central space."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-30",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 5...a6 6. Nf3 b5 Line (30)",
-    "shortName": "5...a6 6. Nf3 b5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6 6. Nf3 b5 7. Bb3 c5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rnb1kb1r/4pppp/p2q1n2/1pp5/3P4/1BN2N2/PPP2PPP/R1BQK2R w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "9": "5... a6 — Push the pawn to a6 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
-      "12": "7. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "13": "7... c5 — Advance the pawn to c5 to contest central space."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-31",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 4...Nf6 5. Be3 a6 Line (31)",
-    "shortName": "4...Nf6 5. Be3 a6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Be3 a6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Be3 a6 6. Nf3 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r1b1kb1r/1pp1pppp/p1nq1n2/8/3P4/2N1BN2/PPP2PPP/R2QKB1R w KQkq - 2 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "9": "5... a6 — Push the pawn to a6 to support your pawn structure.",
-      "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-32",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bf5 7. Bd3 Bxd3 Line (32)",
-    "shortName": "6...Bf5 7. Bd3 Bxd3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. h3 Bf5 7. Bd3 Bxd3 8. Qxd3 e6 9. O-O Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/pp1n1ppp/2pqpn2/8/3P4/2NQ1N1P/PPP2PP1/R1B2RK1 w kq - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. h3 — Push the pawn to h3 to support your pawn structure.",
-      "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... Bxd3 — Capture on d3 with the bishop.",
-      "14": "8. Qxd3 — Capture on d3 with the queen.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-33",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 5...c6 6. Bc4 Bg4 Line (33)",
-    "shortName": "5...c6 6. Bc4 Bg4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bb5+ c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bb5+ c6 6. Bc4 Bg4 7. O-O Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/pp1npppp/2pq1n2/8/2B3b1/2N2N2/PPPP1PPP/R1BQ1RK1 w kq - 4 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
-      "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-34",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bg4 7. h3 Bxf3 Line (34)",
-    "shortName": "6...Bg4 7. h3 Bxf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bd3 Bg4 7. h3 Bxf3 8. Qxf3 Qxd4 9. Be3 Qd8",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn1qkb1r/pp2pppp/2p2n2/8/8/2NBBQ1P/PPP2PP1/R3K2R w KQkq - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
-      "13": "7... Bxf3 — Capture on f3 with the bishop.",
-      "14": "8. Qxf3 — Capture on f3 with the queen.",
-      "15": "8... Qxd4 — Capture on d4 with the queen.",
-      "16": "9. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "17": "9... Qd8 — Place the queen on d8 to consolidate the repertoire position."
+      "9": "5... e5 — Advance the pawn to e5 to contest central space.",
+      "10": "5... e5 claims key space on e5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1027,7 +867,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. c4 Qe4+ 4. Be2 Qxg2 5. Bf3 Qg6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. c4 Qe4+ 4. Be2 Qxg2 5. Bf3 Qg6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... Qg6 lands a devastating queen fork against White's knight on b1 and knight on g1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnb1kbnr/ppp1pppp/6q1/8/2P5/5B2/PP1P1P1P/RNBQK1NR w KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1039,131 +879,8 @@ export const scandinavianDefenseSub1Lines = [
       "6": "4. Be2 — Develop the bishop to e2, improving piece coordination.",
       "7": "4... Qxg2 — Capture on g2 with the queen.",
       "8": "5. Bf3 — Place the bishop on f3 to consolidate the repertoire position.",
-      "9": "5... Qg6 — Place the queen on g6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-36",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 7...e6 8. h3 Bh5 Line (36)",
-    "shortName": "7...e6 8. h3 Bh5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bc4 Bg4 7. Be3 e6 8. h3 Bh5 9. g4 Bg6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/pp3ppp/2pqpnb1/8/2BP2P1/2N1BN1P/PPP2P2/R2QK2R w KQkq - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Bh5 — Develop the bishop to h5, improving piece coordination.",
-      "16": "9. g4 — Push the pawn to g4 to support your pawn structure.",
-      "17": "9... Bg6 — Place the bishop on g6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-37",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 5...Qd8 6. Bc4 a6 Line (37)",
-    "shortName": "5...Qd8 6. Bc4 a6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Nb5 Qd8",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Nb5 Qd8 6. Bc4 a6 7. Nc3 b5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rnbqkb1r/2p1pppp/p4n2/1p6/2B5/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. Nb5 — Develop the knight to b5, improving piece coordination.",
-      "9": "5... Qd8 — Develop the queen to d8, improving piece coordination.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... b5 — Push the pawn to b5 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-38",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bf5 7. Bg2 h6 Line (38)",
-    "shortName": "6...Bf5 7. Bg2 h6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. g3 Bf5 7. Bg2 h6 8. O-O e6 9. Bf4 Qd8",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn1qkb1r/pp3pp1/2p1pn1p/5b2/3P1B2/2N2NP1/PPP2PBP/R2Q1RK1 w kq - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. g3 — Push the pawn to g3 to support your pawn structure.",
-      "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "12": "7. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "13": "7... h6 — Push the pawn to h6 to support your pawn structure.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
-      "17": "9... Qd8 — Place the queen on d8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-39",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...h6 7. Bxf6 Qxf6 Line (39)",
-    "shortName": "6...h6 7. Bxf6 Qxf6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bg5 h6 7. Bxf6 Qxf6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rnb1kb1r/pp2ppp1/2p2q1p/8/3P4/2N2N2/PPP2PPP/R2QKB1R w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "11": "6... h6 — Push the pawn to h6 to support your pawn structure.",
-      "12": "7. Bxf6 — Capture on f6 with the bishop.",
-      "13": "7... Qxf6 — Capture on f6 with the queen."
+      "9": "5... Qg6 — Place the queen on g6 to consolidate the repertoire position.",
+      "10": "5... Qg6 lands a devastating queen fork against White's knight on b1 and knight on g1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1176,7 +893,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Qf3 Nf6 4. Nc3 Qa5 5. Bc4 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Qf3 Nf6 4. Nc3 Qa5 5. Bc4 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/ppp1pppp/2n2n2/q7/2B5/2N2Q2/PPPP1PPP/R1B1K1NR w KQkq - 6 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1188,7 +905,8 @@ export const scandinavianDefenseSub1Lines = [
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... Qa5 — Develop the queen to a5, improving piece coordination.",
       "8": "5. Bc4 — Place the bishop on c4 to consolidate the repertoire position.",
-      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "10": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1201,7 +919,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nf3 exd4 5. Qxd4 Qe6+",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nf3 exd4 5. Qxd4 Qe6+ 6. Be2 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... Nc6 puts immediate pressure on White's queen on d4, forcing a retreat or concession while maintaining open play on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/ppp2ppp/2n1q3/8/3Q4/5N2/PPP1BPPP/RNB1K2R w KQkq - 3 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1215,67 +933,8 @@ export const scandinavianDefenseSub1Lines = [
       "8": "5. Qxd4 — Capture on d4 with the queen.",
       "9": "5... Qe6+ — Sidestep the queen trade on d4 and gain a tempo with check while developing rapidly.",
       "10": "6. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-42",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 4...Nf6 5. Nb5 Qb6 Line (42)",
-    "shortName": "4...Nf6 5. Nb5 Qb6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nb5 Qb6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nb5 Qb6 6. c4 c6 7. Nc3 e5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rnb1kb1r/pp3ppp/1qp2n2/4p3/2PP4/2N5/PP3PPP/R1BQKBNR w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nb5 — Develop the knight to b5, improving piece coordination.",
-      "9": "5... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "10": "6. c4 — Advance the pawn to c4 to contest central space.",
-      "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-43",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bg4 7. Be3 Nbd7 Line (43)",
-    "shortName": "6...Bg4 7. Be3 Nbd7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bd3 Bg4 7. Be3 Nbd7 8. h3 Bh5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/pp1npppp/2pq1n2/7b/3P4/2NBBN1P/PPP2PP1/R2QK2R w KQkq - 1 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Bh5 — Place the bishop on h5 to consolidate the repertoire position."
+      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "12": "6... Nc6 puts immediate pressure on White's queen on d4, forcing a retreat or concession while maintaining open play on the d-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1288,7 +947,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. c4 Qe4+ 4. Ne2 Qxc4 5. Nbc3 Nf6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. c4 Qe4+ 4. Ne2 Qxc4 5. Nbc3 Nf6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb1kb1r/ppp1pppp/5n2/8/2q5/2N5/PP1PNPPP/R1BQKB1R w KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1300,7 +959,8 @@ export const scandinavianDefenseSub1Lines = [
       "6": "4. Ne2 — Develop the knight to e2, improving piece coordination.",
       "7": "4... Qxc4 — Capture on c4 with the queen.",
       "8": "5. Nbc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "10": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1313,7 +973,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4 6. Be2 Bxe2",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... Bxe2 eliminates White's bishop on e2, clearing White's active bishop from e2 and simplifying into a favorable structure. Stay active on the open lines after Ncxe2.",
     "previewFEN": "rn2kb1r/ppp1pppp/3q1n2/8/3P4/2N3P1/PPP1bP1P/R1BQK1NR w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1327,7 +987,8 @@ export const scandinavianDefenseSub1Lines = [
       "8": "5. g3 — Push the pawn to g3 to support your pawn structure.",
       "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "10": "6. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "11": "6... Bxe2 — Capture on e2 with the bishop."
+      "11": "6... Bxe2 — Capture on e2 with the bishop.",
+      "12": "6... Bxe2 eliminates White's bishop on e2, clearing White's active bishop from e2 and simplifying into a favorable structure. Stay active on the open lines after Ncxe2."
     }
   },
   {
@@ -1340,7 +1001,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Nc3 Qe6+ 5. Qe2 Nc6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. Nc3 Qe6+ 5. Qe2 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/ppp1pppp/2n1q3/8/6b1/2N2N2/PPPPQPPP/R1B1KB1R w KQkq - 6 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1352,38 +1013,8 @@ export const scandinavianDefenseSub1Lines = [
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... Qe6+ — Play queen to e6 with check, seizing the initiative.",
       "8": "5. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-47",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...b5 7. Bb3 Bb7 Line (47)",
-    "shortName": "6...b5 7. Bb3 Bb7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6 6. Nge2 b5 7. Bb3 Bb7 8. O-O e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/1bp2ppp/p2qpn2/1p6/3P4/1BN5/PPP1NPPP/R1BQ1RK1 w kq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "9": "5... a6 — Push the pawn to a6 to support your pawn structure.",
-      "10": "6. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
-      "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "13": "7... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure."
+      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "10": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1396,7 +1027,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. h3 Qe4+",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. h3 Qe4+",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "4... Qe4+ lands a devastating queen fork against White's king on e1 and knight on f3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rn2kbnr/ppp1pppp/8/8/4q1b1/5N1P/PPPP1PP1/RNBQKB1R w KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1406,7 +1037,8 @@ export const scandinavianDefenseSub1Lines = [
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. h3 — Push the pawn to h3 to support your pawn structure.",
-      "7": "4... Qe4+ — Play queen to e4 with check, seizing the initiative."
+      "7": "4... Qe4+ — Play queen to e4 with check, seizing the initiative.",
+      "8": "4... Qe4+ lands a devastating queen fork against White's king on e1 and knight on f3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1419,7 +1051,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. d3 Nc6 4. Nf3 e5",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. d3 Nc6 4. Nf3 e5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "4... e5 claims key space on e5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kbnr/ppp2ppp/2n5/3qp3/8/3P1N2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1429,67 +1061,8 @@ export const scandinavianDefenseSub1Lines = [
       "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
       "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
       "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "7": "4... e5 — Advance the pawn to e5 to contest central space."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-50",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 7...e6 8. Re1 Nbd7 Line (50)",
-    "shortName": "7...e6 8. Re1 Nbd7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bc4 Bg4 7. O-O e6 8. Re1 Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/pp1n1ppp/2pqpn2/8/2BP2b1/2N2N2/PPP2PPP/R1BQR1K1 w kq - 2 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "15": "8... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-51",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 5...Bg4 6. Nge2 Bf3 Line (51)",
-    "shortName": "5...Bg4 6. Nge2 Bf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4 6. Nge2 Bf3 7. Rg1 Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/pppnpppp/3q1n2/8/3P4/2N2bP1/PPP1NP1P/R1BQKBR1 w Qkq - 5 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. g3 — Push the pawn to g3 to support your pawn structure.",
-      "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "10": "6. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "11": "6... Bf3 — Develop the bishop to f3, improving piece coordination.",
-      "12": "7. Rg1 — Place the rook on g1 to consolidate the repertoire position.",
-      "13": "7... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
+      "7": "4... e5 — Advance the pawn to e5 to contest central space.",
+      "8": "4... e5 claims key space on e5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1502,7 +1075,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bc4 Bg4 7. Bxf7+ Kxf7 8. Ne5+ Qxe5+",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "8... Qxe5+ eliminates White's knight on e5, saddling White with structural weaknesses after dxe5. Stay active on the open lines after dxe5.",
     "previewFEN": "rn3b1r/pp2pkpp/2p2n2/4q3/3P2b1/2N5/PPP2PPP/R1BQK2R w KQ - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1520,158 +1093,8 @@ export const scandinavianDefenseSub1Lines = [
       "12": "7. Bxf7+ — Capture on f7 with the bishop with check.",
       "13": "7... Kxf7 — Capture on f7 with the king.",
       "14": "8. Ne5+ — Play knight to e5 with check, seizing the initiative.",
-      "15": "8... Qxe5+ — Capture on e5 with the queen with check."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-53",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 5...Bg4 6. Nf3 Nc6 Line (53)",
-    "shortName": "5...Bg4 6. Nf3 Nc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. g3 Bg4 6. Nf3 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/ppp1pppp/2nq1n2/8/3P2b1/2N2NP1/PPP2P1P/R1BQKB1R w KQkq - 3 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. g3 — Push the pawn to g3 to support your pawn structure.",
-      "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-54",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 8...e6 9. O-O-O Nbd7 Line (54)",
-    "shortName": "8...e6 9. O-O-O Nbd7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Be3 Bf5 7. Bd3 Bxd3 8. Qxd3 e6 9. O-O-O Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/pp1n1ppp/2pqpn2/8/3P4/2NQBN2/PPP2PPP/2KR3R w kq - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... Bxd3 — Capture on d3 with the bishop.",
-      "14": "8. Qxd3 — Capture on d3 with the queen.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. O-O-O — Castle queenside to activate the rook along the central file.",
-      "17": "9... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-55",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bf5 7. Bc4 e6 Line (55)",
-    "shortName": "6...Bf5 7. Bc4 e6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Be3 Bf5 7. Bc4 e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/pp3ppp/2pqpn2/5b2/2BP4/2N1BN2/PPP2PPP/R2QK2R w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "12": "7. Bc4 — Place the bishop on c4 to consolidate the repertoire position.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-56",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 7...e6 8. O-O Nbd7 Line (56)",
-    "shortName": "7...e6 8. O-O Nbd7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bc4 Bg4 7. Be3 e6 8. O-O Nbd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r3kb1r/pp1n1ppp/2pqpn2/8/2BP2b1/2N1BN2/PPP2PPP/R2Q1RK1 w kq - 2 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-57",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 7...Bg4 8. Be2 e6 Line (57)",
-    "shortName": "7...Bg4 8. Be2 e6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bg5 h6 7. Bh4 Bg4 8. Be2 e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/pp3pp1/2pqpn1p/8/3P2bB/2N2N2/PPP1BPPP/R2QK2R w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "11": "6... h6 — Push the pawn to h6 to support your pawn structure.",
-      "12": "7. Bh4 — Develop the bishop to h4, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure."
+      "15": "8... Qxe5+ — Capture on e5 with the queen with check.",
+      "16": "8... Qxe5+ eliminates White's knight on e5, saddling White with structural weaknesses after dxe5. Stay active on the open lines after dxe5."
     }
   },
   {
@@ -1684,7 +1107,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nf3 exd4 5. Qxd4 Qe6+",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. d4 e5 4. Nf3 exd4 5. Qxd4 Qe6+ 6. Be3 Nc6 7. Bb5 Bd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Bd7 places the bishop on an active diagonal from d7, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/pppb1ppp/2n1q3/1B6/3Q4/4BN2/PPP2PPP/RN2K2R w KQkq - 5 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1700,7 +1123,8 @@ export const scandinavianDefenseSub1Lines = [
       "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
       "11": "6... Nc6 — Attack White’s queen with tempo, then follow with ...Bd7 and ...O-O-O for an active, comfortable middlegame.",
       "12": "7. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
-      "13": "7... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
+      "13": "7... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
+      "14": "7... Bd7 places the bishop on an active diagonal from d7, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1713,7 +1137,7 @@ export const scandinavianDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. d4 Bxf3",
     "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nf3 Bg4 4. d4 Bxf3",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "4... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the open lines after gxf3.",
     "previewFEN": "rn2kbnr/ppp1pppp/8/3q4/3P4/5b2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1723,282 +1147,8 @@ export const scandinavianDefenseSub1Lines = [
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Bg4 — Because White skipped 3.Nc3, pin the f3-knight immediately — threatening to damage White’s kingside pawn structure.",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Bxf3 — Capture on f3 with the bishop."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-60",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bf5 7. Qd2 e6 Line (60)",
-    "shortName": "6...Bf5 7. Qd2 e6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Be3 Bf5 7. Qd2 e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/pp3ppp/2pqpn2/5b2/3P4/2N1BN2/PPPQ1PPP/R3KB1R w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "12": "7. Qd2 — Place the queen on d2 to consolidate the repertoire position.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-61",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bg4 7. Be3 e6 Line (61)",
-    "shortName": "6...Bg4 7. Be3 e6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Be2 Bg4 7. Be3 e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/pp3ppp/2pqpn2/8/3P2b1/2N1BN2/PPP1BPPP/R2QK2R w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... Bg4 — The most straightforward development. White places the pieces on natural central squares in a reliable way, controlling key squares and avoiding potential pins against the knight. I believe White retains some chances for an edge and pleasant play, but nothing critical arises. Before playing pawn to e6, we often benefit from developing the bishop to an active square first.",
-      "12": "7. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-62",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 7...Bxf3 8. gxf3 e6 Line (62)",
-    "shortName": "7...Bxf3 8. gxf3 e6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. Bc4 Bg4 7. h3 Bxf3 8. gxf3 e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/pp3ppp/2pqpn2/8/2BP4/2N2P1P/PPP2P2/R1BQK2R w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
-      "13": "7... Bxf3 — Capture on f3 with the bishop.",
-      "14": "8. gxf3 — Capture on f3 with the g-pawn.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-63",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...Bf5 7. Bc4 e6 Line (63)",
-    "shortName": "6...Bf5 7. Bc4 e6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. d4 c6 6. h3 Bf5 7. Bc4 e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rn2kb1r/pp3ppp/2pqpn2/5b2/2BP4/2N2N1P/PPP2PP1/R1BQK2R w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — Most commonly, one of these structures arises by transposition. White gains central control and a slight spatial advantage, while we, in return, obtain a solid and resilient position. The pawn on d4 may become a long-term target for our counterplay. We choose this continuation, strengthening the center in a reliable way. It is worth noting that in many lines, pawn structures with pawns on c6 and d6 are extremely solid for us. They restrict White’s active possibilities and make it difficult to generate dynamic play without precise preparation. White has many interesting setups, and we will examine them one by one.",
-      "10": "6. h3 — Push the pawn to h3 to support your pawn structure.",
-      "11": "6... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "12": "7. Bc4 — Place the bishop on c4 to consolidate the repertoire position.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-64",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 6...b5 7. Bf4 Qd7 Line (64)",
-    "shortName": "6...b5 7. Bf4 Qd7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6 6. Nge2 b5 7. Bf4 Qd7 8. Bb3 e6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rnb1kb1r/2pq1ppp/p3pn2/1p6/3P1B2/1BN5/PPP1NPPP/R2QK2R w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "9": "5... a6 — Push the pawn to a6 to support your pawn structure.",
-      "10": "6. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
-      "12": "7. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "13": "7... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "14": "8. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-65",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 5...a6 6. a4 Nc6 Line (65)",
-    "shortName": "5...a6 6. a4 Nc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 a6 6. a4 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r1b1kb1r/1pp1pppp/p1nq1n2/8/P1BP4/2N5/1PP2PPP/R1BQK1NR w KQkq - 1 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "9": "5... a6 — Push the pawn to a6 to support your pawn structure.",
-      "10": "6. a4 — Push the pawn to a4 to support your pawn structure.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-66",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 4...Nf6 5. Bc4 Nc6 Line (66)",
-    "shortName": "4...Nf6 5. Bc4 Nc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bc4 Nc6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Nf3 Nf6 5. Bc4 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r1b1kb1r/ppp1pppp/2nq1n2/8/2B5/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 6",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — The main continuation for White’s development is usually the knight on f3. We continue with the most natural development. The subsequent plan depends on White’s piece setup.",
-      "8": "5. Bc4 — Place the bishop on c4 to consolidate the repertoire position.",
-      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-67",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 3...Qd6 4. d4 Nf6 Line (67)",
-    "shortName": "3...Qd6 4. d4 Nf6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "rnb1kb1r/ppp1pppp/3q1n2/8/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-68",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 4...Nc6 5. Nf3 Nf6 Line (68)",
-    "shortName": "4...Nc6 5. Nf3 Nf6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. Nf3 Nf6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. Nf3 Nf6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r1b1kb1r/ppp1pppp/2nq1n2/8/2B5/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 6",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-69",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – 5. Nf3 Nf6 6. d3 Line (69)",
-    "shortName": "5. Nf3 Nf6 6. d3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. Nf3 Nf6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. Bc4 Nc6 5. Nf3 Nf6 6. d3",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-    "previewFEN": "r1b1kb1r/ppp1pppp/2nq1n2/8/2B5/2NP1N2/PPP2PPP/R1BQK2R b KQkq - 0 6",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Capturing on d5 is by far the most popular and natural continuation. However, for the sake of completeness, we'll also examine the other possible responses for White. In this course, I recommend recapturing on d5 with the queen. Another possibility is developing the knight to f6 on move two, but I believe this continuation is highly questionable. Returning to the queen recapture, our queen will, of course, come under attack sooner or later. However, the resulting positions are quite original and require White to know a number of specific ideas. In practical play, this often gives us excellent chances to seize the initiative against an unprepared opponent.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qd6 — Most often, White develops the knight with tempo, and the queen comes under attack, forcing us to spend time retreating. In practice, many different replies have been tried in this position. The main move is queen to a5, while …Qb8 and queen to d6 are also worth considering. In rapid and blitz games, the rarer queen to e5 is sometimes played as well, and it is not without merit. We choose the retreat to d6. Here the queen does not come under attack in the way it often does after queen to a5 in similar structures. White has a wide range of setups here, and we will go through them one by one.",
-      "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. d3 — Push the pawn to d3 to support your pawn structure."
+      "7": "4... Bxf3 — Capture on f3 with the bishop.",
+      "8": "4... Bxf3 eliminates White's knight on f3, saddling White with structural weaknesses after gxf3. Stay active on the open lines after gxf3."
     }
   },
   {
@@ -2130,78 +1280,6 @@ export const scandinavianDefenseSub1Lines = [
       "17": "9... Qxf6 — Black might consider also taking back with the pawn, but 9...Qxf6 is sounder.",
       "18": "Over the next few moves, we suggest playing pawn to h6 to stop a potential attack with White's bishop to g5, then simply finishing our development with knight to d7 and bishop to d6, when we might have a choice of castling on either side, depending on whether we want to play a sharp game or a more positional and solid one."
     }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-74",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – Good Caro – Kann",
-    "shortName": "Good Caro – Kann",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bd3 Bg4 7. O-O e6 8. h3 Bh5 9. Bd2 Qc7 10. Be2 Bd6",
-    "fullAnnotation": "White has not achieved anything special. Our pieces will continue developing harmoniously. The structure is identical to typical structures that arise in another popular opening — the Caro-Kann!",
-    "previewFEN": "rn2k2r/ppq2ppp/2pbpn2/7b/3P4/2N2N1P/PPPBBPP1/R2Q1RK1 w kq - 5 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — I will be guiding you through this course on the Scandinavian Defense. Let's start!",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Here there is an interesting possibility, knight to f6, when we are ready to play a gambit, but that could be the subject of another course! Let's take the pawn, queen takes on d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qa5 — Almost every opening has its pros and cons. The center is the most important part of the chess board - a well-known established truth in chess, and by exchanging our 'd' pawn for White's 'e' pawn we definitely gained something. On the other hand, our Queen has to move twice in the early stage of the game, which has its negative points. Here we have a few interesting options, but our preferred move is queen to a5.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Now we play the natural knight to f6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... c6 — The standard pawn to c6 here.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... Bg4 — After this move, we have to be somewhat careful, since if we decide to get our light-squared Bishop to f5, White may get a dangerous initiative by playing pawn to b4, and you should trust me on that! We will opt for the safer bishop to g4.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... e6 — and now the simple pawn to e6.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Bh5 — If we take on f3, it might be playable, but White will gain the advantage of the bishop pair, so bishop to h5 will be our choice.",
-      "16": "9. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "17": "9... Qc7 — It's not fun to leave our Queen exposed for too long, so the next move, queen to c7, is a logical choice.",
-      "18": "10. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "19": "10... Bd6 — We will play bishop to d6, although bishop to e7 is also good.",
-      "20": "White has not achieved anything special. Our pieces will continue developing harmoniously. The structure is identical to typical structures that arise in another popular opening — the Caro-Kann!"
-    }
-  },
-  {
-    "id": "scandinavian-defense-2-exd5-75",
-    "courseId": "scandinavian-defense",
-    "subCourseId": "scandinavian-defense-2-exd5",
-    "side": "black",
-    "name": "Scandinavian Defense (2. exd5) – Good Caro – Kann 2",
-    "shortName": "Good Caro – Kann 2",
-    "category": "Main Line",
-    "eco": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Nf3 Nf6 5. d4 c6",
-    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Nf3 Nf6 5. d4 c6 6. Bd2 Bf5 7. Bc4 e6 8. Nd5 Qd8 9. Ne3 Be4 10. O-O Be7",
-    "fullAnnotation": "The position looks a lot like those positions that often arise in the Caro-Kann opening. We'll develop comfortably in the next few moves.",
-    "previewFEN": "rn1qk2r/pp2bppp/2p1pn2/8/2BPb3/4NN2/PPPB1PPP/R2Q1RK1 w kq - 6 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... d5 — I will be guiding you through this course on the Scandinavian Defense. Let's start!",
-      "2": "2. exd5 — Capture on d5 with the e-pawn.",
-      "3": "2... Qxd5 — Here there is an interesting possibility, knight to f6, when we are ready to play a gambit, but that could be the subject of another course! Let's take the pawn, queen takes on d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Qa5 — Almost every opening has its pros and cons. The center is the most important part of the chess board - a well-known established truth in chess, and by exchanging our 'd' pawn for White's 'e' pawn we definitely gained something. On the other hand, our Queen has to move twice in the early stage of the game, which has its negative points. Here we have a few interesting options, but our preferred move is queen to a5.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — This move will often just transpose to the Main line once White plays d2-d4 and Bf1-c4; however, we will check some independent lines.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... c6 — The standard pawn to c6 here.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Bf5 — The Queen can now retreat to c7 or even the d8 square if necessary. We need to finish our development as well. The first thing that comes to mind is playing pawn to e6 and Bishop to e7, followed by castling, but before that, we need to get our light-squared Bishop out, so it doesn't stay a prisoner behind our pawns on e6 and c6. So we play Bishop to f5!",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... e6 — Here we continue as planned: pawn to e6, blocking White's light-squared bishop.",
-      "14": "8. Nd5 — Develop the knight to d5, improving piece coordination.",
-      "15": "8... Qd8 — We already expected this, so we simply retreat our Queen to d8.",
-      "16": "9. Ne3 — Develop the knight to e3, improving piece coordination.",
-      "17": "9... Be4 — And now let's centralize our Bishop on e4.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Be7 — Another possibility is placing the bishop on the slightly more active d6 square, but the e7 square is its rightful place in these structures, so we play bishop to e7.",
-      "20": "The position looks a lot like those positions that often arise in the Caro-Kann opening. We'll develop comfortably in the next few moves."
-    }
   }
 ];
 
@@ -2276,7 +1354,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. e5 Bf5 3. d4 e6 4. Bd3 Bxd3 5. Qxd3 c5",
     "pgn": "1. e4 d5 2. e5 Bf5 3. d4 e6 4. Bd3 Bxd3 5. Qxd3 c5 6. c3 Nc6 7. Nf3 Rc8 8. O-O cxd4 9. cxd4 Nb4 10. Qb5+ Qd7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "10... Qd7 puts immediate pressure on White's queen on b5, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "2r1kbnr/pp1q1ppp/4p3/1Q1pP3/1n1P4/5N2/PP3PPP/RNB2RK1 w k - 3 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2298,7 +1376,8 @@ export const scandinavianDefenseSub2Lines = [
       "16": "9. cxd4 — Capture on d4 with the c-pawn.",
       "17": "9... Nb4 — Develop the knight to b4, improving piece coordination.",
       "18": "10. Qb5+ — Play queen to b5 with check, seizing the initiative.",
-      "19": "10... Qd7 — Place the queen on d7 to consolidate the repertoire position."
+      "19": "10... Qd7 — Place the queen on d7 to consolidate the repertoire position.",
+      "20": "10... Qd7 puts immediate pressure on White's queen on b5, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -2311,7 +1390,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. e5 Bf5 3. Nf3 e6 4. d4 c5 5. c3 Nc6",
     "pgn": "1. e4 d5 2. e5 Bf5 3. Nf3 e6 4. d4 c5 5. c3 Nc6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/pp3ppp/2n1p3/2ppPb2/3P4/2P2N2/PP3PPP/RNBQKB1R w KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2323,7 +1402,8 @@ export const scandinavianDefenseSub2Lines = [
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
       "7": "4... c5 — Advance the pawn to c5 to contest central space.",
       "8": "5. c3 — Push the pawn to c3 to support your pawn structure.",
-      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "10": "5... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2336,7 +1416,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. e5 Bf5 3. d4 e6 4. Nf3 c5 5. Bb5+ Nd7",
     "pgn": "1. e4 d5 2. e5 Bf5 3. d4 e6 4. Nf3 c5 5. Bb5+ Nd7 6. O-O a6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkbnr/1p1n1ppp/p3p3/1BppPb2/3P4/5N2/PPP2PPP/RNBQ1RK1 w kq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2350,7 +1430,8 @@ export const scandinavianDefenseSub2Lines = [
       "8": "5. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... a6 — Push the pawn to a6 to support your pawn structure."
+      "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
+      "12": "6... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2363,7 +1444,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. e5 Bf5 3. f4 e6 4. Nf3 c5 5. Bb5+ Nd7",
     "pgn": "1. e4 d5 2. e5 Bf5 3. f4 e6 4. Nf3 c5 5. Bb5+ Nd7 6. O-O a6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkbnr/1p1n1ppp/p3p3/1BppPb2/5P2/5N2/PPPP2PP/RNBQ1RK1 w kq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2377,7 +1458,8 @@ export const scandinavianDefenseSub2Lines = [
       "8": "5. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "9": "5... Nd7 — Develop the knight to d7, improving piece coordination.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... a6 — Push the pawn to a6 to support your pawn structure."
+      "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
+      "12": "6... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2390,7 +1472,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. d3 c5 5. f4 Nc6",
     "pgn": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. d3 c5 5. f4 Nc6 6. Nf3 Bd6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk1nr/pp3ppp/2nb4/2p1p3/3pPP2/3P1N2/PPP1N1PP/R1BQKB1R w KQkq - 3 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2404,7 +1486,8 @@ export const scandinavianDefenseSub2Lines = [
       "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "12": "6... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2417,7 +1500,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nc3 d4 3. Nd5 e5 4. Nf3 c6",
     "pgn": "1. e4 d5 2. Nc3 d4 3. Nd5 e5 4. Nf3 c6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "4... c6 puts immediate pressure on White's knight on d5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkbnr/pp3ppp/2p5/3Np3/3pP3/5N2/PPPP1PPP/R1BQKB1R w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2427,7 +1510,8 @@ export const scandinavianDefenseSub2Lines = [
       "4": "3. Nd5 — Develop the knight to d5, improving piece coordination.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure."
+      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
+      "8": "4... c6 puts immediate pressure on White's knight on d5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2440,7 +1524,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. Nf3 f6 5. Ng3 Be6",
     "pgn": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. Nf3 f6 5. Ng3 Be6 6. Bb5+ c6 7. Ba4 Na6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "7... Na6 develops the knight flexibly to a6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/pp4pp/n1p1bp2/4p3/B2pP3/5NN1/PPPP1PPP/R1BQK2R w KQkq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2456,7 +1540,8 @@ export const scandinavianDefenseSub2Lines = [
       "10": "6. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
       "12": "7. Ba4 — Place the bishop on a4 to consolidate the repertoire position.",
-      "13": "7... Na6 — Place the knight on a6 to consolidate the repertoire position."
+      "13": "7... Na6 — Place the knight on a6 to consolidate the repertoire position.",
+      "14": "7... Na6 develops the knight flexibly to a6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2469,7 +1554,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. Ng3 Be6 5. Nf3 f6",
     "pgn": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. Ng3 Be6 5. Nf3 f6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... f6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qkbnr/ppp3pp/4bp2/4p3/3pP3/5NN1/PPPP1PPP/R1BQKB1R w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2481,7 +1566,8 @@ export const scandinavianDefenseSub2Lines = [
       "6": "4. Ng3 — Develop the knight to g3, improving piece coordination.",
       "7": "4... Be6 — Develop the bishop to e6, improving piece coordination.",
       "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "9": "5... f6 — Push the pawn to f6 to support your pawn structure."
+      "9": "5... f6 — Push the pawn to f6 to support your pawn structure.",
+      "10": "5... f6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2494,7 +1580,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nc3 d4 3. Nd5 e5 4. c3 c6 5. Nb4 Nf6",
     "pgn": "1. e4 d5 2. Nc3 d4 3. Nd5 e5 4. c3 c6 5. Nb4 Nf6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/pp3ppp/2p2n2/4p3/1N1pP3/2P5/PP1P1PPP/R1BQKBNR w KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2506,7 +1592,8 @@ export const scandinavianDefenseSub2Lines = [
       "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
       "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
       "8": "5. Nb4 — Place the knight on b4 to consolidate the repertoire position.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "10": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2519,7 +1606,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. c3 c5",
     "pgn": "1. e4 d5 2. Nc3 d4 3. Nce2 e5 4. c3 c5",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "4... c5 reinforces the d4-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkbnr/pp3ppp/8/2p1p3/3pP3/2P5/PP1PNPPP/R1BQKBNR w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2529,7 +1616,8 @@ export const scandinavianDefenseSub2Lines = [
       "4": "3. Nce2 — Develop the knight to e2, improving piece coordination.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
       "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... c5 — Advance the pawn to c5 to contest central space."
+      "7": "4... c5 — Advance the pawn to c5 to contest central space.",
+      "8": "4... c5 reinforces the d4-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2542,7 +1630,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nf3 dxe4 3. Ng5 e5 4. Nxe4 f5 5. Ng3 Nc6",
     "pgn": "1. e4 d5 2. Nf3 dxe4 3. Ng5 e5 4. Nxe4 f5 5. Ng3 Nc6 6. Bb5 Ne7",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "6... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/ppp1n1pp/2n5/1B2pp2/8/6N1/PPPP1PPP/RNBQK2R w KQkq - 4 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2556,7 +1644,8 @@ export const scandinavianDefenseSub2Lines = [
       "8": "5. Ng3 — Develop the knight to g3, improving piece coordination.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
-      "11": "6... Ne7 — Place the knight on e7 to consolidate the repertoire position."
+      "11": "6... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
+      "12": "6... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2569,7 +1658,7 @@ export const scandinavianDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 d5 2. Nf3 dxe4 3. Ne5 Qd4 4. Qh5 g6 5. Qg5 f6",
     "pgn": "1. e4 d5 2. Nf3 dxe4 3. Ne5 Qd4 4. Qh5 g6 5. Qg5 f6",
-    "fullAnnotation": "In this course, we'll explore the Scandinavian Defense from Black's perspective. My goal is to present you with a complete and practical repertoire that provides a reliable response to every logical option White may choose. Let's get started. We begin by playing the pawn to d5. After this reply, we reach the starting position of the Scandinavian Defense. At the highest level, this opening is generally considered somewhat dubious, as we violate several basic opening principles - most notably by bringing the queen out early. That said, the Scandinavian is an excellent practical weapon. It often poses unfamiliar problems for our opponent, and many White players are not well prepared to face it. As a result, we can frequently obtain playable positions while taking the game into less explored territory from the very beginning.",
+    "fullAnnotation": "5... f6 lands a devastating pawn fork against White's queen on g5 and knight on e5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnb1kbnr/ppp1p2p/5pp1/4N1Q1/3qp3/8/PPPP1PPP/RNB1KB1R w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2581,7 +1670,8 @@ export const scandinavianDefenseSub2Lines = [
       "6": "4. Qh5 — Develop the queen to h5, improving piece coordination.",
       "7": "4... g6 — Push the pawn to g6 to support your pawn structure.",
       "8": "5. Qg5 — Place the queen on g5 to consolidate the repertoire position.",
-      "9": "5... f6 — Push the pawn to f6 to support your pawn structure."
+      "9": "5... f6 — Push the pawn to f6 to support your pawn structure.",
+      "10": "5... f6 lands a devastating pawn fork against White's queen on g5 and knight on e5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   }
 ];

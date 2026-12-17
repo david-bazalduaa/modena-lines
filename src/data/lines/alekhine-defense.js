@@ -13,7 +13,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. Nf3 Nc6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. Nf3 Nc6 6. b3 Bg4 7. Bc4 Qe4+ 8. Qe2 Bxf3 9. gxf3 Qxc2",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "9... Qxc2 lands a devastating queen fork against White's bishop on c4 and bishop on c1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r3kb1r/ppp1pppp/2n5/8/2B5/1P3P2/P1qPQP1P/R1B1K2R w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -33,7 +33,8 @@ export const alekhineDefenseSub1Lines = [
       "14": "8. Qe2 — Develop the queen to e2, improving piece coordination.",
       "15": "8... Bxf3 — Capture on f3 with the bishop.",
       "16": "9. gxf3 — Capture on f3 with the g-pawn.",
-      "17": "9... Qxc2 — Capture on c2 with the queen."
+      "17": "9... Qxc2 — Capture on c2 with the queen.",
+      "18": "9... Qxc2 lands a devastating queen fork against White's bishop on c4 and bishop on c1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -46,7 +47,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. fxg7 cxd2+",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. fxg7 cxd2+ 6. Qxd2 Qxd2+ 7. Bxd2 Bxg7 8. O-O-O Nc6 9. Bb5 Bd7 10. Nf3 O-O-O",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "10... O-O-O secures king safety on c8 and brings the rook into the fight, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr3r/pppbppbp/2n5/1B6/8/5N2/PPPB1PPP/2KR3R w - - 6 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -68,7 +69,8 @@ export const alekhineDefenseSub1Lines = [
       "16": "9. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "17": "9... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "18": "10. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "19": "10... O-O-O — Castle queenside to activate the rook along the central file."
+      "19": "10... O-O-O — Castle queenside to activate the rook along the central file.",
+      "20": "10... O-O-O secures king safety on c8 and brings the rook into the fight, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -81,7 +83,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. d3 d4 4. Nce2 e5 5. f4 Nc6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. d3 d4 4. Nce2 e5 5. f4 Nc6 6. Nf3 exf4 7. Bxf4 Bg4 8. Ng3 h5",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "8... h5 claims key space on h5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/ppp2pp1/2n2n2/7p/3pPBb1/3P1NN1/PPP3PP/R2QKB1R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -99,7 +101,8 @@ export const alekhineDefenseSub1Lines = [
       "12": "7. Bxf4 — Capture on f4 with the bishop.",
       "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "14": "8. Ng3 — Place the knight on g3 to consolidate the repertoire position.",
-      "15": "8... h5 — Push the pawn to h5 to support your pawn structure."
+      "15": "8... h5 — Push the pawn to h5 to support your pawn structure.",
+      "16": "8... h5 claims key space on h5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -146,7 +149,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6 6. Nf3 Bg4 7. Be2 O-O-O 8. c3 e5 9. O-O exd4 10. Nxd4 Bxe2 11. Qxe2 Nxd4",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "11... Nxd4 eliminates White's knight on d4, saddling White with structural weaknesses after cxd4. Stay active on the d-file after cxd4.",
     "previewFEN": "2kr1b1r/ppp2ppp/8/3q4/3n4/2P5/PP2QPPP/R1B2RK1 w - - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -170,7 +173,8 @@ export const alekhineDefenseSub1Lines = [
       "18": "10. Nxd4 — Capture on d4 with the knight.",
       "19": "10... Bxe2 — Capture on e2 with the bishop.",
       "20": "11. Qxe2 — Capture on e2 with the queen.",
-      "21": "11... Nxd4 — Capture on d4 with the knight."
+      "21": "11... Nxd4 — Capture on d4 with the knight.",
+      "22": "11... Nxd4 eliminates White's knight on d4, saddling White with structural weaknesses after cxd4. Stay active on the d-file after cxd4."
     }
   },
   {
@@ -183,7 +187,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. Nf3 dxe4 4. Ng5 Bf5 5. Qe2 Nc6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. Nf3 dxe4 4. Ng5 Bf5 5. Qe2 Nc6 6. Ngxe4 Nd4 7. Nxf6+ gxf6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... gxf6 recaptures on f6 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/ppp1pp1p/5p2/5b2/3n4/2N5/PPPPQPPP/R1B1KB1R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -199,7 +203,8 @@ export const alekhineDefenseSub1Lines = [
       "10": "6. Ngxe4 — Capture on e4 with the knight.",
       "11": "6... Nd4 — Develop the knight to d4, improving piece coordination.",
       "12": "7. Nxf6+ — Capture on f6 with the knight with check.",
-      "13": "7... gxf6 — Capture on f6 with the g-pawn."
+      "13": "7... gxf6 — Capture on f6 with the g-pawn.",
+      "14": "7... gxf6 recaptures on f6 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -212,7 +217,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. fxe7 Qxe7+",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. fxe7 Qxe7+ 6. Qe2 cxb2 7. Bxb2 Nc6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/ppp1qppp/2n5/8/8/8/PBPPQPPP/R3KBNR w KQkq - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -228,7 +233,8 @@ export const alekhineDefenseSub1Lines = [
       "10": "6. Qe2 — Develop the queen to e2, improving piece coordination.",
       "11": "6... cxb2 — Capture on b2 with the c-pawn.",
       "12": "7. Bxb2 — Capture on b2 with the bishop.",
-      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "14": "7... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -241,7 +247,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. Nce2 Ng4 5. Nf3 Nc6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. Nce2 Ng4 5. Nf3 Nc6 6. h3 Ngxe5 7. Nexd4 Qd5 8. Nxc6 Qe4+ 9. Qe2 Nxf3+ 10. gxf3 Qxc6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "10... Qxc6 recaptures on c6 to keep the structure healthy, backed by targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/ppp1pppp/2q5/8/8/5P1P/PPPPQP2/R1B1KB1R w KQkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -263,7 +269,8 @@ export const alekhineDefenseSub1Lines = [
       "16": "9. Qe2 — Develop the queen to e2, improving piece coordination.",
       "17": "9... Nxf3+ — Capture on f3 with the knight with check.",
       "18": "10. gxf3 — Capture on f3 with the g-pawn.",
-      "19": "10... Qxc6 — Capture on c6 with the queen."
+      "19": "10... Qxc6 — Capture on c6 with the queen.",
+      "20": "10... Qxc6 recaptures on c6 to keep the structure healthy, backed by targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -276,7 +283,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Bc4 Nxc3 5. bxc3 c5",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Bc4 Nxc3 5. bxc3 c5 6. Nf3 e6 7. O-O Bd6 8. d4 O-O",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/pp3ppp/3bp3/2p5/2BP4/2P2N2/P1P2PPP/R1BQ1RK1 w - - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -294,7 +301,8 @@ export const alekhineDefenseSub1Lines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "14": "8. d4 — Advance the pawn to d4 to contest central space.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks."
+      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "16": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -307,7 +315,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. bxc3 exf6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. bxc3 exf6 6. d4 Bd6 7. Nf3 O-O",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/ppp2ppp/3b1p2/8/3P4/2P2N2/P1P2PPP/R1BQKB1R w KQ - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -323,7 +331,8 @@ export const alekhineDefenseSub1Lines = [
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks."
+      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "14": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -336,7 +345,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nf3 Nxc3 5. bxc3 g6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nf3 Nxc3 5. bxc3 g6 6. Bc4 Bg7 7. d4",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "6... Bg7 places the bishop on an active diagonal from g7, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/ppp1ppbp/6p1/8/2BP4/2P2N2/P1P2PPP/R1BQK2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -351,7 +360,8 @@ export const alekhineDefenseSub1Lines = [
       "9": "5... g6 — Push the pawn to g6 to support your pawn structure.",
       "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "11": "6... Bg7 — Place the bishop on g7 to consolidate the repertoire position.",
-      "12": "7. d4 — Advance the pawn to d4 to contest central space."
+      "12": "7. d4 — Advance the pawn to d4 to contest central space.",
+      "13": "6... Bg7 places the bishop on an active diagonal from g7, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -364,7 +374,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. d4 Nxc3 5. bxc3 g6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. d4 Nxc3 5. bxc3 g6 6. Nf3 Bg7 7. Bc4 c5",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... c5 claims key space on c5 and restricts White's counterplay, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/pp2ppbp/6p1/2p5/2BP4/2P2N2/P1P2PPP/R1BQK2R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -380,7 +390,8 @@ export const alekhineDefenseSub1Lines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "12": "7. Bc4 — Place the bishop on c4 to consolidate the repertoire position.",
-      "13": "7... c5 — Advance the pawn to c5 to contest central space."
+      "13": "7... c5 — Advance the pawn to c5 to contest central space.",
+      "14": "7... c5 claims key space on c5 and restricts White's counterplay, backed by targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -393,7 +404,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. fxg7 cxd2+",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. fxg7 cxd2+ 6. Qxd2 Qxd2+ 7. Bxd2 Bxg7 8. c3 Nc6 9. Bb5 Bd7 10. Nf3 O-O-O",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "10... O-O-O secures king safety on c8 and brings the rook into the fight, backed by king safety on c8 while White is still uncastled on e1 and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr3r/pppbppbp/2n5/1B6/8/2P2N2/PP1B1PPP/R3K2R w KQ - 5 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -415,7 +426,8 @@ export const alekhineDefenseSub1Lines = [
       "16": "9. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "17": "9... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "18": "10. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "19": "10... O-O-O — Castle queenside to activate the rook along the central file."
+      "19": "10... O-O-O — Castle queenside to activate the rook along the central file.",
+      "20": "10... O-O-O secures king safety on c8 and brings the rook into the fight, backed by king safety on c8 while White is still uncastled on e1 and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -428,7 +440,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. Nce2 Ng4 5. f4 Nc6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. Nce2 Ng4 5. f4 Nc6 6. h3 Nh6 7. Nf3 d3 8. cxd3 Be6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "8... Be6 places the bishop on an active diagonal from e6, backed by targetable doubled pawns on White's d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/ppp1pppp/2n1b2n/4P3/5P2/3P1N1P/PP1PN1P1/R1BQKB1R w KQkq - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -446,218 +458,8 @@ export const alekhineDefenseSub1Lines = [
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... d3 — Push the pawn to d3 to support your pawn structure.",
       "14": "8. cxd3 — Capture on d3 with the c-pawn.",
-      "15": "8... Be6 — Place the bishop on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-15",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 4...Qxd5 5. c4 Qe4+ Line (15)",
-    "shortName": "4...Qxd5 5. c4 Qe4+ Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. c4 Qe4+",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. c4 Qe4+ 6. Qe2 Qxe2+ 7. Bxe2 Nc6 8. Nf3 e5",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r1b1kb1r/ppp2ppp/2n5/4p3/2P5/5N2/PP1PBPPP/R1B1K2R w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Nxd5 — Capture on d5 with the knight.",
-      "7": "4... Qxd5 — Capture on d5 with the queen.",
-      "8": "5. c4 — Advance the pawn to c4 to contest central space.",
-      "9": "5... Qe4+ — Play queen to e4 with check, seizing the initiative.",
-      "10": "6. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "11": "6... Qxe2+ — Capture on e2 with the queen with check.",
-      "12": "7. Bxe2 — Capture on e2 with the bishop.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "15": "8... e5 — Advance the pawn to e5 to contest central space."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-16",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 4...Qxd5 5. Qf3 Be6 Line (16)",
-    "shortName": "4...Qxd5 5. Qf3 Be6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. Qf3 Be6",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. Qf3 Be6 6. Qxd5 Bxd5 7. f3 Nc6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r3kb1r/ppp1pppp/2n5/3b4/8/5P2/PPPP2PP/R1B1KBNR w KQkq - 1 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Nxd5 — Capture on d5 with the knight.",
-      "7": "4... Qxd5 — Capture on d5 with the queen.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "9": "5... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "10": "6. Qxd5 — Capture on d5 with the queen.",
-      "11": "6... Bxd5 — Capture on d5 with the bishop.",
-      "12": "7. f3 — Push the pawn to f3 to support your pawn structure.",
-      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-17",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 4...dxc3 5. dxc3 Qxd1+ Line (17)",
-    "shortName": "4...dxc3 5. dxc3 Qxd1+ Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. dxc3 Qxd1+",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. exf6 dxc3 5. dxc3 Qxd1+ 6. Kxd1 gxf6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "rnb1kb1r/ppp1pp1p/5p2/8/8/2P5/PPP2PPP/R1BK1BNR w kq - 0 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... d4 — White attacks your knight on f6, and the best way to deal with an attack is a counterattack against the c3-knight.",
-      "6": "4. exf6 — Capture on f6 with the e-pawn.",
-      "7": "4... dxc3 — Enter the desperado: the goal is to cause as much damage and extract as much material value as possible before 5.fxg7 cxd2+.",
-      "8": "5. dxc3 — Capture on c3 with the d-pawn.",
-      "9": "5... Qxd1+ — Capture on d1 with the queen with check.",
-      "10": "6. Kxd1 — Capture on d1 with the king.",
-      "11": "6... gxf6 — Capture on f6 with the g-pawn."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-18",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 3...Nxd5 4. Qf3 Nf6 Line (18)",
-    "shortName": "3...Nxd5 4. Qf3 Nf6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Qf3 Nf6 5. Bc4 Nc6",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Qf3 Nf6 5. Bc4 Nc6 6. d3 Bg4 7. Qg3 Nd4",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r2qkb1r/ppp1pppp/5n2/8/2Bn2b1/2NP2Q1/PPP2PPP/R1B1K1NR w KQkq - 3 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. Qg3 — Place the queen on g3 to consolidate the repertoire position.",
-      "13": "7... Nd4 — Place the knight on d4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-19",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 4...Nxc3 5. dxc3 Qxd1+ Line (19)",
-    "shortName": "4...Nxc3 5. dxc3 Qxd1+ Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nf3 Nxc3 5. dxc3 Qxd1+",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nf3 Nxc3 5. dxc3 Qxd1+ 6. Kxd1 Bg4 7. Be2 Nc6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r3kb1r/ppp1pppp/2n5/8/6b1/2P2N2/PPP1BPPP/R1BK3R w kq - 3 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nxc3 — Capture on c3 with the knight.",
-      "8": "5. dxc3 — Capture on c3 with the d-pawn.",
-      "9": "5... Qxd1+ — Capture on d1 with the queen with check.",
-      "10": "6. Kxd1 — Capture on d1 with the king.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-20",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 6...Bg4 7. Be3 Bxf3 Line (20)",
-    "shortName": "6...Bg4 7. Be3 Bxf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6 6. Nf3 Bg4 7. Be3 Bxf3 8. Qxf3 Qxf3 9. gxf3 O-O-O",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "2kr1b1r/ppp1pppp/2n5/8/3P4/4BP2/PPP2P1P/R3KB1R w KQ - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Nxd5 — Capture on d5 with the knight.",
-      "7": "4... Qxd5 — Capture on d5 with the queen.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... Bxf3 — Capture on f3 with the bishop.",
-      "14": "8. Qxf3 — Capture on f3 with the queen.",
-      "15": "8... Qxf3 — Capture on f3 with the queen.",
-      "16": "9. gxf3 — Capture on f3 with the g-pawn.",
-      "17": "9... O-O-O — Castle queenside to activate the rook along the central file."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-21",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 6...Bg4 7. c3 e5 Line (21)",
-    "shortName": "6...Bg4 7. c3 e5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6 6. Nf3 Bg4 7. c3 e5 8. Be2 exd4 9. Nxd4 Qxg2",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r3kb1r/ppp2ppp/2n5/8/3N2b1/2P5/PP2BPqP/R1BQK2R w KQkq - 0 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Nxd5 — Capture on d5 with the knight.",
-      "7": "4... Qxd5 — Capture on d5 with the queen.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... exd4 — Capture on d4 with the e-pawn.",
-      "16": "9. Nxd4 — Capture on d4 with the knight.",
-      "17": "9... Qxg2 — Capture on g2 with the queen."
+      "15": "8... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
+      "16": "8... Be6 places the bishop on an active diagonal from e6, backed by targetable doubled pawns on White's d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -670,7 +472,7 @@ export const alekhineDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 Nf6 2. Nc3 d5 3. Nf3 dxe4 4. Ng5 Bf5 5. Bc4 e6",
     "pgn": "1. e4 Nf6 2. Nc3 d5 3. Nf3 dxe4 4. Ng5 Bf5 5. Bc4 e6 6. Qe2 Qd4 7. Nb5 Qb6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... Qb6 puts immediate pressure on White's knight on b5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rn2kb1r/ppp2ppp/1q2pn2/1N3bN1/2B1p3/8/PPPPQPPP/R1B1K2R w KQkq - 4 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -686,100 +488,8 @@ export const alekhineDefenseSub1Lines = [
       "10": "6. Qe2 — Develop the queen to e2, improving piece coordination.",
       "11": "6... Qd4 — Develop the queen to d4, improving piece coordination.",
       "12": "7. Nb5 — Place the knight on b5 to consolidate the repertoire position.",
-      "13": "7... Qb6 — Place the queen on b6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-23",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 5...Nc6 6. Be3 e5 Line (23)",
-    "shortName": "5...Nc6 6. Be3 e5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Nxd5 Qxd5 5. d4 Nc6 6. Be3 e5 7. dxe5 Qxe5 8. c3 Bc5",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r1b1k2r/ppp2ppp/2n5/2b1q3/8/2P1B3/PP3PPP/R2QKBNR w KQkq - 1 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Nxd5 — Capture on d5 with the knight.",
-      "7": "4... Qxd5 — Capture on d5 with the queen.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... e5 — Advance the pawn to e5 to contest central space.",
-      "12": "7. dxe5 — Capture on e5 with the d-pawn.",
-      "13": "7... Qxe5 — Capture on e5 with the queen.",
-      "14": "8. c3 — Push the pawn to c3 to support your pawn structure.",
-      "15": "8... Bc5 — Place the bishop on c5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-24",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 6...Nc6 7. Nf3 Qf6 Line (24)",
-    "shortName": "6...Nc6 7. Nf3 Qf6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Bc4 Nxc3 5. Qf3 e6",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Bc4 Nxc3 5. Qf3 e6 6. Qxc3 Nc6 7. Nf3 Qf6 8. Qxf6 gxf6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r1b1kb1r/ppp2p1p/2n1pp2/8/2B5/5N2/PPPP1PPP/R1B1K2R w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "7": "4... Nxc3 — Capture on c3 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Qxc3 — Capture on c3 with the queen.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "14": "8. Qxf6 — Capture on f6 with the queen.",
-      "15": "8... gxf6 — Capture on f6 with the g-pawn."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-nc3-25",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-nc3",
-    "side": "black",
-    "name": "Alekhine Defense (2. Nc3) – 5...e6 6. dxc3 Bd6 Line (25)",
-    "shortName": "5...e6 6. dxc3 Bd6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Bc4 Nxc3 5. Qf3 e6",
-    "pgn": "1. e4 Nf6 2. Nc3 d5 3. exd5 Nxd5 4. Bc4 Nxc3 5. Qf3 e6 6. dxc3 Bd6 7. Be3 O-O 8. O-O-O Nd7",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r1bq1rk1/pppn1ppp/3bp3/8/2B5/2P1BQ2/PPP2PPP/2KR2NR w - - 5 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... d5 — You can obviously transpose into the Vienna with pawn to e5, yet 2...d5 tries to surprise your opponent right away.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... Nxd5 — Capture on d5 with the knight.",
-      "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "7": "4... Nxc3 — Capture on c3 with the knight.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. dxc3 — Capture on c3 with the d-pawn.",
-      "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
-      "15": "8... Nd7 — Place the knight on d7 to consolidate the repertoire position."
+      "13": "7... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
+      "14": "7... Qb6 puts immediate pressure on White's knight on b5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -825,7 +535,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. exd6 cxd6",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. exd6 cxd6 6. Nc3 g6 7. Nf3 Bg4 8. Be2 Bg7 9. O-O Nc6 10. d5 Bxf3 11. Bxf3 Ne5",
-    "fullAnnotation": "We're slightly better.",
+    "fullAnnotation": "11... Ne5 puts immediate pressure on White's bishop on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qk2r/pp2ppbp/1n1p2p1/3Pn3/2P5/2N2B2/PP3PPP/R1BQ1RK1 w kq - 1 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -850,45 +560,7 @@ export const alekhineDefenseSub2Lines = [
       "19": "10... Bxf3 — Our dark-square strategy is highlighted here. We can take control of the d4 square along with the long diagonal.",
       "20": "11. Bxf3 — Capture on f3 with the bishop.",
       "21": "11... Ne5 — And we hop onto an outpost.",
-      "22": "We're slightly better."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-02",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 9...Nc6 10. Be3 Bxf3 Line (2)",
-    "shortName": "9...Nc6 10. Be3 Bxf3 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. exd6 cxd6",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. exd6 cxd6 6. Nc3 g6 7. Nf3 Bg4 8. Be2 Bg7 9. O-O Nc6 10. Be3 Bxf3 11. Bxf3 Nxc4",
-    "fullAnnotation": "We're an easy pawn up. White must find ways to balance the position.",
-    "previewFEN": "r2qk2r/pp2ppbp/2np2p1/8/2nP4/2N1BB2/PP3PPP/R2Q1RK1 w kq - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... d6 — We challenge the centre.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Nb6 — Let's retreat. This position can occur in multiple ways.",
-      "8": "5. exd6 — Capture on d6 with the e-pawn.",
-      "9": "5... cxd6 — Instead of going for the unambitious, same pawn structure... we have the choice to spice things up!",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... g6 — White tries to delay developing the knight to f3 so we can't pin it. However, our setup remains the same.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... Bg4 — This is the main position. As soon as we see the knight on f3, we must pin it.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... Bg7 — This is the most common move. We continue to develop naturally.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Nc6 — The d4 pawn is underdefended, so let's attack it.",
-      "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "19": "10... Bxf3 — Now, we can butcher White's pawn structure.",
-      "20": "11. Bxf3 — Capture on f3 with the bishop.",
-      "21": "11... Nxc4 — The pawn is up for grabs.",
-      "22": "We're an easy pawn up. White must find ways to balance the position."
+      "22": "11... Ne5 puts immediate pressure on White's bishop on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1053,7 +725,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. Bc4 Nb6 4. Bb3 d5 5. exd6 Qxd6",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. Bc4 Nb6 4. Bb3 d5 5. exd6 Qxd6 6. Nf3 a5 7. a3 Be6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... Be6 puts immediate pressure on White's bishop on b3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rn2kb1r/1pp1pppp/1n1qb3/p7/8/PB3N2/1PPP1PPP/RNBQK2R w KQkq - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1069,7 +741,8 @@ export const alekhineDefenseSub2Lines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... a5 — Push the pawn to a5 to support your pawn structure.",
       "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... Be6 — Place the bishop on e6 to consolidate the repertoire position."
+      "13": "7... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
+      "14": "7... Be6 puts immediate pressure on White's bishop on b3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1082,7 +755,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. Nf3 d6 4. Bc4 Nb6 5. Bb3 c5",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. Nf3 d6 4. Bc4 Nb6 5. Bb3 c5 6. d3 Nc6 7. exd6 exd6 8. O-O Be7",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "8... Be7 places the bishop on an active diagonal from e7, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/pp2bppp/1nnp4/2p5/8/1B1P1N2/PPP2PPP/RNBQ1RK1 w kq - 2 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1100,7 +773,8 @@ export const alekhineDefenseSub2Lines = [
       "12": "7. exd6 — Capture on d6 with the e-pawn.",
       "13": "7... exd6 — Capture on d6 with the e-pawn.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "15": "8... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
+      "16": "8... Be7 places the bishop on an active diagonal from e7, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1113,7 +787,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. Nc3 Nxc3 4. dxc3 Nc6 5. Nf3 d6",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. Nc3 Nxc3 4. dxc3 Nc6 5. Nf3 d6 6. exd6 Qxd6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "6... Qxd6 eliminates White's pawn on d6, clearing White's active pawn from d6 and simplifying into a favorable structure. Stay active on the d-file after Qxd6.",
     "previewFEN": "r1b1kb1r/ppp1pppp/2nq4/8/8/2P2N2/PPP2PPP/R1BQKB1R w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1127,7 +801,8 @@ export const alekhineDefenseSub2Lines = [
       "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. exd6 — Capture on d6 with the e-pawn.",
-      "11": "6... Qxd6 — Capture on d6 with the queen."
+      "11": "6... Qxd6 — Capture on d6 with the queen.",
+      "12": "6... Qxd6 eliminates White's pawn on d6, clearing White's active pawn from d6 and simplifying into a favorable structure. Stay active on the d-file after Qxd6."
     }
   },
   {
@@ -1140,7 +815,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. Nf3 d6 4. d4 Bf5 5. Bc4 e6",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. Nf3 d6 4. d4 Bf5 5. Bc4 e6 6. O-O dxe5 7. Nxe5 Bd6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... Bd6 puts immediate pressure on White's knight on e5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rn1qk2r/ppp2ppp/3bp3/3nNb2/2BP4/8/PPP2PPP/RNBQ1RK1 w kq - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1156,7 +831,8 @@ export const alekhineDefenseSub2Lines = [
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
       "11": "6... dxe5 — Capture on e5 with the d-pawn.",
       "12": "7. Nxe5 — Capture on e5 with the knight.",
-      "13": "7... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "13": "7... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "14": "7... Bd6 puts immediate pressure on White's knight on e5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1169,7 +845,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. Bc4 Nb6 4. Bb3 d5 5. d4 Bf5",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. Bc4 Nb6 4. Bb3 d5 5. d4 Bf5 6. c3 e6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "6... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qkb1r/ppp2ppp/1n2p3/3pPb2/3P4/1BP5/PP3PPP/RNBQK1NR w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1183,7 +859,8 @@ export const alekhineDefenseSub2Lines = [
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure."
+      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
+      "12": "6... e6 reinforces the d5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1196,7 +873,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. d4 d6",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. d4 d6 6. cxd6 exd6 7. Nf3 dxe5 8. dxe5 Be6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "8... Be6 places the bishop on an active diagonal from e6, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qkb1r/ppp2ppp/4b3/3nP3/8/5N2/PP3PPP/RNBQKB1R w KQkq - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1214,102 +891,8 @@ export const alekhineDefenseSub2Lines = [
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... dxe5 — Capture on e5 with the d-pawn.",
       "14": "8. dxe5 — Capture on e5 with the d-pawn.",
-      "15": "8... Be6 — Place the bishop on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-13",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 3...Nb6 4. a4 a5 Line (13)",
-    "shortName": "3...Nb6 4. a4 a5 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. a4 a5 5. d4 d6",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. a4 a5 5. d4 d6 6. exd6 exd6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "rnbqkb1r/1pp2ppp/1n1p4/p7/P1PP4/8/1P3PPP/RNBQKBNR w KQkq - 0 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. c4 — Advance the pawn to c4 to contest central space.",
-      "5": "3... Nb6 — Retreat the knight to b6 and lure White to overextend. Remember that every pawn move White makes leaves a weak square behind.",
-      "6": "4. a4 — Push the pawn to a4 to support your pawn structure.",
-      "7": "4... a5 — Push the pawn to a5 to support your pawn structure.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. exd6 — Capture on d6 with the e-pawn.",
-      "11": "6... exd6 — Capture on d6 with the e-pawn."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-14",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 5...Bf5 6. Bd3 Bxd3 Line (14)",
-    "shortName": "5...Bf5 6. Bd3 Bxd3 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. f4 Bf5",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. f4 Bf5 6. Bd3 Bxd3 7. Qxd3 dxe5 8. fxe5 c5 9. d5 e6 10. d6 Qh4+",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "rn2kb1r/pp3ppp/1n1Pp3/2p1P3/2P4q/3Q4/PP4PP/RNB1K1NR w KQkq - 1 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... d6 — We challenge the centre.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Nb6 — Let's retreat. This position can occur in multiple ways.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... Bf5 — One of the main lines, and here we have a surprise for White. Our strategy is simple: we want to play around White's pawns, which look threatening but can become a huge problem.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... Bxd3 — Capture on d3 with the bishop.",
-      "12": "7. Qxd3 — Capture on d3 with the queen.",
-      "13": "7... dxe5 — Capture on e5 with the d-pawn.",
-      "14": "8. fxe5 — Capture on e5 with the f-pawn.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. d5 — Advance the pawn to d5 to contest central space.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
-      "18": "10. d6 — Push the pawn to d6 to support your pawn structure.",
-      "19": "10... Qh4+ — Play queen to h4 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-15",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 5...e6 6. Nxd5 exd5 Line (15)",
-    "shortName": "5...e6 6. Nxd5 exd5 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Nc3 e6",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Nc3 e6 6. Nxd5 exd5 7. d4 d6 8. cxd6 cxd6 9. Nf3 Nc6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r1bqkb1r/pp3ppp/2np4/3pP3/3P4/5N2/PP3PPP/R1BQKB1R w KQkq - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. c4 — Advance the pawn to c4 to contest central space.",
-      "5": "3... Nb6 — Retreat the knight to b6 and lure White to overextend. Remember that every pawn move White makes leaves a weak square behind.",
-      "6": "4. c5 — Advance the pawn to c5 to contest central space.",
-      "7": "4... Nd5 — 4.c5 is what you want to see on the board: White has overextended, handing you a nice square back on d5.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Nxd5 — Capture on d5 with the knight.",
-      "11": "6... exd5 — Capture on d5 with the e-pawn.",
-      "12": "7. d4 — Advance the pawn to d4 to contest central space.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. cxd6 — Capture on d6 with the c-pawn.",
-      "15": "8... cxd6 — Capture on d6 with the c-pawn.",
-      "16": "9. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "15": "8... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
+      "16": "8... Be6 places the bishop on an active diagonal from e6, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1322,7 +905,7 @@ export const alekhineDefenseSub2Lines = [
     "category": "Black Defenses",
     "eco": "1. e4 Nf6 2. e5 Nd5 3. Bc4 Nb6 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 Nf6 2. e5 Nd5 3. Bc4 Nb6 4. Bxf7+ Kxf7 5. Qh5+ g6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "4... Kxf7 won White's bishop on f7, leaving Black up two clean pawns. Consolidate around g6 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "rnbq1b1r/pppppk1p/1n4p1/4P2Q/8/8/PPPP1PPP/RNB1K1NR w KQ - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1334,138 +917,8 @@ export const alekhineDefenseSub2Lines = [
       "6": "4. Bxf7+ — Capture on f7 with the bishop with check.",
       "7": "4... Kxf7 — Capture on f7 with the king.",
       "8": "5. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "9": "5... g6 — Push the pawn to g6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-17",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 3...Nxc3 4. bxc3 e6 Line (17)",
-    "shortName": "3...Nxc3 4. bxc3 e6 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. Nc3 Nxc3 4. bxc3 e6 5. d4 d5",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. Nc3 Nxc3 4. bxc3 e6 5. d4 d5 6. Nf3 c5",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "rnbqkb1r/pp3ppp/4p3/2ppP3/3P4/2P2N2/P1P2PPP/R1BQKB1R w KQkq - 0 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nxc3 — Capture on c3 with the knight.",
-      "6": "4. bxc3 — Capture on c3 with the b-pawn.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... c5 — Advance the pawn to c5 to contest central space."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-18",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 5...Bf5 6. Nc3 e6 Line (18)",
-    "shortName": "5...Bf5 6. Nc3 e6 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. f4 Bf5",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. f4 Bf5 6. Nc3 e6 7. Nf3 Nc6 8. Be3 dxe5 9. fxe5 Be7 10. Be2 O-O 11. O-O f6 12. exf6 Bxf6 13. Qd2 Qe7 14. Rad1 Rad8",
-    "fullAnnotation": "Play around White’s big pawn center, castle safely, and tear into d4 with 11...f6 and 14...Rad8.",
-    "previewFEN": "3r1rk1/ppp1q1pp/1nn1pb2/5b2/2PP4/2N1BN2/PP1QB1PP/3R1RK1 w - - 4 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... d6 — We challenge the centre.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Nb6 — Let's retreat. This position can occur in multiple ways.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... Bf5 — One of the main lines, and here we have a surprise for White. Our strategy is simple: we want to play around White's pawns, which look threatening but can become a huge problem.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... Nc6 — It is a very natural continuation by White. We have a really tricky move now.",
-      "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "15": "8... dxe5 — You can take on e5 whenever you want to, and now is not a bad time.",
-      "16": "9. fxe5 — Capture on e5 with the f-pawn.",
-      "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "18": "10. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "19": "10... O-O — You are suffering from a lack of space for a moment after 9...Be7, so castle first and get ready to challenge White’s massive center.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... f6 — This is the key moment: strike at White’s center with 11...f6 before White consolidates.",
-      "22": "12. exf6 — Capture on f6 with the e-pawn.",
-      "23": "12... Bxf6 — Your e6-pawn is weak, yet White’s d4-pawn is weak as well and even easier for your pieces to attack.",
-      "24": "13. Qd2 — Develop the queen to d2, improving piece coordination.",
-      "25": "13... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "26": "14. Rad1 — Place the rook on d1 to consolidate the repertoire position.",
-      "27": "14... Rad8 — Bring the final piece into the game. You have nice pieces, and pawn to e5 with the knight jumping to d4 is an idea, though you should maintain caution because the position is double-edged.",
-      "28": "Play around White’s big pawn center, castle safely, and tear into d4 with 11...f6 and 14...Rad8."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-19",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 4...Nb6 5. Nc3 dxe5 Line (19)",
-    "shortName": "4...Nb6 5. Nc3 dxe5 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. Nc3 dxe5",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. Nc3 dxe5 6. dxe5 Qxd1+ 7. Nxd1 Nc6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "r1b1kb1r/ppp1pppp/1nn5/4P3/2P5/8/PP3PPP/R1BNKBNR w KQkq - 1 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... d6 — We challenge the centre.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Nb6 — Let's retreat. This position can occur in multiple ways.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... dxe5 — Capture on e5 with the d-pawn.",
-      "10": "6. dxe5 — Capture on e5 with the d-pawn.",
-      "11": "6... Qxd1+ — Capture on d1 with the queen with check.",
-      "12": "7. Nxd1 — Capture on d1 with the knight.",
-      "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "alekhine-defense-2-e5-20",
-    "courseId": "alekhine-defense",
-    "subCourseId": "alekhine-defense-2-e5",
-    "side": "black",
-    "name": "Alekhine Defense (2. e5) – 5...e6 6. d4 d6 Line (20)",
-    "shortName": "5...e6 6. d4 d6 Variation",
-    "category": "Black Defenses",
-    "eco": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Nc3 e6",
-    "pgn": "1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Nc3 e6 6. d4 d6 7. cxd6 cxd6 8. Nxd5 exd5",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-    "previewFEN": "rnbqkb1r/pp3ppp/3p4/3pP3/3P4/8/PP3PPP/R1BQKBNR w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... Nf6 — Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
-      "2": "2. e5 — Advance the pawn to e5 to contest central space.",
-      "3": "2... Nd5 — White's most critical move. We jump into the centre.",
-      "4": "3. c4 — Advance the pawn to c4 to contest central space.",
-      "5": "3... Nb6 — Retreat the knight to b6 and lure White to overextend. Remember that every pawn move White makes leaves a weak square behind.",
-      "6": "4. c5 — Advance the pawn to c5 to contest central space.",
-      "7": "4... Nd5 — 4.c5 is what you want to see on the board: White has overextended, handing you a nice square back on d5.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. cxd6 — Capture on d6 with the c-pawn.",
-      "13": "7... cxd6 — Capture on d6 with the c-pawn.",
-      "14": "8. Nxd5 — Capture on d5 with the knight.",
-      "15": "8... exd5 — Capture on d5 with the e-pawn."
+      "9": "5... g6 — Push the pawn to g6 to support your pawn structure.",
+      "10": "4... Kxf7 won White's bishop on f7, leaving Black up two clean pawns. Consolidate around g6 and trade pieces to convert the extra material smoothly."
     }
   }
 ];
@@ -1481,7 +934,7 @@ export const alekhineDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. Nc3 d5 5. exd5 Nxd5",
     "pgn": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. Nc3 d5 5. exd5 Nxd5 6. Nxd5 Qxd5 7. Be2 Bf5 8. O-O O-O-O",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "8... O-O-O secures king safety on c8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr1b1r/ppp2ppp/2n5/3qpb2/8/3P1N2/PPP1BPPP/R1BQ1RK1 w - - 4 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1499,7 +952,8 @@ export const alekhineDefenseSub3Lines = [
       "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
       "13": "7... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... O-O-O — Castle queenside to activate the rook along the central file."
+      "15": "8... O-O-O — Castle queenside to activate the rook along the central file.",
+      "16": "8... O-O-O secures king safety on c8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1512,7 +966,7 @@ export const alekhineDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 Nf6 2. d3 Nc6 3. Nc3 d5 4. exd5 Nxd5 5. Nxd5 Qxd5",
     "pgn": "1. e4 Nf6 2. d3 Nc6 3. Nc3 d5 4. exd5 Nxd5 5. Nxd5 Qxd5 6. Nf3 Bf5 7. Be2 O-O-O 8. O-O e5 9. Be3 Be7",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "9... Be7 places the bishop on an active diagonal from e7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr3r/ppp1bppp/2n5/3qpb2/8/3PBN2/PPP1BPPP/R2Q1RK1 w - - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1532,7 +986,8 @@ export const alekhineDefenseSub3Lines = [
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
       "15": "8... e5 — Advance the pawn to e5 to contest central space.",
       "16": "9. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "17": "9... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "17": "9... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
+      "18": "9... Be7 places the bishop on an active diagonal from e7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1545,7 +1000,7 @@ export const alekhineDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. Be2 d5 5. exd5 Nxd5",
     "pgn": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. Be2 d5 5. exd5 Nxd5 6. O-O Bd6 7. c4 Nde7",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... Nde7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/ppp1nppp/2nb4/4p3/2P5/3P1N2/PP2BPPP/RNBQ1RK1 w kq - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1561,7 +1016,8 @@ export const alekhineDefenseSub3Lines = [
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
       "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "12": "7. c4 — Advance the pawn to c4 to contest central space.",
-      "13": "7... Nde7 — Place the knight on e7 to consolidate the repertoire position."
+      "13": "7... Nde7 — Place the knight on e7 to consolidate the repertoire position.",
+      "14": "7... Nde7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1574,7 +1030,7 @@ export const alekhineDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. g3 d5 5. exd5 Nxd5",
     "pgn": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. g3 d5 5. exd5 Nxd5 6. Bg2 Bd6 7. O-O O-O 8. Re1 Re8",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "8... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/ppp2ppp/2nb4/3np3/8/3P1NP1/PPP2PBP/RNBQR1K1 w - - 6 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1592,7 +1048,8 @@ export const alekhineDefenseSub3Lines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
       "14": "8. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position."
+      "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position.",
+      "16": "8... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1605,7 +1062,7 @@ export const alekhineDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. Nc3 d5 5. Bg5 Bb4",
     "pgn": "1. e4 Nf6 2. d3 Nc6 3. Nf3 e5 4. Nc3 d5 5. Bg5 Bb4 6. exd5 Qxd5 7. Bxf6 gxf6",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "7... gxf6 recaptures on f6 to keep the structure healthy, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1k2r/ppp2p1p/2n2p2/3qp3/1b6/2NP1N2/PPP2PPP/R2QKB1R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1621,7 +1078,8 @@ export const alekhineDefenseSub3Lines = [
       "10": "6. exd5 — Capture on d5 with the e-pawn.",
       "11": "6... Qxd5 — Capture on d5 with the queen.",
       "12": "7. Bxf6 — Capture on f6 with the bishop.",
-      "13": "7... gxf6 — Capture on f6 with the g-pawn."
+      "13": "7... gxf6 — Capture on f6 with the g-pawn.",
+      "14": "7... gxf6 recaptures on f6 to keep the structure healthy, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1634,7 +1092,7 @@ export const alekhineDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 Nf6 2. Nf3 Nxe4 3. Bc4 d5 4. Bb3 Bg4",
     "pgn": "1. e4 Nf6 2. Nf3 Nxe4 3. Bc4 d5 4. Bb3 Bg4",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "4... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rn1qkb1r/ppp1pppp/8/3p4/4n1b1/1B3N2/PPPP1PPP/RNBQK2R w KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1644,7 +1102,8 @@ export const alekhineDefenseSub3Lines = [
       "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "7": "4... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "7": "4... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "8": "4... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1657,7 +1116,7 @@ export const alekhineDefenseSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 Nf6 2. Bc4 Nxe4 3. Bxf7+ Kxf7 4. Qh5+ Kg8 5. Qd5+ e6",
     "pgn": "1. e4 Nf6 2. Bc4 Nxe4 3. Bxf7+ Kxf7 4. Qh5+ Kg8 5. Qd5+ e6 6. Qxe4 d5 7. Qe2 Nc6 8. Nf3 e5 9. Nxe5 Nd4 10. Qd3 c5 11. O-O Bf5",
-    "fullAnnotation": "Pawn to e4 is White's most popular first move. By choosing the Alekhine Defence, we immediately surprise our opponents and steer the game into unfamiliar territory, where they are less likely to be comfortable or well prepared.",
+    "fullAnnotation": "11... Bf5 puts immediate pressure on White's queen on d3, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "r2q1bkr/pp4pp/8/2ppNb2/3n4/3Q4/PPPP1PPP/RNB2RK1 w - - 2 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1681,7 +1140,8 @@ export const alekhineDefenseSub3Lines = [
       "18": "10. Qd3 — Develop the queen to d3, improving piece coordination.",
       "19": "10... c5 — Advance the pawn to c5 to contest central space.",
       "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... Bf5 — Place the bishop on f5 to consolidate the repertoire position."
+      "21": "11... Bf5 — Place the bishop on f5 to consolidate the repertoire position.",
+      "22": "11... Bf5 puts immediate pressure on White's queen on d3, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   }
 ];

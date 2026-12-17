@@ -147,126 +147,6 @@ export const queensGambitAcceptedWhiteLines = [
     }
   },
   {
-    "id": "queens-gambit-qga-white-06",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 12. Bxc4 Qxb5 13. Bxb5+ Line (6)",
-    "shortName": "12. Bxc4 Qxb5 13. Bxb5+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 Bd7 7. d5 e6 8. dxe6 fxe6 9. Nxb5 Bxb5 10. Qh5+ g6 11. Qxb5+ Qd7 12. Bxc4 Qxb5 13. Bxb5+ Nd7 14. Nf3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r3kbnr/p2n3p/4p1p1/1B6/4P3/5N2/1P3PPP/R1B1K2R b KQkq - 2 14",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. axb5 — Our best bet is to capture here with pawn takes b5, opening up our rook.",
-      "9": "5... cxb5 — Capture on b5 with the c-pawn.",
-      "10": "6. Nc3 — Now we have a very nice and provocative move: knight to c3. This attacks Black's pawn on b5 and it is nothing but trouble for them.",
-      "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "12": "7. d5 — Now for a murderous and paralyzing move: pawn to d5. This stops Black's knight from developing and ever coming into the game, and the bishop is stuck too.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. dxe6 — Black is fighting back in the center. The best move here is to be proactive and take their pawn first with pawn takes e6.",
-      "15": "8... fxe6 — Capture on e6 with the f-pawn.",
-      "16": "9. Nxb5 — Black took with their pawn, which means we have a beautiful sacrifice: knight takes b5.",
-      "17": "9... Bxb5 — Capture on b5 with the bishop.",
-      "18": "10. Qh5+ — OK you may be wondering why we just lost our knight for no reason? Well now we have the gorgeous move queen to h5 check. This forks the king and the bishop on b5.",
-      "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
-      "20": "11. Qxb5+ — And now we complete our journey around the board with queen to b5, which is yet another check!",
-      "21": "11... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "22": "12. Bxc4 — Capture on c4 with the bishop.",
-      "23": "12... Qxb5 — Capture on b5 with the queen.",
-      "24": "13. Bxb5+ — Capture on b5 with the bishop with check.",
-      "25": "13... Nd7 — Place the knight on d7 to consolidate the repertoire position.",
-      "26": "14. Nf3 — Place the knight on f3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-07",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 4. e5 Nd5 5. Bxc4 Line (7)",
-    "shortName": "4. e5 Nd5 5. Bxc4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Nd5 5. Bxc4 e6",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Nd5 5. Bxc4 e6 6. Nc3 Nxc3 7. bxc3 Be7 8. Nh3 O-O 9. Qg4 g6 10. O-O",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rnbq1rk1/ppp1bp1p/4p1p1/4P3/2BP2Q1/2P4N/P4PPP/R1B2RK1 b - - 1 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. e5 — Advance the pawn to e5 to contest central space.",
-      "7": "4... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... Nxc3 — Capture on c3 with the knight.",
-      "12": "7. bxc3 — Capture on c3 with the b-pawn.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. Nh3 — Develop the knight to h3, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-08",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 9. Be3 e6 10. Qxd3 Line (8)",
-    "shortName": "9. Be3 e6 10. Qxd3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3 6. gxf3 Ne5 7. f4 Nd3+ 8. Bxd3 cxd3 9. Be3 e6 10. Qxd3 exd5 11. Nc3 dxe4 12. Qxe4+ Be7 13. Bd4 Nf6 14. Bxf6 gxf6 15. Rd1",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r2qk2r/ppp1bp1p/5p2/8/4QP2/2N5/PP3P1P/3RK2R b Kkq - 1 15",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — From here, let's play knight to f3",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
-      "9": "5... Bxf3 — Capture on f3 with the bishop.",
-      "10": "6. gxf3 — Capture on f3 with the g-pawn.",
-      "11": "6... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "12": "7. f4 — Push the pawn to f4 to support your pawn structure.",
-      "13": "7... Nd3+ — Play knight to d3 with check, seizing the initiative.",
-      "14": "8. Bxd3 — Capture on d3 with the bishop.",
-      "15": "8... cxd3 — Capture on d3 with the c-pawn.",
-      "16": "9. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
-      "18": "10. Qxd3 — Capture on d3 with the queen.",
-      "19": "10... exd5 — Capture on d5 with the e-pawn.",
-      "20": "11. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "21": "11... dxe4 — Capture on e4 with the d-pawn.",
-      "22": "12. Qxe4+ — Capture on e4 with the queen with check.",
-      "23": "12... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "24": "13. Bd4 — Develop the bishop to d4, improving piece coordination.",
-      "25": "13... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "26": "14. Bxf6 — Capture on f6 with the bishop.",
-      "27": "14... gxf6 — Capture on f6 with the g-pawn.",
-      "28": "15. Rd1 — Place the rook on d1 to consolidate the repertoire position."
-    }
-  },
-  {
     "id": "queens-gambit-qga-white-09",
     "courseId": "queens-gambit",
     "subCourseId": "queens-gambit-qga-white",
@@ -276,7 +156,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e6 4. Bxc4 Nc6 5. Nf3 Bb4+",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e6 4. Bxc4 Nc6 5. Nf3 Bb4+ 6. Nc3 Bxc3+ 7. bxc3 Nf6 8. Bd3 O-O 9. e5 Nd5 10. Bxh7+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "10. Bxh7+ eliminates Black's pawn on h7, clearing Black's active pawn from h7 and simplifying into a favorable structure. Stay active on the open lines after ...Kxh7.",
     "previewFEN": "r1bq1rk1/ppp2ppB/2n1p3/3nP3/3P4/2P2N2/P4PPP/R1BQK2R b KQ - 0 10",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -297,81 +177,8 @@ export const queensGambitAcceptedWhiteLines = [
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
       "16": "9. e5 — Advance the pawn to e5 to contest central space.",
       "17": "9... Nd5 — Place the knight on d5 to consolidate the repertoire position.",
-      "18": "10. Bxh7+ — Capture on h7 with the bishop with check."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-10",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 9. Nxg6 Nf6 10. Qh3 Line (10)",
-    "shortName": "9. Nxg6 Nf6 10. Qh3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 c5 6. Ne5 Be6 7. Bxe6 fxe6 8. Qh5+ g6 9. Nxg6 Nf6 10. Qh3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn1qkb1r/pp5p/4pnN1/2p5/3pP3/7Q/PP3PPP/RNB1K2R b KQkq - 2 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — This is a dangerous move from black. We need to play our cards right or we'll lose the game. Step 1: Do not capture. Instead, the simple knight to f3 defending our center.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Bxc4 — Let's leave the middle pawn, it's more important we take the one on the left with bishop takes c4.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. Ne5 — We have a very nice way to get a good position here: knight in to e5. Very fun move attacking the weak f7 pawn.",
-      "11": "6... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "12": "7. Bxe6 — They defended our attack. Let's capture with bishop e6.",
-      "13": "7... fxe6 — Capture on e6 with the f-pawn.",
-      "14": "8. Qh5+ — Now we have the killer queen to h5, checking the king",
-      "15": "8... g6 — Push the pawn to g6 to support your pawn structure.",
-      "16": "9. Nxg6 — That won't stop us. Let's play knight to g6.",
-      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "18": "10. Qh3 — Place the queen on h3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-11",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 8. Nxc4 e6 9. Nf3 Line (11)",
-    "shortName": "8. Nxc4 e6 9. Nf3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5 6. Na3 c6 7. Bxc4 Bxc4 8. Nxc4 e6 9. Nf3 Bb4+ 10. Bd2 Bxd2+ 11. Qxd2 Nf6 12. e5 Nd5 13. Nd6+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn1qk2r/p4ppp/2pNp3/3nP3/3P4/5N2/1P1Q1PPP/R3K2R b KQkq - 2 13",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "8": "5. axb5 — Now let's play pawn captures the pawn on b5",
-      "9": "5... Bxb5 — Capture on b5 with the bishop.",
-      "10": "6. Na3 — From here, let's play knight to a3",
-      "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... Bxc4 — Capture on c4 with the bishop.",
-      "14": "8. Nxc4 — Capture on c4 with the knight.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "17": "9... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "18": "10. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "19": "10... Bxd2+ — Capture on d2 with the bishop with check.",
-      "20": "11. Qxd2 — Capture on d2 with the queen.",
-      "21": "11... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "22": "12. e5 — Advance the pawn to e5 to contest central space.",
-      "23": "12... Nd5 — Place the knight on d5 to consolidate the repertoire position.",
-      "24": "13. Nd6+ — Play knight to d6 with check, seizing the initiative."
+      "18": "10. Bxh7+ — Capture on h7 with the bishop with check.",
+      "19": "10. Bxh7+ eliminates Black's pawn on h7, clearing Black's active pawn from h7 and simplifying into a favorable structure. Stay active on the open lines after ...Kxh7."
     }
   },
   {
@@ -384,7 +191,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e6 4. Bxc4 Nf6 5. Nc3 Bb4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e6 4. Bxc4 Nf6 5. Nc3 Bb4 6. e5 Nd5 7. Ne2 O-O 8. O-O",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/ppp2ppp/4p3/3nP3/1bBP4/2N5/PP2NPPP/R1BQ1RK1 b - - 4 8",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -401,7 +208,8 @@ export const queensGambitAcceptedWhiteLines = [
       "11": "6... Nd5 — Develop the knight to d5, improving piece coordination.",
       "12": "7. Ne2 — Develop the knight to e2, improving piece coordination.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks."
+      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "15": "8. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -414,7 +222,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Ne4 5. f3 Ng5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Ne4 5. f3 Ng5 6. Bxg5 f6 7. Be3 fxe5 8. Bxc4 exd4 9. Qxd4",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "9. Qxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the d-file after ...Qxd4.",
     "previewFEN": "rnbqkb1r/ppp1p1pp/8/8/2BQ4/4BP2/PP4PP/RN2K1NR b KQkq - 0 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -433,7 +241,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... fxe5 — Capture on e5 with the f-pawn.",
       "14": "8. Bxc4 — Capture on c4 with the bishop.",
       "15": "8... exd4 — Capture on d4 with the e-pawn.",
-      "16": "9. Qxd4 — Capture on d4 with the queen."
+      "16": "9. Qxd4 — Capture on d4 with the queen.",
+      "17": "9. Qxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the d-file after ...Qxd4."
     }
   },
   {
@@ -446,7 +255,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5 6. Nc3 e6 7. Qa4+ Qd7 8. Nxe5 Qxa4 9. Nxa4 Bh5 10. dxe6 fxe6 11. Nc3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Nxe5 forked Black's queen on d7 and bishop on g4, leaving White up two clean pawns after 11. Nc3. Consolidate around c3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r3kbnr/ppp3pp/4p3/4N2b/2p1P3/2N5/PP3PPP/R1B1KB1R b KQkq - 1 11",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -469,7 +278,8 @@ export const queensGambitAcceptedWhiteLines = [
       "17": "9... Bh5 — Develop the bishop to h5, improving piece coordination.",
       "18": "10. dxe6 — Capture on e6 with the d-pawn.",
       "19": "10... fxe6 — Capture on e6 with the f-pawn.",
-      "20": "11. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "20": "11. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "21": "8. Nxe5 forked Black's queen on d7 and bishop on g4, leaving White up two clean pawns after 11. Nc3. Consolidate around c3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -482,7 +292,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e6 4. Bxc4 Bb4+ 5. Nc3",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e6 4. Bxc4 Bb4+ 5. Nc3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk1nr/ppp2ppp/4p3/8/1bBPP3/2N5/PP3PPP/R1BQK1NR b KQkq - 2 5",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -493,7 +303,8 @@ export const queensGambitAcceptedWhiteLines = [
       "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
       "6": "4. Bxc4 — Black has given up their pawn, which means we can take it back with bishop to c4.",
       "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "9": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -506,7 +317,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6 6. O-O Bg4 7. Qb3 Qd7 8. Bxf7+ Qxf7 9. Qxb7 Rd8 10. Qxc6+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "10. Qxc6+ seizes the initiative as Black's uncastled king is caught on e8. Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "3rkbnr/p1p2qpp/2Q5/8/3pP1b1/5N2/PP3PPP/RNB2RK1 b k - 0 10",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -527,7 +338,8 @@ export const queensGambitAcceptedWhiteLines = [
       "15": "8... Qxf7 — Capture on f7 with the queen.",
       "16": "9. Qxb7 — Capture on b7 with the queen.",
       "17": "9... Rd8 — Place the rook on d8 to consolidate the repertoire position.",
-      "18": "10. Qxc6+ — Capture on c6 with the queen with check."
+      "18": "10. Qxc6+ — Capture on c6 with the queen with check.",
+      "19": "10. Qxc6+ seizes the initiative as Black's uncastled king is caught on e8. Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -540,7 +352,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 a6 7. Nxb5 axb5 8. Rxa8 Bb7 9. Ra2",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Rxa8 won Black's rook on a8, leaving White up the exchange. Consolidate around a2 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "1n1qkbnr/1b2pppp/8/1p6/2pPP3/8/RP3PPP/2BQKBNR b Kk - 2 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -559,7 +371,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... axb5 — Capture on b5 with the a-pawn.",
       "14": "8. Rxa8 — Capture on a8 with the rook.",
       "15": "8... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
-      "16": "9. Ra2 — Place the rook on a2 to consolidate the repertoire position."
+      "16": "9. Ra2 — Place the rook on a2 to consolidate the repertoire position.",
+      "17": "8. Rxa8 won Black's rook on a8, leaving White up the exchange. Consolidate around a2 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -572,7 +385,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4 6. Bxf7+ Kxf7 7. Ne5+ Ke8 8. Qxg4 Nf6 9. Qe6+ Qe7 10. Qc8+ Qd8 11. Qxd8+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "11. Qxd8+ eliminates Black's queen on d8, clearing Black's active queen from d8 and simplifying into a favorable structure. Stay active on the open lines after ...Kxd8.",
     "previewFEN": "rn1Qkb1r/ppp3pp/5n2/4N3/3pP3/8/PP3PPP/RNB1K2R b KQ - 0 11",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -595,7 +408,8 @@ export const queensGambitAcceptedWhiteLines = [
       "17": "9... Qe7 — Develop the queen to e7, improving piece coordination.",
       "18": "10. Qc8+ — Play queen to c8 with check, seizing the initiative.",
       "19": "10... Qd8 — Place the queen on d8 to consolidate the repertoire position.",
-      "20": "11. Qxd8+ — Capture on d8 with the queen with check."
+      "20": "11. Qxd8+ — Capture on d8 with the queen with check.",
+      "21": "11. Qxd8+ eliminates Black's queen on d8, clearing Black's active queen from d8 and simplifying into a favorable structure. Stay active on the open lines after ...Kxd8."
     }
   },
   {
@@ -608,7 +422,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 bxa4 5. Qxa4+ Bd7",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 bxa4 5. Qxa4+ Bd7 6. Qxc4",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "6. Qxc4 recaptures on c4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkbnr/p1pbpppp/8/8/2QPP3/8/1P3PPP/RNB1KBNR b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -621,43 +435,8 @@ export const queensGambitAcceptedWhiteLines = [
       "7": "4... bxa4 — Capture on a4 with the b-pawn.",
       "8": "5. Qxa4+ — Capture on a4 with the queen with check.",
       "9": "5... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
-      "10": "6. Qxc4 — Capture on c4 with the queen."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-20",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 5. Bxc4 Bc5 6. Ne5 Line (20)",
-    "shortName": "5. Bxc4 Bc5 6. Ne5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Bc5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Bc5 6. Ne5 Be6 7. Bxe6 fxe6 8. Qh5+ Ke7 9. Qf7+ Kd6 10. Nc4+ Kc6 11. Qxe6+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn1q2nr/ppp3pp/2k1Q3/2b5/2NpP3/8/PP3PPP/RNB1K2R b KQ - 0 11",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — This is a dangerous move from black. We need to play our cards right or we'll lose the game. Step 1: Do not capture. Instead, the simple knight to f3 defending our center.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Bxc4 — Let's leave the middle pawn, it's more important we take the one on the left with bishop takes c4.",
-      "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "10": "6. Ne5 — Develop the knight to e5, improving piece coordination.",
-      "11": "6... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "12": "7. Bxe6 — Capture on e6 with the bishop.",
-      "13": "7... fxe6 — Capture on e6 with the f-pawn.",
-      "14": "8. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "15": "8... Ke7 — Develop the king to e7, improving piece coordination.",
-      "16": "9. Qf7+ — Play queen to f7 with check, seizing the initiative.",
-      "17": "9... Kd6 — Develop the king to d6, improving piece coordination.",
-      "18": "10. Nc4+ — Play knight to c4 with check, seizing the initiative.",
-      "19": "10... Kc6 — Place the king on c6 to consolidate the repertoire position.",
-      "20": "11. Qxe6+ — Capture on e6 with the queen with check."
+      "10": "6. Qxc4 — Capture on c4 with the queen.",
+      "11": "6. Qxc4 recaptures on c4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -670,7 +449,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 a6 5. axb5 axb5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 a6 5. axb5 axb5 6. Rxa8",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "6. Rxa8 won Black's rook on a8, leaving White up a clean rook. Consolidate around a8 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "Rnbqkbnr/2p1pppp/8/1p6/2pPP3/8/1P3PPP/1NBQKBNR b Kk - 0 6",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -684,45 +463,7 @@ export const queensGambitAcceptedWhiteLines = [
       "8": "5. axb5 — They tried to defend the defender, but this does not work! After we capture with pawn to b5, Black cannot capture back or they lose their rook!",
       "9": "5... axb5 — Capture on b5 with the a-pawn.",
       "10": "6. Rxa8 — Aaaaand game over. Rook takes rook on a8.",
-      "11": "Thank you, next!"
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-22",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 8. e5 Ng4 9. e6 Line (22)",
-    "shortName": "8. e5 Ng4 9. e6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 Bd7 7. d5 Nf6 8. e5 Ng4 9. e6 fxe6 10. Qxg4 exd5 11. Qh5+ g6 12. Qe5",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn1qkb1r/p2bp2p/6p1/1p1pQ3/2p5/2N5/1P3PPP/R1B1KBNR b KQkq - 1 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. axb5 — Our best bet is to capture here with pawn takes b5, opening up our rook.",
-      "9": "5... cxb5 — Capture on b5 with the c-pawn.",
-      "10": "6. Nc3 — Now we have a very nice and provocative move: knight to c3. This attacks Black's pawn on b5 and it is nothing but trouble for them.",
-      "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "12": "7. d5 — Now for a murderous and paralyzing move: pawn to d5. This stops Black's knight from developing and ever coming into the game, and the bishop is stuck too.",
-      "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "14": "8. e5 — Advance the pawn to e5 to contest central space.",
-      "15": "8... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "16": "9. e6 — Push the pawn to e6 to support your pawn structure.",
-      "17": "9... fxe6 — Capture on e6 with the f-pawn.",
-      "18": "10. Qxg4 — Capture on g4 with the queen.",
-      "19": "10... exd5 — Capture on d5 with the e-pawn.",
-      "20": "11. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "21": "11... g6 — Push the pawn to g6 to support your pawn structure.",
-      "22": "12. Qe5 — Place the queen on e5 to consolidate the repertoire position."
+      "11": "6. Rxa8 won Black's rook on a8, leaving White up a clean rook. Consolidate around a8 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -735,7 +476,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3 6. gxf3 Ne5 7. f4 Ng6 8. Bxc4 e6 9. Qa4+ c6 10. dxc6",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "10. dxc6 eliminates Black's pawn on c6, saddling Black with structural weaknesses after ...bxc6. Stay active on the d-file after ...bxc6.",
     "previewFEN": "r2qkbnr/pp3ppp/2P1p1n1/8/Q1B1PP2/8/PP3P1P/RNB1K2R b KQkq - 0 10",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -756,7 +497,8 @@ export const queensGambitAcceptedWhiteLines = [
       "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
       "16": "9. Qa4+ — Play queen to a4 with check, seizing the initiative.",
       "17": "9... c6 — Push the pawn to c6 to support your pawn structure.",
-      "18": "10. dxc6 — Capture on c6 with the d-pawn."
+      "18": "10. dxc6 — Capture on c6 with the d-pawn.",
+      "19": "10. dxc6 eliminates Black's pawn on c6, saddling Black with structural weaknesses after ...bxc6. Stay active on the d-file after ...bxc6."
     }
   },
   {
@@ -769,7 +511,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 f6 5. d5 Ne5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 f6 5. d5 Ne5 6. Nxe5 fxe5 7. Qh5+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "7. Qh5+ seizes the initiative as Black's uncastled king is caught on e8 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "r1bqkbnr/ppp1p1pp/8/3Pp2Q/2p1P3/8/PP3PPP/RNB1KB1R b KQkq - 1 7",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -784,7 +526,8 @@ export const queensGambitAcceptedWhiteLines = [
       "9": "5... Ne5 — Develop the knight to e5, improving piece coordination.",
       "10": "6. Nxe5 — Capture on e5 with the knight.",
       "11": "6... fxe5 — Capture on e5 with the f-pawn.",
-      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative."
+      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative.",
+      "13": "7. Qh5+ seizes the initiative as Black's uncastled king is caught on e8 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -797,7 +540,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 Bxf3",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 Bxf3 6. Qxf3 Qxd4 7. Qxf7+ Kd8 8. Qxf8+ Kd7 9. Nd2",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Qxf8+ forked Black's king on d8 and knight on g8, leaving White up a full bishop after 9. Nd2. With Black's king stranded without castling on d7, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "rn3Qnr/pppk2pp/8/4p3/2BqP3/8/PP1N1PPP/R1B1K2R b KQ - 2 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -816,41 +559,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... Kd8 — Develop the king to d8, improving piece coordination.",
       "14": "8. Qxf8+ — Capture on f8 with the queen with check.",
       "15": "8... Kd7 — Place the king on d7 to consolidate the repertoire position.",
-      "16": "9. Nd2 — Place the knight on d2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-26",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 7. d5 a6 8. Nf3 Line (26)",
-    "shortName": "7. d5 a6 8. Nf3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 Bd7 7. d5 a6 8. Nf3 e6 9. d6 Qb6 10. e5",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn2kbnr/3b1ppp/pq1Pp3/1p2P3/2p5/2N2N2/1P3PPP/R1BQKB1R b KQkq - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. axb5 — Our best bet is to capture here with pawn takes b5, opening up our rook.",
-      "9": "5... cxb5 — Capture on b5 with the c-pawn.",
-      "10": "6. Nc3 — Now we have a very nice and provocative move: knight to c3. This attacks Black's pawn on b5 and it is nothing but trouble for them.",
-      "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "12": "7. d5 — Now for a murderous and paralyzing move: pawn to d5. This stops Black's knight from developing and ever coming into the game, and the bishop is stuck too.",
-      "13": "7... a6 — Push the pawn to a6 to support your pawn structure.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. d6 — Push the pawn to d6 to support your pawn structure.",
-      "17": "9... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
-      "18": "10. e5 — Advance the pawn to e5 to contest central space."
+      "16": "9. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
+      "17": "8. Qxf8+ forked Black's king on d8 and knight on g8, leaving White up a full bishop after 9. Nd2. With Black's king stranded without castling on d7, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -863,7 +573,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 b5 5. a4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 b5 5. a4",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "5. a4 claims key space on a4 and restricts Black's counterplay, backed by targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/p1p1pppp/2n5/1p6/P1pPP3/5N2/1P3PPP/RNBQKB1R b KQkq - 0 5",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -874,49 +584,8 @@ export const queensGambitAcceptedWhiteLines = [
       "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
       "6": "4. Nf3 — From here, let's play knight to f3",
       "7": "4... b5 — Push the pawn to b5 to support your pawn structure.",
-      "8": "5. a4 — Push the pawn to a4 to support your pawn structure."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-28",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 12. Qxc4 Qe7 13. Bd2 Line (28)",
-    "shortName": "12. Qxc4 Qe7 13. Bd2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 Bd7 7. d5 e6 8. dxe6 fxe6 9. Nxb5 Bxb5 10. Qh5+ g6 11. Qxb5+ Nd7 12. Qxc4 Qe7 13. Bd2 Bg7 14. Ra6",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r3k1nr/p2nq1bp/R3p1p1/8/2Q1P3/8/1P1B1PPP/4KBNR b Kkq - 4 14",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. axb5 — Our best bet is to capture here with pawn takes b5, opening up our rook.",
-      "9": "5... cxb5 — Capture on b5 with the c-pawn.",
-      "10": "6. Nc3 — Now we have a very nice and provocative move: knight to c3. This attacks Black's pawn on b5 and it is nothing but trouble for them.",
-      "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "12": "7. d5 — Now for a murderous and paralyzing move: pawn to d5. This stops Black's knight from developing and ever coming into the game, and the bishop is stuck too.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. dxe6 — Black is fighting back in the center. The best move here is to be proactive and take their pawn first with pawn takes e6.",
-      "15": "8... fxe6 — Capture on e6 with the f-pawn.",
-      "16": "9. Nxb5 — Black took with their pawn, which means we have a beautiful sacrifice: knight takes b5.",
-      "17": "9... Bxb5 — Capture on b5 with the bishop.",
-      "18": "10. Qh5+ — OK you may be wondering why we just lost our knight for no reason? Well now we have the gorgeous move queen to h5 check. This forks the king and the bishop on b5.",
-      "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
-      "20": "11. Qxb5+ — And now we complete our journey around the board with queen to b5, which is yet another check!",
-      "21": "11... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "22": "12. Qxc4 — Capture on c4 with the queen.",
-      "23": "12... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "24": "13. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "25": "13... Bg7 — Place the bishop on g7 to consolidate the repertoire position.",
-      "26": "14. Ra6 — Place the rook on a6 to consolidate the repertoire position."
+      "8": "5. a4 — Push the pawn to a4 to support your pawn structure.",
+      "9": "5. a4 claims key space on a4 and restricts Black's counterplay, backed by targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -929,7 +598,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Ne4 5. f3 Nf2",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Ne4 5. f3 Nf2 6. Kxf2 e6 7. Nc3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "6. Kxf2 won Black's knight on f2, leaving White up two clean pawns. Consolidate around c3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "rnbqkb1r/ppp2ppp/4p3/4P3/2pP4/2N2P2/PP3KPP/R1BQ1BNR b kq - 1 7",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -944,7 +613,8 @@ export const queensGambitAcceptedWhiteLines = [
       "9": "5... Nf2 — Develop the knight to f2, improving piece coordination.",
       "10": "6. Kxf2 — Capture on f2 with the king.",
       "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "13": "6. Kxf2 won Black's knight on f2, leaving White up two clean pawns. Consolidate around c3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -957,7 +627,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nf6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nf6 6. Qb3 Qe7 7. O-O Nc6 8. Na3 a6 9. Rd1",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "9. Rd1 activates the rook on the d-file, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kb1r/1pp1qppp/p1n2n2/8/2BpP3/NQ3N2/PP3PPP/R1BR2K1 b kq - 1 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -976,7 +646,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
       "14": "8. Na3 — Develop the knight to a3, improving piece coordination.",
       "15": "8... a6 — Push the pawn to a6 to support your pawn structure.",
-      "16": "9. Rd1 — Place the rook on d1 to consolidate the repertoire position."
+      "16": "9. Rd1 — Place the rook on d1 to consolidate the repertoire position.",
+      "17": "9. Rd1 activates the rook on the d-file, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1022,7 +693,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 Bd7 7. d5 Nf6 8. e5 Ng8 9. Qf3 e6 10. dxe6 Bc6 11. Qxf7#",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 11. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit.",
     "previewFEN": "rn1qkbnr/p4Qpp/2b1P3/1p2P3/2p5/2N5/1P3PPP/R1B1KBNR b KQkq - 0 11",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1045,7 +716,8 @@ export const queensGambitAcceptedWhiteLines = [
       "17": "9... e6 — Push the pawn to e6 to support your pawn structure.",
       "18": "10. dxe6 — Capture on e6 with the d-pawn.",
       "19": "10... Bc6 — Place the bishop on c6 to consolidate the repertoire position.",
-      "20": "11. Qxf7# — Deliver checkmate on f7!"
+      "20": "11. Qxf7# — Deliver checkmate on f7!",
+      "21": "Exploiting Black's unguarded king on e8, 11. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit."
     }
   },
   {
@@ -1058,7 +730,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5 6. Na3 Qd7 7. Nf3 e6 8. Ne5",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Ne5 puts immediate pressure on Black's queen on d7, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "rn2kbnr/p1pq1ppp/4p3/1b2N3/2pPP3/N7/1P3PPP/R1BQKB1R b KQkq - 1 8",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1075,7 +747,8 @@ export const queensGambitAcceptedWhiteLines = [
       "11": "6... Qd7 — Develop the queen to d7, improving piece coordination.",
       "12": "7. Nf3 — From here, let's play knight to f3",
       "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. Ne5 — Place the knight on e5 to consolidate the repertoire position."
+      "14": "8. Ne5 — Place the knight on e5 to consolidate the repertoire position.",
+      "15": "8. Ne5 puts immediate pressure on Black's queen on d7, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1088,7 +761,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Bg4 5. f3",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Bg4 5. f3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "5. f3 puts immediate pressure on Black's bishop on g4, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "rn1qkb1r/ppp1pppp/5n2/4P3/2pP2b1/5P2/PP4PP/RNBQKBNR b KQkq - 0 5",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1099,7 +772,8 @@ export const queensGambitAcceptedWhiteLines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. e5 — Advance the pawn to e5 to contest central space.",
       "7": "4... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "8": "5. f3 — Push the pawn to f3 to support your pawn structure."
+      "8": "5. f3 — Push the pawn to f3 to support your pawn structure.",
+      "9": "5. f3 puts immediate pressure on Black's bishop on g4, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1112,7 +786,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 c5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 c5 6. Ne5 Be6 7. Bxe6 fxe6 8. Qh5+ Ke7 9. Qf7+ Kd6 10. Na3 Kxe5 11. Qf4#",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "After Black's king was forced to e7 (8... Ke7), 11. Qf4# delivers checkmate with the queen on f4. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit.",
     "previewFEN": "rn1q1bnr/pp4pp/4p3/2p1k3/3pPQ2/N7/PP3PPP/R1B1K2R b KQ - 1 11",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1135,7 +809,8 @@ export const queensGambitAcceptedWhiteLines = [
       "17": "9... Kd6 — Develop the king to d6, improving piece coordination.",
       "18": "10. Na3 — Develop the knight to a3, improving piece coordination.",
       "19": "10... Kxe5 — Capture on e5 with the king.",
-      "20": "11. Qf4# — Deliver checkmate on f4!"
+      "20": "11. Qf4# — Deliver checkmate on f4!",
+      "21": "After Black's king was forced to e7 (8... Ke7), 11. Qf4# delivers checkmate with the queen on f4. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit."
     }
   },
   {
@@ -1148,7 +823,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5 6. Nc3 e6 7. Qa4+ c6 8. Nxe5 b5 9. Qa6 Bh5 10. Qxc6+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "10. Qxc6+ lands a devastating queen fork against Black's king on e8 and rook on a8 to emerge up a full knight. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r2qkbnr/p4ppp/2Q1p3/1p1PN2b/2p1P3/2N5/PP3PPP/R1B1KB1R b KQkq - 0 10",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1169,41 +844,8 @@ export const queensGambitAcceptedWhiteLines = [
       "15": "8... b5 — Push the pawn to b5 to support your pawn structure.",
       "16": "9. Qa6 — Develop the queen to a6, improving piece coordination.",
       "17": "9... Bh5 — Place the bishop on h5 to consolidate the repertoire position.",
-      "18": "10. Qxc6+ — Capture on c6 with the queen with check."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-37",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 8. Nxc4 Nf6 9. e5 Line (37)",
-    "shortName": "8. Nxc4 Nf6 9. e5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5 6. Na3 c6 7. Bxc4 Bxc4 8. Nxc4 Nf6 9. e5 Nd5 10. e6",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn1qkb1r/p3pppp/2p1P3/3n4/2NP4/8/1P3PPP/R1BQK1NR b KQkq - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "8": "5. axb5 — Now let's play pawn captures the pawn on b5",
-      "9": "5... Bxb5 — Capture on b5 with the bishop.",
-      "10": "6. Na3 — From here, let's play knight to a3",
-      "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... Bxc4 — Capture on c4 with the bishop.",
-      "14": "8. Nxc4 — Capture on c4 with the knight.",
-      "15": "8... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "16": "9. e5 — Advance the pawn to e5 to contest central space.",
-      "17": "9... Nd5 — Place the knight on d5 to consolidate the repertoire position.",
-      "18": "10. e6 — Push the pawn to e6 to support your pawn structure."
+      "18": "10. Qxc6+ — Capture on c6 with the queen with check.",
+      "19": "10. Qxc6+ lands a devastating queen fork against Black's king on e8 and rook on a8 to emerge up a full knight. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1216,7 +858,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 b4 7. Nb5 a6 8. Bf4 Bb7 9. Nc7+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "9. Nc7+ seizes the initiative as Black's uncastled king is caught on e8 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "rn1qkbnr/1bN1pppp/p7/8/1ppPPB2/8/1P3PPP/R2QKBNR b KQkq - 3 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1235,41 +877,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... a6 — Push the pawn to a6 to support your pawn structure.",
       "14": "8. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "15": "8... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
-      "16": "9. Nc7+ — Play knight to c7 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-39",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 7. Bxc4 Qa5+ 8. Bd2 Line (39)",
-    "shortName": "7. Bxc4 Qa5+ 8. Bd2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5 6. Na3 c6 7. Bxc4 Qa5+ 8. Bd2 Qb6 9. Nxb5 cxb5 10. Qb3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn2kbnr/p3pppp/1q6/1p6/2BPP3/1Q6/1P1B1PPP/R3K1NR b KQkq - 1 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "8": "5. axb5 — Now let's play pawn captures the pawn on b5",
-      "9": "5... Bxb5 — Capture on b5 with the bishop.",
-      "10": "6. Na3 — From here, let's play knight to a3",
-      "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... Qa5+ — Play queen to a5 with check, seizing the initiative.",
-      "14": "8. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "15": "8... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "16": "9. Nxb5 — Capture on b5 with the knight.",
-      "17": "9... cxb5 — Capture on b5 with the c-pawn.",
-      "18": "10. Qb3 — Place the queen on b3 to consolidate the repertoire position."
+      "16": "9. Nc7+ — Play knight to c7 with check, seizing the initiative.",
+      "17": "9. Nc7+ seizes the initiative as Black's uncastled king is caught on e8 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1282,7 +891,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 Bxf3",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 Bxf3 6. Qxf3 Nf6 7. dxe5 Bb4+ 8. Nd2",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Nd2 develops the knight flexibly to d2 without blocking your bishops or pawn breaks, backed by a clean extra pawn and the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qk2r/ppp2ppp/5n2/4P3/1bB1P3/5Q2/PP1N1PPP/R1B1K2R b KQkq - 2 8",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1299,7 +908,8 @@ export const queensGambitAcceptedWhiteLines = [
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
       "12": "7. dxe5 — Capture on e5 with the d-pawn.",
       "13": "7... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "14": "8. Nd2 — Place the knight on d2 to consolidate the repertoire position."
+      "14": "8. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
+      "15": "8. Nd2 develops the knight flexibly to d2 without blocking your bishops or pawn breaks, backed by a clean extra pawn and the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1312,7 +922,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 Bd7 5. axb5 Bxb5 6. Na3 Ba6 7. Nxc4",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "7. Nxc4 eliminates Black's pawn on c4, clearing Black's active pawn from c4 and simplifying into a favorable structure. Stay active on the open lines after ...Bxc4.",
     "previewFEN": "rn1qkbnr/p1p1pppp/b7/8/2NPP3/8/1P3PPP/R1BQKBNR b KQkq - 0 7",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1327,7 +937,8 @@ export const queensGambitAcceptedWhiteLines = [
       "9": "5... Bxb5 — Capture on b5 with the bishop.",
       "10": "6. Na3 — From here, let's play knight to a3",
       "11": "6... Ba6 — Place the bishop on a6 to consolidate the repertoire position.",
-      "12": "7. Nxc4 — Capture on c4 with the knight."
+      "12": "7. Nxc4 — Capture on c4 with the knight.",
+      "13": "7. Nxc4 eliminates Black's pawn on c4, clearing Black's active pawn from c4 and simplifying into a favorable structure. Stay active on the open lines after ...Bxc4."
     }
   },
   {
@@ -1340,7 +951,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6 6. O-O Bg4 7. Qb3 Bxf3 8. Bxf7+ Ke7 9. Qe6#",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "After Black's king was forced to e7 (8... Ke7), 9. Qe6# delivers checkmate with the queen on e6. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit.",
     "previewFEN": "r2q1bnr/ppp1kBpp/2n1Q3/8/3pP3/5b2/PP3PPP/RNB2RK1 b - - 2 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1359,7 +970,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... Bxf3 — Capture on f3 with the bishop.",
       "14": "8. Bxf7+ — Capture on f7 with the bishop with check.",
       "15": "8... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "16": "9. Qe6# — Deliver checkmate on e6!"
+      "16": "9. Qe6# — Deliver checkmate on e6!",
+      "17": "After Black's king was forced to e7 (8... Ke7), 9. Qe6# delivers checkmate with the queen on e6. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit."
     }
   },
   {
@@ -1372,7 +984,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6 6. O-O Be6 7. Nbd2 Bxc4 8. Nxc4",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Nxc4 recaptures on c4 to keep the structure healthy, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkbnr/ppp2ppp/2n5/8/2NpP3/5N2/PP3PPP/R1BQ1RK1 b kq - 0 8",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1389,7 +1001,8 @@ export const queensGambitAcceptedWhiteLines = [
       "11": "6... Be6 — Develop the bishop to e6, improving piece coordination.",
       "12": "7. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "13": "7... Bxc4 — Capture on c4 with the bishop.",
-      "14": "8. Nxc4 — Capture on c4 with the knight."
+      "14": "8. Nxc4 — Capture on c4 with the knight.",
+      "15": "8. Nxc4 recaptures on c4 to keep the structure healthy, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1402,7 +1015,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4 6. Bxf7+ Ke7 7. Bxg8 Rxg8 8. Bg5+ Ke8 9. Bxd8 Kxd8 10. Qb3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "6. Bxf7+ forked Black's king on e8 and knight on g8, leaving White up 6 points of material after 10. Qb3. With Black's king stranded without castling on d8, activate your rooks on the central files and simplify into a won endgame.",
     "previewFEN": "rn1k1br1/ppp3pp/8/8/3pP1b1/1Q3N2/PP3PPP/RN2K2R b KQ - 1 10",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1423,7 +1036,8 @@ export const queensGambitAcceptedWhiteLines = [
       "15": "8... Ke8 — Develop the king to e8, improving piece coordination.",
       "16": "9. Bxd8 — Capture on d8 with the bishop.",
       "17": "9... Kxd8 — Capture on d8 with the king.",
-      "18": "10. Qb3 — Place the queen on b3 to consolidate the repertoire position."
+      "18": "10. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
+      "19": "6. Bxf7+ forked Black's king on e8 and knight on g8, leaving White up 6 points of material after 10. Qb3. With Black's king stranded without castling on d8, activate your rooks on the central files and simplify into a won endgame."
     }
   },
   {
@@ -1436,7 +1050,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4 6. Bxf7+ Kxf7 7. Ne5+ Ke6 8. Qxg4+ Kxe5 9. Bf4+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "9. Bf4+ seizes the initiative as Black's king lost castling on e5 (6... Kxf7) (more than compensating for the sacrificed material). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "rn1q1bnr/ppp3pp/8/4k3/3pPBQ1/8/PP3PPP/RN2K2R b KQ - 1 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1455,7 +1069,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... Ke6 — Develop the king to e6, improving piece coordination.",
       "14": "8. Qxg4+ — Capture on g4 with the queen with check.",
       "15": "8... Kxe5 — Capture on e5 with the king.",
-      "16": "9. Bf4+ — Play bishop to f4 with check, seizing the initiative."
+      "16": "9. Bf4+ — Play bishop to f4 with check, seizing the initiative.",
+      "17": "9. Bf4+ seizes the initiative as Black's king lost castling on e5 (6... Kxf7) (more than compensating for the sacrificed material). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1468,7 +1083,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3 6. gxf3 Ne5 7. f4 Ng6 8. Bxc4 Nf6 9. Qb3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "9. Qb3 centralizes the queen on b3, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkb1r/ppp1pppp/5nn1/3P4/2B1PP2/1Q6/PP3P1P/RNB1K2R b KQkq - 2 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1487,7 +1102,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... Ng6 — Develop the knight to g6, improving piece coordination.",
       "14": "8. Bxc4 — Capture on c4 with the bishop.",
       "15": "8... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "16": "9. Qb3 — Place the queen on b3 to consolidate the repertoire position."
+      "16": "9. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
+      "17": "9. Qb3 centralizes the queen on b3, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1500,7 +1116,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Ne4 5. f3 Ng5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Ne4 5. f3 Ng5 6. Bxg5 Nc6 7. Nc3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "6. Bxg5 won Black's knight on g5, leaving White up two clean pawns. Consolidate around c3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1bqkb1r/ppp1pppp/2n5/4P1B1/2pP4/2N2P2/PP4PP/R2QKBNR b KQkq - 2 7",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1515,111 +1131,8 @@ export const queensGambitAcceptedWhiteLines = [
       "9": "5... Ng5 — Develop the knight to g5, improving piece coordination.",
       "10": "6. Bxg5 — Capture on g5 with the bishop.",
       "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-48",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 7. Qa4+ Nd7 8. Ne5 Line (48)",
-    "shortName": "7. Qa4+ Nd7 8. Ne5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5 6. Nc3 e6 7. Qa4+ Nd7 8. Ne5 Bh5 9. g4 Bg6 10. dxe6 fxe6 11. Bg5",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r2qkbnr/pppn2pp/4p1b1/4N1B1/Q1p1P1P1/2N5/PP3P1P/R3KB1R b KQkq - 1 11",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — From here, let's play knight to f3",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
-      "9": "5... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
-      "12": "7. Qa4+ — Play queen to a4 with check, seizing the initiative.",
-      "13": "7... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "14": "8. Ne5 — Develop the knight to e5, improving piece coordination.",
-      "15": "8... Bh5 — Develop the bishop to h5, improving piece coordination.",
-      "16": "9. g4 — Push the pawn to g4 to support your pawn structure.",
-      "17": "9... Bg6 — Develop the bishop to g6, improving piece coordination.",
-      "18": "10. dxe6 — Capture on e6 with the d-pawn.",
-      "19": "10... fxe6 — Capture on e6 with the f-pawn.",
-      "20": "11. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-49",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 9. Be3 e5 10. fxe5 Line (49)",
-    "shortName": "9. Be3 e5 10. fxe5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3 6. gxf3 Ne5 7. f4 Nd3+ 8. Bxd3 cxd3 9. Be3 e5 10. fxe5",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r2qkbnr/ppp2ppp/8/3PP3/4P3/3pB3/PP3P1P/RN1QK2R b KQkq - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — From here, let's play knight to f3",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
-      "9": "5... Bxf3 — Capture on f3 with the bishop.",
-      "10": "6. gxf3 — Capture on f3 with the g-pawn.",
-      "11": "6... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "12": "7. f4 — Push the pawn to f4 to support your pawn structure.",
-      "13": "7... Nd3+ — Play knight to d3 with check, seizing the initiative.",
-      "14": "8. Bxd3 — Capture on d3 with the bishop.",
-      "15": "8... cxd3 — Capture on d3 with the c-pawn.",
-      "16": "9. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "17": "9... e5 — Advance the pawn to e5 to contest central space.",
-      "18": "10. fxe5 — Capture on e5 with the f-pawn."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-50",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 9. Be3 d2+ 10. Nxd2 Line (50)",
-    "shortName": "9. Be3 d2+ 10. Nxd2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3 6. gxf3 Ne5 7. f4 Nd3+ 8. Bxd3 cxd3 9. Be3 d2+ 10. Nxd2",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r2qkbnr/ppp1pppp/8/3P4/4PP2/4B3/PP1N1P1P/R2QK2R b KQkq - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — From here, let's play knight to f3",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
-      "9": "5... Bxf3 — Capture on f3 with the bishop.",
-      "10": "6. gxf3 — Capture on f3 with the g-pawn.",
-      "11": "6... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "12": "7. f4 — Push the pawn to f4 to support your pawn structure.",
-      "13": "7... Nd3+ — Play knight to d3 with check, seizing the initiative.",
-      "14": "8. Bxd3 — Capture on d3 with the bishop.",
-      "15": "8... cxd3 — Capture on d3 with the c-pawn.",
-      "16": "9. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "17": "9... d2+ — Play pawn to d2 with check, seizing the initiative.",
-      "18": "10. Nxd2 — Capture on d2 with the knight."
+      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "13": "6. Bxg5 won Black's knight on g5, leaving White up two clean pawns. Consolidate around c3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1632,7 +1145,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Ne5 6. Nc3 e6 7. Qa4+ c6 8. Nxe5 Bh5 9. dxc6",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Nxe5 won Black's knight on e5, leaving White up two clean pawns. Consolidate around c6 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r2qkbnr/pp3ppp/2P1p3/4N2b/Q1p1P3/2N5/PP3PPP/R1B1KB1R b KQkq - 0 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1651,41 +1164,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
       "14": "8. Nxe5 — Capture on e5 with the knight.",
       "15": "8... Bh5 — Place the bishop on h5 to consolidate the repertoire position.",
-      "16": "9. dxc6 — Capture on c6 with the d-pawn."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-52",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 9. Qa4+ Qd7 10. Bb5 Line (52)",
-    "shortName": "9. Qa4+ Qd7 10. Bb5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 Nc6 4. Nf3 Bg4 5. d5 Bxf3 6. gxf3 Ne5 7. f4 Ng6 8. Bxc4 e6 9. Qa4+ Qd7 10. Bb5",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r3kbnr/pppq1ppp/4p1n1/1B1P4/Q3PP2/8/PP3P1P/RNB1K2R b KQkq - 3 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — From here, let's play knight to f3",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
-      "9": "5... Bxf3 — Capture on f3 with the bishop.",
-      "10": "6. gxf3 — Capture on f3 with the g-pawn.",
-      "11": "6... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "12": "7. f4 — Push the pawn to f4 to support your pawn structure.",
-      "13": "7... Ng6 — Develop the knight to g6, improving piece coordination.",
-      "14": "8. Bxc4 — Capture on c4 with the bishop.",
-      "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
-      "16": "9. Qa4+ — Play queen to a4 with check, seizing the initiative.",
-      "17": "9... Qd7 — Place the queen on d7 to consolidate the repertoire position.",
-      "18": "10. Bb5 — Place the bishop on b5 to consolidate the repertoire position."
+      "16": "9. dxc6 — Capture on c6 with the d-pawn.",
+      "17": "8. Nxe5 won Black's knight on e5, leaving White up two clean pawns. Consolidate around c6 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1698,7 +1178,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 b4 7. Nb5 c3 8. Bf4",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "8. Bf4 puts immediate pressure on Black's knight on b8, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkbnr/p3pppp/8/1N6/1p1PPB2/2p5/1P3PPP/R2QKBNR b KQkq - 1 8",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1715,7 +1195,8 @@ export const queensGambitAcceptedWhiteLines = [
       "11": "6... b4 — Push the pawn to b4 to support your pawn structure.",
       "12": "7. Nb5 — Develop the knight to b5, improving piece coordination.",
       "13": "7... c3 — Push the pawn to c3 to support your pawn structure.",
-      "14": "8. Bf4 — Place the bishop on f4 to consolidate the repertoire position."
+      "14": "8. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
+      "15": "8. Bf4 puts immediate pressure on Black's knight on b8, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1728,7 +1209,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4 6. Bxf7+ Kxf7 7. Ne5+ Ke8 8. Qxg4 Nf6 9. Qe6+ Be7 10. Qf7#",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "After Black's king was forced to f7 (6... Kxf7), 10. Qf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit.",
     "previewFEN": "rn1qk2r/ppp1bQpp/5n2/4N3/3pP3/8/PP3PPP/RNB1K2R b KQ - 4 10",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1749,123 +1230,8 @@ export const queensGambitAcceptedWhiteLines = [
       "15": "8... Nf6 — Develop the knight to f6, improving piece coordination.",
       "16": "9. Qe6+ — Play queen to e6 with check, seizing the initiative.",
       "17": "9... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
-      "18": "10. Qf7# — Deliver checkmate on f7!"
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-55",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 12. Qxc4 Ngf6 13. Nf3 Line (55)",
-    "shortName": "12. Qxc4 Ngf6 13. Nf3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 Bd7 7. d5 e6 8. dxe6 fxe6 9. Nxb5 Bxb5 10. Qh5+ g6 11. Qxb5+ Nd7 12. Qxc4 Ngf6 13. Nf3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "r2qkb1r/p2n3p/4pnp1/8/2Q1P3/5N2/1P3PPP/R1B1KB1R b KQkq - 2 13",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. axb5 — Our best bet is to capture here with pawn takes b5, opening up our rook.",
-      "9": "5... cxb5 — Capture on b5 with the c-pawn.",
-      "10": "6. Nc3 — Now we have a very nice and provocative move: knight to c3. This attacks Black's pawn on b5 and it is nothing but trouble for them.",
-      "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "12": "7. d5 — Now for a murderous and paralyzing move: pawn to d5. This stops Black's knight from developing and ever coming into the game, and the bishop is stuck too.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. dxe6 — Black is fighting back in the center. The best move here is to be proactive and take their pawn first with pawn takes e6.",
-      "15": "8... fxe6 — Capture on e6 with the f-pawn.",
-      "16": "9. Nxb5 — Black took with their pawn, which means we have a beautiful sacrifice: knight takes b5.",
-      "17": "9... Bxb5 — Capture on b5 with the bishop.",
-      "18": "10. Qh5+ — OK you may be wondering why we just lost our knight for no reason? Well now we have the gorgeous move queen to h5 check. This forks the king and the bishop on b5.",
-      "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
-      "20": "11. Qxb5+ — And now we complete our journey around the board with queen to b5, which is yet another check!",
-      "21": "11... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "22": "12. Qxc4 — Capture on c4 with the queen.",
-      "23": "12... Ngf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "24": "13. Nf3 — Place the knight on f3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-56",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 12. Bxc4 Nf6 13. Nf3 Line (56)",
-    "shortName": "12. Bxc4 Nf6 13. Nf3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 b5 4. a4 c6 5. axb5 cxb5 6. Nc3 Bd7 7. d5 e6 8. dxe6 fxe6 9. Nxb5 Bxb5 10. Qh5+ g6 11. Qxb5+ Qd7 12. Bxc4 Nf6 13. Nf3",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn2kb1r/p2q3p/4pnp1/1Q6/2B1P3/5N2/1P3PPP/R1B1K2R b KQkq - 2 13",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... b5 — Push the pawn to b5 to support your pawn structure.",
-      "6": "4. a4 — That's... cute. Black is trying to save their pawn but we are about to crush any hope they have. We attack the defender with pawn to a4.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. axb5 — Our best bet is to capture here with pawn takes b5, opening up our rook.",
-      "9": "5... cxb5 — Capture on b5 with the c-pawn.",
-      "10": "6. Nc3 — Now we have a very nice and provocative move: knight to c3. This attacks Black's pawn on b5 and it is nothing but trouble for them.",
-      "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "12": "7. d5 — Now for a murderous and paralyzing move: pawn to d5. This stops Black's knight from developing and ever coming into the game, and the bishop is stuck too.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. dxe6 — Black is fighting back in the center. The best move here is to be proactive and take their pawn first with pawn takes e6.",
-      "15": "8... fxe6 — Capture on e6 with the f-pawn.",
-      "16": "9. Nxb5 — Black took with their pawn, which means we have a beautiful sacrifice: knight takes b5.",
-      "17": "9... Bxb5 — Capture on b5 with the bishop.",
-      "18": "10. Qh5+ — OK you may be wondering why we just lost our knight for no reason? Well now we have the gorgeous move queen to h5 check. This forks the king and the bishop on b5.",
-      "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
-      "20": "11. Qxb5+ — And now we complete our journey around the board with queen to b5, which is yet another check!",
-      "21": "11... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "22": "12. Bxc4 — Capture on c4 with the bishop.",
-      "23": "12... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "24": "13. Nf3 — Place the knight on f3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qga-white-57",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qga-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGA – 10. Na3 Qe7 11. Nb5+ Line (57)",
-    "shortName": "10. Na3 Qe7 11. Nb5+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 c5 6. Ne5 Be6 7. Bxe6 fxe6 8. Qh5+ Ke7 9. Qf7+ Kd6 10. Na3 Qe7 11. Nb5+",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-    "previewFEN": "rn3bnr/pp2qQpp/3kp3/1Np1N3/3pP3/8/PP3PPP/R1B1K2R b KQ - 7 11",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... dxc4 — Capture on c4 with the d-pawn.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — This is a dangerous move from black. We need to play our cards right or we'll lose the game. Step 1: Do not capture. Instead, the simple knight to f3 defending our center.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Bxc4 — Let's leave the middle pawn, it's more important we take the one on the left with bishop takes c4.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. Ne5 — We have a very nice way to get a good position here: knight in to e5. Very fun move attacking the weak f7 pawn.",
-      "11": "6... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "12": "7. Bxe6 — They defended our attack. Let's capture with bishop e6.",
-      "13": "7... fxe6 — Capture on e6 with the f-pawn.",
-      "14": "8. Qh5+ — Now we have the killer queen to h5, checking the king",
-      "15": "8... Ke7 — Develop the king to e7, improving piece coordination.",
-      "16": "9. Qf7+ — Play queen to f7 with check, seizing the initiative.",
-      "17": "9... Kd6 — Develop the king to d6, improving piece coordination.",
-      "18": "10. Na3 — Develop the knight to a3, improving piece coordination.",
-      "19": "10... Qe7 — Place the queen on e7 to consolidate the repertoire position.",
-      "20": "11. Nb5+ — Play knight to b5 with check, seizing the initiative."
+      "18": "10. Qf7# — Deliver checkmate on f7!",
+      "19": "After Black's king was forced to f7 (6... Kxf7), 10. Qf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit."
     }
   },
   {
@@ -1878,7 +1244,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 exd4 5. Bxc4 Nc6 6. O-O Be6 7. Nbd2 Nf6 8. Qb3 Bxc4 9. Nxc4",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "9. Nxc4 recaptures on c4 to keep the structure healthy, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkb1r/ppp2ppp/2n2n2/8/2NpP3/1Q3N2/PP3PPP/R1B2RK1 b kq - 0 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1897,7 +1263,8 @@ export const queensGambitAcceptedWhiteLines = [
       "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
       "14": "8. Qb3 — Develop the queen to b3, improving piece coordination.",
       "15": "8... Bxc4 — Capture on c4 with the bishop.",
-      "16": "9. Nxc4 — Capture on c4 with the knight."
+      "16": "9. Nxc4 — Capture on c4 with the knight.",
+      "17": "9. Nxc4 recaptures on c4 to keep the structure healthy, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1910,7 +1277,7 @@ export const queensGambitAcceptedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bg4 5. Bxc4 exd4 6. Bxf7+ Ke7 7. Bxg8",
-    "fullAnnotation": "Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
+    "fullAnnotation": "7. Bxg8 eliminates Black's knight on g8, clearing Black's active knight from g8 and simplifying into a favorable structure. Stay active on the open lines after ...Rxg8.",
     "previewFEN": "rn1q1bBr/ppp1k1pp/8/8/3pP1b1/5N2/PP3PPP/RNBQK2R b KQ - 0 7",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -1925,7 +1292,8 @@ export const queensGambitAcceptedWhiteLines = [
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
       "10": "6. Bxf7+ — A blunder from black! Now we have the very nice bishop takes on f7.",
       "11": "6... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "12": "7. Bxg8 — Capture on g8 with the bishop."
+      "12": "7. Bxg8 — Capture on g8 with the bishop.",
+      "13": "7. Bxg8 eliminates Black's knight on g8, clearing Black's active knight from g8 and simplifying into a favorable structure. Stay active on the open lines after ...Rxg8."
     }
   }
 ];
@@ -2083,116 +1451,6 @@ export const queensGambitDeclinedWhiteLines = [
     }
   },
   {
-    "id": "queens-gambit-qgd-white-06",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 7. Bd3 h6 8. Bh4 Line (6)",
-    "shortName": "7. Bd3 h6 8. Bh4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 h6 8. Bh4 c6 9. Nge2 Bg4 10. f3 Bh5 11. Nf4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rn1q1rk1/pp2bpp1/2p2n1p/3p3b/3P1N1B/2NBPP2/PP4PP/R2QK2R b KQ - 2 11",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... h6 — Push the pawn to h6 to support your pawn structure.",
-      "14": "8. Bh4 — Develop the bishop to h4, improving piece coordination.",
-      "15": "8... c6 — Push the pawn to c6 to support your pawn structure.",
-      "16": "9. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "17": "9... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "18": "10. f3 — Push the pawn to f3 to support your pawn structure.",
-      "19": "10... Bh5 — Place the bishop on h5 to consolidate the repertoire position.",
-      "20": "11. Nf4 — Place the knight on f4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-07",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 8. Bd3 c5 9. O-O Line (7)",
-    "shortName": "8. Bd3 c5 9. O-O Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Be7 7. Nf3 O-O 8. Bd3 c5 9. O-O cxd4 10. cxd4 Nc6 11. Bb2",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1bq1rk1/pp2bppp/2n1p3/8/3PP3/3B1N2/PB3PPP/R2Q1RK1 b - - 2 11",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Take back with pawn to c3, of course.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Nf3 — Black is playing quite weak here - giving us the entire center. With absolutely no challenges from black, let's continue with simple chess and play knight to f3.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Bd3 — Let's continue developing and stabilize our weak e4 pawn with bishop to d3.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... cxd4 — Capture on d4 with the c-pawn.",
-      "18": "10. cxd4 — Capture on d4 with the c-pawn.",
-      "19": "10... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "20": "11. Bb2 — Place the bishop on b2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-08",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 7. cxd5 Nxd5 8. Bd3 Line (8)",
-    "shortName": "7. cxd5 Nxd5 8. Bd3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Nf6 5. a3 Bxc3+",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Nf6 5. a3 Bxc3+ 6. bxc3 O-O 7. cxd5 Nxd5 8. Bd3 Nxc3 9. Qc2 Nd5 10. Bxh7+ Kh8 11. Bd3 Qg5 12. Ne2",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnb2r1k/ppp2pp1/4p3/3n2q1/3P4/P2BP3/2Q1NPPP/R1B1K2R b KQ - 4 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "6": "4. e3 — The best move is to open our light-square bishop with pawn to e3.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. a3 — We have now transposed into another opening called the nimzo-indian. That opening deserves its own full course (which i will be making) but for now I won't leave you hungry and I'll throw you 1 line for it. Let's play pawn to a3.",
-      "9": "5... Bxc3+ — Capture on c3 with the bishop with check.",
-      "10": "6. bxc3 — Let's take back with pawn to c3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. cxd5 — Let's play pawn takes d5 here.",
-      "13": "7... Nxd5 — Capture on d5 with the knight.",
-      "14": "8. Bd3 — Let's develop our bishop to d3.",
-      "15": "8... Nxc3 — Capture on c3 with the knight.",
-      "16": "9. Qc2 — This is a huge mistake from black. It looked like a free pawn but now we have queen to c2, forking the knight and the h7 pawn.",
-      "17": "9... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "18": "10. Bxh7+ — Bishop takes h7. Bam.",
-      "19": "10... Kh8 — Develop the king to h8, improving piece coordination.",
-      "20": "11. Bd3 — Now our bishop can come home to d3.",
-      "21": "11... Qg5 — Place the queen on g5 to consolidate the repertoire position.",
-      "22": "12. Ne2 — Place the knight on e2 to consolidate the repertoire position."
-    }
-  },
-  {
     "id": "queens-gambit-qgd-white-09",
     "courseId": "queens-gambit",
     "subCourseId": "queens-gambit-qgd-white",
@@ -2202,7 +1460,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. dxc5 Bxc5 7. Qxd5 Qxd5 8. Nxd5 Nge7 9. Nc7+",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "9. Nc7+ lands a devastating knight fork against Black's king on e8 and rook on a8 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1k2r/ppN1nppp/2n5/2b5/8/5N2/PP2PPPP/R1B1KB1R b KQkq - 2 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2221,7 +1479,8 @@ export const queensGambitDeclinedWhiteLines = [
       "13": "7... Qxd5 — Capture on d5 with the queen.",
       "14": "8. Nxd5 — And knight takes queen on d5.",
       "15": "8... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
-      "16": "9. Nc7+ — Play knight to c7 with check, seizing the initiative."
+      "16": "9. Nc7+ — Play knight to c7 with check, seizing the initiative.",
+      "17": "9. Nc7+ lands a devastating knight fork against Black's king on e8 and rook on a8 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -2234,7 +1493,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 dxc4 4. e4 Bb4 5. Bxc4",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 dxc4 4. e4 Bb4 5. Bxc4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "5. Bxc4 recaptures on c4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk1nr/ppp2ppp/4p3/8/1bBPP3/2N5/PP3PPP/R1BQK1NR b KQkq - 0 5",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2245,7 +1504,8 @@ export const queensGambitDeclinedWhiteLines = [
       "5": "3... dxc4 — Capture on c4 with the d-pawn.",
       "6": "4. e4 — Advance the pawn to e4 to contest central space.",
       "7": "4... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop."
+      "8": "5. Bxc4 — Capture on c4 with the bishop.",
+      "9": "5. Bxc4 recaptures on c4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2258,7 +1518,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Nf6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Nf6 6. Nxf6+ Qxf6 7. Nf3 Bb4+ 8. Bd2 Bxd2+ 9. Qxd2",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "9. Qxd2 recaptures on d2 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnb1k2r/pp3ppp/2p1pq2/8/2PP4/5N2/PP1Q1PPP/R3KB1R b KQkq - 0 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2277,7 +1537,8 @@ export const queensGambitDeclinedWhiteLines = [
       "13": "7... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "14": "8. Bd2 — Develop the bishop to d2, improving piece coordination.",
       "15": "8... Bxd2+ — Capture on d2 with the bishop with check.",
-      "16": "9. Qxd2 — Capture on d2 with the queen."
+      "16": "9. Qxd2 — Capture on d2 with the queen.",
+      "17": "9. Qxd2 recaptures on d2 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2290,7 +1551,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Bb4",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Bb4 6. e3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "6. e3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk2r/ppp2ppp/5n2/3p2B1/1b1P4/2N1P3/PP3PPP/R2QKBNR b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2303,89 +1564,8 @@ export const queensGambitDeclinedWhiteLines = [
       "7": "4... exd5 — Capture on d5 with the e-pawn.",
       "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
       "9": "5... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "10": "6. e3 — Push the pawn to e3 to support your pawn structure."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-13",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 6. bxc3 c5 7. Nf3 Line (13)",
-    "shortName": "6. bxc3 c5 7. Nf3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 c5 7. Nf3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O 11. Bc4 Nd7 12. O-O b6 13. Rfe1 Bb7 14. Rad1 Rc8 15. Bb3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "2rq1rk1/pb1n1ppp/1p2p3/8/3PP3/1B3N2/P2Q1PPP/3RR1K1 b - - 5 15",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Take back with pawn to c3, of course.",
-      "11": "6... c5 — Advance the pawn to c5 to contest central space.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... cxd4 — Capture on d4 with the c-pawn.",
-      "14": "8. cxd4 — Capture on d4 with the c-pawn.",
-      "15": "8... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "16": "9. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "17": "9... Bxd2+ — Capture on d2 with the bishop with check.",
-      "18": "10. Qxd2 — Capture on d2 with the queen.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "21": "11... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "23": "12... b6 — Push the pawn to b6 to support your pawn structure.",
-      "24": "13. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "25": "13... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "26": "14. Rad1 — Develop the rook to d1, improving piece coordination.",
-      "27": "14... Rc8 — Place the rook on c8 to consolidate the repertoire position.",
-      "28": "15. Bb3 — Place the bishop on b3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-14",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 11. Qh5 Bxc3+ 12. bxc3 Line (14)",
-    "shortName": "11. Qh5 Bxc3+ 12. bxc3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kxh7 10. Ng5+ Kg8 11. Qh5 Bxc3+ 12. bxc3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbq1rk1/ppp2pp1/4p3/3nP1NQ/3P4/2P5/P4PPP/R1B1K2R b KQ - 0 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
-      "17": "9... Kxh7 — Capture on h7 with the king.",
-      "18": "10. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "19": "10... Kg8 — Develop the king to g8, improving piece coordination.",
-      "20": "11. Qh5 — Develop the queen to h5, improving piece coordination.",
-      "21": "11... Bxc3+ — Capture on c3 with the bishop with check.",
-      "22": "12. bxc3 — Capture on c3 with the b-pawn."
+      "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
+      "11": "6. e3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2398,7 +1578,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nc6 4. Nf3",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nc6 4. Nf3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/ppp2ppp/2n1p3/3p4/2PP4/2N2N2/PP2PPPP/R1BQKB1R b KQkq - 3 4",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2407,7 +1587,8 @@ export const queensGambitDeclinedWhiteLines = [
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
       "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
       "5": "3... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "7": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2420,7 +1601,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 Bb4 5. cxd5 Bxc3+",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 Bb4 5. cxd5 Bxc3+ 6. bxc3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "6. bxc3 recaptures on c3 to keep the structure healthy, backed by a clean extra pawn and the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk1nr/pp3ppp/2p1p3/3P4/3PP3/2P5/P4PPP/R1BQKBNR b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2433,7 +1614,8 @@ export const queensGambitDeclinedWhiteLines = [
       "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "8": "5. cxd5 — Capture on d5 with the c-pawn.",
       "9": "5... Bxc3+ — Capture on c3 with the bishop with check.",
-      "10": "6. bxc3 — Capture on c3 with the b-pawn."
+      "10": "6. bxc3 — Capture on c3 with the b-pawn.",
+      "11": "6. bxc3 recaptures on c3 to keep the structure healthy, backed by a clean extra pawn and the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2446,7 +1628,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 dxc4 4. e4 Nc6 5. Nf3",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 dxc4 4. e4 Nc6 5. Nf3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "5. Nf3 develops the knight flexibly to f3 eyeing key central squares, backed by targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/ppp2ppp/2n1p3/8/2pPP3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 2 5",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2457,7 +1639,8 @@ export const queensGambitDeclinedWhiteLines = [
       "5": "3... dxc4 — Capture on c4 with the d-pawn.",
       "6": "4. e4 — Advance the pawn to e4 to contest central space.",
       "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "9": "5. Nf3 develops the knight flexibly to f3 eyeing key central squares, backed by targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2470,7 +1653,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 Nf6 5. cxd5 cxd5",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 Nf6 5. cxd5 cxd5 6. e5 Nfd7 7. Qg4 Bb4 8. Qxg7",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "8. Qxg7 puts immediate pressure on Black's rook on h8, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "rnbqk2r/pp1n1pQp/4p3/3pP3/1b1P4/2N5/PP3PPP/R1B1KBNR b KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2487,7 +1670,8 @@ export const queensGambitDeclinedWhiteLines = [
       "11": "6... Nfd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Qg4 — Let's wrap up with queen to g4, stopping the enemy dark-square bishop from being able to develop.",
       "13": "7... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "14": "8. Qxg7 — Capture on g7 with the queen."
+      "14": "8. Qxg7 — Capture on g7 with the queen.",
+      "15": "8. Qxg7 puts immediate pressure on Black's rook on h8, forcing a retreat or concession while maintaining open play on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -2500,7 +1684,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 h6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 h6 6. Bxf6 Qxf6 7. Nxd5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "7. Nxd5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnb1kb1r/ppp2pp1/5q1p/3N4/3P4/8/PP2PPPP/R2QKBNR b KQkq - 0 7",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2515,7 +1699,8 @@ export const queensGambitDeclinedWhiteLines = [
       "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
       "10": "6. Bxf6 — Capture on f6 with the bishop.",
       "11": "6... Qxf6 — Capture on f6 with the queen.",
-      "12": "7. Nxd5 — Capture on d5 with the knight."
+      "12": "7. Nxd5 — Capture on d5 with the knight.",
+      "13": "7. Nxd5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2528,7 +1713,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 cxd4 5. Qa4+ Bd7",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 cxd4 5. Qa4+ Bd7 6. Qxd4 exd5 7. Qxd5 Nf6 8. Qb3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "8. Qb3 centralizes the queen on b3, backed by a clean extra pawn and rook activity on the open d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkb1r/pp1b1ppp/5n2/8/8/1QN5/PP2PPPP/R1B1KBNR b KQkq - 2 8",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2545,49 +1730,8 @@ export const queensGambitDeclinedWhiteLines = [
       "11": "6... exd5 — Capture on d5 with the e-pawn.",
       "12": "7. Qxd5 — Capture on d5 with the queen.",
       "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "14": "8. Qb3 — Place the queen on b3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-21",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 11. O-O Nf8 12. f3 Line (21)",
-    "shortName": "11. O-O Nf8 12. f3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c6 8. Qc2 h6 9. Bh4 Nbd7 10. Nge2 Re8 11. O-O Nf8 12. f3 Ne6 13. Rad1 c5 14. dxc5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1bqr1k1/pp2bpp1/4nn1p/2Pp4/7B/2NBPP2/PPQ1N1PP/3R1RK1 b - - 0 14",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. Qc2 — This is Black's most common response. Let's build a battery with queen to c2.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
-      "16": "9. Bh4 — Let's back our bishop up to h4.",
-      "17": "9... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "18": "10. Nge2 — Let's continue with our development plan: knight to e2.",
-      "19": "10... Re8 — Develop the rook to e8, improving piece coordination.",
-      "20": "11. O-O — Let's castle our king king-side.",
-      "21": "11... Nf8 — Develop the knight to f8, improving piece coordination.",
-      "22": "12. f3 — Push the pawn to f3 to support your pawn structure.",
-      "23": "12... Ne6 — Develop the knight to e6, improving piece coordination.",
-      "24": "13. Rad1 — Develop the rook to d1, improving piece coordination.",
-      "25": "13... c5 — Advance the pawn to c5 to contest central space.",
-      "26": "14. dxc5 — Capture on c5 with the d-pawn."
+      "14": "8. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
+      "15": "8. Qb3 centralizes the queen on b3, backed by a clean extra pawn and rook activity on the open d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2600,7 +1744,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 Nc6 7. Rc1 Bf5 8. Bxf6 Bxf6 9. Qb3 Be6 10. Qxb7",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "10. Qxb7 lands a devastating queen fork against Black's rook on a8 and knight on c6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r2qk2r/pQp2ppp/2n1bb2/3p4/3P4/2N1P3/PP3PPP/2R1KBNR b Kkq - 0 10",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2621,95 +1765,8 @@ export const queensGambitDeclinedWhiteLines = [
       "15": "8... Bxf6 — Capture on f6 with the bishop.",
       "16": "9. Qb3 — Develop the queen to b3, improving piece coordination.",
       "17": "9... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "18": "10. Qxb7 — Capture on b7 with the queen."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-23",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 12. Ng5+ Bxg5 13. hxg5+ Line (23)",
-    "shortName": "12. Ng5+ Bxg5 13. hxg5+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Be7 7. Nf3 O-O 8. Bd3 Nc6 9. e5 b6 10. h4 Bb7 11. Bxh7+ Kxh7 12. Ng5+ Bxg5 13. hxg5+ Kg8 14. Qh5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r2q1rk1/pbp2pp1/1pn1p3/4P1PQ/3P4/2P5/P4PP1/R1B1K2R b KQ - 2 14",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Take back with pawn to c3, of course.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Nf3 — Black is playing quite weak here - giving us the entire center. With absolutely no challenges from black, let's continue with simple chess and play knight to f3.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Bd3 — Let's continue developing and stabilize our weak e4 pawn with bishop to d3.",
-      "15": "8... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "16": "9. e5 — From here, let's play pawn to e5",
-      "17": "9... b6 — Push the pawn to b6 to support your pawn structure.",
-      "18": "10. h4 — Push the pawn to h4 to support your pawn structure.",
-      "19": "10... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "20": "11. Bxh7+ — Capture on h7 with the bishop with check.",
-      "21": "11... Kxh7 — Capture on h7 with the king.",
-      "22": "12. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "23": "12... Bxg5 — Capture on g5 with the bishop.",
-      "24": "13. hxg5+ — Capture on g5 with the h-pawn with check.",
-      "25": "13... Kg8 — Place the king on g8 to consolidate the repertoire position.",
-      "26": "14. Qh5 — Place the queen on h5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-24",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 13. Be4 Nc6 14. Bxc6 Line (24)",
-    "shortName": "13. Be4 Nc6 14. Bxc6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 b6 8. Bxf6 Bxf6 9. Qh5 g6 10. Qxd5 Qxd5 11. Nxd5 Bd8 12. Nxc7 Bxc7 13. Be4 Nc6 14. Bxc6 Rb8 15. f4 Bb7 16. Bxb7",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "1r3rk1/pBb2p1p/1p4p1/8/3P1P2/4P3/PP4PP/R3K1NR b KQ - 0 16",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... b6 — Push the pawn to b6 to support your pawn structure.",
-      "14": "8. Bxf6 — Blunder! Black didn't defend their d5 pawn or reinforce their f6 knight, which means we are going to get a winning position. First, bishop takes knight on f6.",
-      "15": "8... Bxf6 — Capture on f6 with the bishop.",
-      "16": "9. Qh5 — Now the killer queen to h5, threatening mate on h1 and to take the pawn on d5.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Qxd5 — Now we get our pawn! Queen to d5.",
-      "19": "10... Qxd5 — Capture on d5 with the queen.",
-      "20": "11. Nxd5 — Capture on d5 with the knight.",
-      "21": "11... Bd8 — Develop the bishop to d8, improving piece coordination.",
-      "22": "12. Nxc7 — Capture on c7 with the knight.",
-      "23": "12... Bxc7 — Capture on c7 with the bishop.",
-      "24": "13. Be4 — Develop the bishop to e4, improving piece coordination.",
-      "25": "13... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "26": "14. Bxc6 — Capture on c6 with the bishop.",
-      "27": "14... Rb8 — Develop the rook to b8, improving piece coordination.",
-      "28": "15. f4 — Push the pawn to f4 to support your pawn structure.",
-      "29": "15... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
-      "30": "16. Bxb7 — Capture on b7 with the bishop."
+      "18": "10. Qxb7 — Capture on b7 with the queen.",
+      "19": "10. Qxb7 lands a devastating queen fork against Black's rook on a8 and knight on c6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -2722,7 +1779,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Bxc3+ 5. bxc3 dxc4",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Bxc3+ 5. bxc3 dxc4 6. Bxc4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "6. Bxc4 recaptures on c4 to keep the structure healthy, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk1nr/ppp2ppp/4p3/8/2BP4/2P1P3/P4PPP/R1BQK1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2735,7 +1792,8 @@ export const queensGambitDeclinedWhiteLines = [
       "7": "4... Bxc3+ — Capture on c3 with the bishop with check.",
       "8": "5. bxc3 — Take back with pawn to c3 of course.",
       "9": "5... dxc4 — Capture on c4 with the d-pawn.",
-      "10": "6. Bxc4 — Capture on c4 with the bishop."
+      "10": "6. Bxc4 — Capture on c4 with the bishop.",
+      "11": "6. Bxc4 recaptures on c4 to keep the structure healthy, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2748,7 +1806,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c5 8. dxc5 Bxc5 9. Nge2",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "9. Nge2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks, backed by a lead in development (4 vs 2 active minor pieces) and rook activity on the open c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/pp3ppp/5n2/2bp2B1/8/2NBP3/PP2NPPP/R2QK2R b KQ - 1 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2767,41 +1825,8 @@ export const queensGambitDeclinedWhiteLines = [
       "13": "7... c5 — Advance the pawn to c5 to contest central space.",
       "14": "8. dxc5 — Capture on c5 with the d-pawn.",
       "15": "8... Bxc5 — Capture on c5 with the bishop.",
-      "16": "9. Nge2 — Place the knight on e2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-27",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 7. cxd5 exd5 8. Bd3 Line (27)",
-    "shortName": "7. cxd5 exd5 8. Bd3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Nf6 5. a3 Bxc3+",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Nf6 5. a3 Bxc3+ 6. bxc3 O-O 7. cxd5 exd5 8. Bd3 c5 9. Ne2 Nc6 10. O-O",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1bq1rk1/pp3ppp/2n2n2/2pp4/3P4/P1PBP3/4NPPP/R1BQ1RK1 b - - 3 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "6": "4. e3 — The best move is to open our light-square bishop with pawn to e3.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. a3 — We have now transposed into another opening called the nimzo-indian. That opening deserves its own full course (which i will be making) but for now I won't leave you hungry and I'll throw you 1 line for it. Let's play pawn to a3.",
-      "9": "5... Bxc3+ — Capture on c3 with the bishop with check.",
-      "10": "6. bxc3 — Let's take back with pawn to c3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. cxd5 — Let's play pawn takes d5 here.",
-      "13": "7... exd5 — Capture on d5 with the e-pawn.",
-      "14": "8. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. Ne2 — Develop the knight to e2, improving piece coordination.",
-      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks."
+      "16": "9. Nge2 — Place the knight on e2 to consolidate the repertoire position.",
+      "17": "9. Nge2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks, backed by a lead in development (4 vs 2 active minor pieces) and rook activity on the open c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2814,7 +1839,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 c6 7. Nf3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "7. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/pp3ppp/2p1p3/8/3PP3/2P2N2/P4PPP/R1BQKB1R b KQkq - 1 7",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2829,83 +1854,8 @@ export const queensGambitDeclinedWhiteLines = [
       "9": "5... Nxc3 — Capture on c3 with the knight.",
       "10": "6. bxc3 — Take back with pawn to c3, of course.",
       "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
-      "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-29",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 8. O-O O-O 9. e5 Line (29)",
-    "shortName": "8. O-O O-O 9. e5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 Nc6 8. O-O O-O 9. e5 Nd5 10. Bxh7+ Kxh7 11. Ng5+ Kg8 12. Qh5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1bq1rk1/ppp2pp1/2n1p3/3nP1NQ/1b1P4/2N5/PP3PPP/R1B2RK1 b - - 3 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. e5 — Advance the pawn to e5 to contest central space.",
-      "17": "9... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "18": "10. Bxh7+ — Capture on h7 with the bishop with check.",
-      "19": "10... Kxh7 — Capture on h7 with the king.",
-      "20": "11. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "21": "11... Kg8 — Place the king on g8 to consolidate the repertoire position.",
-      "22": "12. Qh5 — Place the queen on h5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-30",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 7. Bd3 Bxc3+ 8. bxc3 Line (30)",
-    "shortName": "7. Bd3 Bxc3+ 8. bxc3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 Bxc3+ 8. bxc3 O-O 9. e5 Nd5 10. Bxh7+ Kxh7 11. Ng5+ Kg8 12. Qh5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbq1rk1/ppp2pp1/4p3/3nP1NQ/3P4/2P5/P4PPP/R1B1K2R b KQ - 3 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
-      "14": "8. bxc3 — Capture on c3 with the b-pawn.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. e5 — Advance the pawn to e5 to contest central space.",
-      "17": "9... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "18": "10. Bxh7+ — Capture on h7 with the bishop with check.",
-      "19": "10... Kxh7 — Capture on h7 with the king.",
-      "20": "11. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "21": "11... Kg8 — Place the king on g8 to consolidate the repertoire position.",
-      "22": "12. Qh5 — Place the queen on h5 to consolidate the repertoire position."
+      "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "13": "7. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2918,7 +1868,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxc4 5. Bxc4",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxc4 5. Bxc4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "5. Bxc4 recaptures on c4 to keep the structure healthy, backed by a lead in development (2 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkbnr/pp3ppp/2p1p3/8/2BPP3/2N5/PP3PPP/R1BQK1NR b KQkq - 0 5",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -2929,77 +1879,8 @@ export const queensGambitDeclinedWhiteLines = [
       "5": "3... c6 — Push the pawn to c6 to support your pawn structure.",
       "6": "4. e4 — Let's have some fun: pawn to e4. This is called the Marshall Gambit",
       "7": "4... dxc4 — Capture on c4 with the d-pawn.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-32",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 6. Nf3 Be7 7. Qc2 Line (32)",
-    "shortName": "6. Nf3 Be7 7. Qc2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Be7 7. Qc2 O-O 8. e5 Nd5 9. Bd3 g6 10. Bh6 Re8 11. h4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbqr1k1/ppp1bp1p/4p1pB/3nP3/3P3P/2NB1N2/PPQ2PP1/R3K2R b KQ - 0 11",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Advance the pawn to e5 to contest central space.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "19": "10... Re8 — Place the rook on e8 to consolidate the repertoire position.",
-      "20": "11. h4 — Push the pawn to h4 to support your pawn structure."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-33",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 5. Nxe4 Bb4+ 6. Bd2 Line (33)",
-    "shortName": "5. Nxe4 Bb4+ 6. Bd2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Bb4+ 6. Bd2 Qxd4 7. Bxb4 Qxe4+ 8. Be2 Qxg2 9. Bf3 Qg5 10. Ne2",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnb1k1nr/pp3ppp/2p1p3/6q1/1BP5/5B2/PP2NP1P/R2QK2R b KQkq - 3 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... c6 — Push the pawn to c6 to support your pawn structure.",
-      "6": "4. e4 — Let's have some fun: pawn to e4. This is called the Marshall Gambit",
-      "7": "4... dxe4 — Capture on e4 with the d-pawn.",
-      "8": "5. Nxe4 — Remember, Black should take on e4 because that's why they played pawn to d5 in the first place. We recapture.",
-      "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Qxd4 — Capture on d4 with the queen.",
-      "12": "7. Bxb4 — Capture on b4 with the bishop.",
-      "13": "7... Qxe4+ — Capture on e4 with the queen with check.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... Qxg2 — Capture on g2 with the queen.",
-      "16": "9. Bf3 — Develop the bishop to f3, improving piece coordination.",
-      "17": "9... Qg5 — Place the queen on g5 to consolidate the repertoire position.",
-      "18": "10. Ne2 — Place the knight on e2 to consolidate the repertoire position."
+      "8": "5. Bxc4 — Capture on c4 with the bishop.",
+      "9": "5. Bxc4 recaptures on c4 to keep the structure healthy, backed by a lead in development (2 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -3012,7 +1893,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 Nf6 5. cxd5 exd5",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 Nf6 5. cxd5 exd5 6. e5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "6. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkb1r/pp3ppp/2p2n2/3pP3/3P4/2N5/PP3PPP/R1BQKBNR b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -3025,91 +1906,8 @@ export const queensGambitDeclinedWhiteLines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. cxd5 — This is a mistake from black! Let's play c-pawn captures on d5.",
       "9": "5... exd5 — Capture on d5 with the e-pawn.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-35",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 6. dxc5 d4 7. Na4 Line (35)",
-    "shortName": "6. dxc5 d4 7. Na4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. dxc5 d4 7. Na4 Bxc5 8. Nxc5 Qa5+ 9. Bd2 Qxc5 10. Rc1",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1b1k1nr/pp3ppp/2n5/2q5/3p4/5N2/PP1BPPPP/2RQKB1R b Kkq - 1 10",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. cxd5 — Capture on d5 with the c-pawn.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Nf3 — Let's continue our development with knight to f3.",
-      "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. dxc5 — Now is a good time to take with pawn to c5.",
-      "11": "6... d4 — Advance the pawn to d4 to contest central space.",
-      "12": "7. Na4 — Develop the knight to a4, improving piece coordination.",
-      "13": "7... Bxc5 — Capture on c5 with the bishop.",
-      "14": "8. Nxc5 — Capture on c5 with the knight.",
-      "15": "8... Qa5+ — Play queen to a5 with check, seizing the initiative.",
-      "16": "9. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "17": "9... Qxc5 — Capture on c5 with the queen.",
-      "18": "10. Rc1 — Place the rook on c1 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-36",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 14. Bxg5 g6 15. Bxg6 Line (36)",
-    "shortName": "14. Bxg5 g6 15. Bxg6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kh8 10. Ng5 Nxc3 11. Qh5 Ne4+ 12. Kf1 Nxg5 13. Bd3+ Kg8 14. Bxg5 g6 15. Bxg6 fxg6 16. Qxg6+ Kh8 17. Qh6+ Kg8 18. Qg6+",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbq1rk1/ppp5/4p1Q1/4P1B1/1b1P4/8/PP3PPP/R4K1R b - - 4 18",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
-      "17": "9... Kh8 — Develop the king to h8, improving piece coordination.",
-      "18": "10. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "19": "10... Nxc3 — Capture on c3 with the knight.",
-      "20": "11. Qh5 — Develop the queen to h5, improving piece coordination.",
-      "21": "11... Ne4+ — Play knight to e4 with check, seizing the initiative.",
-      "22": "12. Kf1 — Develop the king to f1, improving piece coordination.",
-      "23": "12... Nxg5 — Capture on g5 with the knight.",
-      "24": "13. Bd3+ — Play bishop to d3 with check, seizing the initiative.",
-      "25": "13... Kg8 — Develop the king to g8, improving piece coordination.",
-      "26": "14. Bxg5 — Capture on g5 with the bishop.",
-      "27": "14... g6 — Push the pawn to g6 to support your pawn structure.",
-      "28": "15. Bxg6 — Capture on g6 with the bishop.",
-      "29": "15... fxg6 — Capture on g6 with the f-pawn.",
-      "30": "16. Qxg6+ — Capture on g6 with the queen with check.",
-      "31": "16... Kh8 — Develop the king to h8, improving piece coordination.",
-      "32": "17. Qh6+ — Play queen to h6 with check, seizing the initiative.",
-      "33": "17... Kg8 — Place the king on g8 to consolidate the repertoire position.",
-      "34": "18. Qg6+ — Play queen to g6 with check, seizing the initiative."
+      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
+      "11": "6. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -3122,7 +1920,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 Nc6 8. O-O Nxd4 9. Nxd4 Qxd4 10. Bb5+ c6 11. Qxd4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "11. Qxd4 lands a devastating queen fork against Black's knight on f6 and bishop on b4 to emerge up a full queen. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1k2r/pp3ppp/2p1pn2/1B6/1b1QP3/2N5/PP3PPP/R1B2RK1 b kq - 0 11",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -3145,7 +1943,8 @@ export const queensGambitDeclinedWhiteLines = [
       "17": "9... Qxd4 — Capture on d4 with the queen.",
       "18": "10. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
-      "20": "11. Qxd4 — Capture on d4 with the queen."
+      "20": "11. Qxd4 — Capture on d4 with the queen.",
+      "21": "11. Qxd4 lands a devastating queen fork against Black's knight on f6 and bishop on b4 to emerge up a full queen. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -3158,7 +1957,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Nf6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Nf6 6. Nxf6+ Qxf6 7. Nf3 Bd6 8. Bd3 O-O 9. Bg5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "9. Bg5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnb2rk1/pp3ppp/2pbpq2/6B1/2PP4/3B1N2/PP3PPP/R2QK2R b KQ - 5 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -3177,47 +1976,8 @@ export const queensGambitDeclinedWhiteLines = [
       "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "14": "8. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-39",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 12. h5+ Kh6 13. bxc3 Line (39)",
-    "shortName": "12. h5+ Kh6 13. bxc3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. h4 Nxc3 12. h5+ Kh6 13. bxc3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbq1r2/ppp2pp1/4p2k/4P1NP/1b1P4/2P5/P4PP1/R1BQK2R b KQ - 0 13",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
-      "17": "9... Kxh7 — Capture on h7 with the king.",
-      "18": "10. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "19": "10... Kg6 — Develop the king to g6, improving piece coordination.",
-      "20": "11. h4 — Push the pawn to h4 to support your pawn structure.",
-      "21": "11... Nxc3 — Capture on c3 with the knight.",
-      "22": "12. h5+ — Play pawn to h5 with check, seizing the initiative.",
-      "23": "12... Kh6 — Place the king on h6 to consolidate the repertoire position.",
-      "24": "13. bxc3 — Capture on c3 with the b-pawn."
+      "16": "9. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
+      "17": "9. Bg5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -3230,7 +1990,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Bxc3+ 5. bxc3 Nf6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Bb4 4. e3 Bxc3+ 5. bxc3 Nf6 6. Ba3 Ne4 7. Bd3 Nxc3 8. Qg4 g6 9. Rc1",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "9. Rc1 puts immediate pressure on Black's knight on c3, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "rnbqk2r/ppp2p1p/4p1p1/3p4/2PP2Q1/B1nBP3/P4PPP/2R1K1NR b Kkq - 1 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -3249,125 +2009,8 @@ export const queensGambitDeclinedWhiteLines = [
       "13": "7... Nxc3 — Capture on c3 with the knight.",
       "14": "8. Qg4 — From here, let's play queen to g4",
       "15": "8... g6 — Push the pawn to g6 to support your pawn structure.",
-      "16": "9. Rc1 — Place the rook on c1 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-41",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 11. Qh5 Re8 12. Qxf7+ Line (41)",
-    "shortName": "11. Qh5 Re8 12. Qxf7+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kxh7 10. Ng5+ Kg8 11. Qh5 Re8 12. Qxf7+",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbqr1k1/ppp2Qp1/4p3/3nP1N1/1b1P4/2N5/PP3PPP/R1B1K2R b KQ - 0 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
-      "17": "9... Kxh7 — Capture on h7 with the king.",
-      "18": "10. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "19": "10... Kg8 — Develop the king to g8, improving piece coordination.",
-      "20": "11. Qh5 — Develop the queen to h5, improving piece coordination.",
-      "21": "11... Re8 — Place the rook on e8 to consolidate the repertoire position.",
-      "22": "12. Qxf7+ — Capture on f7 with the queen with check."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-42",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 12. Ng5+ Kg8 13. Qh5 Line (42)",
-    "shortName": "12. Ng5+ Kg8 13. Qh5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Be7 7. Nf3 O-O 8. Bd3 Nc6 9. e5 b6 10. h4 Bb7 11. Bxh7+ Kxh7 12. Ng5+ Kg8 13. Qh5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r2q1rk1/pbp1bpp1/1pn1p3/4P1NQ/3P3P/2P5/P4PP1/R1B1K2R b KQ - 3 13",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nxc3 — Capture on c3 with the knight.",
-      "10": "6. bxc3 — Take back with pawn to c3, of course.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Nf3 — Black is playing quite weak here - giving us the entire center. With absolutely no challenges from black, let's continue with simple chess and play knight to f3.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Bd3 — Let's continue developing and stabilize our weak e4 pawn with bishop to d3.",
-      "15": "8... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "16": "9. e5 — From here, let's play pawn to e5",
-      "17": "9... b6 — Push the pawn to b6 to support your pawn structure.",
-      "18": "10. h4 — Push the pawn to h4 to support your pawn structure.",
-      "19": "10... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "20": "11. Bxh7+ — Capture on h7 with the bishop with check.",
-      "21": "11... Kxh7 — Capture on h7 with the king.",
-      "22": "12. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "23": "12... Kg8 — Place the king on g8 to consolidate the repertoire position.",
-      "24": "13. Qh5 — Place the queen on h5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-43",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 10. Qxd5 c6 11. Qf3 Line (43)",
-    "shortName": "10. Qxd5 c6 11. Qf3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 b6 8. Bxf6 Bxf6 9. Qh5 g6 10. Qxd5 c6 11. Qf3 Bb7 12. Nge2 Bg7 13. h4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rn1q1rk1/pb3pbp/1pp3p1/8/3P3P/2NBPQ2/PP2NPP1/R3K2R b KQ - 0 13",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... b6 — Push the pawn to b6 to support your pawn structure.",
-      "14": "8. Bxf6 — Blunder! Black didn't defend their d5 pawn or reinforce their f6 knight, which means we are going to get a winning position. First, bishop takes knight on f6.",
-      "15": "8... Bxf6 — Capture on f6 with the bishop.",
-      "16": "9. Qh5 — Now the killer queen to h5, threatening mate on h1 and to take the pawn on d5.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Qxd5 — Now we get our pawn! Queen to d5.",
-      "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
-      "20": "11. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "21": "11... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "22": "12. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "23": "12... Bg7 — Place the bishop on g7 to consolidate the repertoire position.",
-      "24": "13. h4 — Push the pawn to h4 to support your pawn structure."
+      "16": "9. Rc1 — Place the rook on c1 to consolidate the repertoire position.",
+      "17": "9. Rc1 puts immediate pressure on Black's knight on c3, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -3380,7 +2023,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kxh7 10. Ng5+ Kg8 11. Qh5 f6 12. Qh7#",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "After Black's king was forced to h7 (9... Kxh7), 12. Qh7# delivers checkmate with the queen on h7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit.",
     "previewFEN": "rnbq1rk1/ppp3pQ/4pp2/3nP1N1/1b1P4/2N5/PP3PPP/R1B1K2R b KQ - 1 12",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -3405,47 +2048,8 @@ export const queensGambitDeclinedWhiteLines = [
       "19": "10... Kg8 — Develop the king to g8, improving piece coordination.",
       "20": "11. Qh5 — Develop the queen to h5, improving piece coordination.",
       "21": "11... f6 — Push the pawn to f6 to support your pawn structure.",
-      "22": "12. Qh7# — Deliver checkmate on h7!"
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-45",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 11. Nxd5 Bg7 12. Nxc7 Line (45)",
-    "shortName": "11. Nxd5 Bg7 12. Nxc7 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 b6 8. Bxf6 Bxf6 9. Qh5 g6 10. Qxd5 Qxd5 11. Nxd5 Bg7 12. Nxc7 Bb7 13. Nf3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rn3rk1/pbN2pbp/1p4p1/8/3P4/3BPN2/PP3PPP/R3K2R b KQ - 2 13",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... b6 — Push the pawn to b6 to support your pawn structure.",
-      "14": "8. Bxf6 — Blunder! Black didn't defend their d5 pawn or reinforce their f6 knight, which means we are going to get a winning position. First, bishop takes knight on f6.",
-      "15": "8... Bxf6 — Capture on f6 with the bishop.",
-      "16": "9. Qh5 — Now the killer queen to h5, threatening mate on h1 and to take the pawn on d5.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Qxd5 — Now we get our pawn! Queen to d5.",
-      "19": "10... Qxd5 — Capture on d5 with the queen.",
-      "20": "11. Nxd5 — Capture on d5 with the knight.",
-      "21": "11... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "22": "12. Nxc7 — Capture on c7 with the knight.",
-      "23": "12... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
-      "24": "13. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "22": "12. Qh7# — Deliver checkmate on h7!",
+      "23": "After Black's king was forced to h7 (9... Kxh7), 12. Qh7# delivers checkmate with the queen on h7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit."
     }
   },
   {
@@ -3458,7 +2062,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. h4 Nxc3 12. h5+ Kf5 13. Qf3#",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "After Black's king was forced to h7 (9... Kxh7), 13. Qf3# delivers checkmate with the queen on f3. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit.",
     "previewFEN": "rnbq1r2/ppp2pp1/4p3/4PkNP/1b1P4/2n2Q2/PP3PP1/R1B1K2R b KQ - 2 13",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -3485,130 +2089,8 @@ export const queensGambitDeclinedWhiteLines = [
       "21": "11... Nxc3 — Capture on c3 with the knight.",
       "22": "12. h5+ — Play pawn to h5 with check, seizing the initiative.",
       "23": "12... Kf5 — Place the king on f5 to consolidate the repertoire position.",
-      "24": "13. Qf3# — Deliver checkmate on f3!"
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-47",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 11. h4 f6 12. Qd3+ Line (47)",
-    "shortName": "11. h4 f6 12. Qd3+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. h4 f6 12. Qd3+",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbq1r2/ppp3p1/4ppk1/3nP1N1/1b1P3P/2NQ4/PP3PP1/R1B1K2R b KQ - 1 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
-      "17": "9... Kxh7 — Capture on h7 with the king.",
-      "18": "10. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "19": "10... Kg6 — Develop the king to g6, improving piece coordination.",
-      "20": "11. h4 — Push the pawn to h4 to support your pawn structure.",
-      "21": "11... f6 — Push the pawn to f6 to support your pawn structure.",
-      "22": "12. Qd3+ — Play queen to d3 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-48",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 11. h4 Bxc3+ 12. bxc3 Line (48)",
-    "shortName": "11. h4 Bxc3+ 12. bxc3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kxh7 10. Ng5+ Kg6 11. h4 Bxc3+ 12. bxc3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbq1r2/ppp2pp1/4p1k1/3nP1N1/3P3P/2P5/P4PP1/R1BQK2R b KQ - 0 12",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
-      "17": "9... Kxh7 — Capture on h7 with the king.",
-      "18": "10. Ng5+ — Play knight to g5 with check, seizing the initiative.",
-      "19": "10... Kg6 — Develop the king to g6, improving piece coordination.",
-      "20": "11. h4 — Push the pawn to h4 to support your pawn structure.",
-      "21": "11... Bxc3+ — Capture on c3 with the bishop with check.",
-      "22": "12. bxc3 — Capture on c3 with the b-pawn."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-49",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 14. f3 Nd6 15. e4 Line (49)",
-    "shortName": "14. f3 Nd6 15. e4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c6 8. Qc2 h6 9. Bh4 Nbd7 10. Nge2 Re8 11. O-O Ne4 12. Bxe7 Qxe7 13. Rae1 Ndf6 14. f3 Nd6 15. e4 dxe4 16. fxe4",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1b1r1k1/pp2qpp1/2pn1n1p/8/3PP3/2NB4/PPQ1N1PP/4RRK1 b - - 0 16",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. Qc2 — This is Black's most common response. Let's build a battery with queen to c2.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
-      "16": "9. Bh4 — Let's back our bishop up to h4.",
-      "17": "9... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "18": "10. Nge2 — Let's continue with our development plan: knight to e2.",
-      "19": "10... Re8 — Develop the rook to e8, improving piece coordination.",
-      "20": "11. O-O — Let's castle our king king-side.",
-      "21": "11... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "22": "12. Bxe7 — Our bishop is now hanging! Before we mess with Black's knight, let's capture with bishop to e7.",
-      "23": "12... Qxe7 — Capture on e7 with the queen.",
-      "24": "13. Rae1 — One last thing before we mess with Black's knight - let's bring our a-rook over to e1.",
-      "25": "13... Ndf6 — Develop the knight to f6, improving piece coordination.",
-      "26": "14. f3 — Finally, we have done all the preparation and we can play pawn to f3, kicking the knight.",
-      "27": "14... Nd6 — Develop the knight to d6, improving piece coordination.",
-      "28": "15. e4 — Retreating was a mistake from black! Now we finally get our e-pawn push. Pawn to e4.",
-      "29": "15... dxe4 — Capture on e4 with the d-pawn.",
-      "30": "16. fxe4 — Let's capture back with pawn to e4.",
-      "31": "Well done! We are threatening a fork on the next move with pawn to e5, and even though the material is equal, the computer thinks we are 2 point ahead."
+      "24": "13. Qf3# — Deliver checkmate on f3!",
+      "25": "After Black's king was forced to h7 (9... Kxh7), 13. Qf3# delivers checkmate with the queen on f3. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Queen's Gambit."
     }
   },
   {
@@ -3621,7 +2103,7 @@ export const queensGambitDeclinedWhiteLines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Nf6",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Nf6 6. Nxf6+ Qxf6 7. Nf3 Bd6 8. Bd3 Nd7 9. Bg5",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
+    "fullAnnotation": "9. Bg5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/pp1n1ppp/2pbpq2/6B1/2PP4/3B1N2/PP3PPP/R2QK2R b KQkq - 5 9",
     "annotations": {
       "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
@@ -3640,181 +2122,8 @@ export const queensGambitDeclinedWhiteLines = [
       "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "14": "8. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "15": "8... Nd7 — Place the knight on d7 to consolidate the repertoire position.",
-      "16": "9. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-51",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 14. Bxg5 f6 15. Bh7+ Line (51)",
-    "shortName": "14. Bxg5 f6 15. Bh7+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nf6 6. Nf3 Bb4 7. Bd3 O-O 8. e5 Nd5 9. Bxh7+ Kh8 10. Ng5 Nxc3 11. Qh5 Ne4+ 12. Kf1 Nxg5 13. Bd3+ Kg8 14. Bxg5 f6 15. Bh7+",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "rnbq1rk1/ppp3pB/4pp2/4P1BQ/1b1P4/8/PP3PPP/R4K1R b - - 1 15",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... Nxd5 — Capture on d5 with the knight.",
-      "8": "5. e4 — Black took with the knight! Which means we can play pawn to e4, winning the center and booting the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Bd3 — Protect e4 naturally and aim the bishop directly at h7.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. e5 — Kick the king’s best defender away! After 8...Nd5, White has every ingredient for the classic 9.Bxh7+! Kxh7 10.Ng5+ Greek Gift sacrifice.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Bxh7+ — Capture on h7 with the bishop with check.",
-      "17": "9... Kh8 — Develop the king to h8, improving piece coordination.",
-      "18": "10. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "19": "10... Nxc3 — Capture on c3 with the knight.",
-      "20": "11. Qh5 — Develop the queen to h5, improving piece coordination.",
-      "21": "11... Ne4+ — Play knight to e4 with check, seizing the initiative.",
-      "22": "12. Kf1 — Develop the king to f1, improving piece coordination.",
-      "23": "12... Nxg5 — Capture on g5 with the knight.",
-      "24": "13. Bd3+ — Play bishop to d3 with check, seizing the initiative.",
-      "25": "13... Kg8 — Develop the king to g8, improving piece coordination.",
-      "26": "14. Bxg5 — Capture on g5 with the bishop.",
-      "27": "14... f6 — Push the pawn to f6 to support your pawn structure.",
-      "28": "15. Bh7+ — Play bishop to h7 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-52",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 13. Rae1 f5 14. f3 Line (52)",
-    "shortName": "13. Rae1 f5 14. f3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c6 8. Qc2 h6 9. Bh4 Nbd7 10. Nge2 Re8 11. O-O Ne4 12. Bxe7 Qxe7 13. Rae1 f5 14. f3 Nxc3 15. Nxc3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1b1r1k1/pp1nq1p1/2p4p/3p1p2/3P4/2NBPP2/PPQ3PP/4RRK1 b - - 0 15",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. Qc2 — This is Black's most common response. Let's build a battery with queen to c2.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
-      "16": "9. Bh4 — Let's back our bishop up to h4.",
-      "17": "9... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "18": "10. Nge2 — Let's continue with our development plan: knight to e2.",
-      "19": "10... Re8 — Develop the rook to e8, improving piece coordination.",
-      "20": "11. O-O — Let's castle our king king-side.",
-      "21": "11... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "22": "12. Bxe7 — Our bishop is now hanging! Before we mess with Black's knight, let's capture with bishop to e7.",
-      "23": "12... Qxe7 — Capture on e7 with the queen.",
-      "24": "13. Rae1 — One last thing before we mess with Black's knight - let's bring our a-rook over to e1.",
-      "25": "13... f5 — Push the pawn to f5 to support your pawn structure.",
-      "26": "14. f3 — Push the pawn to f3 to support your pawn structure.",
-      "27": "14... Nxc3 — Capture on c3 with the knight.",
-      "28": "15. Nxc3 — Capture on c3 with the knight."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-53",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 13. Be4 Na6 14. Bxa8 Line (53)",
-    "shortName": "13. Be4 Na6 14. Bxa8 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 b6 8. Bxf6 Bxf6 9. Qh5 g6 10. Qxd5 Qxd5 11. Nxd5 Bd8 12. Nxc7 Bxc7 13. Be4 Na6 14. Bxa8",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "B1b2rk1/p1b2p1p/np4p1/8/3P4/4P3/PP3PPP/R3K1NR b KQ - 0 14",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... b6 — Push the pawn to b6 to support your pawn structure.",
-      "14": "8. Bxf6 — Blunder! Black didn't defend their d5 pawn or reinforce their f6 knight, which means we are going to get a winning position. First, bishop takes knight on f6.",
-      "15": "8... Bxf6 — Capture on f6 with the bishop.",
-      "16": "9. Qh5 — Now the killer queen to h5, threatening mate on h1 and to take the pawn on d5.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Qxd5 — Now we get our pawn! Queen to d5.",
-      "19": "10... Qxd5 — Capture on d5 with the queen.",
-      "20": "11. Nxd5 — Capture on d5 with the knight.",
-      "21": "11... Bd8 — Develop the bishop to d8, improving piece coordination.",
-      "22": "12. Nxc7 — Capture on c7 with the knight.",
-      "23": "12... Bxc7 — Capture on c7 with the bishop.",
-      "24": "13. Be4 — Develop the bishop to e4, improving piece coordination.",
-      "25": "13... Na6 — Place the knight on a6 to consolidate the repertoire position.",
-      "26": "14. Bxa8 — Capture on a8 with the bishop."
-    }
-  },
-  {
-    "id": "queens-gambit-qgd-white-54",
-    "courseId": "queens-gambit",
-    "subCourseId": "queens-gambit-qgd-white",
-    "side": "white",
-    "name": "Queen's Gambit vs QGD – 14. f3 Nxc3 15. Nxc3 Line (54)",
-    "shortName": "14. f3 Nxc3 15. Nxc3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7",
-    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c6 8. Qc2 h6 9. Bh4 Nbd7 10. Nge2 Re8 11. O-O Ne4 12. Bxe7 Qxe7 13. Rae1 Ndf6 14. f3 Nxc3 15. Nxc3",
-    "fullAnnotation": "In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-    "previewFEN": "r1b1r1k1/pp2qpp1/2p2n1p/3p4/3P4/2NBPP2/PPQ3PP/4RRK1 b - - 0 15",
-    "annotations": {
-      "0": "1. d4 — OK Mrs. Harmon, let's learn the Queen's Gambit (Declined). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. c4 — Here we can initiate the Queen's Gambit with pawn to c4. Black has to make a tough choice here - either take our free pawn (which isn't actually free!), or try to hold onto the center.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. Nc3 — In this course we'll cover what happens when Black DOESN'T take our pawn. This is actually the most common way Black will play against us. When they decline our gambit, we move our knight to c3, adding more pressure on the center..",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. cxd5 — And now let's relieve some of the pressure in the center with pawn takes on d5.",
-      "7": "4... exd5 — Capture on d5 with the e-pawn.",
-      "8": "5. Bg5 — Let's pin Black's knight with bishop to g5.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. e3 — We need to stabilize our center and prepare for more development. Pawn to e3.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bd3 — Let's develop our bishop to d3.",
-      "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. Qc2 — This is Black's most common response. Let's build a battery with queen to c2.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
-      "16": "9. Bh4 — Let's back our bishop up to h4.",
-      "17": "9... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "18": "10. Nge2 — Let's continue with our development plan: knight to e2.",
-      "19": "10... Re8 — Develop the rook to e8, improving piece coordination.",
-      "20": "11. O-O — Let's castle our king king-side.",
-      "21": "11... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "22": "12. Bxe7 — Our bishop is now hanging! Before we mess with Black's knight, let's capture with bishop to e7.",
-      "23": "12... Qxe7 — Capture on e7 with the queen.",
-      "24": "13. Rae1 — One last thing before we mess with Black's knight - let's bring our a-rook over to e1.",
-      "25": "13... Ndf6 — Develop the knight to f6, improving piece coordination.",
-      "26": "14. f3 — Finally, we have done all the preparation and we can play pawn to f3, kicking the knight.",
-      "27": "14... Nxc3 — Capture on c3 with the knight.",
-      "28": "15. Nxc3 — Capture on c3 with the knight."
+      "16": "9. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
+      "17": "9. Bg5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   }
 ];

@@ -13,7 +13,7 @@ export const jobavaLondonSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 dxe4 5. dxc5 Qxd1+",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 dxe4 5. dxc5 Qxd1+ 6. Rxd1 a6 7. Nge2",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "7. Nge2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks, backed by a lead in development (3 vs 1 active minor pieces) and targetable doubled pawns on Black's e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnb1kb1r/1p2pppp/p4n2/2P5/4pB2/2N5/PPP1NPPP/3RKB1R b Kkq - 1 7",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -28,7 +28,8 @@ export const jobavaLondonSub1Lines = [
       "9": "5... Qxd1+ — Capture on d1 with the queen with check.",
       "10": "6. Rxd1 — Capture on d1 with the rook.",
       "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
-      "12": "7. Nge2 — Place the knight on e2 to consolidate the repertoire position."
+      "12": "7. Nge2 — Place the knight on e2 to consolidate the repertoire position.",
+      "13": "7. Nge2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks, backed by a lead in development (3 vs 1 active minor pieces) and targetable doubled pawns on Black's e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -64,102 +65,6 @@ export const jobavaLondonSub1Lines = [
       "17": "9... fxe6 — Capture on e6 with the f-pawn.",
       "18": "10. Nge2 — Defend your queen in advance against queen-trade offers. The extra pawn on e6 blocks Black’s f8-bishop and h8-rook, while you calmly castle queenside to finish development.",
       "19": "Avoid passive e3 play, pin the c6-knight after 4...cxd4 5.Qxd4, and paralyze Black’s kingside with e5 and e6."
-    }
-  },
-  {
-    "id": "jobava-london-3-c5-03",
-    "courseId": "jobava-london",
-    "subCourseId": "jobava-london-3-c5",
-    "side": "white",
-    "name": "Jobava London (3...c5) – 6. dxc5 Qa5+ 7. c3 Line (3)",
-    "shortName": "6. dxc5 Qa5+ 7. c3 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 Nxe4 5. Nxe4 dxe4",
-    "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 Nxe4 5. Nxe4 dxe4 6. dxc5 Qa5+ 7. c3 Qxc5 8. Qa4+ Nc6 9. Qxe4 g6 10. Nf3 Bg7 11. Rd1",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-    "previewFEN": "r1b1k2r/pp2ppbp/2n3p1/2q5/4QB2/2P2N2/PP3PPP/3RKB1R b Kkq - 3 11",
-    "annotations": {
-      "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Nc3 — I can already see Black hoping for pawn to c4, dreaming of the renowned Queen's Gambit. But we are going to surprise 'em with my absolute favorite knight move.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bf4 — Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. e4 — When Black challenges your center immediately with 3...c5, avoid defending passively with e3 and strike back in the center with 4.e4.",
-      "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Nxe4 — Capture on e4 with the knight.",
-      "9": "5... dxe4 — Capture on e4 with the d-pawn.",
-      "10": "6. dxc5 — Capture on c5 with the d-pawn.",
-      "11": "6... Qa5+ — Play queen to a5 with check, seizing the initiative.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
-      "13": "7... Qxc5 — Capture on c5 with the queen.",
-      "14": "8. Qa4+ — Play queen to a4 with check, seizing the initiative.",
-      "15": "8... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "16": "9. Qxe4 — Capture on e4 with the queen.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "19": "10... Bg7 — Place the bishop on g7 to consolidate the repertoire position.",
-      "20": "11. Rd1 — Place the rook on d1 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "jobava-london-3-c5-04",
-    "courseId": "jobava-london",
-    "subCourseId": "jobava-london-3-c5",
-    "side": "white",
-    "name": "Jobava London (3...c5) – 6. dxc5 Qxd1+ 7. Rxd1 Line (4)",
-    "shortName": "6. dxc5 Qxd1+ 7. Rxd1 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 Nxe4 5. Nxe4 dxe4",
-    "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 Nxe4 5. Nxe4 dxe4 6. dxc5 Qxd1+ 7. Rxd1 Nc6 8. f3 e5 9. Be3 exf3 10. Nxf3",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-    "previewFEN": "r1b1kb1r/pp3ppp/2n5/2P1p3/8/4BN2/PPP3PP/3RKB1R b Kkq - 0 10",
-    "annotations": {
-      "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Nc3 — I can already see Black hoping for pawn to c4, dreaming of the renowned Queen's Gambit. But we are going to surprise 'em with my absolute favorite knight move.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bf4 — Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. e4 — When Black challenges your center immediately with 3...c5, avoid defending passively with e3 and strike back in the center with 4.e4.",
-      "7": "4... Nxe4 — Capture on e4 with the knight.",
-      "8": "5. Nxe4 — Capture on e4 with the knight.",
-      "9": "5... dxe4 — Capture on e4 with the d-pawn.",
-      "10": "6. dxc5 — Capture on c5 with the d-pawn.",
-      "11": "6... Qxd1+ — Capture on d1 with the queen with check.",
-      "12": "7. Rxd1 — Capture on d1 with the rook.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. f3 — Push the pawn to f3 to support your pawn structure.",
-      "15": "8... e5 — Advance the pawn to e5 to contest central space.",
-      "16": "9. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "17": "9... exf3 — Capture on f3 with the e-pawn.",
-      "18": "10. Nxf3 — Capture on f3 with the knight."
-    }
-  },
-  {
-    "id": "jobava-london-3-c5-05",
-    "courseId": "jobava-london",
-    "subCourseId": "jobava-london-3-c5",
-    "side": "white",
-    "name": "Jobava London (3...c5) – 5. dxc5 Qa5 6. Qd2 Line (5)",
-    "shortName": "5. dxc5 Qa5 6. Qd2 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 dxe4 5. dxc5 Qa5",
-    "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e4 dxe4 5. dxc5 Qa5 6. Qd2",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-    "previewFEN": "rnb1kb1r/pp2pppp/5n2/q1P5/4pB2/2N5/PPPQ1PPP/R3KBNR b KQkq - 2 6",
-    "annotations": {
-      "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Nc3 — I can already see Black hoping for pawn to c4, dreaming of the renowned Queen's Gambit. But we are going to surprise 'em with my absolute favorite knight move.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bf4 — Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. e4 — When Black challenges your center immediately with 3...c5, avoid defending passively with e3 and strike back in the center with 4.e4.",
-      "7": "4... dxe4 — Capture on e4 with the d-pawn.",
-      "8": "5. dxc5 — Capture on c5 with the d-pawn.",
-      "9": "5... Qa5 — Place the queen on a5 to consolidate the repertoire position.",
-      "10": "6. Qd2 — Place the queen on d2 to consolidate the repertoire position."
     }
   }
 ];
@@ -313,7 +218,7 @@ export const jobavaLondonSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c6 4. e3 Bf5 5. Nf3 e6",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c6 4. e3 Bf5 5. Nf3 e6 6. Ne5 Nbd7 7. g4 Bg6 8. h4 h6 9. Nxg6 fxg6 10. Bd3",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "10. Bd3 places the bishop on an active diagonal from d3, backed by the bishop pair and targetable doubled pawns on Black's g-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkb1r/pp1n2p1/2p1pnpp/3p4/3P1BPP/2NBP3/PPP2P2/R2QK2R b KQkq - 1 10",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -334,7 +239,8 @@ export const jobavaLondonSub3Lines = [
       "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
       "16": "9. Nxg6 — Capture on g6 with the knight.",
       "17": "9... fxg6 — Capture on g6 with the f-pawn.",
-      "18": "10. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
+      "18": "10. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
+      "19": "10. Bd3 places the bishop on an active diagonal from d3, backed by the bishop pair and targetable doubled pawns on Black's g-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -347,7 +253,7 @@ export const jobavaLondonSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c6 4. e3 e6 5. Nf3 Bd6",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c6 4. e3 e6 5. Nf3 Bd6 6. Ne5 Nbd7 7. Nxf7 Kxf7 8. Bxd6",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "8. Bxd6 seizes the initiative as Black's king lost castling on f7 (7... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "r1bq3r/pp1n1kpp/2pBpn2/3p4/3P4/2N1P3/PPP2PPP/R2QKB1R b KQ - 0 8",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -364,41 +270,8 @@ export const jobavaLondonSub3Lines = [
       "11": "6... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Nxf7 — Capture on f7 with the knight.",
       "13": "7... Kxf7 — Capture on f7 with the king.",
-      "14": "8. Bxd6 — Capture on d6 with the bishop."
-    }
-  },
-  {
-    "id": "jobava-london-3-c6-03",
-    "courseId": "jobava-london",
-    "subCourseId": "jobava-london-3-c6",
-    "side": "white",
-    "name": "Jobava London (3...c6) – 7. g4 Nxe5 8. gxf5 Line (3)",
-    "shortName": "7. g4 Nxe5 8. gxf5 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c6 4. e3 Bf5 5. Nf3 e6",
-    "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 c6 4. e3 Bf5 5. Nf3 e6 6. Ne5 Nbd7 7. g4 Nxe5 8. gxf5 Ned7 9. fxe6 fxe6 10. Rg1",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-    "previewFEN": "r2qkb1r/pp1n2pp/2p1pn2/3p4/3P1B2/2N1P3/PPP2P1P/R2QKBR1 b Qkq - 1 10",
-    "annotations": {
-      "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Nc3 — I can already see Black hoping for pawn to c4, dreaming of the renowned Queen's Gambit. But we are going to surprise 'em with my absolute favorite knight move.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bf4 — Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-      "5": "3... c6 — Push the pawn to c6 to support your pawn structure.",
-      "6": "4. e3 — 3...c6 takes knight to b5 off the table, yet it is slightly passive because Black does not challenge your center and still has to place the light-squared bishop.",
-      "7": "4... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Ne5 — Seeing Black’s bishop on f5 primes your Nf3, Ne5, and g4 plan. Including c6 makes this idea even more effective because Black puts less pressure on your e5-knight.",
-      "11": "6... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "12": "7. g4 — Push the pawn to g4 to support your pawn structure.",
-      "13": "7... Nxe5 — Capture on e5 with the knight.",
-      "14": "8. gxf5 — Capture on f5 with the g-pawn.",
-      "15": "8... Ned7 — Develop the knight to d7, improving piece coordination.",
-      "16": "9. fxe6 — Capture on e6 with the f-pawn.",
-      "17": "9... fxe6 — Capture on e6 with the f-pawn.",
-      "18": "10. Rg1 — Place the rook on g1 to consolidate the repertoire position."
+      "14": "8. Bxd6 — Capture on d6 with the bishop.",
+      "15": "8. Bxd6 seizes the initiative as Black's king lost castling on f7 (7... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -451,7 +324,7 @@ export const jobavaLondonSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 Bf5 4. e3 e6 5. Nf3 Bb4",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 Bf5 4. e3 e6 5. Nf3 Bb4 6. Bd3 Bxd3 7. cxd3 O-O 8. O-O",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "8. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1q1rk1/ppp2ppp/4pn2/3p4/1b1P1B2/2NPPN2/PP3PPP/R2Q1RK1 b - - 2 8",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -468,7 +341,8 @@ export const jobavaLondonSub4Lines = [
       "11": "6... Bxd3 — Capture on d3 with the bishop.",
       "12": "7. cxd3 — Capture on d3 with the c-pawn.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks."
+      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "15": "8. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -481,7 +355,7 @@ export const jobavaLondonSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 Bf5 4. e3 e6 5. Nf3 Bd6",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 Bf5 4. e3 e6 5. Nf3 Bd6 6. Ne5 O-O 7. g4 Bxe5 8. dxe5 Nxg4 9. f3 Nh6 10. h4",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "10. h4 claims key space on h4 and restricts Black's counterplay, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1q1rk1/ppp2ppp/4p2n/3pPb2/5B1P/2N1PP2/PPP5/R2QKB1R b KQ - 0 10",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -502,7 +376,8 @@ export const jobavaLondonSub4Lines = [
       "15": "8... Nxg4 — Capture on g4 with the knight.",
       "16": "9. f3 — Push the pawn to f3 to support your pawn structure.",
       "17": "9... Nh6 — Place the knight on h6 to consolidate the repertoire position.",
-      "18": "10. h4 — Push the pawn to h4 to support your pawn structure."
+      "18": "10. h4 — Push the pawn to h4 to support your pawn structure.",
+      "19": "10. h4 claims key space on h4 and restricts Black's counterplay, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -515,7 +390,7 @@ export const jobavaLondonSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 Bf5 4. e3 e6 5. Nf3 Bd6",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 Bf5 4. e3 e6 5. Nf3 Bd6 6. Ne5 Nbd7 7. Qd2 O-O 8. O-O-O",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "8. O-O-O secures king safety on c1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2q1rk1/pppn1ppp/3bpn2/3pNb2/3P1B2/2N1P3/PPPQ1PPP/2KR1B1R b - - 7 8",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -532,7 +407,8 @@ export const jobavaLondonSub4Lines = [
       "11": "6... Nbd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Qd2 — Develop the queen to d2, improving piece coordination.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O-O — Castle queenside to activate the rook along the central file."
+      "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
+      "15": "8. O-O-O secures king safety on c1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -545,7 +421,7 @@ export const jobavaLondonSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 a6 4. e3 e6 5. g4 Bb4",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 a6 4. e3 e6 5. g4 Bb4 6. Ne2 Nxg4 7. Rg1 Qh4 8. Bg3",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "8. Bg3 puts immediate pressure on Black's queen on h4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnb1k2r/1pp2ppp/p3p3/3p4/1b1P2nq/2N1P1B1/PPP1NP1P/R2QKBR1 b Qkq - 3 8",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -562,7 +438,8 @@ export const jobavaLondonSub4Lines = [
       "11": "6... Nxg4 — Capture on g4 with the knight.",
       "12": "7. Rg1 — Develop the rook to g1, improving piece coordination.",
       "13": "7... Qh4 — Place the queen on h4 to consolidate the repertoire position.",
-      "14": "8. Bg3 — Place the bishop on g3 to consolidate the repertoire position."
+      "14": "8. Bg3 — Place the bishop on g3 to consolidate the repertoire position.",
+      "15": "8. Bg3 puts immediate pressure on Black's queen on h4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -575,7 +452,7 @@ export const jobavaLondonSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 a6 4. e3 c5 5. dxc5 Nc6",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 a6 4. e3 c5 5. dxc5 Nc6 6. a3 e5 7. Bg5 Be6 8. b4",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "8. b4 reinforces the c5-pawn and opens diagonals for your remaining pieces, backed by a clean extra pawn. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkb1r/1p3ppp/p1n1bn2/2Ppp1B1/1P6/P1N1P3/2P2PPP/R2QKBNR b KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -592,7 +469,8 @@ export const jobavaLondonSub4Lines = [
       "11": "6... e5 — Advance the pawn to e5 to contest central space.",
       "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "13": "7... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "14": "8. b4 — Push the pawn to b4 to support your pawn structure."
+      "14": "8. b4 — Push the pawn to b4 to support your pawn structure.",
+      "15": "8. b4 reinforces the c5-pawn and opens diagonals for your remaining pieces, backed by a clean extra pawn. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -660,38 +538,6 @@ export const jobavaLondonSub4Lines = [
     }
   },
   {
-    "id": "jobava-london-sidelines-08",
-    "courseId": "jobava-london",
-    "subCourseId": "jobava-london-sidelines",
-    "side": "white",
-    "name": "Jobava London Sidelines – 5. h4 h5 6. Nf3 Line (8)",
-    "shortName": "5. h4 h5 6. Nf3 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 g6 4. e3 Bg7 5. h4 h5",
-    "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 g6 4. e3 Bg7 5. h4 h5 6. Nf3 O-O 7. Ne5 c5 8. Qd2 Nc6 9. f3",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-    "previewFEN": "r1bq1rk1/pp2ppb1/2n2np1/2ppN2p/3P1B1P/2N1PP2/PPPQ2P1/R3KB1R b KQ - 0 9",
-    "annotations": {
-      "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Nc3 — I can already see Black hoping for pawn to c4, dreaming of the renowned Queen's Gambit. But we are going to surprise 'em with my absolute favorite knight move.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bf4 — Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
-      "5": "3... g6 — Push the pawn to g6 to support your pawn structure.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "8": "5. h4 — Push the pawn to h4 to support your pawn structure.",
-      "9": "5... h5 — Push the pawn to h5 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Ne5 — Develop the knight to e5, improving piece coordination.",
-      "13": "7... c5 — Advance the pawn to c5 to contest central space.",
-      "14": "8. Qd2 — Develop the queen to d2, improving piece coordination.",
-      "15": "8... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "16": "9. f3 — Push the pawn to f3 to support your pawn structure."
-    }
-  },
-  {
     "id": "jobava-london-sidelines-09",
     "courseId": "jobava-london",
     "subCourseId": "jobava-london-sidelines",
@@ -701,7 +547,7 @@ export const jobavaLondonSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Nc3 Nf6 3. Bf4 g6 4. e3 Bg7 5. h4 O-O",
     "pgn": "1. d4 d5 2. Nc3 Nf6 3. Bf4 g6 4. e3 Bg7 5. h4 O-O 6. h5 c5 7. hxg6 hxg6 8. Qd2",
-    "fullAnnotation": "Most of the time, black is terrified that we are going to grab the whole center with pawn to e4, so they rush to prevent it. Now we get to unleash our weapon with the London-style development of the bishop. Also, notice how we are getting closer to castling queenside.",
+    "fullAnnotation": "8. Qd2 centralizes the queen on d2. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/pp2ppb1/5np1/2pp4/3P1B2/2N1P3/PPPQ1PP1/R3KBNR b KQ - 1 8",
     "annotations": {
       "0": "1. d4 — Hey folks, I'm excited to invite you to learn the Jobava London! Although I am mostly known for opening with knight to c3, in my earlier years I was a little more conservative and played this opening instead. Especially in blitz, it felt like a cheat code, and many have fallen for its tricky traps. So, why did I ever stop playing it? I still can't answer!",
@@ -718,7 +564,8 @@ export const jobavaLondonSub4Lines = [
       "11": "6... c5 — Advance the pawn to c5 to contest central space.",
       "12": "7. hxg6 — Capture on g6 with the h-pawn.",
       "13": "7... hxg6 — Capture on g6 with the h-pawn.",
-      "14": "8. Qd2 — Place the queen on d2 to consolidate the repertoire position."
+      "14": "8. Qd2 — Place the queen on d2 to consolidate the repertoire position.",
+      "15": "8. Qd2 centralizes the queen on d2. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {

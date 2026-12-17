@@ -128,133 +128,6 @@ export const scotchGameSub1Lines = [
     }
   },
   {
-    "id": "scotch-game-3-exd4-05",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 12. Bb5 Qc8 13. Qxe7 Line (5)",
-    "shortName": "12. Bb5 Qc8 13. Qxe7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6 6. Nc3 Nf6 7. Bg5 Be7 8. O-O-O O-O 9. e5 dxe5 10. Qxe5 Qe8 11. Qxc7 Be6 12. Bb5 Qc8 13. Qxe7",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "r1q2rk1/pp2Qppp/4bn2/1B4B1/8/2N5/PPP2PPP/2KR3R b - - 0 13",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Nc3 — Against passive play with 5...d6, your plan is simple: develop your knight and bishop and castle long. Begin with knight to c3.",
-      "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Bg5 — Continue your development plan with bishop to g5, pinning Black’s f6-knight.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. e5 — After castling queenside, your d1-rook lines up on the same file as Black’s queen. Crack open that file with pawn to e5.",
-      "17": "9... dxe5 — Capture on e5 with the d-pawn.",
-      "18": "10. Qxe5 — Capture on e5 with the queen.",
-      "19": "10... Qe8 — Develop the queen to e8, improving piece coordination.",
-      "20": "11. Qxc7 — Capture on c7 with the queen.",
-      "21": "11... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "22": "12. Bb5 — After 10.Qxe5 Qe8 11.Qxc7 wins a pawn, bishop to b5 hits Black’s queen. When the queen runs to c8, Black hangs the e7-bishop to 13.Qxe7.",
-      "23": "12... Qc8 — Place the queen on c8 to consolidate the repertoire position.",
-      "24": "13. Qxe7 — Capture on e7 with the queen.",
-      "25": "Trading knights gives you an untouchable queen on d4, fast queenside castling, and a decisive e5 break."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-06",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 13. Nc3 Nf4 14. Qxc6 Line (6)",
-    "shortName": "13. Nc3 Nf4 14. Qxc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Nd5 8. Qg4 O-O 9. Bh6 g6 10. Bxf8 Qxf8 11. O-O d6 12. Qf3 dxe5 13. Nc3 Nf4 14. Qxc6",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2qk1/p1p2p1p/2Q3p1/2b1p3/5n2/2NB4/PPP2PPP/R4RK1 b - - 0 14",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Bxf8 — Capture on f8 with the bishop.",
-      "19": "10... Qxf8 — Capture on f8 with the queen.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... d6 — Push the pawn to d6 to support your pawn structure.",
-      "22": "12. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "23": "12... dxe5 — Capture on e5 with the d-pawn.",
-      "24": "13. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "25": "13... Nf4 — Place the knight on f4 to consolidate the repertoire position.",
-      "26": "14. Qxc6 — Capture on c6 with the queen."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-07",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 12. e5 Qg6 13. Bd3 Line (7)",
-    "shortName": "12. e5 Qg6 13. Bd3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 O-O 8. O-O d6 9. Nxc6 Nxc6 10. Bxc5 dxc5 11. f4 Be6 12. e5 Qg6 13. Bd3 Bf5 14. Bxf5 Qxf5 15. Nd2",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r4rk1/ppp2ppp/2n5/2p1Pq2/5P2/2P5/PP1N2PP/R2Q1RK1 b - - 1 15",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Now we're entering the scotch game mainline. First move is pretty simple: Black added an attacker on our knight, we'll add a defender. Bishop to e3.",
-      "9": "5... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "10": "6. c3 — Black added another attacker with 5...Qf6, so add another defender with pawn to c3.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
-      "17": "9... Nxc6 — Capture on c6 with the knight.",
-      "18": "10. Bxc5 — Capture on c5 with the bishop.",
-      "19": "10... dxc5 — Capture on c5 with the d-pawn.",
-      "20": "11. f4 — Push the pawn to f4 to support your pawn structure.",
-      "21": "11... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "22": "12. e5 — Advance the pawn to e5 to contest central space.",
-      "23": "12... Qg6 — Develop the queen to g6, improving piece coordination.",
-      "24": "13. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "25": "13... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "26": "14. Bxf5 — Capture on f5 with the bishop.",
-      "27": "14... Qxf5 — Capture on f5 with the queen.",
-      "28": "15. Nd2 — Place the knight on d2 to consolidate the repertoire position."
-    }
-  },
-  {
     "id": "scotch-game-3-exd4-08",
     "courseId": "scotch-game",
     "subCourseId": "scotch-game-3-exd4",
@@ -264,7 +137,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 Nh5 7. g4 c5 8. Qd5 Nf4 9. Bxf4 Qa5+ 10. Nc3",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "5. Qxd4 won Black's knight on d4, leaving White up a full knight. Consolidate around c3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kb1r/pp1p1ppp/8/q1pQP3/5BP1/2N5/PPP2P1P/R3KB1R b KQkq - 2 10",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -285,7 +158,8 @@ export const scotchGameSub1Lines = [
       "15": "8... Nf4 — Develop the knight to f4, improving piece coordination.",
       "16": "9. Bxf4 — Capture on f4 with the bishop.",
       "17": "9... Qa5+ — Play queen to a5 with check, seizing the initiative.",
-      "18": "10. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "18": "10. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "19": "5. Qxd4 won Black's knight on d4, leaving White up a full knight. Consolidate around c3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -298,7 +172,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bd6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bd6 6. Nxd6+ cxd6 7. Nc3 Nge7 8. Be3 O-O 9. Qd2",
-    "fullAnnotation": "Black took their queen out to attack our knight, but now we turn the tables. Knight to b5 and all of a sudden, we are threatening a fork on the now unguarded c7 square. We win 60% of the time JUST from making this move.",
+    "fullAnnotation": "9. Qd2 centralizes the queen on d2, backed by the bishop pair and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b2rk1/pp1pnppp/2np1q2/8/4P3/2N1B3/PPPQ1PPP/R3KB1R b KQ - 5 9",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -317,7 +191,8 @@ export const scotchGameSub1Lines = [
       "13": "7... Nge7 — Develop the knight to e7, improving piece coordination.",
       "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Qd2 — Place the queen on d2 to consolidate the repertoire position."
+      "16": "9. Qd2 — Place the queen on d2 to consolidate the repertoire position.",
+      "17": "9. Qd2 centralizes the queen on d2, backed by the bishop pair and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -330,7 +205,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 b6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 b6 6. Nc3 Bc5 7. Qxg7 Qh4 8. Qxh8",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "7. Qxg7 forked Black's rook on h8 and knight on g8, leaving White up a clean rook after 8. Qxh8. Consolidate around h8 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1k1nQ/p1pp1p1p/1p6/2b5/4P2q/2N5/PPP2PPP/R1B1KB1R b KQq - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -347,7 +222,8 @@ export const scotchGameSub1Lines = [
       "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "12": "7. Qxg7 — Capture on g7 with the queen.",
       "13": "7... Qh4 — Place the queen on h4 to consolidate the repertoire position.",
-      "14": "8. Qxh8 — Capture on h8 with the queen."
+      "14": "8. Qxh8 — Capture on h8 with the queen.",
+      "15": "7. Qxg7 forked Black's rook on h8 and knight on g8, leaving White up a clean rook after 8. Qxh8. Consolidate around h8 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -360,7 +236,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Qf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Qf6 6. e5 Qb6 7. Be3 Qxd4 8. Bxd4",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "8. Bxd4 recaptures on d4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kbnr/pppp1ppp/8/4P3/3B4/8/PPP2PPP/RN2KB1R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -377,43 +253,8 @@ export const scotchGameSub1Lines = [
       "11": "6... Qb6 — Develop the queen to b6, improving piece coordination.",
       "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
       "13": "7... Qxd4 — Capture on d4 with the queen.",
-      "14": "8. Bxd4 — Capture on d4 with the bishop."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-12",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 5. Be3 d6 6. Nxc6 Line (12)",
-    "shortName": "5. Be3 d6 6. Nxc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 d6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 d6 6. Nxc6 bxc6 7. Bxc5 dxc5 8. Qxd8+ Kxd8 9. Nd2 Nf6 10. O-O-O Ke7 11. Nb3",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b4r/p1p1kppp/2p2n2/2p5/4P3/1N6/PPP2PPP/2KR1B1R b - - 5 11",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Now we're entering the scotch game mainline. First move is pretty simple: Black added an attacker on our knight, we'll add a defender. Bishop to e3.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Nxc6 — Capture on c6 with the knight.",
-      "11": "6... bxc6 — Capture on c6 with the b-pawn.",
-      "12": "7. Bxc5 — Capture on c5 with the bishop.",
-      "13": "7... dxc5 — Capture on c5 with the d-pawn.",
-      "14": "8. Qxd8+ — Capture on d8 with the queen with check.",
-      "15": "8... Kxd8 — Capture on d8 with the king.",
-      "16": "9. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "18": "10. O-O-O — Castle queenside to activate the rook along the central file.",
-      "19": "10... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "20": "11. Nb3 — Place the knight on b3 to consolidate the repertoire position."
+      "14": "8. Bxd4 — Capture on d4 with the bishop.",
+      "15": "8. Bxd4 recaptures on d4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -426,7 +267,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nf6 6. Nxc6 bxc6 7. Bxc5 Nxe4 8. Qe2 d5 9. f3 Qh4+ 10. g3",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "7. Bxc5 won Black's bishop on c5, leaving White up two clean pawns. Consolidate around g3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1k2r/p1p2ppp/2p5/2Bp4/4n2q/5PP1/PPP1Q2P/RN2KB1R b KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -447,83 +288,8 @@ export const scotchGameSub1Lines = [
       "15": "8... d5 — Advance the pawn to d5 to contest central space.",
       "16": "9. f3 — Push the pawn to f3 to support your pawn structure.",
       "17": "9... Qh4+ — Play queen to h4 with check, seizing the initiative.",
-      "18": "10. g3 — Push the pawn to g3 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-14",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 5. Be3 Nxd4 6. Bxd4 Line (14)",
-    "shortName": "5. Be3 Nxd4 6. Bxd4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nxd4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nxd4 6. Bxd4 Bxd4 7. Qxd4 Qf6 8. e5 Qb6 9. Qxb6 axb6 10. Nc3 Ne7 11. O-O-O O-O 12. Bc4",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2rk1/1pppnppp/1p6/4P3/2B5/2N5/PPP2PPP/2KR3R b - - 5 12",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Now we're entering the scotch game mainline. First move is pretty simple: Black added an attacker on our knight, we'll add a defender. Bishop to e3.",
-      "9": "5... Nxd4 — Capture on d4 with the knight.",
-      "10": "6. Bxd4 — Capture on d4 with the bishop.",
-      "11": "6... Bxd4 — Capture on d4 with the bishop.",
-      "12": "7. Qxd4 — Capture on d4 with the queen.",
-      "13": "7... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "14": "8. e5 — Advance the pawn to e5 to contest central space.",
-      "15": "8... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "16": "9. Qxb6 — Capture on b6 with the queen.",
-      "17": "9... axb6 — Capture on b6 with the a-pawn.",
-      "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "19": "10... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "20": "11. O-O-O — Castle queenside to activate the rook along the central file.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "22": "12. Bc4 — Place the bishop on c4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-15",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 10. exd6 Qxd6 11. Bf4 Line (15)",
-    "shortName": "10. exd6 Qxd6 11. Bf4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 Qe7 7. Be3 Ng8 8. Nc3 d6 9. Nd5 Qd7 10. exd6 Qxd6 11. Bf4 Qe6+ 12. Be2",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "r1b1kbnr/ppp2ppp/4q3/3N4/3Q1B2/8/PPP1BPPP/R3K2R b KQkq - 3 12",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Black simply did not think ahead here, and now pawn to e5 is a knockout punch.",
-      "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "12": "7. Be3 — Black thinks they're being clever by pinning our pawn to our king, so the knight can't be captured. But we have a simple response: bishop to e3. Now we just got easy development and the pawn is no longer pinned to the king.",
-      "13": "7... Ng8 — Develop the knight to g8, improving piece coordination.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Nd5 — Develop the knight to d5, improving piece coordination.",
-      "17": "9... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "18": "10. exd6 — Capture on d6 with the e-pawn.",
-      "19": "10... Qxd6 — Capture on d6 with the queen.",
-      "20": "11. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "21": "11... Qe6+ — Play queen to e6 with check, seizing the initiative.",
-      "22": "12. Be2 — Place the bishop on e2 to consolidate the repertoire position."
+      "18": "10. g3 — Push the pawn to g3 to support your pawn structure.",
+      "19": "7. Bxc5 won Black's bishop on c5, leaving White up two clean pawns. Consolidate around g3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -561,102 +327,6 @@ export const scotchGameSub1Lines = [
       "19": "10... Qxe5+ — Capture on e5 with the queen with check.",
       "20": "11. Bxe5 — Capture on e5 with the bishop.",
       "21": "Playing 5...Nf6? after trading knights runs into 6.e5, sending the knight back to g8. After 9.Qxe5+ Qe7, 10.Nb5 adds another attacker to c7, leaving Black unable to stop the king-and-rook fork."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-17",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 16. Qh4+ Kg8 17. Bh6 Line (17)",
-    "shortName": "16. Qh4+ Kg8 17. Bh6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Qe7 8. O-O Nd5 9. Nd2 O-O 10. Ne4 Bb6 11. c4 Nb4 12. Nf6+ gxf6 13. Bxh7+ Kxh7 14. Qh5+ Kg8 15. Qg4+ Kh7 16. Qh4+ Kg8 17. Bh6 Qxe5 18. Qg4+ Qg5 19. Bxg5 fxg5 20. Qxg5+ Kh7 21. Rae1",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2r2/p1pp1p1k/1bp5/6Q1/1nP5/8/PP3PPP/4RRK1 b - - 2 21",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Ne4 — Develop the knight to e4, improving piece coordination.",
-      "19": "10... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "20": "11. c4 — Advance the pawn to c4 to contest central space.",
-      "21": "11... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "22": "12. Nf6+ — Play knight to f6 with check, seizing the initiative.",
-      "23": "12... gxf6 — Capture on f6 with the g-pawn.",
-      "24": "13. Bxh7+ — Capture on h7 with the bishop with check.",
-      "25": "13... Kxh7 — Capture on h7 with the king.",
-      "26": "14. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "27": "14... Kg8 — Develop the king to g8, improving piece coordination.",
-      "28": "15. Qg4+ — Play queen to g4 with check, seizing the initiative.",
-      "29": "15... Kh7 — Develop the king to h7, improving piece coordination.",
-      "30": "16. Qh4+ — Play queen to h4 with check, seizing the initiative.",
-      "31": "16... Kg8 — Develop the king to g8, improving piece coordination.",
-      "32": "17. Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "33": "17... Qxe5 — Capture on e5 with the queen.",
-      "34": "18. Qg4+ — Play queen to g4 with check, seizing the initiative.",
-      "35": "18... Qg5 — Develop the queen to g5, improving piece coordination.",
-      "36": "19. Bxg5 — Capture on g5 with the bishop.",
-      "37": "19... fxg5 — Capture on g5 with the f-pawn.",
-      "38": "20. Qxg5+ — Capture on g5 with the queen with check.",
-      "39": "20... Kh7 — Place the king on h7 to consolidate the repertoire position.",
-      "40": "21. Rae1 — Place the rook on e1 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-18",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 7. Qe3 Ng4 8. Qe4 Line (18)",
-    "shortName": "7. Qe3 Ng4 8. Qe4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 c5 7. Qe3 Ng4 8. Qe4 d6 9. exd6+ Be6 10. Bb5+ Qd7 11. Bxd7+ Kxd7 12. Qxb7+ Kxd6 13. Bf4+",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "r4b1r/pQ3ppp/3kb3/2p5/5Bn1/8/PPP2PPP/RN2K2R b KQ - 1 13",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Black simply did not think ahead here, and now pawn to e5 is a knockout punch.",
-      "11": "6... c5 — Advance the pawn to c5 to contest central space.",
-      "12": "7. Qe3 — From here, let's play queen to e3",
-      "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "14": "8. Qe4 — Develop the queen to e4, improving piece coordination.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. exd6+ — Capture on d6 with the e-pawn with check.",
-      "17": "9... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "18": "10. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
-      "19": "10... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "20": "11. Bxd7+ — Capture on d7 with the bishop with check.",
-      "21": "11... Kxd7 — Capture on d7 with the king.",
-      "22": "12. Qxb7+ — Capture on b7 with the queen with check.",
-      "23": "12... Kxd6 — Capture on d6 with the king.",
-      "24": "13. Bf4+ — Play bishop to f4 with check, seizing the initiative."
     }
   },
   {
@@ -702,7 +372,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 dxc6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 dxc6 6. Qxd8+ Kxd8 7. f3",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "7. f3 seizes the initiative as Black's king lost castling on d8 (6... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling.",
     "previewFEN": "r1bk1b1r/ppp2ppp/2p2n2/8/4P3/5P2/PPP3PP/RNB1KB1R b KQ - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -717,45 +387,8 @@ export const scotchGameSub1Lines = [
       "9": "5... dxc6 — Capture on c6 with the d-pawn.",
       "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
       "11": "6... Kxd8 — Capture on d8 with the king.",
-      "12": "7. f3 — Push the pawn to f3 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-21",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 8. Nd5 Qd8 9. Nxb6 Line (21)",
-    "shortName": "8. Nd5 Qd8 9. Nxb6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bc5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bc5 6. Qe2 Bb6 7. N1c3 a6 8. Nd5 Qd8 9. Nxb6 cxb6 10. Nd6+ Kf8 11. Bf4 Nge7 12. Qc4",
-    "fullAnnotation": "Black took their queen out to attack our knight, but now we turn the tables. Knight to b5 and all of a sudden, we are threatening a fork on the now unguarded c7 square. We win 60% of the time JUST from making this move.",
-    "previewFEN": "r1bq1k1r/1p1pnppp/ppnN4/8/2Q1PB2/8/PPP2PPP/R3KB1R b KQ - 5 12",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "8": "5. Nb5 — Black took their queen out to attack our knight, but now we turn the tables. Knight to b5 and all of a sudden, we are threatening a fork on the now unguarded c7 square. We win 60% of the time JUST from making this move.",
-      "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "10": "6. Qe2 — Black is threatening checkmate on f2, so we should probably deal with that. Simply queen to e2.",
-      "11": "6... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "12": "7. N1c3 — Black thinks they've stabilized, but we have a nasty threat coming. Knight from b1 to c3 and we're threatening knight to d5 forking the queen, the bishop, and the c7 pawn. If we can get our knight to d5 successfully, it's all over.",
-      "13": "7... a6 — Push the pawn to a6 to support your pawn structure.",
-      "14": "8. Nd5 — Beautiful, black let us do it. Now knight to d5 and we fork the bishop, queen, and c7 pawn.",
-      "15": "8... Qd8 — Develop the queen to d8, improving piece coordination.",
-      "16": "9. Nxb6 — Knight takes bishop on b6, removing a key defender...",
-      "17": "9... cxb6 — Capture on b6 with the c-pawn.",
-      "18": "10. Nd6+ — And now you see the master plan: knight to d6 CHECK.",
-      "19": "10... Kf8 — Develop the king to f8, improving piece coordination.",
-      "20": "11. Bf4 — Finally, develop our bishop to f4.",
-      "21": "11... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
-      "22": "12. Qc4 — Place the queen on c4 to consolidate the repertoire position."
+      "12": "7. f3 — Push the pawn to f3 to support your pawn structure.",
+      "13": "7. f3 seizes the initiative as Black's king lost castling on d8 (6... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling."
     }
   },
   {
@@ -768,7 +401,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6 6. Nc3 Be6 7. Bf4",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "7. Bf4 places the bishop on an active diagonal from f4. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkbnr/ppp2ppp/3pb3/8/3QPB2/2N5/PPP2PPP/R3KB1R b KQkq - 3 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -783,41 +416,8 @@ export const scotchGameSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. Nc3 — Against passive play with 5...d6, your plan is simple: develop your knight and bishop and castle long. Begin with knight to c3.",
       "11": "6... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "12": "7. Bf4 — Place the bishop on f4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-23",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 7. Bc4 Qg6 8. Nc3 Line (23)",
-    "shortName": "7. Bc4 Qg6 8. Nc3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Qf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Qf6 6. e5 Qe6 7. Bc4 Qg6 8. Nc3 Qxg2 9. Bd5 Qg6 10. Bd2",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "r1b1kbnr/pppp1ppp/6q1/3BP3/3Q4/2N5/PPPB1P1P/R3K2R b KQkq - 3 10",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
-      "11": "6... Qe6 — Develop the queen to e6, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... Qg6 — Develop the queen to g6, improving piece coordination.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... Qxg2 — Capture on g2 with the queen.",
-      "16": "9. Bd5 — Develop the bishop to d5, improving piece coordination.",
-      "17": "9... Qg6 — Place the queen on g6 to consolidate the repertoire position.",
-      "18": "10. Bd2 — Place the bishop on d2 to consolidate the repertoire position."
+      "12": "7. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
+      "13": "7. Bf4 places the bishop on an active diagonal from f4. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -830,7 +430,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nf6 6. Nxc6 dxc6 7. Qxd8+ Kxd8 8. Bxc5 Nxe4 9. Bd4 f6 10. Nc3",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "8. Bxc5 won Black's bishop on c5, leaving White up two clean pawns. With Black's king stranded without castling on d8, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "r1bk3r/ppp3pp/2p2p2/8/3Bn3/2N5/PPP2PPP/R3KB1R b KQ - 1 10",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -851,7 +451,8 @@ export const scotchGameSub1Lines = [
       "15": "8... Nxe4 — Capture on e4 with the knight.",
       "16": "9. Bd4 — Develop the bishop to d4, improving piece coordination.",
       "17": "9... f6 — Push the pawn to f6 to support your pawn structure.",
-      "18": "10. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "18": "10. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "19": "8. Bxc5 won Black's bishop on c5, leaving White up two clean pawns. With Black's king stranded without castling on d8, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -864,7 +465,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 5. Nc3 Bb4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 5. Nc3 Bb4 6. Be2 Qxe4 7. Nb5 Ba5 8. Nxc7+",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "8. Nxc7+ eliminates Black's pawn on c7, clearing Black's active pawn from c7 and simplifying into a favorable structure. Stay active on the e-file after ...Bxc7.",
     "previewFEN": "r1b1k1nr/ppNp1ppp/2n5/b7/4q3/2N5/PPP1BPPP/R1BQK2R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -881,49 +482,8 @@ export const scotchGameSub1Lines = [
       "11": "6... Qxe4 — Capture on e4 with the queen.",
       "12": "7. Nb5 — Develop the knight to b5, improving piece coordination.",
       "13": "7... Ba5 — Place the bishop on a5 to consolidate the repertoire position.",
-      "14": "8. Nxc7+ — Capture on c7 with the knight with check."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-26",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 11. O-O dxe5 12. Bg7 Line (26)",
-    "shortName": "11. O-O dxe5 12. Bg7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Nd5 8. Qg4 g6 9. Bh6 d6 10. Qa4 Bd7 11. O-O dxe5 12. Bg7 Rg8 13. Bxe5 Qg5 14. Re1",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r3k1r1/p1pb1p1p/2p3p1/2bnB1q1/Q7/3B4/PPP2PPP/RN2R1K1 b q - 2 14",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "15": "8... g6 — Push the pawn to g6 to support your pawn structure.",
-      "16": "9. Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
-      "18": "10. Qa4 — Develop the queen to a4, improving piece coordination.",
-      "19": "10... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... dxe5 — Capture on e5 with the d-pawn.",
-      "22": "12. Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "23": "12... Rg8 — Develop the rook to g8, improving piece coordination.",
-      "24": "13. Bxe5 — Capture on e5 with the bishop.",
-      "25": "13... Qg5 — Place the queen on g5 to consolidate the repertoire position.",
-      "26": "14. Re1 — Place the rook on e1 to consolidate the repertoire position."
+      "14": "8. Nxc7+ — Capture on c7 with the knight with check.",
+      "15": "8. Nxc7+ eliminates Black's pawn on c7, clearing Black's active pawn from c7 and simplifying into a favorable structure. Stay active on the e-file after ...Bxc7."
     }
   },
   {
@@ -936,7 +496,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 Qe7 7. Be3 Nh5 8. g4 c5 9. Qd5",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "9. Qd5 centralizes the queen on d5. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kb1r/pp1pqppp/8/2pQP2n/6P1/4B3/PPP2P1P/RN2KB1R b KQkq - 1 9",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -955,7 +515,8 @@ export const scotchGameSub1Lines = [
       "13": "7... Nh5 — Develop the knight to h5, improving piece coordination.",
       "14": "8. g4 — Push the pawn to g4 to support your pawn structure.",
       "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. Qd5 — Place the queen on d5 to consolidate the repertoire position."
+      "16": "9. Qd5 — Place the queen on d5 to consolidate the repertoire position.",
+      "17": "9. Qd5 centralizes the queen on d5. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -968,7 +529,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 Ng8 7. Nc3 b6 8. Bc4 Bc5 9. Qd5 Qe7 10. Qxa8 Qxe5+ 11. Qe4",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "9. Qd5 forked Black's rook on a8 and bishop on c5, leaving White up a clean rook after 11. Qe4. Consolidate around e4 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "2b1k1nr/p1pp1ppp/1p6/2b1q3/2B1Q3/2N5/PPP2PPP/R1B1K2R b KQk - 1 11",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -991,41 +552,8 @@ export const scotchGameSub1Lines = [
       "17": "9... Qe7 — Develop the queen to e7, improving piece coordination.",
       "18": "10. Qxa8 — Capture on a8 with the queen.",
       "19": "10... Qxe5+ — Capture on e5 with the queen with check.",
-      "20": "11. Qe4 — Place the queen on e4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-29",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 6. Qe3 Qa5+ 7. Bd2 Line (29)",
-    "shortName": "6. Qe3 Qa5+ 7. Bd2 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 c5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 c5 6. Qe3 Qa5+ 7. Bd2 Qb6 8. Nc3 Qxb2 9. Rb1 Qxc2 10. Bd3",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "r1b1kbnr/pp1p1ppp/8/2p5/4P3/2NBQ3/P1qB1PPP/1R2K2R b Kkq - 1 10",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. Qe3 — Another awful move from black. We really can't go wrong here - any queen move works. I recommend keep the queen active by sliding her to e3.",
-      "11": "6... Qa5+ — Play queen to a5 with check, seizing the initiative.",
-      "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "13": "7... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... Qxb2 — Capture on b2 with the queen.",
-      "16": "9. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "17": "9... Qxc2 — Capture on c2 with the queen.",
-      "18": "10. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
+      "20": "11. Qe4 — Place the queen on e4 to consolidate the repertoire position.",
+      "21": "9. Qd5 forked Black's rook on a8 and bishop on c5, leaving White up a clean rook after 11. Qe4. Consolidate around e4 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1038,7 +566,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Qe5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Qe5 6. N1c3 a6 7. f4",
-    "fullAnnotation": "Black took their queen out to attack our knight, but now we turn the tables. Knight to b5 and all of a sudden, we are threatening a fork on the now unguarded c7 square. We win 60% of the time JUST from making this move.",
+    "fullAnnotation": "7. f4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/1ppp1ppp/p1n5/1N2q3/4PP2/2N5/PPP3PP/R1BQKB1R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1053,7 +581,8 @@ export const scotchGameSub1Lines = [
       "9": "5... Qe5 — Develop the queen to e5, improving piece coordination.",
       "10": "6. N1c3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
-      "12": "7. f4 — Push the pawn to f4 to support your pawn structure."
+      "12": "7. f4 — Push the pawn to f4 to support your pawn structure.",
+      "13": "7. f4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1066,7 +595,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nf6 6. Nxc6 Bxe3 7. Nxd8 Bxf2+ 8. Kxf2 Nxe4+ 9. Kg1",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "7. Nxd8 won Black's queen on d8, leaving White up a full queen. Your king is safe on g1 while Black remains on e8—keep trading pieces to neutralize counterplay.",
     "previewFEN": "r1bNk2r/pppp1ppp/8/8/4n3/8/PPP3PP/RN1Q1BKR b kq - 1 9",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1085,7 +614,8 @@ export const scotchGameSub1Lines = [
       "13": "7... Bxf2+ — Capture on f2 with the bishop with check.",
       "14": "8. Kxf2 — Capture on f2 with the king.",
       "15": "8... Nxe4+ — Capture on e4 with the knight with check.",
-      "16": "9. Kg1 — Place the king on g1 to consolidate the repertoire position."
+      "16": "9. Kg1 — Place the king on g1 to consolidate the repertoire position.",
+      "17": "7. Nxd8 won Black's queen on d8, leaving White up a full queen. Your king is safe on g1 while Black remains on e8—keep trading pieces to neutralize counterplay."
     }
   },
   {
@@ -1098,7 +628,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nge7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Nge7 6. Nxc6 Bxe3 7. Nxd8",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "6. Nxc6 forked Black's queen on d8 and knight on e7, leaving White up 6 points of material after 7. Nxd8. Consolidate around d8 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1bNk2r/ppppnppp/8/8/4P3/4b3/PPP2PPP/RN1QKB1R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1113,7 +643,8 @@ export const scotchGameSub1Lines = [
       "9": "5... Nge7 — Develop the knight to e7, improving piece coordination.",
       "10": "6. Nxc6 — Capture on c6 with the knight.",
       "11": "6... Bxe3 — Capture on e3 with the bishop.",
-      "12": "7. Nxd8 — Capture on d8 with the knight."
+      "12": "7. Nxd8 — Capture on d8 with the knight.",
+      "13": "6. Nxc6 forked Black's queen on d8 and knight on e7, leaving White up 6 points of material after 7. Nxd8. Consolidate around d8 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1126,7 +657,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 Qe7 7. Be3 d6 8. exf6 gxf6 9. Nc3",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "5. Qxd4 won Black's knight on d4, leaving White up two clean pawns. Consolidate around c3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kb1r/ppp1qp1p/3p1p2/8/3Q4/2N1B3/PPP2PPP/R3KB1R b KQkq - 1 9",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1145,7 +676,8 @@ export const scotchGameSub1Lines = [
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
       "14": "8. exf6 — Capture on f6 with the e-pawn.",
       "15": "8... gxf6 — Capture on f6 with the g-pawn.",
-      "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "17": "5. Qxd4 won Black's knight on d4, leaving White up two clean pawns. Consolidate around c3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1158,7 +690,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 Nh5 7. g4 c5 8. Qd5 Qa5+ 9. Nc3",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "9. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kb1r/pp1p1ppp/8/q1pQP2n/6P1/2N5/PPP2P1P/R1B1KB1R b KQkq - 3 9",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1177,95 +709,8 @@ export const scotchGameSub1Lines = [
       "13": "7... c5 — Advance the pawn to c5 to contest central space.",
       "14": "8. Qd5 — Develop the queen to d5, improving piece coordination.",
       "15": "8... Qa5+ — Play queen to a5 with check, seizing the initiative.",
-      "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-35",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 11. Qxc7 h6 12. Bxh6 Line (35)",
-    "shortName": "11. Qxc7 h6 12. Bxh6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6 6. Nc3 Nf6 7. Bg5 Be7 8. O-O-O O-O 9. e5 dxe5 10. Qxe5 Qe8 11. Qxc7 h6 12. Bxh6 gxh6 13. Bb5 Bd7 14. Bxd7 Nxd7 15. Qxd7 Qxd7 16. Rxd7",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "r4rk1/pp1Rbp2/7p/8/8/2N5/PPP2PPP/2K4R b - - 0 16",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Nc3 — Against passive play with 5...d6, your plan is simple: develop your knight and bishop and castle long. Begin with knight to c3.",
-      "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Bg5 — Continue your development plan with bishop to g5, pinning Black’s f6-knight.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. e5 — After castling queenside, your d1-rook lines up on the same file as Black’s queen. Crack open that file with pawn to e5.",
-      "17": "9... dxe5 — Capture on e5 with the d-pawn.",
-      "18": "10. Qxe5 — Capture on e5 with the queen.",
-      "19": "10... Qe8 — Develop the queen to e8, improving piece coordination.",
-      "20": "11. Qxc7 — Capture on c7 with the queen.",
-      "21": "11... h6 — Push the pawn to h6 to support your pawn structure.",
-      "22": "12. Bxh6 — Capture on h6 with the bishop.",
-      "23": "12... gxh6 — Capture on h6 with the g-pawn.",
-      "24": "13. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "25": "13... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "26": "14. Bxd7 — Capture on d7 with the bishop.",
-      "27": "14... Nxd7 — Capture on d7 with the knight.",
-      "28": "15. Qxd7 — Capture on d7 with the queen.",
-      "29": "15... Qxd7 — Capture on d7 with the queen.",
-      "30": "16. Rxd7 — Capture on d7 with the rook."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-36",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 7. Bc4 Ne5 8. Be2 Line (36)",
-    "shortName": "7. Bc4 Ne5 8. Be2 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 Ne5 8. Be2 d5 9. O-O dxe4 10. Nb5 Bd6 11. Bc5 O-O 12. Nxd6 cxd6 13. Qxd6 Qxd6 14. Bxd6",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2rk1/pp2nppp/3B4/4n3/4p3/2P5/PP2BPPP/RN3RK1 b - - 0 14",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Now we're entering the scotch game mainline. First move is pretty simple: Black added an attacker on our knight, we'll add a defender. Bishop to e3.",
-      "9": "5... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "10": "6. c3 — Black added another attacker with 5...Qf6, so add another defender with pawn to c3.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... dxe4 — Capture on e4 with the d-pawn.",
-      "18": "10. Nb5 — Develop the knight to b5, improving piece coordination.",
-      "19": "10... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "20": "11. Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "22": "12. Nxd6 — Capture on d6 with the knight.",
-      "23": "12... cxd6 — Capture on d6 with the c-pawn.",
-      "24": "13. Qxd6 — Capture on d6 with the queen.",
-      "25": "13... Qxd6 — Capture on d6 with the queen.",
-      "26": "14. Bxd6 — Capture on d6 with the bishop."
+      "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "17": "9. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1278,7 +723,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bc5 6. Qe2 Bb6 7. N1c3 Nge7 8. Be3",
-    "fullAnnotation": "Black took their queen out to attack our knight, but now we turn the tables. Knight to b5 and all of a sudden, we are threatening a fork on the now unguarded c7 square. We win 60% of the time JUST from making this move.",
+    "fullAnnotation": "8. Be3 puts immediate pressure on Black's bishop on b6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/ppppnppp/1bn2q2/1N6/4P3/2N1B3/PPP1QPPP/R3KB1R b KQkq - 8 8",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1295,7 +740,8 @@ export const scotchGameSub1Lines = [
       "11": "6... Bb6 — Develop the bishop to b6, improving piece coordination.",
       "12": "7. N1c3 — Black thinks they've stabilized, but we have a nasty threat coming. Knight from b1 to c3 and we're threatening knight to d5 forking the queen, the bishop, and the c7 pawn. If we can get our knight to d5 successfully, it's all over.",
       "13": "7... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
-      "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position."
+      "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
+      "15": "8. Be3 puts immediate pressure on Black's bishop on b6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1308,7 +754,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 d6 8. O-O",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "8. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1k2r/ppp1nppp/2np1q2/2b5/2BNP3/2P1B3/PP3PPP/RN1Q1RK1 b kq - 1 8",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1325,46 +771,8 @@ export const scotchGameSub1Lines = [
       "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
       "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-39",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 9. Be2 d5 10. f4 Line (39)",
-    "shortName": "9. Be2 d5 10. f4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 O-O 8. O-O Ne5 9. Be2 d5 10. f4 Nc4 11. Bxc4 dxc4 12. Nd2",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2rk1/ppp1nppp/5q2/2b5/2pNPP2/2P1B3/PP1N2PP/R2Q1RK1 b - - 1 12",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Now we're entering the scotch game mainline. First move is pretty simple: Black added an attacker on our knight, we'll add a defender. Bishop to e3.",
-      "9": "5... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "10": "6. c3 — Black added another attacker with 5...Qf6, so add another defender with pawn to c3.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "16": "9. Be2 — Black is hitting your c4-bishop with 8...Ne5. Drop the bishop back to e2 where it will not be bothered again.",
-      "17": "9... d5 — Advance the pawn to d5 to contest central space.",
-      "18": "10. f4 — Black attacks your center pawn with 9...d5. Counterattack Black’s knight immediately with pawn to f4.",
-      "19": "10... Nc4 — Develop the knight to c4, improving piece coordination.",
-      "20": "11. Bxc4 — Capture the knight on c4 with your bishop. This diverts Black’s d5-pawn away from the center, leaving the center to you, and lets 12.Nd2 develop while hitting c4.",
-      "21": "11... dxc4 — Capture on c4 with the d-pawn.",
-      "22": "12. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "23": "Black’s main line piles onto your d4-knight. Fortify the center, castle, then expand with f4."
+      "15": "8. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1377,7 +785,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Qf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Qf6 6. e5 Qe6 7. Bc4 Qb6 8. Qf4",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
+    "fullAnnotation": "8. Qf4 centralizes the queen on f4. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kbnr/pppp1ppp/1q6/4P3/2B2Q2/8/PPP2PPP/RNB1K2R b KQkq - 4 8",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1394,91 +802,8 @@ export const scotchGameSub1Lines = [
       "11": "6... Qe6 — Develop the queen to e6, improving piece coordination.",
       "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "13": "7... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
-      "14": "8. Qf4 — Place the queen on f4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-41",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 12. Nf6+ Kh8 13. Qh5 Line (41)",
-    "shortName": "12. Nf6+ Kh8 13. Qh5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Qe7 8. O-O Nd5 9. Nd2 O-O 10. Ne4 Bb6 11. c4 Nb4 12. Nf6+ Kh8 13. Qh5",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2r1k/p1ppqppp/1bp2N2/4P2Q/1nP5/3B4/PP3PPP/R1B2RK1 b - - 4 13",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Ne4 — Develop the knight to e4, improving piece coordination.",
-      "19": "10... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "20": "11. c4 — Advance the pawn to c4 to contest central space.",
-      "21": "11... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "22": "12. Nf6+ — Play knight to f6 with check, seizing the initiative.",
-      "23": "12... Kh8 — Place the king on h8 to consolidate the repertoire position.",
-      "24": "13. Qh5 — Place the queen on h5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-42",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 12. Bb5 Rc8 13. Qxb7 Line (42)",
-    "shortName": "12. Bb5 Rc8 13. Qxb7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 d6 6. Nc3 Nf6 7. Bg5 Be7 8. O-O-O O-O 9. e5 dxe5 10. Qxe5 Qe8 11. Qxc7 Be6 12. Bb5 Rc8 13. Qxb7 Rb8 14. Bxe8 Rxb7 15. Ba4",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "5rk1/pr2bppp/4bn2/6B1/B7/2N5/PPP2PPP/2KR3R b - - 1 15",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Nc3 — Against passive play with 5...d6, your plan is simple: develop your knight and bishop and castle long. Begin with knight to c3.",
-      "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Bg5 — Continue your development plan with bishop to g5, pinning Black’s f6-knight.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. e5 — After castling queenside, your d1-rook lines up on the same file as Black’s queen. Crack open that file with pawn to e5.",
-      "17": "9... dxe5 — Capture on e5 with the d-pawn.",
-      "18": "10. Qxe5 — Capture on e5 with the queen.",
-      "19": "10... Qe8 — Develop the queen to e8, improving piece coordination.",
-      "20": "11. Qxc7 — Capture on c7 with the queen.",
-      "21": "11... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "22": "12. Bb5 — After 10.Qxe5 Qe8 11.Qxc7 wins a pawn, bishop to b5 hits Black’s queen. When the queen runs to c8, Black hangs the e7-bishop to 13.Qxe7.",
-      "23": "12... Rc8 — Develop the rook to c8, improving piece coordination.",
-      "24": "13. Qxb7 — Capture on b7 with the queen.",
-      "25": "13... Rb8 — Develop the rook to b8, improving piece coordination.",
-      "26": "14. Bxe8 — Capture on e8 with the bishop.",
-      "27": "14... Rxb7 — Capture on b7 with the rook.",
-      "28": "15. Ba4 — Place the bishop on a4 to consolidate the repertoire position."
+      "14": "8. Qf4 — Place the queen on f4 to consolidate the repertoire position.",
+      "15": "8. Qf4 centralizes the queen on f4. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1491,7 +816,7 @@ export const scotchGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qf6 5. Nb5 Bc5 6. Qe2 Bb6 7. N1c3 a6 8. Nd5 Qe5 9. f4",
-    "fullAnnotation": "Black took their queen out to attack our knight, but now we turn the tables. Knight to b5 and all of a sudden, we are threatening a fork on the now unguarded c7 square. We win 60% of the time JUST from making this move.",
+    "fullAnnotation": "9. f4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k1nr/1ppp1ppp/pbn5/1N1Nq3/4PP2/8/PPP1Q1PP/R1B1KB1R b KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1510,7 +835,8 @@ export const scotchGameSub1Lines = [
       "13": "7... a6 — Push the pawn to a6 to support your pawn structure.",
       "14": "8. Nd5 — Beautiful, black let us do it. Now knight to d5 and we fork the bishop, queen, and c7 pawn.",
       "15": "8... Qe5 — Place the queen on e5 to consolidate the repertoire position.",
-      "16": "9. f4 — Push the pawn to f4 to support your pawn structure."
+      "16": "9. f4 — Push the pawn to f4 to support your pawn structure.",
+      "17": "9. f4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1547,332 +873,6 @@ export const scotchGameSub1Lines = [
       "18": "10. Nb5 — Place the knight on b5 to consolidate the repertoire position.",
       "19": "After 9.Qxe5+ Be7, grabbing g7 with 10.Qxg7? looks tempting, but Black defends the h8-rook with 10...Bf6. Play 10.Nb5 instead to pile decisive pressure onto the weak c7-square."
     }
-  },
-  {
-    "id": "scotch-game-3-exd4-45",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 11. O-O Nb6 12. Qf4 Line (45)",
-    "shortName": "11. O-O Nb6 12. Qf4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Nd5 8. Qg4 g6 9. Bh6 d6 10. Qa4 Bd7 11. O-O Nb6 12. Qf4",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r2qk2r/p1pb1p1p/1npp2pB/2b1P3/5Q2/3B4/PPP2PPP/RN3RK1 b kq - 5 12",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "15": "8... g6 — Push the pawn to g6 to support your pawn structure.",
-      "16": "9. Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
-      "18": "10. Qa4 — Develop the queen to a4, improving piece coordination.",
-      "19": "10... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... Nb6 — Place the knight on b6 to consolidate the repertoire position.",
-      "22": "12. Qf4 — Place the queen on f4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-46",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 10. exd6 Bxd6 11. Qxg7 Line (46)",
-    "shortName": "10. exd6 Bxd6 11. Qxg7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Nf6 6. e5 Qe7 7. Be3 Ng8 8. Nc3 d6 9. Nd5 Qd7 10. exd6 Bxd6 11. Qxg7",
-    "fullAnnotation": "This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-    "previewFEN": "r1b1k1nr/pppq1pQp/3b4/3N4/8/4B3/PPP2PPP/R3KB1R b KQkq - 0 11",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nxd4 — Capture on d4 with the knight.",
-      "8": "5. Qxd4 — This is the most common move from black, and its also the WORST move for black. They've just let us bring our queen out to the middle of the board. Bringing our queen out this early is usally bad, but in this case Black doesn't have the b8 knight to attack her. Queen captures knight on d4.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. e5 — Black simply did not think ahead here, and now pawn to e5 is a knockout punch.",
-      "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "12": "7. Be3 — Black thinks they're being clever by pinning our pawn to our king, so the knight can't be captured. But we have a simple response: bishop to e3. Now we just got easy development and the pawn is no longer pinned to the king.",
-      "13": "7... Ng8 — Develop the knight to g8, improving piece coordination.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Nd5 — Develop the knight to d5, improving piece coordination.",
-      "17": "9... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "18": "10. exd6 — Capture on d6 with the e-pawn.",
-      "19": "10... Bxd6 — Capture on d6 with the bishop.",
-      "20": "11. Qxg7 — Capture on g7 with the queen."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-47",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 14. Qh5+ Kg7 15. Bh6+ Line (47)",
-    "shortName": "14. Qh5+ Kg7 15. Bh6+ Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Qe7 8. O-O Nd5 9. Nd2 O-O 10. Ne4 Bb6 11. c4 Nb4 12. Nf6+ gxf6 13. Bxh7+ Kxh7 14. Qh5+ Kg7 15. Bh6+",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2r2/p1ppqpk1/1bp2p1B/4P2Q/1nP5/8/PP3PPP/R4RK1 b - - 3 15",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Ne4 — Develop the knight to e4, improving piece coordination.",
-      "19": "10... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "20": "11. c4 — Advance the pawn to c4 to contest central space.",
-      "21": "11... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "22": "12. Nf6+ — Play knight to f6 with check, seizing the initiative.",
-      "23": "12... gxf6 — Capture on f6 with the g-pawn.",
-      "24": "13. Bxh7+ — Capture on h7 with the bishop with check.",
-      "25": "13... Kxh7 — Capture on h7 with the king.",
-      "26": "14. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "27": "14... Kg7 — Place the king on g7 to consolidate the repertoire position.",
-      "28": "15. Bh6+ — Play bishop to h6 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-48",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 9. Be2 d6 10. f4 Line (48)",
-    "shortName": "9. Be2 d6 10. f4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 O-O 8. O-O Ne5 9. Be2 d6 10. f4",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2rk1/ppp1nppp/3p1q2/2b1n3/3NPP2/2P1B3/PP2B1PP/RN1Q1RK1 b - - 0 10",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Now we're entering the scotch game mainline. First move is pretty simple: Black added an attacker on our knight, we'll add a defender. Bishop to e3.",
-      "9": "5... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "10": "6. c3 — Black added another attacker with 5...Qf6, so add another defender with pawn to c3.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "16": "9. Be2 — Black is hitting your c4-bishop with 8...Ne5. Drop the bishop back to e2 where it will not be bothered again.",
-      "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
-      "18": "10. f4 — Push the pawn to f4 to support your pawn structure."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-49",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 13. Nc3 Be6 14. Bc4 Line (49)",
-    "shortName": "13. Nc3 Be6 14. Bc4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Nd5 8. Qg4 O-O 9. Bh6 g6 10. Bxf8 Qxf8 11. O-O d6 12. Qf3 dxe5 13. Nc3 Be6 14. Bc4",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r4qk1/p1p2p1p/2p1b1p1/2bnp3/2B5/2N2Q2/PPP2PPP/R4RK1 b - - 3 14",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Bxf8 — Capture on f8 with the bishop.",
-      "19": "10... Qxf8 — Capture on f8 with the queen.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... d6 — Push the pawn to d6 to support your pawn structure.",
-      "22": "12. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "23": "12... dxe5 — Capture on e5 with the d-pawn.",
-      "24": "13. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "25": "13... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "26": "14. Bc4 — Place the bishop on c4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-50",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 13. Nc3 Nxc3 14. Qxc6 Line (50)",
-    "shortName": "13. Nc3 Nxc3 14. Qxc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Nd5 8. Qg4 O-O 9. Bh6 g6 10. Bxf8 Qxf8 11. O-O d6 12. Qf3 dxe5 13. Nc3 Nxc3 14. Qxc6",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2qk1/p1p2p1p/2Q3p1/2b1p3/8/2nB4/PPP2PPP/R4RK1 b - - 0 14",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Bxf8 — Capture on f8 with the bishop.",
-      "19": "10... Qxf8 — Capture on f8 with the queen.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... d6 — Push the pawn to d6 to support your pawn structure.",
-      "22": "12. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "23": "12... dxe5 — Capture on e5 with the d-pawn.",
-      "24": "13. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "25": "13... Nxc3 — Capture on c3 with the knight.",
-      "26": "14. Qxc6 — Capture on c6 with the queen."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-51",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 12. e5 Qe7 13. Bxe6 Line (51)",
-    "shortName": "12. e5 Qe7 13. Bxe6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 O-O 8. O-O d6 9. Nxc6 Nxc6 10. Bxc5 dxc5 11. f4 Be6 12. e5 Qe7 13. Bxe6 Qxe6 14. Nd2",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r4rk1/ppp2ppp/2n1q3/2p1P3/5P2/2P5/PP1N2PP/R2Q1RK1 b - - 1 14",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Now we're entering the scotch game mainline. First move is pretty simple: Black added an attacker on our knight, we'll add a defender. Bishop to e3.",
-      "9": "5... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "10": "6. c3 — Black added another attacker with 5...Qf6, so add another defender with pawn to c3.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
-      "17": "9... Nxc6 — Capture on c6 with the knight.",
-      "18": "10. Bxc5 — Capture on c5 with the bishop.",
-      "19": "10... dxc5 — Capture on c5 with the d-pawn.",
-      "20": "11. f4 — Push the pawn to f4 to support your pawn structure.",
-      "21": "11... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "22": "12. e5 — Advance the pawn to e5 to contest central space.",
-      "23": "12... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "24": "13. Bxe6 — Capture on e6 with the bishop.",
-      "25": "13... Qxe6 — Capture on e6 with the queen.",
-      "26": "14. Nd2 — Place the knight on d2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "scotch-game-3-exd4-52",
-    "courseId": "scotch-game",
-    "subCourseId": "scotch-game-3-exd4",
-    "side": "white",
-    "name": "Scotch Game (3...exd4) – 16. Qh4+ Kg6 17. g4 Line (52)",
-    "shortName": "16. Qh4+ Kg6 17. g4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 Bc5 7. e5 Qe7 8. O-O Nd5 9. Nd2 O-O 10. Ne4 Bb6 11. c4 Nb4 12. Nf6+ gxf6 13. Bxh7+ Kxh7 14. Qh5+ Kg8 15. Qg4+ Kh7 16. Qh4+ Kg6 17. g4",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-    "previewFEN": "r1b2r2/p1ppqp2/1bp2pk1/4P3/1nP3PQ/8/PP3P1P/R1B2RK1 b - - 0 17",
-    "annotations": {
-      "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — Let's develop our knight to f3.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Let's recapture our pawn: knight to d4. We are baiting black to take our knight next.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Against the Schmidt Variation (4...Nf6), take Black’s knight on c6 right away.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. Bd3 — Develop and prepare to castle as soon as possible. Bishop to d3 saves your e4-pawn and clears the kingside.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "16": "9. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Ne4 — Develop the knight to e4, improving piece coordination.",
-      "19": "10... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "20": "11. c4 — Advance the pawn to c4 to contest central space.",
-      "21": "11... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "22": "12. Nf6+ — Play knight to f6 with check, seizing the initiative.",
-      "23": "12... gxf6 — Capture on f6 with the g-pawn.",
-      "24": "13. Bxh7+ — Capture on h7 with the bishop with check.",
-      "25": "13... Kxh7 — Capture on h7 with the king.",
-      "26": "14. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "27": "14... Kg8 — Develop the king to g8, improving piece coordination.",
-      "28": "15. Qg4+ — Play queen to g4 with check, seizing the initiative.",
-      "29": "15... Kh7 — Develop the king to h7, improving piece coordination.",
-      "30": "16. Qh4+ — Play queen to h4 with check, seizing the initiative.",
-      "31": "16... Kg6 — Place the king on g6 to consolidate the repertoire position.",
-      "32": "17. g4 — Push the pawn to g4 to support your pawn structure."
-    }
   }
 ];
 
@@ -1887,7 +887,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 Bc5 6. Qd5 Bxf2+ 7. Kf1 O-O 8. Qxe4 Bb6 9. Nc3 d6 10. Bd3 g6 11. Bg5 Qe8 12. Nd5",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "6. Qd5 forked Black's knight on e4 and knight on c6, leaving White up two clean pawns after 12. Nd5. Consolidate around d5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1qrk1/ppp2p1p/1bnp2p1/3NP1B1/4Q3/3B1N2/PPP3PP/R4K1R b - - 3 12",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1912,7 +912,8 @@ export const scotchGameSub2Lines = [
       "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
       "20": "11. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "21": "11... Qe8 — Place the queen on e8 to consolidate the repertoire position.",
-      "22": "12. Nd5 — Place the knight on d5 to consolidate the repertoire position."
+      "22": "12. Nd5 — Place the knight on d5 to consolidate the repertoire position.",
+      "23": "6. Qd5 forked Black's knight on e4 and knight on c6, leaving White up two clean pawns after 12. Nd5. Consolidate around d5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1925,7 +926,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe5 5. Nxe5 Nxe4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe5 5. Nxe5 Nxe4 6. Qd5",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "5. Nxe5 won Black's knight on e5, leaving White up two clean pawns. Consolidate around d5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1bqkb1r/pppp1ppp/8/3QN3/4n3/8/PPP2PPP/RNB1KB1R b KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1938,7 +939,8 @@ export const scotchGameSub2Lines = [
       "7": "4... Nxe5 — Capture on e5 with the knight.",
       "8": "5. Nxe5 — Capture on e5 with the knight.",
       "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. Qd5 — Place the queen on d5 to consolidate the repertoire position."
+      "10": "6. Qd5 — Place the queen on d5 to consolidate the repertoire position.",
+      "11": "5. Nxe5 won Black's knight on e5, leaving White up two clean pawns. Consolidate around d5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1951,7 +953,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 h6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 h6 6. Qd5",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "6. Qd5 lands a devastating queen fork against Black's knight on e4 and knight on c6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1bqkb1r/pppp1pp1/2n4p/3QP3/2B1n3/5N2/PPP2PPP/RNB1K2R b KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1964,7 +966,8 @@ export const scotchGameSub2Lines = [
       "7": "4... Nxe4 — Capture on e4 with the knight.",
       "8": "5. Bc4 — Now we develop our bishop to c4",
       "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. Qd5 — Place the queen on d5 to consolidate the repertoire position."
+      "10": "6. Qd5 — Place the queen on d5 to consolidate the repertoire position.",
+      "11": "6. Qd5 lands a devastating queen fork against Black's knight on e4 and knight on c6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1977,7 +980,7 @@ export const scotchGameSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 Bc5 6. Qd5 Nxf2 7. Qxf7#",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 7. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Scotch Game.",
     "previewFEN": "r1bqk2r/pppp1Qpp/2n5/2b1P3/2B5/5N2/PPP2nPP/RNB1K2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -1992,7 +995,8 @@ export const scotchGameSub2Lines = [
       "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "10": "6. Qd5 — Black is threatening a fork (or a check) on f2. But what's better than a fork or a check threat? A checkmate threat. Queen to d5.",
       "11": "6... Nxf2 — Capture on f2 with the knight.",
-      "12": "7. Qxf7# — Deliver checkmate on f7!"
+      "12": "7. Qxf7# — Deliver checkmate on f7!",
+      "13": "Exploiting Black's unguarded king on e8, 7. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Scotch Game."
     }
   },
   {
@@ -2005,7 +1009,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. dxe5 Nxe4 5. Bc4 Bc5 6. Qd5 Bxf2+ 7. Kf1 O-O 8. Qxe4 Bb6 9. Nc3 Re8 10. Bg5 Ne7 11. Bd3",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "6. Qd5 forked Black's knight on e4 and knight on c6, leaving White up two clean pawns after 11. Bd3. Consolidate around d3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1bqr1k1/ppppnppp/1b6/4P1B1/4Q3/2NB1N2/PPP3PP/R4K1R b - - 6 11",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2028,7 +1032,8 @@ export const scotchGameSub2Lines = [
       "17": "9... Re8 — Develop the rook to e8, improving piece coordination.",
       "18": "10. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "19": "10... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
-      "20": "11. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
+      "20": "11. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
+      "21": "6. Qd5 forked Black's knight on e4 and knight on c6, leaving White up two clean pawns after 11. Bd3. Consolidate around d3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -2066,7 +1071,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. d5 Nce7 5. c4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. d5 Nce7 5. c4 Nf6 6. Nc3",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "6. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/ppp1nppp/3p1n2/3Pp3/2P1P3/2N2N2/PP3PPP/R1BQKB1R b KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2079,7 +1084,8 @@ export const scotchGameSub2Lines = [
       "7": "4... Nce7 — Develop the knight to e7, improving piece coordination.",
       "8": "5. c4 — Advance the pawn to c4 to contest central space.",
       "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "11": "6. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2092,7 +1098,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. d5 Nd4 5. Nxd4 exd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. d5 Nd4 5. Nxd4 exd4 6. Qxd4 c5 7. dxc6 bxc6 8. Nc3 c5 9. Bb5+ Bd7 10. Qd3",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "10. Qd3 centralizes the queen on d3, backed by a clean extra pawn. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkbnr/p2b1ppp/3p4/1Bp5/4P3/2NQ4/PPP2PPP/R1B1K2R b KQkq - 3 10",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2113,7 +1119,8 @@ export const scotchGameSub2Lines = [
       "15": "8... c5 — Advance the pawn to c5 to contest central space.",
       "16": "9. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "17": "9... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
-      "18": "10. Qd3 — Place the queen on d3 to consolidate the repertoire position."
+      "18": "10. Qd3 — Place the queen on d3 to consolidate the repertoire position.",
+      "19": "10. Qd3 centralizes the queen on d3, backed by a clean extra pawn. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2126,7 +1133,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. d5 Nb4 5. Be3 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 d6 4. d5 Nb4 5. Be3 Nf6 6. h3 Nxe4 7. c3 Nxd5 8. Qxd5",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "8. Qxd5 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkb1r/ppp2ppp/3p4/3Qp3/4n3/2P1BN1P/PP3PP1/RN2KB1R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2143,7 +1150,8 @@ export const scotchGameSub2Lines = [
       "11": "6... Nxe4 — Capture on e4 with the knight.",
       "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
       "13": "7... Nxd5 — Capture on d5 with the knight.",
-      "14": "8. Qxd5 — Capture on d5 with the queen."
+      "14": "8. Qxd5 — Capture on d5 with the queen.",
+      "15": "8. Qxd5 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2156,7 +1164,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 f6 4. Bc4 exd4 5. O-O Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 f6 4. Bc4 exd4 5. O-O Bc5 6. c3 dxc3 7. Bxg8",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "7. Bxg8 eliminates Black's knight on g8, clearing Black's active knight from g8 and simplifying into a favorable structure. Stay active on the open lines after ...Rxg8.",
     "previewFEN": "r1bqk1Br/pppp2pp/2n2p2/2b5/4P3/2p2N2/PP3PPP/RNBQ1RK1 b kq - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2171,7 +1179,8 @@ export const scotchGameSub2Lines = [
       "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
       "11": "6... dxc3 — Capture on c3 with the d-pawn.",
-      "12": "7. Bxg8 — Capture on g8 with the bishop."
+      "12": "7. Bxg8 — Capture on g8 with the bishop.",
+      "13": "7. Bxg8 eliminates Black's knight on g8, clearing Black's active knight from g8 and simplifying into a favorable structure. Stay active on the open lines after ...Rxg8."
     }
   },
   {
@@ -2184,7 +1193,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 f6 4. Bc4 exd4 5. O-O Ne5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 f6 4. Bc4 exd4 5. O-O Ne5 6. Nxe5 fxe5 7. Qh5+",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "7. Qh5+ seizes the initiative as Black's uncastled king is caught on e8 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "r1bqkbnr/pppp2pp/8/4p2Q/2BpP3/8/PPP2PPP/RNB2RK1 b kq - 1 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2199,7 +1208,8 @@ export const scotchGameSub2Lines = [
       "9": "5... Ne5 — Develop the knight to e5, improving piece coordination.",
       "10": "6. Nxe5 — Capture on e5 with the knight.",
       "11": "6... fxe5 — Capture on e5 with the f-pawn.",
-      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative."
+      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative.",
+      "13": "7. Qh5+ seizes the initiative as Black's uncastled king is caught on e8 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -2212,7 +1222,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 d5 4. Nxe5 Nxe5 5. dxe5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 d5 4. Nxe5 Nxe5 5. dxe5",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "5. dxe5 recaptures on e5 to keep the structure healthy, backed by a clean extra pawn. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/ppp2ppp/8/3pP3/4P3/8/PPP2PPP/RNBQKB1R b KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2223,7 +1233,8 @@ export const scotchGameSub2Lines = [
       "5": "3... d5 — Advance the pawn to d5 to contest central space.",
       "6": "4. Nxe5 — Capture on e5 with the knight.",
       "7": "4... Nxe5 — Capture on e5 with the knight.",
-      "8": "5. dxe5 — Capture on e5 with the d-pawn."
+      "8": "5. dxe5 — Capture on e5 with the d-pawn.",
+      "9": "5. dxe5 recaptures on e5 to keep the structure healthy, backed by a clean extra pawn. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -2236,7 +1247,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 Bb4+ 4. c3 Ba5 5. d5 Nce7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 Bb4+ 4. c3 Ba5 5. d5 Nce7 6. Nxe5 d6 7. Qa4+",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "7. Qa4+ lands a devastating queen fork against Black's king on e8 and bishop on a5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1bqk1nr/ppp1nppp/3p4/b2PN3/Q3P3/2P5/PP3PPP/RNB1KB1R b KQkq - 1 7",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2251,7 +1262,8 @@ export const scotchGameSub2Lines = [
       "9": "5... Nce7 — Develop the knight to e7, improving piece coordination.",
       "10": "6. Nxe5 — Capture on e5 with the knight.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Qa4+ — Play queen to a4 with check, seizing the initiative."
+      "12": "7. Qa4+ — Play queen to a4 with check, seizing the initiative.",
+      "13": "7. Qa4+ lands a devastating queen fork against Black's king on e8 and bishop on a5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -2264,7 +1276,7 @@ export const scotchGameSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 Nxd4 4. Nxe5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 Nxd4 4. Nxe5",
-    "fullAnnotation": "Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
+    "fullAnnotation": "4. Nxe5 recaptures on e5 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/pppp1ppp/8/4N3/3nP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4",
     "annotations": {
       "0": "1. e4 — Let's learn the scotch game! This opening literally just feels like a cheat code - it's so easy to get a winning position in just a few moves, and ALL of black's most common responses, especially at <2000 ELO, will make them lose on the spot. We begin with pawn to e4.",
@@ -2273,7 +1285,8 @@ export const scotchGameSub2Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. d4 — Now in other openings you might develop your other knight or your bishop, but in the scotch game, we force the issue NOW. Pawn to d4. Black must decide if they will take our pawn or defend their own.",
       "5": "3... Nxd4 — Capture on d4 with the knight.",
-      "6": "4. Nxe5 — Capture on e5 with the knight."
+      "6": "4. Nxe5 — Capture on e5 with the knight.",
+      "7": "4. Nxe5 recaptures on e5 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];

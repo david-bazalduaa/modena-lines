@@ -4,38 +4,6 @@
 
 export const frenchDefenseSub1Lines = [
   {
-    "id": "french-defense-2-d4-01",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 6...Nh6 7. Bxh6 gxh6 Line (1)",
-    "shortName": "6...Nh6 7. Bxh6 gxh6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Be2 Nh6 7. Bxh6 gxh6 8. Qd2 Bg7",
-    "fullAnnotation": "White is better, but an unbalanced game is in store, so we have practical chances.",
-    "previewFEN": "r1b1k2r/pp3pbp/1qn1p2p/2ppP3/3P4/2P2N2/PP1QBPPP/RN2K2R w KQkq - 2 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — We now want to pressure the fixed White pawn on d4. There's no hurry to capture it, as after we take on d4 and White takes back with the pawn, the great square c3 would open up for the White knight on b1. Better is to develop a piece and pressure d4 with knight to c6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Qb6 — Now queen to b6 continues to add pressure to d4. We could also continue with bishop to d7, but queen to b6 is thematic.",
-      "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... Nh6 — We have several moves here, but knight to h6 is good, or even 6...cxd4 7.cxc4 and then similarly 7...Nh6. The plan is to later go to f5 to continue to harass the d4 pawn. Don't be afraid to let White double your pawns with bishop takes on h6 - we get compensation with the \"advantage of the bishop pair\" as well as the semi-open g-file.",
-      "12": "7. Bxh6 — Capture on h6 with the bishop.",
-      "13": "7... gxh6 — Now 7...Qxb2? is a trap as after 8.Be3! Qxa1 9.Qc2 our queen is trapped in the corner. So the simple recapture with the pawn on h6 is best.",
-      "14": "8. Qd2 — Place the queen on d2 to consolidate the repertoire position.",
-      "15": "8... Bg7 — Get ready to castle with bishop to g7. Yes, castling kingside is not as dangerous as it looks, since the dark-squared bishop guards the dark squares and we'll later be able to break with the pawn to f6 after we castle to further activate the dark-squared bishop and the rook.",
-      "16": "White is better, but an unbalanced game is in store, so we have practical chances."
-    }
-  },
-  {
     "id": "french-defense-2-d4-02",
     "courseId": "french-defense",
     "subCourseId": "french-defense-2-d4",
@@ -65,40 +33,6 @@ export const frenchDefenseSub1Lines = [
       "14": "8. cxd4 — Capture on d4 with the c-pawn.",
       "15": "8... Nf5 — White is in trouble! After the natural knight to f5, there's no good way to guard the d-pawn, as bishop to e3 allows our queen to take on b2.",
       "16": "Castling was a mistake for White, who now must lose his critical d-pawn, as the only additional defense of d4, bishop to e3, allows our queen to take on b2."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-03",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...cxd4 8. Bxh6 dxc3 Line (3)",
-    "shortName": "7...cxd4 8. Bxh6 dxc3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Be2 Nh6 7. O-O cxd4 8. Bxh6 dxc3 9. Nxc3 gxh6",
-    "fullAnnotation": "White has compensation for the pawn. The engine rates White slightly better after knight to a4.",
-    "previewFEN": "r1b1kb1r/pp3p1p/1qn1p2p/3pP3/8/2N2N2/PP2BPPP/R2Q1RK1 w kq - 0 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — We now want to pressure the fixed White pawn on d4. There's no hurry to capture it, as after we take on d4 and White takes back with the pawn, the great square c3 would open up for the White knight on b1. Better is to develop a piece and pressure d4 with knight to c6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Qb6 — Now queen to b6 continues to add pressure to d4. We could also continue with bishop to d7, but queen to b6 is thematic.",
-      "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... Nh6 — We have several moves here, but knight to h6 is good, or even 6...cxd4 7.cxc4 and then similarly 7...Nh6. The plan is to later go to f5 to continue to harass the d4 pawn. Don't be afraid to let White double your pawns with bishop takes on h6 - we get compensation with the \"advantage of the bishop pair\" as well as the semi-open g-file.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... cxd4 — Now is the right time to capture the d-pawn, now that the other knight can go to f5. Knight to f5 is hasty, when White can play pawn to g4! and we have to retreat, as knight takes on d4 is not safe.",
-      "14": "8. Bxh6 — Capture on h6 with the bishop.",
-      "15": "8... dxc3 — We can try to hold our pawn with pawn takes on c3, as White cannot save his bishop due to the threat of pawn takes on b2.",
-      "16": "9. Nxc3 — Capture on c3 with the knight.",
-      "17": "9... gxh6 — Now we must recapture. White has a normal, slight advantage.",
-      "18": "White has compensation for the pawn. The engine rates White slightly better after knight to a4."
     }
   },
   {
@@ -135,40 +69,6 @@ export const frenchDefenseSub1Lines = [
       "18": "10. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
       "19": "10... a6 — Now we could take the e-pawn with queen takes on e5, but this is very complicated. Instead the best move, engine-approved, is pawn to a6! This stops later tricks with their knight jumping from c3 to b5.",
       "20": "This is the main line of the Milner-Barry Gambit and the engine likes us here, so this move order has made the gambit fairly rare."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-05",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...cxd4 8. cxd4 Nb4 Line (5)",
-    "shortName": "7...cxd4 8. cxd4 Nb4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 Bd7 7. Bc2 cxd4 8. cxd4 Nb4 9. Bb3 Qa6",
-    "fullAnnotation": "Our control of the light squares, specifically d3, gives us a big advantage. This line shows why White is pretty much committed to playing the Milner-Barry Gambit and giving up the d-pawn after playing bishop to d3 on move 6. I often see this line continue with the bishop going to c2 on move 7 in amateur games, but if we play precisely, we get the advantage.",
-    "previewFEN": "r3kbnr/pp1b1ppp/q3p3/3pP3/1n1P4/1B3N2/PP3PPP/RNBQK2R w KQkq - 3 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — We now want to pressure the fixed White pawn on d4. There's no hurry to capture it, as after we take on d4 and White takes back with the pawn, the great square c3 would open up for the White knight on b1. Better is to develop a piece and pressure d4 with knight to c6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Qb6 — Now queen to b6 continues to add pressure to d4. We could also continue with bishop to d7, but queen to b6 is thematic.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... Bd7 — Now we cannot win the d-pawn with 6...cxd4 7.cxd4 Nxd4?? allowing the famous trap 8.Nxd4 Qxd4? 9.Bb5+ Bd7 10.Bxd7+ (better than 10.Qxd4) 10...Kxd7 11.Qxd4 winning our queen. So just stop all the checks first with the solid bishop to d7, when we would be threatening to win the pawn on the next move.",
-      "12": "7. Bc2 — Develop the bishop to c2, improving piece coordination.",
-      "13": "7... cxd4 — Saving the pawn this way is not good for White, but many amateurs try it because they don't know the Milner-Barry Gambit and don't want to lose the d-pawn. We can take advantage in the following way, by starting with pawn takes on d4.",
-      "14": "8. cxd4 — Capture on d4 with the c-pawn.",
-      "15": "8... Nb4 — Attack the bishop with knight to b4",
-      "16": "9. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "17": "9... Qa6 — If White tries to save the bishop this way, we can dominate the d3 square with queen to a6!",
-      "18": "Our control of the light squares, specifically d3, gives us a big advantage. This line shows why White is pretty much committed to playing the Milner-Barry Gambit and giving up the d-pawn after playing bishop to d3 on move 6. I often see this line continue with the bishop going to c2 on move 7 in amateur games, but if we play precisely, we get the advantage."
     }
   },
   {
@@ -241,7 +141,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Nc6",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Nc6 6. Bb5",
-    "fullAnnotation": "White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
+    "fullAnnotation": "5... Nc6 puts immediate pressure on White's knight on d4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkbnr/pp3ppp/2n1p3/1B1pP3/3N4/8/PPP2PPP/RNBQK2R b KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -254,7 +154,8 @@ export const frenchDefenseSub1Lines = [
       "7": "4... cxd4 — Capture on d4 with the c-pawn.",
       "8": "5. Nxd4 — Capture on d4 with the knight.",
       "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "10": "6. Bb5 — Place the bishop on b5 to consolidate the repertoire position."
+      "10": "6. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
+      "11": "5... Nc6 puts immediate pressure on White's knight on d4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -267,7 +168,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3 Bb4",
     "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3 Bb4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "4... Bb4 puts immediate pressure on White's knight on c3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rnbqk1nr/ppp2ppp/8/3p4/1b1P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -277,7 +178,8 @@ export const frenchDefenseSub1Lines = [
       "4": "3. exd5 — Capture on d5 with the e-pawn.",
       "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
       "6": "4. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "7": "4... Bb4 — Place the bishop on b4 to consolidate the repertoire position."
+      "7": "4... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
+      "8": "4... Bb4 puts immediate pressure on White's knight on c3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -290,7 +192,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Bd7",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Bd7 6. Nf3 Nxe5 7. Nxe5 Bxb5",
-    "fullAnnotation": "White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
+    "fullAnnotation": "7... Bxb5 recaptures on b5 to keep the structure healthy, backed by a clean extra pawn and the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/pp3ppp/4p3/1bppN3/3P4/2P5/PP3PPP/RNBQK2R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -306,7 +208,8 @@ export const frenchDefenseSub1Lines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Nxe5 — Here comes a very classic tactic to exploit the unprotected b5-Bishop. This idea is very common in the French Defence, so remember this pattern well! The move is knight takes on e5.",
       "12": "7. Nxe5 — Capture on e5 with the knight.",
-      "13": "7... Bxb5 — Capture on b5 with the bishop."
+      "13": "7... Bxb5 — Capture on b5 with the bishop.",
+      "14": "7... Bxb5 recaptures on b5 to keep the structure healthy, backed by a clean extra pawn and the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -319,7 +222,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Bd3 c5",
     "pgn": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Bd3 c5 6. c3 Nc6 7. Ne2 cxd4 8. cxd4 f6 9. exf6 Nxf6 10. O-O Bd6 11. Nf3 O-O",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "11... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/pp4pp/2nbpn2/3p4/3P4/3B1N2/PP2NPPP/R1BQ1RK1 w - - 4 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -343,7 +246,8 @@ export const frenchDefenseSub1Lines = [
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
       "19": "10... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "20": "11. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks."
+      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "22": "11... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -356,7 +260,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
     "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. exf6 hxg5 7. fxg7 Rg8 8. Qh5 Qf6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "8... Qf6 centralizes the queen on f6, backed by the bishop pair and targetable doubled pawns on White's g-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb1k1r1/ppp2pP1/4pq2/3p2pQ/1b1P4/2N5/PPP2PPP/R3KBNR w KQq - 3 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -374,7 +278,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. fxg7 — Capture on g7 with the f-pawn.",
       "13": "7... Rg8 — Develop the rook to g8, improving piece coordination.",
       "14": "8. Qh5 — Place the queen on h5 to consolidate the repertoire position.",
-      "15": "8... Qf6 — Place the queen on f6 to consolidate the repertoire position."
+      "15": "8... Qf6 — Place the queen on f6 to consolidate the repertoire position.",
+      "16": "8... Qf6 centralizes the queen on f6, backed by the bishop pair and targetable doubled pawns on White's g-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -387,7 +292,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 Bb4+ 5. Nc3 Ne7",
     "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 Bb4+ 5. Nc3 Ne7 6. Nf3 O-O",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "6... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/ppp1nppp/8/3p4/1bPP4/2N2N2/PP3PPP/R1BQKB1R w KQ - 5 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -401,7 +306,8 @@ export const frenchDefenseSub1Lines = [
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
       "9": "5... Ne7 — Develop the knight to e7, improving piece coordination.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks."
+      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "12": "6... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -414,7 +320,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. Bb5+ Nc6 5. c3 Bd7",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. Bb5+ Nc6 5. c3 Bd7 6. Bxc6 bxc6",
-    "fullAnnotation": "White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
+    "fullAnnotation": "6... bxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkbnr/p2b1ppp/2p1p3/2ppP3/3P4/2P5/PP3PPP/RNBQK1NR w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -428,67 +334,8 @@ export const frenchDefenseSub1Lines = [
       "8": "5. c3 — Push the pawn to c3 to support your pawn structure.",
       "9": "5... Bd7 — Now we have a tricky move: bishop to d7. It typically serves as a productive waiting move, though in this particular position, we're setting a cool trap.",
       "10": "6. Bxc6 — Capture on c6 with the bishop.",
-      "11": "6... bxc6 — Here we should take back with the b-pawn, voluntarily doubling our pawns. The logic is simple - having doubled c-pawns while White has a pawn on d4 means we can play the c5 break twice! Observe how this is executed in the following moves."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-15",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...Be7 8. Be2 O-O Line (15)",
-    "shortName": "7...Be7 8. Be2 O-O Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 Be7 8. Be2 O-O 9. O-O f6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "r1bq1rk1/pp1nb1pp/2n1pp2/2ppP3/3P1P2/2N1BN2/PPP1B1PP/R2Q1RK1 w - - 0 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. e5 — Advance the pawn to e5 to contest central space.",
-      "7": "4... Nfd7 — Solidly retreat to d7. Avoid 4...Ne4? — after 5.Nxe4 dxe4, Black’s advanced e4-pawn becomes a sitting duck.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... f6 — Push the pawn to f6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-16",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 4...Nc6 5. Nf3 cxd4 Line (16)",
-    "shortName": "4...Nc6 5. Nf3 cxd4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. Bb5+ Nc6 5. Nf3 cxd4",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. Bb5+ Nc6 5. Nf3 cxd4 6. Nxd4 Bd7",
-    "fullAnnotation": "White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
-    "previewFEN": "r2qkbnr/pp1b1ppp/2n1p3/1B1pP3/3N4/8/PPP2PPP/RNBQK2R w KQkq - 1 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
-      "6": "4. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. Nxd4 — Capture on d4 with the knight.",
-      "11": "6... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
+      "11": "6... bxc6 — Here we should take back with the b-pawn, voluntarily doubling our pawns. The logic is simple - having doubled c-pawns while White has a pawn on d4 means we can play the c5 break twice! Observe how this is executed in the following moves.",
+      "12": "6... bxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -501,7 +348,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. f3 dxe4 4. fxe4 Qh4+ 5. g3 Qxe4+",
     "pgn": "1. e4 e6 2. d4 d5 3. f3 dxe4 4. fxe4 Qh4+ 5. g3 Qxe4+ 6. Qe2 Qxh1 7. Nf3 b6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "5... Qxe4+ forked White's king on e1 and rook on h1, leaving Black up a clean rook after 7... b6. Consolidate around b6 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "rnb1kbnr/p1p2ppp/1p2p3/8/3P4/5NP1/PPP1Q2P/RNB1KB1q w Qkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -517,7 +364,8 @@ export const frenchDefenseSub1Lines = [
       "10": "6. Qe2 — Develop the queen to e2, improving piece coordination.",
       "11": "6... Qxh1 — Capture on h1 with the queen.",
       "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "13": "7... b6 — Push the pawn to b6 to support your pawn structure."
+      "13": "7... b6 — Push the pawn to b6 to support your pawn structure.",
+      "14": "5... Qxe4+ forked White's king on e1 and rook on h1, leaving Black up a clean rook after 7... b6. Consolidate around b6 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -530,7 +378,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Bd3 dxe4 4. Bxe4 Nf6 5. Bf3 c5",
     "pgn": "1. e4 e6 2. d4 d5 3. Bd3 dxe4 4. Bxe4 Nf6 5. Bf3 c5",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "5... c5 claims key space on c5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/pp3ppp/4pn2/2p5/3P4/5B2/PPP2PPP/RNBQK1NR w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -542,7 +390,8 @@ export const frenchDefenseSub1Lines = [
       "6": "4. Bxe4 — Capture on e4 with the bishop.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. Bf3 — Place the bishop on f3 to consolidate the repertoire position.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space."
+      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
+      "10": "5... c5 claims key space on c5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -555,7 +404,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nc6 5. Nf3 Bg4",
     "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nc6 5. Nf3 Bg4 6. O-O Bxf3 7. Qxf3 Nxd4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "7... Nxd4 puts immediate pressure on White's queen on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "r2qkbnr/ppp2ppp/8/3p4/3n4/3B1Q2/PPP2PPP/RNB2RK1 w kq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -571,71 +420,8 @@ export const frenchDefenseSub1Lines = [
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
       "11": "6... Bxf3 — Capture on f3 with the bishop.",
       "12": "7. Qxf3 — Capture on f3 with the queen.",
-      "13": "7... Nxd4 — Capture on d4 with the knight."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-20",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 4...Nfd7 5. Ngf3 c5 Line (20)",
-    "shortName": "4...Nfd7 5. Ngf3 c5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Ngf3 c5",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Ngf3 c5 6. c3 Nc6 7. Bd3 Qb6 8. O-O cxd4 9. cxd4 Nxd4 10. Nxd4 Qxd4 11. Nf3 Qb6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "r1b1kb1r/pp1n1ppp/1q2p3/3pP3/8/3B1N2/PP3PPP/R1BQ1RK1 w kq - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "5": "3... Nf6 — Against the Tarrasch 3.Nd2, we stay consistent with 3...Nf6, hitting e4 right away.",
-      "6": "4. e5 — Advance the pawn to e5 to contest central space.",
-      "7": "4... Nfd7 — Again retreat cleanly to d7 so the knight helps prepare both ...c5 and ...f6.",
-      "8": "5. Ngf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... cxd4 — Capture on d4 with the c-pawn.",
-      "16": "9. cxd4 — Capture on d4 with the c-pawn.",
-      "17": "9... Nxd4 — Capture on d4 with the knight.",
-      "18": "10. Nxd4 — Capture on d4 with the knight.",
-      "19": "10... Qxd4 — Capture on d4 with the queen.",
-      "20": "11. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "21": "11... Qb6 — Place the queen on b6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-21",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 5...Qb6 6. a3 c4 Line (21)",
-    "shortName": "5...Qb6 6. a3 c4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. a3 c4",
-    "fullAnnotation": "White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
-    "previewFEN": "r1b1kbnr/pp3ppp/1qn1p3/3pP3/2pP4/P1P2N2/1P3PPP/RNBQKB1R w KQkq - 0 7",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — We now want to pressure the fixed White pawn on d4. There's no hurry to capture it, as after we take on d4 and White takes back with the pawn, the great square c3 would open up for the White knight on b1. Better is to develop a piece and pressure d4 with knight to c6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Qb6 — Now queen to b6 continues to add pressure to d4. We could also continue with bishop to d7, but queen to b6 is thematic.",
-      "10": "6. a3 — Push the pawn to a3 to support your pawn structure.",
-      "11": "6... c4 — Advance the pawn to c4 to contest central space."
+      "13": "7... Nxd4 — Capture on d4 with the knight.",
+      "14": "7... Nxd4 puts immediate pressure on White's queen on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -648,7 +434,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. Bd3 Nxe4 5. Nxe4 dxe4",
     "pgn": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. Bd3 Nxe4 5. Nxe4 dxe4 6. Bxe4 Nd7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "6... Nd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/pppn1ppp/4p3/8/3PB3/8/PPP2PPP/R1BQK1NR w KQkq - 1 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -662,7 +448,8 @@ export const frenchDefenseSub1Lines = [
       "8": "5. Nxe4 — Capture on e4 with the knight.",
       "9": "5... dxe4 — Capture on e4 with the d-pawn.",
       "10": "6. Bxe4 — Capture on e4 with the bishop.",
-      "11": "6... Nd7 — Place the knight on d7 to consolidate the repertoire position."
+      "11": "6... Nd7 — Place the knight on d7 to consolidate the repertoire position.",
+      "12": "6... Nd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -696,68 +483,6 @@ export const frenchDefenseSub1Lines = [
     }
   },
   {
-    "id": "french-defense-2-d4-24",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 6...g5 7. Bg3 Ne4 Line (24)",
-    "shortName": "6...g5 7. Bg3 Ne4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bh4 g5 7. Bg3 Ne4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "rnbqk2r/ppp2p2/4p2p/3pP1p1/1b1Pn3/2N3B1/PPP2PPP/R2QKBNR w KQkq - 2 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. Bh4 — Develop the bishop to h4, improving piece coordination.",
-      "11": "6... g5 — Push the pawn to g5 to support your pawn structure.",
-      "12": "7. Bg3 — Place the bishop on g3 to consolidate the repertoire position.",
-      "13": "7... Ne4 — Place the knight on e4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-25",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 5...Bg4 6. c3 Bd6 Line (25)",
-    "shortName": "5...Bg4 6. c3 Bd6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nc6 5. Nf3 Bg4",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nc6 5. Nf3 Bg4 6. c3 Bd6 7. O-O Nge7 8. Re1 Qd7 9. Nbd2 O-O-O",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "2kr3r/pppqnppp/2nb4/3p4/3P2b1/2PB1N2/PP1N1PPP/R1BQR1K1 w - - 7 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "14": "8. Re1 — Develop the rook to e1, improving piece coordination.",
-      "15": "8... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "16": "9. Nbd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "17": "9... O-O-O — Castle queenside to activate the rook along the central file."
-    }
-  },
-  {
     "id": "french-defense-2-d4-26",
     "courseId": "french-defense",
     "subCourseId": "french-defense-2-d4",
@@ -767,7 +492,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5",
     "pgn": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5 6. Qe2 Nc6 7. c3 exf3 8. Ngxf3 Bd6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "8... Bd6 places the bishop on an active diagonal from d6, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/ppp2ppp/2nbp3/3n4/3P4/2P1BN2/PP1NQ1PP/R3KB1R w KQkq - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -785,69 +510,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
       "13": "7... exf3 — Capture on f3 with the e-pawn.",
       "14": "8. Ngxf3 — Capture on f3 with the knight.",
-      "15": "8... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-27",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 4...Bb4 5. exd5 Qxd5 Line (27)",
-    "shortName": "4...Bb4 5. exd5 Qxd5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. exd5 Qxd5",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. exd5 Qxd5 6. Bxf6 Bxc3+ 7. bxc3 gxf6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "rnb1k2r/ppp2p1p/4pp2/3q4/3P4/2P5/P1P2PPP/R2QKBNR w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... Qxd5 — Capture on d5 with the queen.",
-      "10": "6. Bxf6 — Capture on f6 with the bishop.",
-      "11": "6... Bxc3+ — Capture on c3 with the bishop with check.",
-      "12": "7. bxc3 — Capture on c3 with the b-pawn.",
-      "13": "7... gxf6 — Capture on f6 with the g-pawn."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-28",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...Ne4 8. Bd3 Nxd2 Line (28)",
-    "shortName": "7...Ne4 8. Bd3 Nxd2 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bd2 Bxc3 7. bxc3 Ne4 8. Bd3 Nxd2 9. Qxd2 c5",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "rnbqk2r/pp3pp1/4p2p/2ppP3/3P4/2PB4/P1PQ1PPP/R3K1NR w KQkq - 0 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Bxc3 — Capture on c3 with the bishop.",
-      "12": "7. bxc3 — Capture on c3 with the b-pawn.",
-      "13": "7... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "14": "8. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "15": "8... Nxd2 — Capture on d2 with the knight.",
-      "16": "9. Qxd2 — Capture on d2 with the queen.",
-      "17": "9... c5 — Advance the pawn to c5 to contest central space."
+      "15": "8... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "16": "8... Bd6 places the bishop on an active diagonal from d6, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -860,7 +524,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. f3 dxe4 4. fxe4 Qh4+ 5. Kd2 Qxe4",
     "pgn": "1. e4 e6 2. d4 d5 3. f3 dxe4 4. fxe4 Qh4+ 5. Kd2 Qxe4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "5... Qxe4 seizes the initiative as White's king lost castling on d2 (5. Kd2). Swing your rooks down the central lines and prevent White from castling or untangling.",
     "previewFEN": "rnb1kbnr/ppp2ppp/4p3/8/3Pq3/8/PPPK2PP/RNBQ1BNR w kq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -872,7 +536,8 @@ export const frenchDefenseSub1Lines = [
       "6": "4. fxe4 — Capture on e4 with the f-pawn.",
       "7": "4... Qh4+ — Play queen to h4 with check, seizing the initiative.",
       "8": "5. Kd2 — Place the king on d2 to consolidate the repertoire position.",
-      "9": "5... Qxe4 — Capture on e4 with the queen."
+      "9": "5... Qxe4 — Capture on e4 with the queen.",
+      "10": "5... Qxe4 seizes the initiative as White's king lost castling on d2 (5. Kd2). Swing your rooks down the central lines and prevent White from castling or untangling."
     }
   },
   {
@@ -885,7 +550,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Bd3 dxe4 4. Bxe4 Nf6 5. Bg5 c5",
     "pgn": "1. e4 e6 2. d4 d5 3. Bd3 dxe4 4. Bxe4 Nf6 5. Bg5 c5",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "5... c5 claims key space on c5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/pp3ppp/4pn2/2p3B1/3PB3/8/PPP2PPP/RN1QK1NR w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -897,38 +562,8 @@ export const frenchDefenseSub1Lines = [
       "6": "4. Bxe4 — Capture on e4 with the bishop.",
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-31",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...Be7 8. Qd2 O-O Line (31)",
-    "shortName": "7...Be7 8. Qd2 O-O Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 Be7 8. Qd2 O-O",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "r1bq1rk1/pp1nbppp/2n1p3/2ppP3/3P1P2/2N1BN2/PPPQ2PP/R3KB1R w KQ - 6 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. e5 — Advance the pawn to e5 to contest central space.",
-      "7": "4... Nfd7 — Solidly retreat to d7. Avoid 4...Ne4? — after 5.Nxe4 dxe4, Black’s advanced e4-pawn becomes a sitting duck.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
       "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. Qd2 — Place the queen on d2 to consolidate the repertoire position.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks."
+      "10": "5... c5 claims key space on c5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -941,7 +576,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. f3 dxe4 4. Nc3 exf3 5. Nxf3 Nf6",
     "pgn": "1. e4 e6 2. d4 d5 3. f3 dxe4 4. Nc3 exf3 5. Nxf3 Nf6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/ppp2ppp/4pn2/8/3P4/2N2N2/PPP3PP/R1BQKB1R w KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -953,7 +588,8 @@ export const frenchDefenseSub1Lines = [
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... exf3 — Capture on f3 with the e-pawn.",
       "8": "5. Nxf3 — Capture on f3 with the knight.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "10": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -996,7 +632,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Bd3 c5",
     "pgn": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Bd3 c5 6. c3 Nc6 7. Ngf3",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/pp1n1ppp/2n1p3/2ppP3/3P4/2PB1N2/PP1N1PPP/R1BQK2R b KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1011,38 +647,8 @@ export const frenchDefenseSub1Lines = [
       "9": "5... c5 — Advance the pawn to c5 to contest central space.",
       "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
       "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "12": "7. Ngf3 — Place the knight on f3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-35",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 6...g5 7. exf6 gxh4 Line (35)",
-    "shortName": "6...g5 7. exf6 gxh4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bh4 g5 7. exf6 gxh4 8. Qf3 Nd7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "r1bqk2r/pppn1p2/4pP1p/3p4/1b1P3p/2N2Q2/PPP2PPP/R3KBNR w KQkq - 2 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. Bh4 — Develop the bishop to h4, improving piece coordination.",
-      "11": "6... g5 — Push the pawn to g5 to support your pawn structure.",
-      "12": "7. exf6 — Capture on f6 with the e-pawn.",
-      "13": "7... gxh4 — Capture on h4 with the g-pawn.",
-      "14": "8. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "15": "8... Nd7 — Place the knight on d7 to consolidate the repertoire position."
+      "12": "7. Ngf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "13": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1076,95 +682,6 @@ export const frenchDefenseSub1Lines = [
     }
   },
   {
-    "id": "french-defense-2-d4-37",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 6...Bxc3 7. Bxc3 Ne4 Line (37)",
-    "shortName": "6...Bxc3 7. Bxc3 Ne4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bd2 Bxc3 7. Bxc3 Ne4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "rnbqk2r/ppp2pp1/4p2p/3pP3/3Pn3/2B5/PPP2PPP/R2QKBNR w KQkq - 1 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Bxc3 — Capture on c3 with the bishop.",
-      "12": "7. Bxc3 — Capture on c3 with the bishop.",
-      "13": "7... Ne4 — Place the knight on e4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-38",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...Ne4 8. Qg4 g6 Line (38)",
-    "shortName": "7...Ne4 8. Qg4 g6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bd2 Bxc3 7. bxc3 Ne4 8. Qg4 g6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "rnbqk2r/ppp2p2/4p1pp/3pP3/3Pn1Q1/2P5/P1PB1PPP/R3KBNR w KQkq - 0 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... Bxc3 — Capture on c3 with the bishop.",
-      "12": "7. bxc3 — Capture on c3 with the b-pawn.",
-      "13": "7... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "14": "8. Qg4 — Place the queen on g4 to consolidate the repertoire position.",
-      "15": "8... g6 — Push the pawn to g6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-39",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 5...h6 6. Be3 Ne4 Line (39)",
-    "shortName": "5...h6 6. Be3 Ne4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Be3 Ne4 7. Qg4 g6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "rnbqk2r/ppp2p2/4p1pp/3pP3/1b1Pn1Q1/2N1B3/PPP2PPP/R3KBNR w KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — We not only play pawn to d5 against White's pawn to d4, but we can also play pawn to d5 against pretty much every other White second move. That's a good tip to remember! So even if White plays, say, knight to f3, play pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Heisman’s Classical recommendation: attack e4 immediately and force White to declare whether to defend with Bg5 or push e5.",
-      "6": "4. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "12": "7. Qg4 — Place the queen on g4 to consolidate the repertoire position.",
-      "13": "7... g6 — Push the pawn to g6 to support your pawn structure."
-    }
-  },
-  {
     "id": "french-defense-2-d4-40",
     "courseId": "french-defense",
     "subCourseId": "french-defense-2-d4",
@@ -1174,7 +691,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 Bd7 7. Bc2 cxd4 8. Nxd4 Nxe5",
-    "fullAnnotation": "White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
+    "fullAnnotation": "8... Nxe5 recaptures on e5 to keep the structure healthy, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/pp1b1ppp/1q2p3/3pn3/3N4/2P5/PPB2PPP/RNBQK2R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1192,7 +709,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. Bc2 — Develop the bishop to c2, improving piece coordination.",
       "13": "7... cxd4 — Saving the pawn this way is not good for White, but many amateurs try it because they don't know the Milner-Barry Gambit and don't want to lose the d-pawn. We can take advantage in the following way, by starting with pawn takes on d4.",
       "14": "8. Nxd4 — Capture on d4 with the knight.",
-      "15": "8... Nxe5 — Capture on e5 with the knight."
+      "15": "8... Nxe5 — Capture on e5 with the knight.",
+      "16": "8... Nxe5 recaptures on e5 to keep the structure healthy, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1205,7 +723,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5",
     "pgn": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5 6. Bf2 e3",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "6... e3 lands a devastating pawn fork against White's knight on d2 and bishop on f2 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnbqkb1r/ppp2ppp/4p3/3n4/3P4/4pP2/PPPN1BPP/R2QKBNR w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1219,7 +737,8 @@ export const frenchDefenseSub1Lines = [
       "8": "5. f3 — Push the pawn to f3 to support your pawn structure.",
       "9": "5... Nd5 — Develop the knight to d5, improving piece coordination.",
       "10": "6. Bf2 — Place the bishop on f2 to consolidate the repertoire position.",
-      "11": "6... e3 — Push the pawn to e3 to support your pawn structure."
+      "11": "6... e3 — Push the pawn to e3 to support your pawn structure.",
+      "12": "6... e3 lands a devastating pawn fork against White's knight on d2 and bishop on f2 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1232,7 +751,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6",
     "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Bb4 5. e5 h6 6. Bd2 Bxc3 7. exf6 Bxd4 8. fxg7 Bxg7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "8... Bxg7 recaptures on g7 to keep the structure healthy, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/ppp2pb1/4p2p/3p4/8/8/PPPB1PPP/R2QKBNR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1250,7 +769,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. exf6 — Capture on f6 with the e-pawn.",
       "13": "7... Bxd4 — Capture on d4 with the bishop.",
       "14": "8. fxg7 — Capture on g7 with the f-pawn.",
-      "15": "8... Bxg7 — Capture on g7 with the bishop."
+      "15": "8... Bxg7 — Capture on g7 with the bishop.",
+      "16": "8... Bxg7 recaptures on g7 to keep the structure healthy, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1263,7 +783,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5",
     "pgn": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5 6. Qe2 Nc6 7. Nxe4 Nxe3 8. Qxe3 Qxd4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "8... Qxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the d-file after Qxd4.",
     "previewFEN": "r1b1kb1r/ppp2ppp/2n1p3/8/3qN3/4QP2/PPP3PP/R3KBNR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1281,7 +801,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. Nxe4 — Capture on e4 with the knight.",
       "13": "7... Nxe3 — Capture on e3 with the knight.",
       "14": "8. Qxe3 — Capture on e3 with the queen.",
-      "15": "8... Qxd4 — Capture on d4 with the queen."
+      "15": "8... Qxd4 — Capture on d4 with the queen.",
+      "16": "8... Qxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the d-file after Qxd4."
     }
   },
   {
@@ -1294,7 +815,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5",
     "pgn": "1. e4 e6 2. d4 d5 3. Be3 dxe4 4. Nd2 Nf6 5. f3 Nd5 6. Qe2 Nc6 7. fxe4 Nxe3 8. Qxe3 Qxd4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "8... Qxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the d-file after Qxd4.",
     "previewFEN": "r1b1kb1r/ppp2ppp/2n1p3/8/3qP3/4Q3/PPPN2PP/R3KBNR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1312,7 +833,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. fxe4 — Capture on e4 with the f-pawn.",
       "13": "7... Nxe3 — Capture on e3 with the knight.",
       "14": "8. Qxe3 — Capture on e3 with the queen.",
-      "15": "8... Qxd4 — Capture on d4 with the queen."
+      "15": "8... Qxd4 — Capture on d4 with the queen.",
+      "16": "8... Qxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the d-file after Qxd4."
     }
   },
   {
@@ -1325,7 +847,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4",
-    "fullAnnotation": "White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
+    "fullAnnotation": "4... cxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after Nxd4.",
     "previewFEN": "rnbqkbnr/pp3ppp/4p3/3pP3/3p4/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1335,7 +857,8 @@ export const frenchDefenseSub1Lines = [
       "4": "3. e5 — Advance the pawn to e5 to contest central space.",
       "5": "3... c5 — White's third move, pawn to e5, is called the \"Advance Variation\" because he advances the e-pawn to close the center and gain space. This move is very common at the amateur level, so it's good to know how to play against it. Now we should answer with the thematic pawn break move (also called just a break move), pawn to c5. Without that move, our pieces would lack space; for example, if we instead blocked the break move with knight to c6(?), it would very likely result in a cramped position.",
       "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "7": "4... cxd4 — Capture on d4 with the c-pawn."
+      "7": "4... cxd4 — Capture on d4 with the c-pawn.",
+      "8": "4... cxd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after Nxd4."
     }
   },
   {
@@ -1366,128 +889,6 @@ export const frenchDefenseSub1Lines = [
       "12": "7. Bxd7+ — Capture on d7 with the bishop with check.",
       "13": "7... Nxd7 — And now we can conveniently save the Knight while recapturing the Bishop.",
       "14": "We're up a pawn and White has no compensation."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-47",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – Advanced Variation Line 2",
-    "shortName": "Advanced Variation Line 2",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Bd7",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Bb5 Bd7 6. Bxc6 bxc6 7. Nf3 cxd4 8. cxd4 c5 9. O-O cxd4 10. Nxd4 Ne7 11. Nc3 Ng6 12. f4 Bc5 13. Be3 O-O 14. f5 Nxe5",
-    "fullAnnotation": "Regardless of the last move being a blunder, we were already doing very well with the protected passed d-pawn and Bishop pair, as mentioned earlier.",
-    "previewFEN": "r2q1rk1/p2b1ppp/4p3/2bpnP2/3N4/2N1B3/PP4PP/R2Q1RK1 w - - 0 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — This is the Advance Variation of the French Defence. Yes, White has more space - but with great space comes great responsibility. In this case, White's extended central pawns serve as targets for us to attack. That's why we should go for the key pawn break, pawn to c5!",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — Naturally, White would try to preserve the centre with pawn to c3. From here, we strike d4 one more time with knight to c6.",
-      "8": "5. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "9": "5... Bd7 — Now we have a tricky move: bishop to d7. It typically serves as a productive waiting move, though in this particular position, we're setting a cool trap.",
-      "10": "6. Bxc6 — Capture on c6 with the bishop.",
-      "11": "6... bxc6 — Here we should take back with the b-pawn, voluntarily doubling our pawns. The logic is simple - having doubled c-pawns while White has a pawn on d4 means we can play the c5 break twice! Observe how this is executed in the following moves.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... cxd4 — Now we can take on d4 to chip away at White's centre.",
-      "14": "8. cxd4 — Capture on d4 with the c-pawn.",
-      "15": "8... c5 — Ordinarily, White would maintain a good centre here with a pawn still on d4. However, thanks to our deliberately doubled pawns, we can now break with pawn to c5 a second time.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... cxd4 — Alas, White has no way of providing further support to d4, and must give up the monopoly over the centre.",
-      "18": "10. Nxd4 — Capture on d4 with the knight.",
-      "19": "10... Ne7 — This structure is great for us already - our d5-pawn is a protected passed pawn and we have the Bishop pair. From here, our g8-Knight can't develop to f6, so the best plan is knight to e7 followed by knight to g6.",
-      "20": "11. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "21": "11... Ng6 — And now we can attack the e5-pawn with knight to g6.",
-      "22": "12. f4 — Push the pawn to f4 to support your pawn structure.",
-      "23": "12... Bc5 — This preserves the e5-pawn, but it weakens the a7-g1 diagonal. Attack it with the bishop to c5.",
-      "24": "13. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "25": "13... O-O — Finally, we can castle with a solid position.",
-      "26": "14. f5 — Push the pawn to f5 to support your pawn structure.",
-      "27": "14... Nxe5 — I'm throwing in this final move just to show that White cannot easily play the f5-pawn break because the e5-pawn hangs.",
-      "28": "Regardless of the last move being a blunder, we were already doing very well with the protected passed d-pawn and Bishop pair, as mentioned earlier."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-48",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – Advance Variation Line 3",
-    "shortName": "Advance Variation Line 3",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7 6. a3 f6 7. exf6 Nxf6 8. b4 cxd4 9. cxd4 Bd6 10. b5 Na5 11. Bd3 O-O 12. O-O Rc8",
-    "fullAnnotation": "Our position is extremely comfortable here. White's main weaknesses are the d4- and b5-pawns, as well as the c4-square. One possible plan is to exploit those weaknesses with moves like queen to b6 and knight to c4. Alternatively, we can improve our pieces with moves like queen to e7 and bishop to e8 and on to h5.",
-    "previewFEN": "2rq1rk1/pp1b2pp/3bpn2/nP1p4/3P4/P2B1N2/5PPP/RNBQ1RK1 w - - 5 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — This is the Advance Variation of the French Defence. Yes, White has more space - but with great space comes great responsibility. In this case, White's extended central pawns serve as targets for us to attack. That's why we should go for the key pawn break, pawn to c5!",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — Naturally, White would try to preserve the centre with pawn to c3. From here, we strike d4 one more time with knight to c6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bd7 — Here, I still recommend playing bishop to d7 - a classy and productive waiting move that waits for White to reveal their intentions before committing to any particular way of developing.",
-      "10": "6. a3 — Push the pawn to a3 to support your pawn structure.",
-      "11": "6... f6 — White's pawn to a3 is a fairly common move. The idea is to expand on the queenside with pawn to b4. However, this is where a fundamental principle comes into play: Whenever your opponent plays on the flank, play in the centre. In this case, we should meet White's slightly dubious flank play with a second central pawn break, pawn to f6.",
-      "12": "7. exf6 — Capture on f6 with the e-pawn.",
-      "13": "7... Nxf6 — Naturally, we should recapture with the Knight.",
-      "14": "8. b4 — Push the pawn to b4 to support your pawn structure.",
-      "15": "8... cxd4 — Now the pressure on c5 is increasing, so we must take on d4.",
-      "16": "9. cxd4 — Capture on d4 with the c-pawn.",
-      "17": "9... Bd6 — Our position plays itself here - simply develop your pieces to open lines, starting with the bishop to d6.",
-      "18": "10. b5 — Push the pawn to b5 to support your pawn structure.",
-      "19": "10... Na5 — Whenever our Knight is attacked like so, we'll want to move it to a5, preparing to land on c4 once our development is complete.",
-      "20": "11. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "21": "11... O-O — Of course, with the f-file open, we'll want to castle short.",
-      "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "23": "12... Rc8 — Finally, the other open file is the c-file, so send the rook to c8.",
-      "24": "Our position is extremely comfortable here. White's main weaknesses are the d4- and b5-pawns, as well as the c4-square. One possible plan is to exploit those weaknesses with moves like queen to b6 and knight to c4. Alternatively, we can improve our pieces with moves like queen to e7 and bishop to e8 and on to h5."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-49",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – Advance Variation Line 4",
-    "shortName": "Advance Variation Line 4",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7 6. Bd3 cxd4 7. cxd4 Qb6 8. Bc2 Nb4 9. Bb3 Qa6 10. Nc3 Nd3+ 11. Kd2 Nxf2",
-    "fullAnnotation": "We're up a pawn and have forked the Queen and Rook.",
-    "previewFEN": "r3kbnr/pp1b1ppp/q3p3/3pP3/3P4/1BN2N2/PP1K1nPP/R1BQ3R w kq - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — This is the Advance Variation of the French Defence. Yes, White has more space - but with great space comes great responsibility. In this case, White's extended central pawns serve as targets for us to attack. That's why we should go for the key pawn break, pawn to c5!",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — Naturally, White would try to preserve the centre with pawn to c3. From here, we strike d4 one more time with knight to c6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bd7 — Here, I still recommend playing bishop to d7 - a classy and productive waiting move that waits for White to reveal their intentions before committing to any particular way of developing.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... cxd4 — Bishop to d3 cuts White's Queen off from defending the d4-pawn. Therefore, we should first clarify the tension on d4 before pressuring it. Start by taking on d4 with the pawn.",
-      "12": "7. cxd4 — Capture on d4 with the c-pawn.",
-      "13": "7... Qb6 — Now that the d4-pawn is left cleared, we can pressure it with queen to b6.",
-      "14": "8. Bc2 — Develop the bishop to c2, improving piece coordination.",
-      "15": "8... Nb4 — This is a bad panic move from many White players who do not realise that they have just inadvertently played a gambit. The idea is to allow the d1-Queen to keep the d4-pawn defended, while letting the light-squared Bishop maintain dominance on the b1-h7 diagonal. However, that dominance is not stable because we can harass the Bishop by moving the knight to b4.",
-      "16": "9. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "17": "9... Qa6 — If White hadn't saved the Bishop, we would capture it. So, what happens if White insists on keeping the Bishop like so? The problem is that the d3-square is now extremely weak, and we can continue with queen to a6 to prevent White from castling whilst threatening knight to d3 with check.",
-      "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "19": "10... Nd3+ — If White had protected d3 with the Bishop on c2, then we would take the Bishop. In this line, however, since White has left d3 unguarded, we would happily accept this gift.",
-      "20": "11. Kd2 — Place the king on d2 to consolidate the repertoire position.",
-      "21": "11... Nxf2 — Naturally, White's King wouldn't want to step onto e2 or f1 and walk into a discovered attack from our a6-Queen. However, this line allows knight takes on f2.",
-      "22": "We're up a pawn and have forked the Queen and Rook."
     }
   },
   {
@@ -1536,7 +937,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7 6. Be2 Qb6 7. O-O cxd4 8. cxd4 Nge7 9. Nc3 Nf5 10. Na4 Qd8 11. Bg5 Be7 12. Bxe7 Qxe7",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "12... Qxe7 recaptures on e7 to keep the structure healthy, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3k2r/pp1bqppp/2n1p3/3pPn2/N2P4/5N2/PP2BPPP/R2Q1RK1 w kq - 0 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1562,7 +963,8 @@ export const frenchDefenseSub1Lines = [
       "20": "11. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "21": "11... Be7 — Develop the bishop to e7, improving piece coordination.",
       "22": "12. Bxe7 — Capture on e7 with the bishop.",
-      "23": "12... Qxe7 — Capture on e7 with the queen."
+      "23": "12... Qxe7 — Capture on e7 with the queen.",
+      "24": "12... Qxe7 recaptures on e7 to keep the structure healthy, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1575,7 +977,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3 Nf6 5. Nf3 Bd6",
     "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3 Nf6 5. Nf3 Bd6 6. Bd3 O-O 7. O-O Bg4 8. Bg5 c6",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "8... c6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1q1rk1/pp3ppp/2pb1n2/3p2B1/3P2b1/2NB1N2/PPP2PPP/R2Q1RK1 w - - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1593,7 +995,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
       "14": "8. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
-      "15": "8... c6 — Push the pawn to c6 to support your pawn structure."
+      "15": "8... c6 — Push the pawn to c6 to support your pawn structure.",
+      "16": "8... c6 reinforces the d5-pawn and opens diagonals for your remaining pieces, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1606,7 +1009,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
     "pgn": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. Bf4 e5 8. dxe5 Qe7 9. Bb5 Qb4+ 10. c3 Qxb5",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "9... Qb4+ forked White's king on e1 and bishop on f4, leaving Black up two clean pawns after 10... Qxb5. Consolidate around b5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kb1r/ppp2p1p/2n2p2/1q2P3/5B2/2P2N2/PP3PPP/R2QK2R w KQkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1628,7 +1031,8 @@ export const frenchDefenseSub1Lines = [
       "16": "9. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "17": "9... Qb4+ — Play queen to b4 with check, seizing the initiative.",
       "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Qxb5 — Capture on b5 with the queen."
+      "19": "10... Qxb5 — Capture on b5 with the queen.",
+      "20": "9... Qb4+ forked White's king on e1 and bishop on f4, leaving Black up two clean pawns after 10... Qxb5. Consolidate around b5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1641,7 +1045,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Ne7",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Ne7 6. Nc3 Nbc6 7. Bb5 Bd7 8. Nxc6 Nxc6 9. f4 d4 10. Bxc6 Bxc6 11. Ne2 Bxg2 12. Rg1 Qh4+ 13. Kd2 Qxh2",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "8... Nxc6 won White's knight on c6, leaving Black up two clean pawns. With White's king stranded without castling on d2, activate your rooks on the central files and simplify into a won endgame.",
     "previewFEN": "r3kb1r/pp3ppp/4p3/4P3/3p1P2/8/PPPKN1bq/R1BQ2R1 w kq - 0 14",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1669,105 +1073,8 @@ export const frenchDefenseSub1Lines = [
       "22": "12. Rg1 — Develop the rook to g1, improving piece coordination.",
       "23": "12... Qh4+ — Play queen to h4 with check, seizing the initiative.",
       "24": "13. Kd2 — Place the king on d2 to consolidate the repertoire position.",
-      "25": "13... Qxh2 — Capture on h2 with the queen."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-55",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 15...Qxh3+ 16. Nh2 Ng4 Line (55)",
-    "shortName": "15...Qxh3+ 16. Nh2 Ng4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. h3 Bxh3 14. gxh3 Qg3+ 15. Kh1 Qxh3+ 16. Nh2 Ng4 17. Bxh7+ Kh8 18. Nf1 Nxf2+ 19. Kg1 Nd1+ 20. Kh1 Rxe1 21. Rxd1 Qg3",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r6k/pp1n1ppB/8/2bp2B1/8/2P3q1/PPQ4N/3RrN1K w - - 1 22",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. dxc5 — Capture on c5 with the d-pawn.",
-      "17": "9... Bxc5 — Capture on c5 with the bishop.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. h3 — Push the pawn to h3 to support your pawn structure.",
-      "25": "13... Bxh3 — Capture on h3 with the bishop.",
-      "26": "14. gxh3 — Capture on h3 with the g-pawn.",
-      "27": "14... Qg3+ — Play queen to g3 with check, seizing the initiative.",
-      "28": "15. Kh1 — Develop the king to h1, improving piece coordination.",
-      "29": "15... Qxh3+ — Capture on h3 with the queen with check.",
-      "30": "16. Nh2 — Develop the knight to h2, improving piece coordination.",
-      "31": "16... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "32": "17. Bxh7+ — Capture on h7 with the bishop with check.",
-      "33": "17... Kh8 — Develop the king to h8, improving piece coordination.",
-      "34": "18. Nf1 — Develop the knight to f1, improving piece coordination.",
-      "35": "18... Nxf2+ — Capture on f2 with the knight with check.",
-      "36": "19. Kg1 — Develop the king to g1, improving piece coordination.",
-      "37": "19... Nd1+ — Play knight to d1 with check, seizing the initiative.",
-      "38": "20. Kh1 — Develop the king to h1, improving piece coordination.",
-      "39": "20... Rxe1 — Capture on e1 with the rook.",
-      "40": "21. Rxd1 — Capture on d1 with the rook.",
-      "41": "21... Qg3 — Place the queen on g3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-56",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 4...Nf6 5. Bg5 Be7 Line (56)",
-    "shortName": "4...Nf6 5. Bg5 Be7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Bg5 Be7",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Bg5 Be7 6. Nxf6+ Bxf6 7. Bxf6 Qxf6 8. Nf3 O-O 9. Bd3 Nc6 10. O-O e5 11. dxe5 Nxe5 12. Nxe5 Qxe5 13. Re1 Qxb2",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r1b2rk1/ppp2ppp/8/8/8/3B4/PqP2PPP/R2QR1K1 w - - 0 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. Nxf6+ — Capture on f6 with the knight with check.",
-      "11": "6... Bxf6 — Capture on f6 with the bishop.",
-      "12": "7. Bxf6 — Capture on f6 with the bishop.",
-      "13": "7... Qxf6 — Capture on f6 with the queen.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "17": "9... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... e5 — Advance the pawn to e5 to contest central space.",
-      "20": "11. dxe5 — Capture on e5 with the d-pawn.",
-      "21": "11... Nxe5 — Capture on e5 with the knight.",
-      "22": "12. Nxe5 — Capture on e5 with the knight.",
-      "23": "12... Qxe5 — Capture on e5 with the queen.",
-      "24": "13. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "25": "13... Qxb2 — Capture on b2 with the queen."
+      "25": "13... Qxh2 — Capture on h2 with the queen.",
+      "26": "8... Nxc6 won White's knight on c6, leaving Black up two clean pawns. With White's king stranded without castling on d2, activate your rooks on the central files and simplify into a won endgame."
     }
   },
   {
@@ -1780,7 +1087,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Bg5 Be7",
     "pgn": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Bg5 Be7 6. Bxf6 gxf6",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "6... gxf6 eliminates White's bishop on f6, clearing White's active bishop from f6 and simplifying into a favorable structure. Stay active on the open lines after Nxf6+.",
     "previewFEN": "rnbqk2r/ppp1bp1p/4pp2/8/3PN3/8/PPP2PPP/R2QKBNR w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1794,165 +1101,8 @@ export const frenchDefenseSub1Lines = [
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
       "10": "6. Bxf6 — Capture on f6 with the bishop.",
-      "11": "6... gxf6 — Capture on f6 with the g-pawn."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-58",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...dxc4 8. O-O Nc6 Line (58)",
-    "shortName": "7...dxc4 8. O-O Nc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 Bb4+ 5. Nc3 Nf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 Bb4+ 5. Nc3 Nf6 6. Nf3 O-O 7. Be2 dxc4 8. O-O Nc6 9. Bxc4 Bg4 10. d5 Ne5 11. Be2 Nxf3+ 12. Bxf3 Bxf3 13. Qxf3 Bxc3 14. bxc3 Qxd5 15. Qxd5 Nxd5",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r4rk1/ppp2ppp/8/3n4/8/2P5/P4PPP/R1B2RK1 w - - 0 16",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "13": "7... dxc4 — Capture on c4 with the d-pawn.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "16": "9. Bxc4 — Capture on c4 with the bishop.",
-      "17": "9... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "18": "10. d5 — Advance the pawn to d5 to contest central space.",
-      "19": "10... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "20": "11. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "21": "11... Nxf3+ — Capture on f3 with the knight with check.",
-      "22": "12. Bxf3 — Capture on f3 with the bishop.",
-      "23": "12... Bxf3 — Capture on f3 with the bishop.",
-      "24": "13. Qxf3 — Capture on f3 with the queen.",
-      "25": "13... Bxc3 — Capture on c3 with the bishop.",
-      "26": "14. bxc3 — Capture on c3 with the b-pawn.",
-      "27": "14... Qxd5 — Capture on d5 with the queen.",
-      "28": "15. Qxd5 — Capture on d5 with the queen.",
-      "29": "15... Nxd5 — Capture on d5 with the knight."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-59",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 8...c5 9. c3 c4 Line (59)",
-    "shortName": "8...c5 9. c3 c4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. c3 c4 10. Bb1 Nbd7 11. Qc2 Qc7 12. Re1 Rfe8 13. Rxe8+ Rxe8 14. h3 Bh5",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "4r1k1/ppqn1ppp/3b1n2/3p2Bb/2pP4/2P2N1P/PPQN1PP1/RB4K1 w - - 1 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
-      "17": "9... c4 — Advance the pawn to c4 to contest central space.",
-      "18": "10. Bb1 — Develop the bishop to b1, improving piece coordination.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Re1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. Rxe8+ — Capture on e8 with the rook with check.",
-      "25": "13... Rxe8 — Capture on e8 with the rook.",
-      "26": "14. h3 — Push the pawn to h3 to support your pawn structure.",
-      "27": "14... Bh5 — Place the bishop on h5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-60",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 6...Qb6 7. Na3 cxd4 Line (60)",
-    "shortName": "6...Qb6 7. Na3 cxd4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7",
-    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7 6. Be2 Qb6 7. Na3 cxd4 8. cxd4 Bb4+ 9. Bd2 Nxd4 10. Nxd4 Qxd4 11. Bxb4 Qxb4+",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3k1nr/pp1b1ppp/4p3/3pP3/1q6/N7/PP2BPPP/R2QK2R w KQkq - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. e5 — Advance the pawn to e5 to contest central space.",
-      "5": "3... c5 — This is the Advance Variation of the French Defence. Yes, White has more space - but with great space comes great responsibility. In this case, White's extended central pawns serve as targets for us to attack. That's why we should go for the key pawn break, pawn to c5!",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — Naturally, White would try to preserve the centre with pawn to c3. From here, we strike d4 one more time with knight to c6.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bd7 — Here, I still recommend playing bishop to d7 - a classy and productive waiting move that waits for White to reveal their intentions before committing to any particular way of developing.",
-      "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "12": "7. Na3 — Develop the knight to a3, improving piece coordination.",
-      "13": "7... cxd4 — Capture on d4 with the c-pawn.",
-      "14": "8. cxd4 — Capture on d4 with the c-pawn.",
-      "15": "8... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "16": "9. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "17": "9... Nxd4 — Capture on d4 with the knight.",
-      "18": "10. Nxd4 — Capture on d4 with the knight.",
-      "19": "10... Qxd4 — Capture on d4 with the queen.",
-      "20": "11. Bxb4 — Capture on b4 with the bishop.",
-      "21": "11... Qxb4+ — Capture on b4 with the queen with check."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-61",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...dxc4 8. Bxc4 Bg4 Line (61)",
-    "shortName": "7...dxc4 8. Bxc4 Bg4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 Bb4+ 5. Nc3 Nf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 Bb4+ 5. Nc3 Nf6 6. Nf3 O-O 7. Be2 dxc4 8. Bxc4 Bg4 9. O-O Nc6",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r2q1rk1/ppp2ppp/2n2n2/8/1bBP2b1/2N2N2/PP3PPP/R1BQ1RK1 w - - 3 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "13": "7... dxc4 — Capture on c4 with the d-pawn.",
-      "14": "8. Bxc4 — Capture on c4 with the bishop.",
-      "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "11": "6... gxf6 — Capture on f6 with the g-pawn.",
+      "12": "6... gxf6 eliminates White's bishop on f6, clearing White's active bishop from f6 and simplifying into a favorable structure. Stay active on the open lines after Nxf6+."
     }
   },
   {
@@ -1965,7 +1115,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
     "pgn": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. Bc4 Qd6 8. O-O Bd7",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "8... Bd7 places the bishop on an active diagonal from d7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kb1r/pppb1p1p/2nqpp2/8/2BP4/5N2/PPP2PPP/R1BQ1RK1 w kq - 6 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1983,177 +1133,8 @@ export const frenchDefenseSub1Lines = [
       "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "13": "7... Qd6 — Develop the queen to d6, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-63",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...e5 8. d5 Nb4 Line (63)",
-    "shortName": "7...e5 8. d5 Nb4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. g3 e5 8. d5 Nb4 9. Bc4 c6 10. dxc6 Qxd1+ 11. Kxd1 Bg4 12. Be2 O-O-O+ 13. Bd2 Bh6 14. cxb7+ Kb8 15. Kc1 Bxf3 16. Bxf3 Rxd2",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "1k5r/pP3p1p/5p1b/4p3/1n6/5BP1/PPPr1P1P/R1K4R w - - 0 17",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxf6+ — Capture on f6 with the knight with check.",
-      "9": "5... gxf6 — Capture on f6 with the g-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. d5 — Advance the pawn to d5 to contest central space.",
-      "15": "8... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "16": "9. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "17": "9... c6 — Push the pawn to c6 to support your pawn structure.",
-      "18": "10. dxc6 — Capture on c6 with the d-pawn.",
-      "19": "10... Qxd1+ — Capture on d1 with the queen with check.",
-      "20": "11. Kxd1 — Capture on d1 with the king.",
-      "21": "11... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "22": "12. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "23": "12... O-O-O+ — Castle queenside to activate the rook along the central file.",
-      "24": "13. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "25": "13... Bh6 — Develop the bishop to h6, improving piece coordination.",
-      "26": "14. cxb7+ — Capture on b7 with the c-pawn with check.",
-      "27": "14... Kb8 — Develop the king to b8, improving piece coordination.",
-      "28": "15. Kc1 — Develop the king to c1, improving piece coordination.",
-      "29": "15... Bxf3 — Capture on f3 with the bishop.",
-      "30": "16. Bxf3 — Capture on f3 with the bishop.",
-      "31": "16... Rxd2 — Capture on d2 with the rook."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-64",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...e5 8. Bg2 Nxd4 Line (64)",
-    "shortName": "7...e5 8. Bg2 Nxd4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. g3 e5 8. Bg2 Nxd4 9. Nxd4 Qxd4 10. Qxd4 exd4 11. Bf4 c6 12. O-O-O Bc5 13. Rhe1+ Be6 14. Bh6 Rg8",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3k1r1/pp3p1p/2p1bp1B/2b5/3p4/6P1/PPP2PBP/2KRR3 w q - 6 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxf6+ — Capture on f6 with the knight with check.",
-      "9": "5... gxf6 — Capture on f6 with the g-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "15": "8... Nxd4 — Capture on d4 with the knight.",
-      "16": "9. Nxd4 — Capture on d4 with the knight.",
-      "17": "9... Qxd4 — Capture on d4 with the queen.",
-      "18": "10. Qxd4 — Capture on d4 with the queen.",
-      "19": "10... exd4 — Capture on d4 with the e-pawn.",
-      "20": "11. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "21": "11... c6 — Push the pawn to c6 to support your pawn structure.",
-      "22": "12. O-O-O — Castle queenside to activate the rook along the central file.",
-      "23": "12... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "24": "13. Rhe1+ — Play rook to e1 with check, seizing the initiative.",
-      "25": "13... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "26": "14. Bh6 — Place the bishop on h6 to consolidate the repertoire position.",
-      "27": "14... Rg8 — Place the rook on g8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-65",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...e5 8. Be3 Bg4 Line (65)",
-    "shortName": "7...e5 8. Be3 Bg4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. g3 e5 8. Be3 Bg4 9. Be2 Qd6 10. O-O O-O-O 11. c3 h5",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "2kr1b1r/ppp2p2/2nq1p2/4p2p/3P2b1/2P1BNP1/PP2BP1P/R2Q1RK1 w - - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxf6+ — Capture on f6 with the knight with check.",
-      "9": "5... gxf6 — Capture on f6 with the g-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... Qd6 — Develop the queen to d6, improving piece coordination.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... O-O-O — Castle queenside to activate the rook along the central file.",
-      "20": "11. c3 — Push the pawn to c3 to support your pawn structure.",
-      "21": "11... h5 — Push the pawn to h5 to support your pawn structure."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-66",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 6...Nc6 7. Bf4 e5 Line (66)",
-    "shortName": "6...Nc6 7. Bf4 e5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. Bf4 e5 8. dxe5 Qe7 9. Qe2 Qb4+ 10. Bd2 Qxb2 11. exf6+ Be6 12. Rd1 Nb4 13. Bxb4 Bxb4+ 14. Nd2 O-O-O",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "2kr3r/ppp2p1p/4bP2/8/1b6/8/PqPNQPPP/3RKB1R w K - 2 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxf6+ — Capture on f6 with the knight with check.",
-      "9": "5... gxf6 — Capture on f6 with the g-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. dxe5 — Capture on e5 with the d-pawn.",
-      "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "16": "9. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "17": "9... Qb4+ — Play queen to b4 with check, seizing the initiative.",
-      "18": "10. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "19": "10... Qxb2 — Capture on b2 with the queen.",
-      "20": "11. exf6+ — Capture on f6 with the e-pawn with check.",
-      "21": "11... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "22": "12. Rd1 — Develop the rook to d1, improving piece coordination.",
-      "23": "12... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "24": "13. Bxb4 — Capture on b4 with the bishop.",
-      "25": "13... Bxb4+ — Capture on b4 with the bishop with check.",
-      "26": "14. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "27": "14... O-O-O — Castle queenside to activate the rook along the central file."
+      "15": "8... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
+      "16": "8... Bd7 places the bishop on an active diagonal from d7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2166,7 +1147,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Ne7",
     "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. Nf3 cxd4 5. Nxd4 Ne7 6. Nc3 Nbc6 7. Bb5 Bd7 8. Nxc6 Nxc6 9. f4 d4 10. Ne4 Qa5+ 11. Bd2 Qxb5",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "10... Qa5+ forked White's king on e1 and bishop on b5, leaving Black up a full bishop after 11... Qxb5. Consolidate around b5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r3kb1r/pp1b1ppp/2n1p3/1q2P3/3pNP2/8/PPPB2PP/R2QK2R w KQkq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2190,273 +1171,8 @@ export const frenchDefenseSub1Lines = [
       "18": "10. Ne4 — Develop the knight to e4, improving piece coordination.",
       "19": "10... Qa5+ — Play queen to a5 with check, seizing the initiative.",
       "20": "11. Bd2 — Place the bishop on d2 to consolidate the repertoire position.",
-      "21": "11... Qxb5 — Capture on b5 with the queen."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-68",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 13...Ne5 14. Bh4 Nxf3+ Line (68)",
-    "shortName": "13...Ne5 14. Bh4 Nxf3+ Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. Rad1 Ne5 14. Bh4 Nxf3+ 15. Nxf3 Bxf3 16. gxf3 Qf4 17. Bg3 Qxf3",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3r1k1/pp3ppp/5n2/2bp4/8/2PB1qB1/PPQ2P1P/3RR1K1 w - - 0 18",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. dxc5 — Capture on c5 with the d-pawn.",
-      "17": "9... Bxc5 — Capture on c5 with the bishop.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. Rad1 — Develop the rook to d1, improving piece coordination.",
-      "25": "13... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "26": "14. Bh4 — Develop the bishop to h4, improving piece coordination.",
-      "27": "14... Nxf3+ — Capture on f3 with the knight with check.",
-      "28": "15. Nxf3 — Capture on f3 with the knight.",
-      "29": "15... Bxf3 — Capture on f3 with the bishop.",
-      "30": "16. gxf3 — Capture on f3 with the g-pawn.",
-      "31": "16... Qf4 — Develop the queen to f4, improving piece coordination.",
-      "32": "17. Bg3 — Place the bishop on g3 to consolidate the repertoire position.",
-      "33": "17... Qxf3 — Capture on f3 with the queen."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-69",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...e5 8. Be3 Bg4 Line (69)",
-    "shortName": "7...e5 8. Be3 Bg4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. g3 e5 8. Be3 Bg4 9. Bg2 e4 10. h3 Bxf3 11. Bxf3 exf3 12. Qxf3 Qd6",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3kb1r/ppp2p1p/2nq1p2/8/3P4/4BQPP/PPP2P2/R3K2R w KQkq - 1 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxf6+ — Capture on f6 with the knight with check.",
-      "9": "5... gxf6 — Capture on f6 with the g-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "16": "9. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "17": "9... e4 — Advance the pawn to e4 to contest central space.",
-      "18": "10. h3 — Push the pawn to h3 to support your pawn structure.",
-      "19": "10... Bxf3 — Capture on f3 with the bishop.",
-      "20": "11. Bxf3 — Capture on f3 with the bishop.",
-      "21": "11... exf3 — Capture on f3 with the e-pawn.",
-      "22": "12. Qxf3 — Capture on f3 with the queen.",
-      "23": "12... Qd6 — Place the queen on d6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-70",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 7...e5 8. d5 Nb4 Line (70)",
-    "shortName": "7...e5 8. d5 Nb4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6",
-    "pgn": "1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6 6. Nf3 Nc6 7. g3 e5 8. d5 Nb4 9. c4 Bf5",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r2qkb1r/ppp2p1p/5p2/3Ppb2/1nP5/5NP1/PP3P1P/R1BQKB1R w KQkq - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "5": "3... dxe4 — Capture on e4 with the d-pawn.",
-      "6": "4. Nxe4 — Capture on e4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxf6+ — Capture on f6 with the knight with check.",
-      "9": "5... gxf6 — Capture on f6 with the g-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... e5 — Advance the pawn to e5 to contest central space.",
-      "14": "8. d5 — Advance the pawn to d5 to contest central space.",
-      "15": "8... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "16": "9. c4 — Advance the pawn to c4 to contest central space.",
-      "17": "9... Bf5 — Place the bishop on f5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-71",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 13...Ne5 14. Be2 Bxf3 Line (71)",
-    "shortName": "13...Ne5 14. Be2 Bxf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. Rad1 Ne5 14. Be2 Bxf3 15. Bxf3 Neg4 16. Bxg4 Rxe1+ 17. Rxe1 Nxg4",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r5k1/ppq2ppp/8/2bp2B1/6n1/2P5/PPQN1PPP/4R1K1 w - - 0 18",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. dxc5 — Capture on c5 with the d-pawn.",
-      "17": "9... Bxc5 — Capture on c5 with the bishop.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. Rad1 — Develop the rook to d1, improving piece coordination.",
-      "25": "13... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "26": "14. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "27": "14... Bxf3 — Capture on f3 with the bishop.",
-      "28": "15. Bxf3 — Capture on f3 with the bishop.",
-      "29": "15... Neg4 — Develop the knight to g4, improving piece coordination.",
-      "30": "16. Bxg4 — Capture on g4 with the bishop.",
-      "31": "16... Rxe1+ — Capture on e1 with the rook with check.",
-      "32": "17. Rxe1 — Capture on e1 with the rook.",
-      "33": "17... Nxg4 — Capture on g4 with the knight."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-72",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 13...Ne5 14. Bxf6 gxf6 Line (72)",
-    "shortName": "13...Ne5 14. Bxf6 gxf6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. Rad1 Ne5 14. Bxf6 gxf6 15. Be2 Qb6 16. Rf1 Kh8",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3r2k/pp3p1p/1q3p2/2bpn3/6b1/2P2N2/PPQNBPPP/3R1RK1 w - - 4 17",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. dxc5 — Capture on c5 with the d-pawn.",
-      "17": "9... Bxc5 — Capture on c5 with the bishop.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. Rad1 — Develop the rook to d1, improving piece coordination.",
-      "25": "13... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "26": "14. Bxf6 — Capture on f6 with the bishop.",
-      "27": "14... gxf6 — Capture on f6 with the g-pawn.",
-      "28": "15. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "29": "15... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "30": "16. Rf1 — Place the rook on f1 to consolidate the repertoire position.",
-      "31": "16... Kh8 — Place the king on h8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-2-d4-73",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 13...Ne5 14. Be2 Bxf3 Line (73)",
-    "shortName": "13...Ne5 14. Be2 Bxf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. Rad1 Ne5 14. Be2 Bxf3 15. Nxf3 Nfg4 16. Be3 Nxf3+ 17. Bxf3 Qxh2+",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3r1k1/pp3ppp/8/2bp4/6n1/2P1BB2/PPQ2PPq/3RR1K1 w - - 0 18",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. dxc5 — Capture on c5 with the d-pawn.",
-      "17": "9... Bxc5 — Capture on c5 with the bishop.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. Rad1 — Develop the rook to d1, improving piece coordination.",
-      "25": "13... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "26": "14. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "27": "14... Bxf3 — Capture on f3 with the bishop.",
-      "28": "15. Nxf3 — Capture on f3 with the knight.",
-      "29": "15... Nfg4 — Develop the knight to g4, improving piece coordination.",
-      "30": "16. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "31": "16... Nxf3+ — Capture on f3 with the knight with check.",
-      "32": "17. Bxf3 — Capture on f3 with the bishop.",
-      "33": "17... Qxh2+ — Capture on h2 with the queen with check."
+      "21": "11... Qxb5 — Capture on b5 with the queen.",
+      "22": "10... Qa5+ forked White's king on e1 and bishop on b5, leaving Black up a full bishop after 11... Qxb5. Consolidate around b5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -2469,7 +1185,7 @@ export const frenchDefenseSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6",
     "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. h3 Bxh3 14. gxh3 Qg3+ 15. Kf1 Qxf2#",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
+    "fullAnnotation": "After White's king was forced to f1 (15. Kf1), 15... Qxf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the French Defense.",
     "previewFEN": "r3r1k1/pp1n1ppp/5n2/2bp2B1/8/2PB1N1P/PPQN1q2/R3RK2 w - - 0 16",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2501,113 +1217,8 @@ export const frenchDefenseSub1Lines = [
       "26": "14. gxh3 — Capture on h3 with the g-pawn.",
       "27": "14... Qg3+ — Play queen to g3 with check, seizing the initiative.",
       "28": "15. Kf1 — Place the king on f1 to consolidate the repertoire position.",
-      "29": "15... Qxf2# — Deliver checkmate on f2!"
-    }
-  },
-  {
-    "id": "french-defense-2-d4-75",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 15...Qxh3+ 16. Kg1 Bxf2+ Line (75)",
-    "shortName": "15...Qxh3+ 16. Kg1 Bxf2+ Variation",
-    "category": "Mating Attack",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Bd3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. h3 Bxh3 14. gxh3 Qg3+ 15. Kh1 Qxh3+ 16. Kg1 Bxf2+ 17. Kxf2 Ng4+ 18. Kg1 Qg3+ 19. Kh1 Nf2#",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3r1k1/pp1n1ppp/8/3p2B1/8/2PB1Nq1/PPQN1n2/R3R2K w - - 5 20",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. dxc5 — Capture on c5 with the d-pawn.",
-      "17": "9... Bxc5 — Capture on c5 with the bishop.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. h3 — Push the pawn to h3 to support your pawn structure.",
-      "25": "13... Bxh3 — Capture on h3 with the bishop.",
-      "26": "14. gxh3 — Capture on h3 with the g-pawn.",
-      "27": "14... Qg3+ — Play queen to g3 with check, seizing the initiative.",
-      "28": "15. Kh1 — Develop the king to h1, improving piece coordination.",
-      "29": "15... Qxh3+ — Capture on h3 with the queen with check.",
-      "30": "16. Kg1 — Develop the king to g1, improving piece coordination.",
-      "31": "16... Bxf2+ — Capture on f2 with the bishop with check.",
-      "32": "17. Kxf2 — Capture on f2 with the king.",
-      "33": "17... Ng4+ — Play knight to g4 with check, seizing the initiative.",
-      "34": "18. Kg1 — Develop the king to g1, improving piece coordination.",
-      "35": "18... Qg3+ — Play queen to g3 with check, seizing the initiative.",
-      "36": "19. Kh1 — Place the king on h1 to consolidate the repertoire position.",
-      "37": "19... Nf2# — Deliver checkmate on f2!"
-    }
-  },
-  {
-    "id": "french-defense-2-d4-76",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-2-d4",
-    "side": "black",
-    "name": "French Defense (2. d4) – 14...Qg3+ 15. Kh1 Qxh3+ Line (76)",
-    "shortName": "14...Qg3+ 15. Kh1 Qxh3+ Variation",
-    "category": "Mating Attack",
-    "eco": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6",
-    "pgn": "1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Nf6 5. Nf3 Bd6 6. O-O O-O 7. Bg5 Bg4 8. Nbd2 c5 9. dxc5 Bxc5 10. c3 Nbd7 11. Qc2 Qc7 12. Rfe1 Rfe8 13. h3 Bxh3 14. gxh3 Qg3+ 15. Kh1 Qxh3+ 16. Kg1 Bxf2+ 17. Kxf2 Ng4+ 18. Kg1 Qg3+ 19. Kf1 Qf2#",
-    "fullAnnotation": "Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-    "previewFEN": "r3r1k1/pp1n1ppp/8/3p2B1/6n1/2PB1N2/PPQN1q2/R3RK2 w - - 5 20",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — Welcome to The Simple French Defence. In my view, this is the best opening for anyone under 1600 (Chess.com rating) to learn as their mainstay for many reasons. The French Defence applies concepts that are intuitive to beginners, is highly playable with a theory-light repertoire, features recurring ideas across different lines that reduce memory load, offers asymmetric structures and counterattacking chances, and remains a serious weapon even at the GM level should you wish to deepen your study. So without further ado, enjoy adopting this new weapon and meeting pawn to e4 with pawn to e6.",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... d5 — And now, strike back in the centre with pawn to d5.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Always recapture with the pawn — never ...Qxd5, which hands White free development tempi against your queen.",
-      "6": "4. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "14": "8. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "15": "8... c5 — Advance the pawn to c5 to contest central space.",
-      "16": "9. dxc5 — Capture on c5 with the d-pawn.",
-      "17": "9... Bxc5 — Capture on c5 with the bishop.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
-      "21": "11... Qc7 — Develop the queen to c7, improving piece coordination.",
-      "22": "12. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... Rfe8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. h3 — Push the pawn to h3 to support your pawn structure.",
-      "25": "13... Bxh3 — Capture on h3 with the bishop.",
-      "26": "14. gxh3 — Capture on h3 with the g-pawn.",
-      "27": "14... Qg3+ — Play queen to g3 with check, seizing the initiative.",
-      "28": "15. Kh1 — Develop the king to h1, improving piece coordination.",
-      "29": "15... Qxh3+ — Capture on h3 with the queen with check.",
-      "30": "16. Kg1 — Develop the king to g1, improving piece coordination.",
-      "31": "16... Bxf2+ — Capture on f2 with the bishop with check.",
-      "32": "17. Kxf2 — Capture on f2 with the king.",
-      "33": "17... Ng4+ — Play knight to g4 with check, seizing the initiative.",
-      "34": "18. Kg1 — Develop the king to g1, improving piece coordination.",
-      "35": "18... Qg3+ — Play queen to g3 with check, seizing the initiative.",
-      "36": "19. Kf1 — Place the king on f1 to consolidate the repertoire position.",
-      "37": "19... Qf2# — Deliver checkmate on f2!"
+      "29": "15... Qxf2# — Deliver checkmate on f2!",
+      "30": "After White's king was forced to f1 (15. Kf1), 15... Qxf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the French Defense."
     }
   }
 ];
@@ -2623,7 +1234,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. Nc3 Nf6",
     "pgn": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. Nc3 Nf6 6. Bd3 O-O 7. O-O Bg4",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rn1q1rk1/ppp2ppp/3b1n2/3p4/3P2b1/2NB1N2/PPP2PPP/R1BQ1RK1 w - - 7 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2639,7 +1250,8 @@ export const frenchDefenseSub2Lines = [
       "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "14": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -2652,7 +1264,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nf3 d5 3. e5 c5 4. d4 cxd4 5. Nxd4 Nc6",
     "pgn": "1. e4 e6 2. Nf3 d5 3. e5 c5 4. d4 cxd4 5. Nxd4 Nc6 6. Nxc6 bxc6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "6... bxc6 recaptures on c6 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkbnr/p4ppp/2p1p3/3pP3/8/8/PPP2PPP/RNBQKB1R w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2666,7 +1278,8 @@ export const frenchDefenseSub2Lines = [
       "8": "5. Nxd4 — Capture on d4 with the knight.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. Nxc6 — Capture on c6 with the knight.",
-      "11": "6... bxc6 — Capture on c6 with the b-pawn."
+      "11": "6... bxc6 — Capture on c6 with the b-pawn.",
+      "12": "6... bxc6 recaptures on c6 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2679,7 +1292,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nf3 d5 3. e5 c5 4. c3 d4 5. cxd4 cxd4",
     "pgn": "1. e4 e6 2. Nf3 d5 3. e5 c5 4. c3 d4 5. cxd4 cxd4 6. Qa4+ Nc6 7. Bb5 Bd7 8. Bxc6 Bxc6 9. Qxd4 Ne7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "9... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by the bishop pair and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp2nppp/2b1p3/4P3/3Q4/5N2/PP1P1PPP/RNB1K2R w KQkq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2699,7 +1312,8 @@ export const frenchDefenseSub2Lines = [
       "14": "8. Bxc6 — Capture on c6 with the bishop.",
       "15": "8... Bxc6 — Capture on c6 with the bishop.",
       "16": "9. Qxd4 — Capture on d4 with the queen.",
-      "17": "9... Ne7 — Place the knight on e7 to consolidate the repertoire position."
+      "17": "9... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
+      "18": "9... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by the bishop pair and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2712,14 +1326,15 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nf3 d5 3. Nc3",
     "pgn": "1. e4 e6 2. Nf3 d5 3. Nc3",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "2... d5 claims key space on d5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkbnr/ppp2ppp/4p3/3p4/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 1 3",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
       "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
       "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
-      "4": "3. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "4": "3. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "5": "2... d5 claims key space on d5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2732,7 +1347,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. c4 Nf6",
     "pgn": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. c4 Nf6 6. Nc3 O-O 7. cxd5 Nbd7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "7... Nbd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/pppn1ppp/3b1n2/3P4/3P4/2N2N2/PP3PPP/R1BQKB1R w KQ - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2748,40 +1363,8 @@ export const frenchDefenseSub2Lines = [
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
       "12": "7. cxd5 — Capture on d5 with the c-pawn.",
-      "13": "7... Nbd7 — Place the knight on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "french-defense-sidelines-06",
-    "courseId": "french-defense",
-    "subCourseId": "french-defense-sidelines",
-    "side": "black",
-    "name": "French Defense Sidelines – 4...Bd6 5. Bd3 Ne7 Line (6)",
-    "shortName": "4...Bd6 5. Bd3 Ne7 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. Bd3 Ne7",
-    "pgn": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. Bd3 Ne7 6. O-O Bg4 7. h3 Bh5 8. Re1 Nc6 9. c3 Qd7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-    "previewFEN": "r3k2r/pppqnppp/2nb4/3p3b/3P4/2PB1N1P/PP3PP1/RNBQR1K1 w kq - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e6 — We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... d5 — Advance the pawn to d5 to contest central space.",
-      "4": "3. exd5 — Capture on d5 with the e-pawn.",
-      "5": "3... exd5 — Capture on d5 with the e-pawn.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "9": "5... Ne7 — Developing the knight to e7 instead of f6 blocks e-file checks and lets us meet Bg5 with ...f6 while keeping opposite-side castling alive.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
-      "13": "7... Bh5 — Develop the bishop to h5, improving piece coordination.",
-      "14": "8. Re1 — Develop the rook to e1, improving piece coordination.",
-      "15": "8... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
-      "17": "9... Qd7 — Place the queen on d7 to consolidate the repertoire position."
+      "13": "7... Nbd7 — Place the knight on d7 to consolidate the repertoire position.",
+      "14": "7... Nbd7 develops the knight flexibly to d7 without blocking your bishops or pawn breaks, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2794,7 +1377,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. c4 Nf6",
     "pgn": "1. e4 e6 2. Nf3 d5 3. exd5 exd5 4. d4 Bd6 5. c4 Nf6 6. Nc3 O-O 7. c5 Be7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "7... Be7 places the bishop on an active diagonal from e7, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/ppp1bppp/5n2/2Pp4/3P4/2N2N2/PP3PPP/R1BQKB1R w KQ - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2810,7 +1393,8 @@ export const frenchDefenseSub2Lines = [
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
       "12": "7. c5 — Advance the pawn to c5 to contest central space.",
-      "13": "7... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "13": "7... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
+      "14": "7... Be7 places the bishop on an active diagonal from e7, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2823,7 +1407,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nc3 d5 3. exd5 exd5 4. d4 Nf6",
     "pgn": "1. e4 e6 2. Nc3 d5 3. exd5 exd5 4. d4 Nf6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/ppp2ppp/5n2/3p4/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2833,7 +1417,8 @@ export const frenchDefenseSub2Lines = [
       "4": "3. exd5 — Capture on d5 with the e-pawn.",
       "5": "3... exd5 — Capture on d5 with the e-pawn.",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "8": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2846,7 +1431,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nc3 d5 3. Nf3 d4 4. Ne2 c5",
     "pgn": "1. e4 e6 2. Nc3 d5 3. Nf3 d4 4. Ne2 c5",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "4... c5 reinforces the d4-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkbnr/pp3ppp/4p3/2p5/3pP3/5N2/PPPPNPPP/R1BQKB1R w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2856,7 +1441,8 @@ export const frenchDefenseSub2Lines = [
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... d4 — Advance the pawn to d4 to contest central space.",
       "6": "4. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "7": "4... c5 — Advance the pawn to c5 to contest central space."
+      "7": "4... c5 — Advance the pawn to c5 to contest central space.",
+      "8": "4... c5 reinforces the d4-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2869,7 +1455,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Nc3 d5 3. d4 Nf6",
     "pgn": "1. e4 e6 2. Nc3 d5 3. d4 Nf6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "3... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/ppp2ppp/4pn2/3p4/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 4",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2877,7 +1463,8 @@ export const frenchDefenseSub2Lines = [
       "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
       "3": "2... d5 — Advance the pawn to d5 to contest central space.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "5": "3... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "6": "3... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2890,7 +1477,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. d3 d5 3. exd5 exd5 4. d4 Nf6",
     "pgn": "1. e4 e6 2. d3 d5 3. exd5 exd5 4. d4 Nf6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/ppp2ppp/5n2/3p4/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2900,7 +1487,8 @@ export const frenchDefenseSub2Lines = [
       "4": "3. exd5 — Capture on d5 with the e-pawn.",
       "5": "3... exd5 — Capture on d5 with the e-pawn.",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "8": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2913,7 +1501,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. d3 d5 3. Nd2 c5 4. Ngf3 Nc6 5. g3 Nf6",
     "pgn": "1. e4 e6 2. d3 d5 3. Nd2 c5 4. Ngf3 Nc6 5. g3 Nf6 6. Bg2 Be7 7. O-O O-O",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "7... O-O secures king safety on g8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/pp2bppp/2n1pn2/2pp4/4P3/3P1NP1/PPPN1PBP/R1BQ1RK1 w - - 5 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2929,7 +1517,8 @@ export const frenchDefenseSub2Lines = [
       "10": "6. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks."
+      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "14": "7... O-O secures king safety on g8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2942,7 +1531,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. d3 d5 3. Nd2 c5 4. Ngf3 Nc6 5. g3 Nf6",
     "pgn": "1. e4 e6 2. d3 d5 3. Nd2 c5 4. Ngf3 Nc6 5. g3 Nf6 6. e5 Nd7 7. Qe2 Qc7",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "7... Qc7 centralizes the queen on c7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/ppqn1ppp/2n1p3/2ppP3/8/3P1NP1/PPPNQP1P/R1B1KB1R w KQkq - 3 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2958,7 +1547,8 @@ export const frenchDefenseSub2Lines = [
       "10": "6. e5 — Advance the pawn to e5 to contest central space.",
       "11": "6... Nd7 — Develop the knight to d7, improving piece coordination.",
       "12": "7. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "13": "7... Qc7 — Place the queen on c7 to consolidate the repertoire position."
+      "13": "7... Qc7 — Place the queen on c7 to consolidate the repertoire position.",
+      "14": "7... Qc7 centralizes the queen on c7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2971,7 +1561,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. e5 d6 3. d4 dxe5 4. dxe5 Qxd1+ 5. Kxd1 b6",
     "pgn": "1. e4 e6 2. e5 d6 3. d4 dxe5 4. dxe5 Qxd1+ 5. Kxd1 b6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "5... b6 seizes the initiative as White's king lost castling on d1 (5. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling.",
     "previewFEN": "rnb1kbnr/p1p2ppp/1p2p3/4P3/8/8/PPP2PPP/RNBK1BNR w kq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2983,7 +1573,8 @@ export const frenchDefenseSub2Lines = [
       "6": "4. dxe5 — Capture on e5 with the d-pawn.",
       "7": "4... Qxd1+ — Capture on d1 with the queen with check.",
       "8": "5. Kxd1 — Capture on d1 with the king.",
-      "9": "5... b6 — Push the pawn to b6 to support your pawn structure."
+      "9": "5... b6 — Push the pawn to b6 to support your pawn structure.",
+      "10": "5... b6 seizes the initiative as White's king lost castling on d1 (5. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling."
     }
   },
   {
@@ -2996,7 +1587,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. e5 d6 3. exd6 Bxd6",
     "pgn": "1. e4 e6 2. e5 d6 3. exd6 Bxd6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "3... Bxd6 recaptures on d6 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk1nr/ppp2ppp/3bp3/8/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 4",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3004,7 +1595,8 @@ export const frenchDefenseSub2Lines = [
       "2": "2. e5 — Advance the pawn to e5 to contest central space.",
       "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
       "4": "3. exd6 — Capture on d6 with the e-pawn.",
-      "5": "3... Bxd6 — Capture on d6 with the bishop."
+      "5": "3... Bxd6 — Capture on d6 with the bishop.",
+      "6": "3... Bxd6 recaptures on d6 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3017,7 +1609,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Bc4 d5 3. exd5 exd5 4. Bb3 Nf6",
     "pgn": "1. e4 e6 2. Bc4 d5 3. exd5 exd5 4. Bb3 Nf6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/ppp2ppp/5n2/3p4/8/1B6/PPPP1PPP/RNBQK1NR w KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3027,7 +1619,8 @@ export const frenchDefenseSub2Lines = [
       "4": "3. exd5 — Capture on d5 with the e-pawn.",
       "5": "3... exd5 — Capture on d5 with the e-pawn.",
       "6": "4. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "8": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3040,7 +1633,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. f4 d5 3. e5 c5 4. Nf3 Nc6",
     "pgn": "1. e4 e6 2. f4 d5 3. e5 c5 4. Nf3 Nc6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkbnr/pp3ppp/2n1p3/2ppP3/5P2/5N2/PPPP2PP/RNBQKB1R w KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3050,7 +1643,8 @@ export const frenchDefenseSub2Lines = [
       "4": "3. e5 — Advance the pawn to e5 to contest central space.",
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
       "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "8": "4... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -3063,7 +1657,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. c4 d5 3. cxd5 exd5 4. exd5 Nf6 5. Bb5+ Nbd7",
     "pgn": "1. e4 e6 2. c4 d5 3. cxd5 exd5 4. exd5 Nf6 5. Bb5+ Nbd7 6. Nf3 a6 7. Ba4 b5 8. Bb3 Nc5",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "8... Nc5 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkb1r/2p2ppp/p4n2/1pnP4/8/1B3N2/PP1P1PPP/RNBQK2R w KQkq - 2 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3081,7 +1675,8 @@ export const frenchDefenseSub2Lines = [
       "12": "7. Ba4 — Develop the bishop to a4, improving piece coordination.",
       "13": "7... b5 — Push the pawn to b5 to support your pawn structure.",
       "14": "8. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "15": "8... Nc5 — Place the knight on c5 to consolidate the repertoire position."
+      "15": "8... Nc5 — Place the knight on c5 to consolidate the repertoire position.",
+      "16": "8... Nc5 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the d-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -3094,7 +1689,7 @@ export const frenchDefenseSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e6 2. Qe2 c5 3. Nf3 Nc6",
     "pgn": "1. e4 e6 2. Qe2 c5 3. Nf3 Nc6",
-    "fullAnnotation": "We are going to play the French Defense against pawn to e4, so let's play pawn to e6. The idea of the French Defense is to support pawn to d5, hitting White's e-pawn and challenging the central light squares. The main drawback of the French is that our light-squared bishop is immediately blocked on the h3-c8 diagonal by the pawn on e6, so that bishop becomes the opening's \"problem child\".",
+    "fullAnnotation": "3... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkbnr/pp1p1ppp/2n1p3/2p5/4P3/5N2/PPPPQPPP/RNB1KB1R w KQkq - 2 4",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -3102,7 +1697,8 @@ export const frenchDefenseSub2Lines = [
       "2": "2. Qe2 — Develop the queen to e2, improving piece coordination.",
       "3": "2... c5 — Advance the pawn to c5 to contest central space.",
       "4": "3. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "5": "3... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "5": "3... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "6": "3... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];

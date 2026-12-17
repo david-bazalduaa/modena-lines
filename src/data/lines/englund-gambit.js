@@ -71,7 +71,7 @@ export const englundGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Qd2 Qxb2",
     "pgn": "1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+ 5. Qd2 Qxb2 6. Qc3 Bb4 7. Bd2 Bxc3 8. Bxc3 Qc1#",
-    "fullAnnotation": "actual goals af",
+    "fullAnnotation": "Exploiting White's unguarded king on e1, 8... Qc1# delivers checkmate with the queen on c1. Always look for forcing king-hunt finishes whenever White neglects king safety in the Englund Gambit.",
     "previewFEN": "r1b1k1nr/pppp1ppp/2n5/4P3/8/2B2N2/P1P1PPPP/RNq1KB1R w KQkq - 1 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -90,7 +90,7 @@ export const englundGambitSub1Lines = [
       "13": "7... Bxc3 — Yay! A queen! Bishop takes c3.",
       "14": "8. Bxc3 — Capture on c3 with the bishop.",
       "15": "8... Qc1# — Aaaaaand now we have checkmate Can you find it? Hint: Queen to c1.",
-      "16": "actual goals af"
+      "16": "Exploiting White's unguarded king on e1, 8... Qc1# delivers checkmate with the queen on c1. Always look for forcing king-hunt finishes whenever White neglects king safety in the Englund Gambit."
     }
   },
   {

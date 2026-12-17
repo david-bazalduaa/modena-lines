@@ -31,160 +31,6 @@ export const viennaGameSub1Lines = [
     }
   },
   {
-    "id": "vienna-game-2-nf6-02",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 7. Nf3 Nc6 8. Qf4 Line (2)",
-    "shortName": "7. Nf3 Nc6 8. Qf4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Be7",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Be7 6. Qxe5 O-O 7. Nf3 Nc6 8. Qf4 Na5 9. Bd5 c6 10. b4 cxd5 11. bxa5 Qxa5 12. O-O",
-    "fullAnnotation": "It would be an OK moment to stop here. We have sacrificed a pawn, but in practice things are not so easy. The bishop on c8 has a tough time getting out and the d5 pawn is weak; we have nice squares for our knights, and pawn to a4 followed by bishop to a3 or b2 is in the air.",
-    "previewFEN": "r1b2rk1/pp1pbppp/3n4/q2p4/5Q2/2N2N2/P1PP1PPP/R1B2RK1 b - - 1 12",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
-      "6": "4. Qh5 — Black went for the most forcing line. Our best idea is to go for a double attack, forcing the knight to go to d6.",
-      "7": "4... Nd6 — Develop the knight to d6, improving piece coordination.",
-      "8": "5. Bb3 — Queen takes on e5 with check would be my second choice; it's less interesting, but if you want a more safe and sound position, it's possible. Bishop to b3 is the more aggressive choice, which has been played by Dubov recently and is our main line.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. Qxe5 — There are some crazy alternatives besides this move, but I feel it's better if we stick to this normal move.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Nf3 — Simple chess.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. Qf4 — There is a debate about where we should move the queen, but I feel moving it to f4 is better: we keep pressure on f7, and Black can't develop easily.",
-      "15": "8... Na5 — Develop the knight to a5, improving piece coordination.",
-      "16": "9. Bd5 — I really love this move, which was played by Dubov in a classical game. While the engine does not fully approve, I feel our play is a lot easier.",
-      "17": "9... c6 — Push the pawn to c6 to support your pawn structure.",
-      "18": "10. b4 — The whole point behind our bishop move to d5, and a key move to remember.",
-      "19": "10... cxd5 — Capture on d5 with the c-pawn.",
-      "20": "11. bxa5 — We take the knight.",
-      "21": "11... Qxa5 — Capture on a5 with the queen.",
-      "22": "12. O-O — We castle and finish development.",
-      "23": "It would be an OK moment to stop here. We have sacrificed a pawn, but in practice things are not so easy. The bishop on c8 has a tough time getting out and the d5 pawn is weak; we have nice squares for our knights, and pawn to a4 followed by bishop to a3 or b2 is in the air."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-03",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 7. Nf3 Bf6 8. Qf4 Line (3)",
-    "shortName": "7. Nf3 Bf6 8. Qf4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Be7",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Be7 6. Qxe5 O-O 7. Nf3 Bf6 8. Qf4 Re8+ 9. Kf1 Nc6 10. Nd5",
-    "fullAnnotation": "It's a good moment to end the line; I feel Black has a tough position. We will get the two bishops, play pawn to d3, bring the bishop out and push our h-pawn to h4 and h5. We enjoy a nice position.",
-    "previewFEN": "r1bqr1k1/pppp1ppp/2nn1b2/3N4/5Q2/1B3N2/PPPP1PPP/R1B2K1R b - - 8 10",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
-      "6": "4. Qh5 — Black went for the most forcing line. Our best idea is to go for a double attack, forcing the knight to go to d6.",
-      "7": "4... Nd6 — Develop the knight to d6, improving piece coordination.",
-      "8": "5. Bb3 — Queen takes on e5 with check would be my second choice; it's less interesting, but if you want a more safe and sound position, it's possible. Bishop to b3 is the more aggressive choice, which has been played by Dubov recently and is our main line.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. Qxe5 — There are some crazy alternatives besides this move, but I feel it's better if we stick to this normal move.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Nf3 — Simple chess.",
-      "13": "7... Bf6 — Develop the bishop to f6, improving piece coordination.",
-      "14": "8. Qf4 — As usual, this is the best square.",
-      "15": "8... Re8+ — Play rook to e8 with check, seizing the initiative.",
-      "16": "9. Kf1 — That's our point, which is not easy to understand! While we can't castle short, Black can't stop knight to d5. Also, due to the bad position of the knight on d6, it's hard for Black to finish development. We will play knight to d5 and pawn to d3, and later we can try the interesting pawn to h4. The rook can be activated via h3, so there are no worries about not castling!",
-      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "18": "10. Nd5 — We have other moves, but I like this one as it's straightforward and wants to take on f6.",
-      "19": "It's a good moment to end the line; I feel Black has a tough position. We will get the two bishops, play pawn to d3, bring the bishop out and push our h-pawn to h4 and h5. We enjoy a nice position."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-04",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 8. Qd5 Qe7 9. Nxc7+ Line (4)",
-    "shortName": "8. Qd5 Qe7 9. Nxc7+ Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6 6. Nb5 g6 7. Qf3 f5 8. Qd5 Qe7 9. Nxc7+ Kd8 10. Nxa8 b6 11. Ne2 Bb7 12. Qd3 Bxa8 13. O-O",
-    "fullAnnotation": "Our idea is to play either queen to f3 or queen to h3, then pawn to d3 and d4, and finish development. Black needs to play aggressively in order to compensate for the exchange; nevertheless, we remain on top.",
-    "previewFEN": "b2k1b1r/p2pq2p/1pnn2p1/4pp2/8/1B1Q4/PPPPNPPP/R1B2RK1 b - - 1 13",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
-      "6": "4. Qh5 — Black went for the most forcing line. Our best idea is to go for a double attack, forcing the knight to go to d6.",
-      "7": "4... Nd6 — Develop the knight to d6, improving piece coordination.",
-      "8": "5. Bb3 — Queen takes on e5 with check would be my second choice; it's less interesting, but if you want a more safe and sound position, it's possible. Bishop to b3 is the more aggressive choice, which has been played by Dubov recently and is our main line.",
-      "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. Nb5 — A brilliant resource! We are distracting the knight and attacking f7, while keeping an eye on the c7 pawn.",
-      "11": "6... g6 — Push the pawn to g6 to support your pawn structure.",
-      "12": "7. Qf3 — Continuing the pressure on f7.",
-      "13": "7... f5 — Push the pawn to f5 to support your pawn structure.",
-      "14": "8. Qd5 — very important. we are threating to mate in 2 moves!",
-      "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "16": "9. Nxc7+ — Let's take everything that is free :)",
-      "17": "9... Kd8 — Develop the king to d8, improving piece coordination.",
-      "18": "10. Nxa8 — Take again.",
-      "19": "10... b6 — Push the pawn to b6 to support your pawn structure.",
-      "20": "11. Ne2 — Again we have many moves, but I like to develop quickly so as not to face a massive attack. Please note that the ideas with bishop to g5 are not working as before; that's why we don't play knight to f3.",
-      "21": "11... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "22": "12. Qd3 — We retreat the queen to stop the idea of their knight jumping to d4.",
-      "23": "12... Bxa8 — Capture on a8 with the bishop.",
-      "24": "13. O-O — Bring the king to safety.",
-      "25": "Our idea is to play either queen to f3 or queen to h3, then pawn to d3 and d4, and finish development. Black needs to play aggressively in order to compensate for the exchange; nevertheless, we remain on top."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-05",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 8. Qd5 Qf6 9. Nxc7+ Line (5)",
-    "shortName": "8. Qd5 Qf6 9. Nxc7+ Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6 6. Nb5 g6 7. Qf3 f5 8. Qd5 Qf6 9. Nxc7+ Kd8 10. Nxa8 b6 11. d3 Bb7 12. Nf3",
-    "fullAnnotation": "the position remains very complex, but we are the one with exchange up position. Bg5 threat is there and if h6 13.Be3! with the idea 13...Nd4 14.Bxd4! followed by Bxe5 with huge material which compensate for the Queen sac.",
-    "previewFEN": "N2k1b1r/pb1p3p/1pnn1qp1/3Qpp2/8/1B1P1N2/PPP2PPP/R1B1K2R b KQ - 2 12",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Nxe4 — Capture on e4 with the knight.",
-      "6": "4. Qh5 — Black went for the most forcing line. Our best idea is to go for a double attack, forcing the knight to go to d6.",
-      "7": "4... Nd6 — Develop the knight to d6, improving piece coordination.",
-      "8": "5. Bb3 — Queen takes on e5 with check would be my second choice; it's less interesting, but if you want a more safe and sound position, it's possible. Bishop to b3 is the more aggressive choice, which has been played by Dubov recently and is our main line.",
-      "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "10": "6. Nb5 — A brilliant resource! We are distracting the knight and attacking f7, while keeping an eye on the c7 pawn.",
-      "11": "6... g6 — Push the pawn to g6 to support your pawn structure.",
-      "12": "7. Qf3 — Continuing the pressure on f7.",
-      "13": "7... f5 — Push the pawn to f5 to support your pawn structure.",
-      "14": "8. Qd5 — very important. we are threating to mate in 2 moves!",
-      "15": "8... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "16": "9. Nxc7+ — OK, we take the pawn and the rook :)",
-      "17": "9... Kd8 — Develop the king to d8, improving piece coordination.",
-      "18": "10. Nxa8 — What else?",
-      "19": "10... b6 — Push the pawn to b6 to support your pawn structure.",
-      "20": "11. d3 — There are different options, but I feel this one is easier for us to handle in practice. We should know that even though we are up a rook at the moment, we are heavily behind in development and should be slightly careful.",
-      "21": "11... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
-      "22": "12. Nf3 — Not only do we develop, but we also create a huge threat with bishop to g5.",
-      "23": "the position remains very complex, but we are the one with exchange up position. Bg5 threat is there and if h6 13.Be3! with the idea 13...Nd4 14.Bxd4! followed by Bxe5 with huge material which compensate for the Queen sac."
-    }
-  },
-  {
     "id": "vienna-game-2-nf6-06",
     "courseId": "vienna-game",
     "subCourseId": "vienna-game-2-nf6",
@@ -225,7 +71,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bb4 4. a3 Bxc3 5. dxc3 Nxe4",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bb4 4. a3 Bxc3 5. dxc3 Nxe4 6. Qd5 Nd6 7. Qxe5+ Qe7 8. Qxe7+ Kxe7 9. Bd3",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "9. Bd3 seizes the initiative as Black's king lost castling on e7 (8... Kxe7). Swing your rooks along the open e-file and prevent Black from castling or untangling.",
     "previewFEN": "rnb4r/ppppkppp/3n4/8/8/P1PB4/1PP2PPP/R1B1K1NR b KQ - 1 9",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -244,7 +90,8 @@ export const viennaGameSub1Lines = [
       "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
       "14": "8. Qxe7+ — Capture on e7 with the queen with check.",
       "15": "8... Kxe7 — Capture on e7 with the king.",
-      "16": "9. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
+      "16": "9. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
+      "17": "9. Bd3 seizes the initiative as Black's king lost castling on e7 (8... Kxe7). Swing your rooks along the open e-file and prevent Black from castling or untangling."
     }
   },
   {
@@ -257,7 +104,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Bb4 5. Bd2 O-O",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Bb4 5. Bd2 O-O 6. Nge2 d6 7. a3 Bxc3 8. Nxc3",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "8. Nxc3 recaptures on c3 to keep the structure healthy, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2np1n2/4p3/2B1P3/P1NP4/1PPB1PPP/R2QK2R b KQ - 0 8",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -274,7 +121,8 @@ export const viennaGameSub1Lines = [
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
       "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
       "13": "7... Bxc3 — Capture on c3 with the bishop.",
-      "14": "8. Nxc3 — Capture on c3 with the knight."
+      "14": "8. Nxc3 — Capture on c3 with the knight.",
+      "15": "8. Nxc3 recaptures on c3 to keep the structure healthy, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -287,7 +135,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 O-O 5. f4 exf4",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 O-O 5. f4 exf4 6. Bxf4 c6 7. d4 Bb4 8. e5",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "8. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbq1rk1/pp1p1ppp/2p2n2/4P3/1bBP1B2/2N5/PPP3PP/R2QK1NR b KQ - 0 8",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -304,7 +152,8 @@ export const viennaGameSub1Lines = [
       "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
       "12": "7. d4 — Advance the pawn to d4 to contest central space.",
       "13": "7... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "14": "8. e5 — Advance the pawn to e5 to contest central space."
+      "14": "8. e5 — Advance the pawn to e5 to contest central space.",
+      "15": "8. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -317,7 +166,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 d6 4. Nf3 Be7 5. d4 exd4",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 d6 4. Nf3 Be7 5. d4 exd4 6. Nxd4 O-O 7. O-O",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "7. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/ppp1bppp/3p1n2/8/2BNP3/2N5/PPP2PPP/R1BQ1RK1 b - - 2 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -332,7 +181,8 @@ export const viennaGameSub1Lines = [
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
       "10": "6. Nxd4 — Capture on d4 with the knight.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks."
+      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "13": "7. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -345,7 +195,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 h6 5. f4 d6",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 h6 5. f4 d6 6. Nf3 Nc6 7. Na4",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "7. Na4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqk2r/ppp2pp1/2np1n1p/2b1p3/N1B1PP2/3P1N2/PPP3PP/R1BQK2R b KQkq - 3 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -360,7 +210,8 @@ export const viennaGameSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "12": "7. Na4 — Place the knight on a4 to consolidate the repertoire position."
+      "12": "7. Na4 — Place the knight on a4 to consolidate the repertoire position.",
+      "13": "7. Na4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -373,7 +224,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 Nc6 5. f4 exf4",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 Nc6 5. f4 exf4 6. Bxf4 O-O 7. Nf3 d6 8. d4 Bb4 9. Bg5",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "9. Bg5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2np1n2/6B1/1bBPP3/2N2N2/PPP3PP/R2QK2R b KQ - 2 9",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -392,7 +243,8 @@ export const viennaGameSub1Lines = [
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
       "14": "8. d4 — Advance the pawn to d4 to contest central space.",
       "15": "8... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "16": "9. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
+      "16": "9. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
+      "17": "9. Bg5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -405,7 +257,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 c6 4. d4 exd4 5. Qxd4 Be7",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 c6 4. d4 exd4 5. Qxd4 Be7 6. Nf3",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "6. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk2r/pp1pbppp/2p2n2/8/2BQP3/2N2N2/PPP2PPP/R1B1K2R b KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -418,7 +270,8 @@ export const viennaGameSub1Lines = [
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. Qxd4 — Capture on d4 with the queen.",
       "9": "5... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
-      "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "11": "6. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -431,7 +284,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bb4 4. a3 Bxc3 5. dxc3 O-O",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bb4 4. a3 Bxc3 5. dxc3 O-O 6. f3",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "6. f3 reinforces the e4-pawn and opens diagonals for your remaining pieces, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/pppp1ppp/5n2/4p3/2B1P3/P1P2P2/1PP3PP/R1BQK1NR b KQ - 0 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -444,7 +297,8 @@ export const viennaGameSub1Lines = [
       "7": "4... Bxc3 — Capture on c3 with the bishop.",
       "8": "5. dxc3 — Capture on c3 with the d-pawn.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "10": "6. f3 — Push the pawn to f3 to support your pawn structure."
+      "10": "6. f3 — Push the pawn to f3 to support your pawn structure.",
+      "11": "6. f3 reinforces the e4-pawn and opens diagonals for your remaining pieces, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -457,7 +311,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Bc5 5. f4 O-O",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Bc5 5. f4 O-O 6. Nf3 d6 7. f5",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "7. f5 claims key space on f5 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2np1n2/2b1pP2/2B1P3/2NP1N2/PPP3PP/R1BQK2R b KQ - 0 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -472,222 +326,8 @@ export const viennaGameSub1Lines = [
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. f5 — Push the pawn to f5 to support your pawn structure."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-16",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 5. f4 d5 6. exd5 Line (16)",
-    "shortName": "5. f4 d5 6. exd5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 c6 5. f4 d5",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 c6 5. f4 d5 6. exd5 cxd5 7. Bb5+",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "rnbqk2r/pp3ppp/5n2/1Bbpp3/5P2/2NP4/PPP3PP/R1BQK1NR b KQkq - 1 7",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. d3 — As I said at the beginning, we try not to play knight to f3, or to delay it as much as we can. We don't want to play an Italian structure, and our main idea is to aim for pawn to f4. Please note that if we play pawn to f4 right away, Black answers with pawn to d5! and we have a difficult position.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. exd5 — Capture on d5 with the e-pawn.",
-      "11": "6... cxd5 — Capture on d5 with the c-pawn.",
-      "12": "7. Bb5+ — Play bishop to b5 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-17",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 3. Bc4 Be7 4. Nf3 Line (17)",
-    "shortName": "3. Bc4 Be7 4. Nf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Be7 4. Nf3 Nc6 5. d4 exd4",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Be7 4. Nf3 Nc6 5. d4 exd4 6. Nxd4 O-O 7. O-O",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "r1bq1rk1/ppppbppp/2n2n2/8/2BNP3/2N5/PPP2PPP/R1BQ1RK1 b - - 2 7",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. Nxd4 — Capture on d4 with the knight.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-18",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 5. Na4 Bb4+ 6. c3 Line (18)",
-    "shortName": "5. Na4 Bb4+ 6. c3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 d6 5. Na4 Bb4+",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 d6 5. Na4 Bb4+ 6. c3 Ba5 7. b4 Bb6 8. Ne2",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "rnbqk2r/ppp2ppp/1b1p1n2/4p3/NPB1P3/2PP4/P3NPPP/R1BQK2R b KQkq - 2 8",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. d3 — As I said at the beginning, we try not to play knight to f3, or to delay it as much as we can. We don't want to play an Italian structure, and our main idea is to aim for pawn to f4. Please note that if we play pawn to f4 right away, Black answers with pawn to d5! and we have a difficult position.",
-      "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
-      "8": "5. Na4 — I like this move. Pawn to f4 is quite risky here, with the g4 square accessible for Black, so we switch our play and play more positionally by going for the two bishops!",
-      "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... Ba5 — Develop the bishop to a5, improving piece coordination.",
-      "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
-      "13": "7... Bb6 — Place the bishop on b6 to consolidate the repertoire position.",
-      "14": "8. Ne2 — Place the knight on e2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-19",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 5. dxc3 d6 6. f3 Line (19)",
-    "shortName": "5. dxc3 d6 6. f3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bb4 4. a3 Bxc3 5. dxc3 d6",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bb4 4. a3 Bxc3 5. dxc3 d6 6. f3",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "rnbqk2r/ppp2ppp/3p1n2/4p3/2B1P3/P1P2P2/1PP3PP/R1BQK1NR b KQkq - 0 6",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "6": "4. a3 — Push the pawn to a3 to support your pawn structure.",
-      "7": "4... Bxc3 — Capture on c3 with the bishop.",
-      "8": "5. dxc3 — Capture on c3 with the d-pawn.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. f3 — Push the pawn to f3 to support your pawn structure."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-20",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 4. Nf3 Nc6 5. Ng5 Line (20)",
-    "shortName": "4. Nf3 Nc6 5. Ng5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 d6 4. Nf3 Nc6 5. Ng5",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 d6 4. Nf3 Nc6 5. Ng5",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "r1bqkb1r/ppp2ppp/2np1n2/4p1N1/2B1P3/2N5/PPPP1PPP/R1BQK2R b KQkq - 3 5",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "8": "5. Ng5 — Place the knight on g5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-21",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 4...O-O 5. f4 Nc6 Line (21)",
-    "shortName": "4...O-O 5. f4 Nc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 O-O 5. f4 Nc6",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 O-O 5. f4 Nc6",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "r1bq1rk1/pppp1ppp/2n2n2/2b1p3/2B1PP2/2NP4/PPP3PP/R1BQK1NR w KQ - 1 6",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. d3 — As I said at the beginning, we try not to play knight to f3, or to delay it as much as we can. We don't want to play an Italian structure, and our main idea is to aim for pawn to f4. Please note that if we play pawn to f4 right away, Black answers with pawn to d5! and we have a difficult position.",
-      "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-22",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 5. f4 d6 6. Nf3 Line (22)",
-    "shortName": "5. f4 d6 6. Nf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Bc5 5. f4 d6",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Bc5 5. f4 d6 6. Nf3 Ng4 7. Ng5",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "r1bqk2r/ppp2ppp/2np4/2b1p1N1/2B1PPn1/2NP4/PPP3PP/R1BQK2R b KQkq - 3 7",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. d3 — Let's play pawn to d3 here. This opens up our dark square bishop.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. f4 — Let's crack open the position with pawn to f4.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Nf3 — Let's continue development with knight to f3.",
-      "11": "6... Ng4 — Place the knight on g4 to consolidate the repertoire position.",
-      "12": "7. Ng5 — Place the knight on g5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-23",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 5. f4 exf4 6. e5 Line (23)",
-    "shortName": "5. f4 exf4 6. e5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 c6 5. f4 exf4",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 c6 5. f4 exf4 6. e5",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "rnbqk2r/pp1p1ppp/2p2n2/2b1P3/2B2p2/2NP4/PPP3PP/R1BQK1NR b KQkq - 0 6",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. d3 — As I said at the beginning, we try not to play knight to f3, or to delay it as much as we can. We don't want to play an Italian structure, and our main idea is to aim for pawn to f4. Please note that if we play pawn to f4 right away, Black answers with pawn to d5! and we have a difficult position.",
-      "7": "4... c6 — Push the pawn to c6 to support your pawn structure.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... exf4 — Capture on f4 with the e-pawn.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space."
+      "12": "7. f5 — Push the pawn to f5 to support your pawn structure.",
+      "13": "7. f5 claims key space on f5 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -700,7 +340,7 @@ export const viennaGameSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 O-O 5. f4 d5",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 O-O 5. f4 d5 6. Nxd5",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
+    "fullAnnotation": "6. Nxd5 eliminates Black's pawn on d5, clearing Black's active pawn from d5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxd5.",
     "previewFEN": "rnbq1rk1/ppp2ppp/5n2/2bNp3/2B1PP2/3P4/PPP3PP/R1BQK1NR b KQ - 0 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -713,35 +353,8 @@ export const viennaGameSub1Lines = [
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Nxd5 — Capture on d5 with the knight."
-    }
-  },
-  {
-    "id": "vienna-game-2-nf6-25",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nf6",
-    "side": "white",
-    "name": "Vienna Game (2...Nf6) – 6. Nf3 Ng4 7. Qe2 Line (25)",
-    "shortName": "6. Nf3 Ng4 7. Qe2 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 h6 5. f4 d6",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Bc5 4. d3 h6 5. f4 d6 6. Nf3 Ng4 7. Qe2",
-    "fullAnnotation": "We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-    "previewFEN": "rnbqk2r/ppp2pp1/3p3p/2b1p3/2B1PPn1/2NP1N2/PPP1Q1PP/R1B1K2R b KQkq - 3 7",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bc4 — We have three interesting moves here which I feel can challenge Black: pawn to f4, pawn to d4 and bishop to c4. I feel that bishop to c4 is more in the style of the course. I should mention that this variation has lately been employed by Dubov in all time controls, so it deserves serious attention.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. d3 — As I said at the beginning, we try not to play knight to f3, or to delay it as much as we can. We don't want to play an Italian structure, and our main idea is to aim for pawn to f4. Please note that if we play pawn to f4 right away, Black answers with pawn to d5! and we have a difficult position.",
-      "7": "4... h6 — Push the pawn to h6 to support your pawn structure.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Ng4 — Place the knight on g4 to consolidate the repertoire position.",
-      "12": "7. Qe2 — Place the queen on e2 to consolidate the repertoire position."
+      "10": "6. Nxd5 — Capture on d5 with the knight.",
+      "11": "6. Nxd5 eliminates Black's pawn on d5, clearing Black's active pawn from d5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxd5."
     }
   },
   {
@@ -786,7 +399,7 @@ export const viennaGameSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. f4 d6",
     "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. f4 d6 6. Nf3 Bg4 7. Na4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "7. Na4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qk2r/ppp2ppp/2np1n2/2b1p3/N1B1PPb1/3P1N2/PPP3PP/R1BQK2R b KQkq - 3 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -801,7 +414,8 @@ export const viennaGameSub2Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. Nf3 — Let's continue development with knight to f3.",
       "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "12": "7. Na4 — Here, the best move is knight to a4 attacking Black's bishop since the bishop is preventing us from castling."
+      "12": "7. Na4 — Here, the best move is knight to a4 attacking Black's bishop since the bishop is preventing us from castling.",
+      "13": "7. Na4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -845,7 +459,7 @@ export const viennaGameSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bb4 4. Qh5 g6 5. Qf3 Nf6",
     "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bb4 4. Qh5 g6 5. Qf3 Nf6 6. Nd5 Nxd5 7. Bxd5 O-O 8. c3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "8. c3 puts immediate pressure on Black's bishop on b4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bq1rk1/pppp1p1p/2n3p1/3Bp3/1b2P3/2P2Q2/PP1P1PPP/R1B1K1NR b KQ - 0 8",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -862,7 +476,8 @@ export const viennaGameSub2Lines = [
       "11": "6... Nxd5 — Capture on d5 with the knight.",
       "12": "7. Bxd5 — Capture on d5 with the bishop.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. c3 — Push the pawn to c3 to support your pawn structure."
+      "14": "8. c3 — Push the pawn to c3 to support your pawn structure.",
+      "15": "8. c3 puts immediate pressure on Black's bishop on b4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -875,7 +490,7 @@ export const viennaGameSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 d6 4. Nf3 Be7 5. d4 exd4",
     "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 d6 4. Nf3 Be7 5. d4 exd4 6. Nxd4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "6. Nxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4.",
     "previewFEN": "r1bqk1nr/ppp1bppp/2np4/8/2BNP3/2N5/PPP2PPP/R1BQK2R b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -888,7 +503,8 @@ export const viennaGameSub2Lines = [
       "7": "4... Be7 — Develop the bishop to e7, improving piece coordination.",
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. Nxd4 — Capture on d4 with the knight."
+      "10": "6. Nxd4 — Capture on d4 with the knight.",
+      "11": "6. Nxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4."
     }
   },
   {
@@ -901,7 +517,7 @@ export const viennaGameSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 g6 5. Qf3 Nf6",
     "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 g6 5. Qf3 Nf6 6. Nge2",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "6. Nge2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk2r/pppp1p1p/2n2np1/2b1p3/2B1P3/2N2Q2/PPPPNPPP/R1B1K2R b KQkq - 3 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -914,7 +530,8 @@ export const viennaGameSub2Lines = [
       "7": "4... g6 — Push the pawn to g6 to support your pawn structure.",
       "8": "5. Qf3 — Black is only thinking one move ahead. Yes, they saved their g pawn, but now we put our queen on f3 and put a ton of pressure on their f pawn.",
       "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. Nge2 — Place the knight on e2 to consolidate the repertoire position."
+      "10": "6. Nge2 — Place the knight on e2 to consolidate the repertoire position.",
+      "11": "6. Nge2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -927,7 +544,7 @@ export const viennaGameSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bb4 5. Bd2 Bxc3",
     "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bb4 5. Bd2 Bxc3 6. bxc3 d5 7. exd5 Nxd5 8. Ne2 Be6 9. O-O",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "9. O-O secures king safety on g1 and brings the rook into the fight, backed by the bishop pair and king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qk2r/ppp2ppp/2n1b3/3np3/2B5/2PP4/P1PBNPPP/R2Q1RK1 b kq - 3 9",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -946,196 +563,8 @@ export const viennaGameSub2Lines = [
       "13": "7... Nxd5 — Capture on d5 with the knight.",
       "14": "8. Ne2 — Develop the knight to e2, improving piece coordination.",
       "15": "8... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "vienna-game-2-nc6-07",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nc6",
-    "side": "white",
-    "name": "Vienna Game (2...Nc6) – 4. d3 Na5 5. Qf3 Line (7)",
-    "shortName": "4. d3 Na5 5. Qf3 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Na5 5. Qf3 Nxc4",
-    "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Na5 5. Qf3 Nxc4 6. dxc4 Bb4 7. a3 Bxc3+ 8. Qxc3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-    "previewFEN": "r1bqk2r/pppp1ppp/5n2/4p3/2P1P3/P1Q5/1PP2PPP/R1B1K1NR b KQkq - 0 8",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — And here is where the game differs from the Vienna Gambit! Going pawn f4 here is no longer a good move because there is no knight to kick away, so what do we do in this situation? Let's play bishop to c4 here.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. d3 — Let's play pawn to d3 here. This opens up our dark square bishop.",
-      "7": "4... Na5 — Develop the knight to a5, improving piece coordination.",
-      "8": "5. Qf3 — When Black chases our bishop with 4...Na5, let them take on c4 — the open d-file and c4-grip on d5 compensate richly.",
-      "9": "5... Nxc4 — Capture on c4 with the knight.",
-      "10": "6. dxc4 — Capture on c4 with the d-pawn.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
-      "14": "8. Qxc3 — Capture on c3 with the queen."
-    }
-  },
-  {
-    "id": "vienna-game-2-nc6-08",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nc6",
-    "side": "white",
-    "name": "Vienna Game (2...Nc6) – 3. Bc4 Be7 4. Nf3 Line (8)",
-    "shortName": "3. Bc4 Be7 4. Nf3 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Be7 4. Nf3 Nf6",
-    "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Be7 4. Nf3 Nf6",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-    "previewFEN": "r1bqk2r/ppppbppp/2n2n2/4p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — And here is where the game differs from the Vienna Gambit! Going pawn f4 here is no longer a good move because there is no knight to kick away, so what do we do in this situation? Let's play bishop to c4 here.",
-      "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "vienna-game-2-nc6-09",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nc6",
-    "side": "white",
-    "name": "Vienna Game (2...Nc6) – 3. Bc4 g6 4. d3 Line (9)",
-    "shortName": "3. Bc4 g6 4. d3 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 g6 4. d3 Bg7 5. f4",
-    "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 g6 4. d3 Bg7 5. f4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-    "previewFEN": "r1bqk1nr/pppp1pbp/2n3p1/4p3/2B1PP2/2NP4/PPP3PP/R1BQK1NR b KQkq - 0 5",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — And here is where the game differs from the Vienna Gambit! Going pawn f4 here is no longer a good move because there is no knight to kick away, so what do we do in this situation? Let's play bishop to c4 here.",
-      "5": "3... g6 — Push the pawn to g6 to support your pawn structure.",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bg7 — Place the bishop on g7 to consolidate the repertoire position.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure."
-    }
-  },
-  {
-    "id": "vienna-game-2-nc6-10",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nc6",
-    "side": "white",
-    "name": "Vienna Game (2...Nc6) – 4. Qg4 Kf8 5. Qf3 Line (10)",
-    "shortName": "4. Qg4 Kf8 5. Qf3 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 Kf8 5. Qf3 Nf6",
-    "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 Kf8 5. Qf3 Nf6 6. Nge2",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
-    "previewFEN": "r1bq1k1r/pppp1ppp/2n2n2/2b1p3/2B1P3/2N2Q2/PPPPNPPP/R1B1K2R b KQ - 9 6",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — And here is where the game differs from the Vienna Gambit! Going pawn f4 here is no longer a good move because there is no knight to kick away, so what do we do in this situation? Let's play bishop to c4 here.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. Qg4 — For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
-      "7": "4... Kf8 — Develop the king to f8, improving piece coordination.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. Nge2 — Place the knight on e2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "vienna-game-2-nc6-11",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nc6",
-    "side": "white",
-    "name": "Vienna Game (2...Nc6) – 6. Nd5 Be7 7. c3 Line (11)",
-    "shortName": "6. Nd5 Be7 7. c3 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bb4 4. Qh5 g6 5. Qf3 Nf6",
-    "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bb4 4. Qh5 g6 5. Qf3 Nf6 6. Nd5 Be7 7. c3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-    "previewFEN": "r1bqk2r/ppppbp1p/2n2np1/3Np3/2B1P3/2P2Q2/PP1P1PPP/R1B1K1NR b KQkq - 0 7",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — And here is where the game differs from the Vienna Gambit! Going pawn f4 here is no longer a good move because there is no knight to kick away, so what do we do in this situation? Let's play bishop to c4 here.",
-      "5": "3... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "6": "4. Qh5 — Develop the queen to h5, improving piece coordination.",
-      "7": "4... g6 — Push the pawn to g6 to support your pawn structure.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nd5 — Develop the knight to d5, improving piece coordination.",
-      "11": "6... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure."
-    }
-  },
-  {
-    "id": "vienna-game-2-nc6-12",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nc6",
-    "side": "white",
-    "name": "Vienna Game (2...Nc6) – 6. Nf3 exf4 7. Bxf4 Line (12)",
-    "shortName": "6. Nf3 exf4 7. Bxf4 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. f4 d6",
-    "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. f4 d6 6. Nf3 exf4 7. Bxf4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-    "previewFEN": "r1bqk2r/ppp2ppp/2np1n2/2b5/2B1PB2/2NP1N2/PPP3PP/R2QK2R b KQkq - 0 7",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — And here is where the game differs from the Vienna Gambit! Going pawn f4 here is no longer a good move because there is no knight to kick away, so what do we do in this situation? Let's play bishop to c4 here.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. d3 — Let's play pawn to d3 here. This opens up our dark square bishop.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. f4 — Let's crack open the position with pawn to f4.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. Nf3 — Let's continue development with knight to f3.",
-      "11": "6... exf4 — Capture on f4 with the e-pawn.",
-      "12": "7. Bxf4 — Capture on f4 with the bishop."
-    }
-  },
-  {
-    "id": "vienna-game-2-nc6-13",
-    "courseId": "vienna-game",
-    "subCourseId": "vienna-game-2-nc6",
-    "side": "white",
-    "name": "Vienna Game (2...Nc6) – 7. Nh3 h5 8. Qg5 Line (13)",
-    "shortName": "7. Nh3 h5 8. Qg5 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+",
-    "pgn": "1. e4 e5 2. Nc3 Nc6 3. Bc4 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+ 6. Kd1 Kf8 7. Nh3 h5 8. Qg5",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
-    "previewFEN": "r1b2knr/pppp1pp1/2n5/2bNp1Qp/2B1P3/7N/PPPP1qPP/R1BK3R b - - 1 8",
-    "annotations": {
-      "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nc3 — With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — And here is where the game differs from the Vienna Gambit! Going pawn f4 here is no longer a good move because there is no knight to kick away, so what do we do in this situation? Let's play bishop to c4 here.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. Qg4 — For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
-      "7": "4... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "8": "5. Nd5 — Black has a double attack on our weak f2 pawn. If we don't defend it, we lose on the spot. That's why we play... knight to d5. Yes that's right we completely ignore the attack and just play knight to d5. Trust me and do it.",
-      "9": "5... Qxf2+ — Capture on f2 with the queen with check.",
-      "10": "6. Kd1 — King to d1 only move.",
-      "11": "6... Kf8 — Develop the king to f8, improving piece coordination.",
-      "12": "7. Nh3 — After 6...Kf8, attack the queen and force it to d4, where d3/Rf1/c3 leaves Black’s pieces tangled and losing.",
-      "13": "7... h5 — Push the pawn to h5 to support your pawn structure.",
-      "14": "8. Qg5 — Place the queen on g5 to consolidate the repertoire position."
+      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "17": "9. O-O secures king safety on g1 and brings the rook into the fight, backed by the bishop pair and king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];
@@ -1151,7 +580,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Bc5 3. Nf3 d6 4. d4 exd4 5. Nxd4 Nf6",
     "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 d6 4. d4 exd4 5. Nxd4 Nf6 6. Bg5 O-O 7. Nb3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "7. Nb3 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbq1rk1/ppp2ppp/3p1n2/2b3B1/4P3/1NN5/PPP2PPP/R2QKB1R b KQ - 4 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1166,7 +595,8 @@ export const viennaGameSub3Lines = [
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Nb3 — Place the knight on b3 to consolidate the repertoire position."
+      "12": "7. Nb3 — Place the knight on b3 to consolidate the repertoire position.",
+      "13": "7. Nb3 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1179,7 +609,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nc6 4. Nxe5 Nxe5 5. d4 Bd6",
     "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nc6 4. Nxe5 Nxe5 5. d4 Bd6 6. dxe5 Bxe5 7. Bd3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "7. Bd3 places the bishop on an active diagonal from d3. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk1nr/pppp1ppp/8/4b3/4P3/2NB4/PPP2PPP/R1BQK2R b KQkq - 1 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1194,7 +624,8 @@ export const viennaGameSub3Lines = [
       "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "10": "6. dxe5 — Capture on e5 with the d-pawn.",
       "11": "6... Bxe5 — Capture on e5 with the bishop.",
-      "12": "7. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
+      "12": "7. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
+      "13": "7. Bd3 places the bishop on an active diagonal from d3. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1207,7 +638,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nf6 4. Nxe5 Nc6 5. Nxc6 dxc6",
     "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nf6 4. Nxe5 Nc6 5. Nxc6 dxc6 6. h3 Qd4 7. Qf3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "7. Qf3 puts immediate pressure on Black's knight on f6, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p2n2/2b5/3qP3/2N2Q1P/PPPP1PP1/R1B1KB1R b KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1222,7 +653,8 @@ export const viennaGameSub3Lines = [
       "9": "5... dxc6 — Capture on c6 with the d-pawn.",
       "10": "6. h3 — Push the pawn to h3 to support your pawn structure.",
       "11": "6... Qd4 — Place the queen on d4 to consolidate the repertoire position.",
-      "12": "7. Qf3 — Place the queen on f3 to consolidate the repertoire position."
+      "12": "7. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
+      "13": "7. Qf3 puts immediate pressure on Black's knight on f6, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1235,7 +667,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nc6 4. Nxe5 Bxf2+ 5. Kxf2 Nxe5",
     "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nc6 4. Nxe5 Bxf2+ 5. Kxf2 Nxe5 6. d4 Qf6+ 7. Kg1",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "7. Kg1 centralizes the king on g1, backed by the bishop pair and king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1k1nr/pppp1ppp/5q2/4n3/3PP3/2N5/PPP3PP/R1BQ1BKR b kq - 2 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1250,7 +682,8 @@ export const viennaGameSub3Lines = [
       "9": "5... Nxe5 — Capture on e5 with the knight.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... Qf6+ — Play queen to f6 with check, seizing the initiative.",
-      "12": "7. Kg1 — Place the king on g1 to consolidate the repertoire position."
+      "12": "7. Kg1 — Place the king on g1 to consolidate the repertoire position.",
+      "13": "7. Kg1 centralizes the king on g1, backed by the bishop pair and king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1263,7 +696,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nf6 4. Nxe5 Nc6 5. Nxc6 dxc6",
     "pgn": "1. e4 e5 2. Nc3 Bc5 3. Nf3 Nf6 4. Nxe5 Nc6 5. Nxc6 dxc6 6. h3 h5 7. d3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "7. d3 reinforces the e4-pawn and opens diagonals for your remaining pieces, backed by a clean extra pawn and targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk2r/ppp2pp1/2p2n2/2b4p/4P3/2NP3P/PPP2PP1/R1BQKB1R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1278,7 +711,8 @@ export const viennaGameSub3Lines = [
       "9": "5... dxc6 — Capture on c6 with the d-pawn.",
       "10": "6. h3 — Push the pawn to h3 to support your pawn structure.",
       "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
-      "12": "7. d3 — Push the pawn to d3 to support your pawn structure."
+      "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
+      "13": "7. d3 reinforces the e4-pawn and opens diagonals for your remaining pieces, backed by a clean extra pawn and targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1291,7 +725,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 d6 3. Bc4 Be6 4. Bxe6 fxe6 5. d4 exd4",
     "pgn": "1. e4 e5 2. Nc3 d6 3. Bc4 Be6 4. Bxe6 fxe6 5. d4 exd4 6. Qxd4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "6. Qxd4 recaptures on d4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkbnr/ppp3pp/3pp3/8/3QP3/2N5/PPP2PPP/R1B1K1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1304,7 +738,8 @@ export const viennaGameSub3Lines = [
       "7": "4... fxe6 — Capture on e6 with the f-pawn.",
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. Qxd4 — Capture on d4 with the queen."
+      "10": "6. Qxd4 — Capture on d4 with the queen.",
+      "11": "6. Qxd4 recaptures on d4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1317,7 +752,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 d6 3. Bc4 Nc6 4. Nf3 Bg4 5. h3 Bh5",
     "pgn": "1. e4 e5 2. Nc3 d6 3. Bc4 Nc6 4. Nf3 Bg4 5. h3 Bh5 6. Nxe5 Nxe5 7. Qxh5",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "7. Qxh5 puts immediate pressure on Black's knight on e5, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "r2qkbnr/ppp2ppp/3p4/4n2Q/2B1P3/2N4P/PPPP1PP1/R1B1K2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1332,7 +767,8 @@ export const viennaGameSub3Lines = [
       "9": "5... Bh5 — Develop the bishop to h5, improving piece coordination.",
       "10": "6. Nxe5 — Capture on e5 with the knight.",
       "11": "6... Nxe5 — Capture on e5 with the knight.",
-      "12": "7. Qxh5 — Capture on h5 with the queen."
+      "12": "7. Qxh5 — Capture on h5 with the queen.",
+      "13": "7. Qxh5 puts immediate pressure on Black's knight on e5, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -1345,7 +781,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 d6 3. Bc4 c6 4. d4 exd4 5. Qxd4 Nf6",
     "pgn": "1. e4 e5 2. Nc3 d6 3. Bc4 c6 4. d4 exd4 5. Qxd4 Nf6 6. Bf4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "6. Bf4 places the bishop on an active diagonal from f4, backed by a lead in development (3 vs 1 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/pp3ppp/2pp1n2/8/2BQPB2/2N5/PPP2PPP/R3K1NR b KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1358,7 +794,8 @@ export const viennaGameSub3Lines = [
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. Qxd4 — Capture on d4 with the queen.",
       "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. Bf4 — Place the bishop on f4 to consolidate the repertoire position."
+      "10": "6. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
+      "11": "6. Bf4 places the bishop on an active diagonal from f4, backed by a lead in development (3 vs 1 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1371,7 +808,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Bb4 3. Nd5 Bc5 4. b4",
     "pgn": "1. e4 e5 2. Nc3 Bb4 3. Nd5 Bc5 4. b4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "4. b4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqk1nr/pppp1ppp/8/2bNp3/1P2P3/8/P1PP1PPP/R1BQKBNR b KQkq - 0 4",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1380,7 +817,8 @@ export const viennaGameSub3Lines = [
       "3": "2... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "4": "3. Nd5 — Develop the knight to d5, improving piece coordination.",
       "5": "3... Bc5 — Place the bishop on c5 to consolidate the repertoire position.",
-      "6": "4. b4 — Push the pawn to b4 to support your pawn structure."
+      "6": "4. b4 — Push the pawn to b4 to support your pawn structure.",
+      "7": "4. b4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1393,7 +831,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Bb4 3. Nd5 Nc6 4. c3",
     "pgn": "1. e4 e5 2. Nc3 Bb4 3. Nd5 Nc6 4. c3",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "4. c3 puts immediate pressure on Black's bishop on b4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqk1nr/pppp1ppp/2n5/3Np3/1b2P3/2P5/PP1P1PPP/R1BQKBNR b KQkq - 0 4",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1402,7 +840,8 @@ export const viennaGameSub3Lines = [
       "3": "2... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "4": "3. Nd5 — Develop the knight to d5, improving piece coordination.",
       "5": "3... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure."
+      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
+      "7": "4. c3 puts immediate pressure on Black's bishop on b4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1415,7 +854,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Qf6 3. d4 exd4 4. Nd5",
     "pgn": "1. e4 e5 2. Nc3 Qf6 3. d4 exd4 4. Nd5",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "4. Nd5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession while maintaining damaged Black pawns on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "rnb1kbnr/pppp1ppp/5q2/3N4/3pP3/8/PPP2PPP/R1BQKBNR b KQkq - 1 4",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1424,7 +863,8 @@ export const viennaGameSub3Lines = [
       "3": "2... Qf6 — Develop the queen to f6, improving piece coordination.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
       "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nd5 — Place the knight on d5 to consolidate the repertoire position."
+      "6": "4. Nd5 — Place the knight on d5 to consolidate the repertoire position.",
+      "7": "4. Nd5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession while maintaining damaged Black pawns on the d-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1437,7 +877,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Qf6 3. d4 Bb4 4. Bd2",
     "pgn": "1. e4 e5 2. Nc3 Qf6 3. d4 Bb4 4. Bd2",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "4. Bd2 places the bishop on an active diagonal from d2. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnb1k1nr/pppp1ppp/5q2/4p3/1b1PP3/2N5/PPPB1PPP/R2QKBNR b KQkq - 2 4",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1446,7 +886,8 @@ export const viennaGameSub3Lines = [
       "3": "2... Qf6 — Develop the queen to f6, improving piece coordination.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
       "5": "3... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "6": "4. Bd2 — Place the bishop on d2 to consolidate the repertoire position."
+      "6": "4. Bd2 — Place the bishop on d2 to consolidate the repertoire position.",
+      "7": "4. Bd2 places the bishop on an active diagonal from d2. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1459,7 +900,7 @@ export const viennaGameSub3Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 c6 3. d4 exd4 4. Qxd4 Nf6 5. e5 Ng8",
     "pgn": "1. e4 e5 2. Nc3 c6 3. d4 exd4 4. Qxd4 Nf6 5. e5 Ng8 6. Ne4",
-    "fullAnnotation": "With knight to c3, we want to delay putting our knight on f3, play bishop to c4, and play for plans with pawn to f4, or even develop the knight to e2.",
+    "fullAnnotation": "6. Ne4 develops the knight flexibly to e4 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkbnr/pp1p1ppp/2p5/4P3/3QN3/8/PPP2PPP/R1B1KBNR b KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Hi everybody! This is my first course for this repertoire, and I hope you guys enjoy it. In this course, we are going to look at the Vienna Game with White after Black answers with pawn to e5. I find it a reliable weapon these days, and also it's much less explored than the Italian, the Lopez, the Scotch, etc. You will find many dynamic resources, and I hope you guys like it!",
@@ -1472,7 +913,8 @@ export const viennaGameSub3Lines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ng8 — Place the knight on g8 to consolidate the repertoire position.",
-      "10": "6. Ne4 — Place the knight on e4 to consolidate the repertoire position."
+      "10": "6. Ne4 — Place the knight on e4 to consolidate the repertoire position.",
+      "11": "6. Ne4 develops the knight flexibly to e4 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];

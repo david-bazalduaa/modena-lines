@@ -205,7 +205,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 d5 5. exd5 Qxd5",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 d5 5. exd5 Qxd5 6. Nc3 Qe6+ 7. Be2",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "7. Be2 places the bishop on an active diagonal from e2, backed by a lead in development (3 vs 1 active minor pieces) and targetable doubled pawns on Black's f-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kbnr/ppp2ppp/2n1q3/8/3P1p2/2N2N2/PPP1B1PP/R1BQK2R b KQkq - 3 7",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -220,7 +220,8 @@ export const kingsGambitSub1Lines = [
       "9": "5... Qxd5 — Capture on d5 with the queen.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... Qe6+ — Play queen to e6 with check, seizing the initiative.",
-      "12": "7. Be2 — Place the bishop on e2 to consolidate the repertoire position."
+      "12": "7. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
+      "13": "7. Be2 places the bishop on an active diagonal from e2, backed by a lead in development (3 vs 1 active minor pieces) and targetable doubled pawns on Black's f-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -233,7 +234,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 Nf6 4. e5 Nd5 5. Nc3 Nxc3",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nf6 4. e5 Nd5 5. Nc3 Nxc3 6. dxc3 Bc5 7. Bxf4 O-O 8. Ng5",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "8. Ng5 develops the knight flexibly to g5 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/pppp1ppp/8/2b1P1N1/5B2/2P5/PPP3PP/R2QKB1R b KQ - 2 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -250,7 +251,8 @@ export const kingsGambitSub1Lines = [
       "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "12": "7. Bxf4 — Win the pawn back cleanly with rapid piece play and an open d-file, ready to target Black’s unguarded kingside.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Ng5 — Place the knight on g5 to consolidate the repertoire position."
+      "14": "8. Ng5 — Place the knight on g5 to consolidate the repertoire position.",
+      "15": "8. Ng5 develops the knight flexibly to g5 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -352,7 +354,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 Be7 4. Bc4 Bh4+ 5. Kf1 d6",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Be7 4. Bc4 Bh4+ 5. Kf1 d6 6. d4 Bg4 7. Bxf4",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "7. Bxf4 recaptures on f4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qk1nr/ppp2ppp/3p4/8/2BPPBbb/5N2/PPP3PP/RN1Q1K1R b kq - 0 7",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -367,7 +369,8 @@ export const kingsGambitSub1Lines = [
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "12": "7. Bxf4 — Capture on f4 with the bishop."
+      "12": "7. Bxf4 — Capture on f4 with the bishop.",
+      "13": "7. Bxf4 recaptures on f4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -380,7 +383,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 h6 4. d4 g5 5. g3 fxg3",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 h6 4. d4 g5 5. g3 fxg3 6. hxg3 Bg7 7. Nc3 d6 8. Be3",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "8. Be3 places the bishop on an active diagonal from e3, backed by a lead in development (3 vs 1 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk1nr/ppp2pb1/3p3p/6p1/3PP3/2N1BNP1/PPP5/R2QKB1R b KQkq - 1 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -397,7 +400,8 @@ export const kingsGambitSub1Lines = [
       "11": "6... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position."
+      "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
+      "15": "8. Be3 places the bishop on an active diagonal from e3, backed by a lead in development (3 vs 1 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -410,7 +414,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 d6 5. Bxf4 Bg4",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 d6 5. Bxf4 Bg4 6. c3",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "6. c3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkbnr/ppp2ppp/2np4/8/3PPBb1/2P2N2/PP4PP/RN1QKB1R b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -423,7 +427,8 @@ export const kingsGambitSub1Lines = [
       "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
       "8": "5. Bxf4 — Capture on f4 with the bishop.",
       "9": "5... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure."
+      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
+      "11": "6. c3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -436,7 +441,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 Nf6 5. Qe2",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 Nf6 5. Qe2",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "5. Qe2 centralizes the queen on e2, backed by targetable doubled pawns on Black's f-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/pppp1ppp/2n2n2/8/3PPp2/5N2/PPP1Q1PP/RNB1KB1R b KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -447,7 +452,8 @@ export const kingsGambitSub1Lines = [
       "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
       "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "8": "5. Qe2 — Place the queen on e2 to consolidate the repertoire position."
+      "8": "5. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
+      "9": "5. Qe2 centralizes the queen on e2, backed by targetable doubled pawns on Black's f-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -460,7 +466,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 d6 4. d4 Nf6 5. Nc3 Be7",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d6 4. d4 Nf6 5. Nc3 Be7 6. Bxf4",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "6. Bxf4 recaptures on f4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk2r/ppp1bppp/3p1n2/8/3PPB2/2N2N2/PPP3PP/R2QKB1R b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -473,7 +479,8 @@ export const kingsGambitSub1Lines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
       "9": "5... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
-      "10": "6. Bxf4 — Capture on f4 with the bishop."
+      "10": "6. Bxf4 — Capture on f4 with the bishop.",
+      "11": "6. Bxf4 recaptures on f4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -486,7 +493,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 d6 4. d4 g5 5. g3 g4",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d6 4. d4 g5 5. g3 g4 6. Nh4 f3 7. Nc3 Be7 8. Be3 Bxh4 9. gxh4 Qxh4+ 10. Bf2",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "10. Bf2 puts immediate pressure on Black's queen on h4, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "rnb1k1nr/ppp2p1p/3p4/8/3PP1pq/2N2p2/PPP2B1P/R2QKB1R b KQkq - 1 10",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -507,7 +514,8 @@ export const kingsGambitSub1Lines = [
       "15": "8... Bxh4 — Capture on h4 with the bishop.",
       "16": "9. gxh4 — Capture on h4 with the g-pawn.",
       "17": "9... Qxh4+ — Capture on h4 with the queen with check.",
-      "18": "10. Bf2 — Place the bishop on f2 to consolidate the repertoire position."
+      "18": "10. Bf2 — Place the bishop on f2 to consolidate the repertoire position.",
+      "19": "10. Bf2 puts immediate pressure on Black's queen on h4, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -520,7 +528,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Qxd5 5. Nc3 Qd8",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Qxd5 5. Nc3 Qd8 6. d4 Bd6 7. Bc4 Nf6 8. O-O O-O 9. Ne5",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "9. Ne5 develops the knight flexibly to e5 eyeing key central squares, backed by targetable doubled pawns on Black's f-file and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/ppp2ppp/3b1n2/4N3/2BP1p2/2N5/PPP3PP/R1BQ1RK1 b - - 6 9",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -539,7 +547,8 @@ export const kingsGambitSub1Lines = [
       "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Ne5 — Place the knight on e5 to consolidate the repertoire position."
+      "16": "9. Ne5 — Place the knight on e5 to consolidate the repertoire position.",
+      "17": "9. Ne5 develops the knight flexibly to e5 eyeing key central squares, backed by targetable doubled pawns on Black's f-file and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -552,7 +561,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Nf6 5. c4 c6",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Nf6 5. c4 c6 6. d4 cxd5 7. c5 Nc6 8. Bxf4",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "8. Bxf4 recaptures on f4 to keep the structure healthy, backed by rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/pp3ppp/2n2n2/2Pp4/3P1B2/5N2/PP4PP/RN1QKB1R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -569,75 +578,8 @@ export const kingsGambitSub1Lines = [
       "11": "6... cxd5 — Capture on d5 with the c-pawn.",
       "12": "7. c5 — Advance the pawn to c5 to contest central space.",
       "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "14": "8. Bxf4 — Capture on f4 with the bishop."
-    }
-  },
-  {
-    "id": "kings-gambit-2-exf4-20",
-    "courseId": "kings-gambit",
-    "subCourseId": "kings-gambit-2-exf4",
-    "side": "white",
-    "name": "King's Gambit (2...exf4) – 6. Nc3 Bb4 7. Be2 Line (20)",
-    "shortName": "6. Nc3 Bb4 7. Be2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 d5 5. exd5 Qxd5",
-    "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nc6 4. d4 d5 5. exd5 Qxd5 6. Nc3 Bb4 7. Be2 Bxc3+ 8. bxc3 Nf6 9. O-O",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
-    "previewFEN": "r1b1k2r/ppp2ppp/2n2n2/3q4/3P1p2/2P2N2/P1P1B1PP/R1BQ1RK1 b kq - 2 9",
-    "annotations": {
-      "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. f4 — We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
-      "3": "2... exf4 — Capture on f4 with the e-pawn.",
-      "4": "3. Nf3 — You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... d5 — Advance the pawn to d5 to contest central space.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... Qxd5 — Capture on d5 with the queen.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "13": "7... Bxc3+ — Capture on c3 with the bishop with check.",
-      "14": "8. bxc3 — Capture on c3 with the b-pawn.",
-      "15": "8... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "kings-gambit-2-exf4-21",
-    "courseId": "kings-gambit",
-    "subCourseId": "kings-gambit-2-exf4",
-    "side": "white",
-    "name": "King's Gambit (2...exf4) – 9. Be2 Rg8 10. Bxg3 Line (21)",
-    "shortName": "9. Be2 Rg8 10. Bxg3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6",
-    "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Nxg4 Nxe4 7. d3 Ng3 8. Bxf4 Qe7+ 9. Be2 Rg8 10. Bxg3 Rxg4 11. Bf2",
-    "fullAnnotation": "While we're getting our pieces out and increasing our control in the centre, Black is looking to establish a stronghold over their f4 pawn. This is the most challenging move and certainly the line we should be most concerned about. Now, we look to demolish their kingside pawn structure with pawn to h4!",
-    "previewFEN": "rnb1kb2/ppppqp1p/8/8/6rP/3P4/PPP1BBP1/RN1QK2R b KQq - 1 11",
-    "annotations": {
-      "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. f4 — We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
-      "3": "2... exf4 — Capture on f4 with the e-pawn.",
-      "4": "3. Nf3 — You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
-      "5": "3... g5 — Push the pawn to g5 to support your pawn structure.",
-      "6": "4. h4 — While we're getting our pieces out and increasing our control in the centre, Black is looking to establish a stronghold over their f4 pawn. This is the most challenging move and certainly the line we should be most concerned about. Now, we look to demolish their kingside pawn structure with pawn to h4!",
-      "7": "4... g4 — Push the pawn to g4 to support your pawn structure.",
-      "8": "5. Ne5 — We're centralising the knight and eyeing the juicy f7-pawn while keeping an eye on the weak g4-pawn.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nxg4 — Capture on g4 with the knight.",
-      "11": "6... Nxe4 — Capture on e4 with the knight.",
-      "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
-      "13": "7... Ng3 — Develop the knight to g3, improving piece coordination.",
       "14": "8. Bxf4 — Capture on f4 with the bishop.",
-      "15": "8... Qe7+ — Play queen to e7 with check, seizing the initiative.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... Rg8 — Develop the rook to g8, improving piece coordination.",
-      "18": "10. Bxg3 — Capture on g3 with the bishop.",
-      "19": "10... Rxg4 — Capture on g4 with the rook.",
-      "20": "11. Bf2 — Place the bishop on f2 to consolidate the repertoire position."
+      "15": "8. Bxf4 recaptures on f4 to keep the structure healthy, backed by rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -650,7 +592,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 Nf6 4. e5 Nh5 5. Be2 d6",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 Nf6 4. e5 Nh5 5. Be2 d6 6. O-O",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's f-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/ppp2ppp/3p4/4P2n/5p2/5N2/PPPPB1PP/RNBQ1RK1 b kq - 1 6",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -663,7 +605,8 @@ export const kingsGambitSub1Lines = [
       "7": "4... Nh5 — Develop the knight to h5, improving piece coordination.",
       "8": "5. Be2 — Develop the bishop to e2, improving piece coordination.",
       "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks."
+      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "11": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's f-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -676,7 +619,7 @@ export const kingsGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Qxd5 5. Nc3 Qe6+",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Qxd5 5. Nc3 Qe6+ 6. Be2 Bc5 7. d4",
-    "fullAnnotation": "You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
+    "fullAnnotation": "7. d4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession while maintaining damaged Black pawns on the f-file. Follow up with rapid development and central control.",
     "previewFEN": "rnb1k1nr/ppp2ppp/4q3/2b5/3P1p2/2N2N2/PPP1B1PP/R1BQK2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -691,81 +634,8 @@ export const kingsGambitSub1Lines = [
       "9": "5... Qe6+ — Play queen to e6 with check, seizing the initiative.",
       "10": "6. Be2 — 5...Qe6+ is the most popular club choice and a serious mistake — simply block with Be2, castle short, and line up Re1 against the queen and king.",
       "11": "6... Bc5 — Place the bishop on c5 to consolidate the repertoire position.",
-      "12": "7. d4 — Advance the pawn to d4 to contest central space."
-    }
-  },
-  {
-    "id": "kings-gambit-2-exf4-24",
-    "courseId": "kings-gambit",
-    "subCourseId": "kings-gambit-2-exf4",
-    "side": "white",
-    "name": "King's Gambit (2...exf4) – 9. Qe2+ Qe7 10. Nf6+ Line (24)",
-    "shortName": "9. Qe2+ Qe7 10. Nf6+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6",
-    "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Nxg4 Nxe4 7. d3 Ng3 8. Bxf4 Nxh1 9. Qe2+ Qe7 10. Nf6+ Kd8 11. Bxc7+ Kxc7 12. Nd5+ Kd8 13. Nxe7",
-    "fullAnnotation": "While we're getting our pieces out and increasing our control in the centre, Black is looking to establish a stronghold over their f4 pawn. This is the most challenging move and certainly the line we should be most concerned about. Now, we look to demolish their kingside pawn structure with pawn to h4!",
-    "previewFEN": "rnbk1b1r/pp1pNp1p/8/8/7P/3P4/PPP1Q1P1/RN2KB1n b Q - 0 13",
-    "annotations": {
-      "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. f4 — We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
-      "3": "2... exf4 — Capture on f4 with the e-pawn.",
-      "4": "3. Nf3 — You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
-      "5": "3... g5 — Push the pawn to g5 to support your pawn structure.",
-      "6": "4. h4 — While we're getting our pieces out and increasing our control in the centre, Black is looking to establish a stronghold over their f4 pawn. This is the most challenging move and certainly the line we should be most concerned about. Now, we look to demolish their kingside pawn structure with pawn to h4!",
-      "7": "4... g4 — Push the pawn to g4 to support your pawn structure.",
-      "8": "5. Ne5 — We're centralising the knight and eyeing the juicy f7-pawn while keeping an eye on the weak g4-pawn.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nxg4 — Capture on g4 with the knight.",
-      "11": "6... Nxe4 — Capture on e4 with the knight.",
-      "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
-      "13": "7... Ng3 — Develop the knight to g3, improving piece coordination.",
-      "14": "8. Bxf4 — Capture on f4 with the bishop.",
-      "15": "8... Nxh1 — Capture on h1 with the knight.",
-      "16": "9. Qe2+ — Play queen to e2 with check, seizing the initiative.",
-      "17": "9... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "18": "10. Nf6+ — Play knight to f6 with check, seizing the initiative.",
-      "19": "10... Kd8 — Develop the king to d8, improving piece coordination.",
-      "20": "11. Bxc7+ — Capture on c7 with the bishop with check.",
-      "21": "11... Kxc7 — Capture on c7 with the king.",
-      "22": "12. Nd5+ — Play knight to d5 with check, seizing the initiative.",
-      "23": "12... Kd8 — Place the king on d8 to consolidate the repertoire position.",
-      "24": "13. Nxe7 — Capture on e7 with the knight."
-    }
-  },
-  {
-    "id": "kings-gambit-2-exf4-25",
-    "courseId": "kings-gambit",
-    "subCourseId": "kings-gambit-2-exf4",
-    "side": "white",
-    "name": "King's Gambit (2...exf4) – 9. Be2 Nxh1 10. Bg5 Line (25)",
-    "shortName": "9. Be2 Nxh1 10. Bg5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6",
-    "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Nxg4 Nxe4 7. d3 Ng3 8. Bxf4 Qe7+ 9. Be2 Nxh1 10. Bg5",
-    "fullAnnotation": "While we're getting our pieces out and increasing our control in the centre, Black is looking to establish a stronghold over their f4 pawn. This is the most challenging move and certainly the line we should be most concerned about. Now, we look to demolish their kingside pawn structure with pawn to h4!",
-    "previewFEN": "rnb1kb1r/ppppqp1p/8/6B1/6NP/3P4/PPP1B1P1/RN1QK2n b Qkq - 1 10",
-    "annotations": {
-      "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. f4 — We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
-      "3": "2... exf4 — Capture on f4 with the e-pawn.",
-      "4": "3. Nf3 — You win some, you lose some. We give up the pawn to gain the initiative! This is the most popular and challenging move. Black takes up the offer to win our pawn. But this is what we wanted! Next up: knight to f3. We want to develop our pieces with full force!",
-      "5": "3... g5 — Push the pawn to g5 to support your pawn structure.",
-      "6": "4. h4 — While we're getting our pieces out and increasing our control in the centre, Black is looking to establish a stronghold over their f4 pawn. This is the most challenging move and certainly the line we should be most concerned about. Now, we look to demolish their kingside pawn structure with pawn to h4!",
-      "7": "4... g4 — Push the pawn to g4 to support your pawn structure.",
-      "8": "5. Ne5 — We're centralising the knight and eyeing the juicy f7-pawn while keeping an eye on the weak g4-pawn.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nxg4 — Capture on g4 with the knight.",
-      "11": "6... Nxe4 — Capture on e4 with the knight.",
-      "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
-      "13": "7... Ng3 — Develop the knight to g3, improving piece coordination.",
-      "14": "8. Bxf4 — Capture on f4 with the bishop.",
-      "15": "8... Qe7+ — Play queen to e7 with check, seizing the initiative.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... Nxh1 — Capture on h1 with the knight.",
-      "18": "10. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
+      "12": "7. d4 — Advance the pawn to d4 to contest central space.",
+      "13": "7. d4 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession while maintaining damaged Black pawns on the f-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -778,7 +648,7 @@ export const kingsGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 Nf6 6. Nxg4 Nxe4 7. d3 Ng3 8. Bxf4 Nxh1 9. Qe2+ Be7 10. Nf6+ Kf8 11. Bh6#",
-    "fullAnnotation": "While we're getting our pieces out and increasing our control in the centre, Black is looking to establish a stronghold over their f4 pawn. This is the most challenging move and certainly the line we should be most concerned about. Now, we look to demolish their kingside pawn structure with pawn to h4!",
+    "fullAnnotation": "After Black's king was forced to f8 (10... Kf8), 11. Bh6# delivers checkmate with the bishop on h6. Always look for forcing king-hunt finishes whenever Black neglects king safety in the King's Gambit.",
     "previewFEN": "rnbq1k1r/ppppbp1p/5N1B/8/7P/3P4/PPP1Q1P1/RN2KB1n b Q - 5 11",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -801,7 +671,8 @@ export const kingsGambitSub1Lines = [
       "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
       "18": "10. Nf6+ — Play knight to f6 with check, seizing the initiative.",
       "19": "10... Kf8 — Place the king on f8 to consolidate the repertoire position.",
-      "20": "11. Bh6# — Deliver checkmate on h6!"
+      "20": "11. Bh6# — Deliver checkmate on h6!",
+      "21": "After Black's king was forced to f8 (10... Kf8), 11. Bh6# delivers checkmate with the bishop on h6. Always look for forcing king-hunt finishes whenever Black neglects king safety in the King's Gambit."
     }
   }
 ];
@@ -817,7 +688,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 d5 3. exd5 Qxd5 4. Nc3 Qe6 5. fxe5 Qxe5+",
     "pgn": "1. e4 e5 2. f4 d5 3. exd5 Qxd5 4. Nc3 Qe6 5. fxe5 Qxe5+ 6. Be2 Bg4 7. d4",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "7. d4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rn2kbnr/ppp2ppp/8/4q3/3P2b1/2N5/PPP1B1PP/R1BQK1NR b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -832,7 +703,8 @@ export const kingsGambitSub2Lines = [
       "9": "5... Qxe5+ — Capture on e5 with the queen with check.",
       "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
       "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "12": "7. d4 — Advance the pawn to d4 to contest central space."
+      "12": "7. d4 — Advance the pawn to d4 to contest central space.",
+      "13": "7. d4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -845,7 +717,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 Nf6 5. dxe4 Nxe4",
     "pgn": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 Nf6 5. dxe4 Nxe4 6. Nf3 Bc5 7. Qe2 Qe7 8. Be3",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "8. Be3 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rnb1k2r/ppp1qppp/8/2bP4/4nP2/4BN2/PPP1Q1PP/RN2KB1R b KQkq - 5 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -862,7 +734,8 @@ export const kingsGambitSub2Lines = [
       "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Qe7 — Place the queen on e7 to consolidate the repertoire position.",
-      "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position."
+      "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
+      "15": "8. Be3 puts immediate pressure on Black's bishop on c5, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -875,7 +748,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 Qxd5 5. Qe2 Nf6",
     "pgn": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 Qxd5 5. Qe2 Nf6 6. Nc3 Bb4 7. Bd2 Bxc3 8. Bxc3",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "8. Bxc3 puts immediate pressure on Black's knight on f6, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "rnb1k2r/ppp2ppp/5n2/3q4/4pP2/2BP4/PPP1Q1PP/R3KBNR b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -892,7 +765,8 @@ export const kingsGambitSub2Lines = [
       "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
       "13": "7... Bxc3 — Capture on c3 with the bishop.",
-      "14": "8. Bxc3 — Capture on c3 with the bishop."
+      "14": "8. Bxc3 — Capture on c3 with the bishop.",
+      "15": "8. Bxc3 puts immediate pressure on Black's knight on f6, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -905,7 +779,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 exd3 5. Qxd3 Nf6",
     "pgn": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 exd3 5. Qxd3 Nf6 6. Nc3 Bc5 7. Bd2 O-O 8. O-O-O",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "8. O-O-O secures king safety on c1 and brings the rook into the fight, backed by a clean extra pawn and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/ppp2ppp/5n2/2bP4/5P2/2NQ4/PPPB2PP/2KR1BNR b - - 6 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -922,7 +796,8 @@ export const kingsGambitSub2Lines = [
       "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O-O — Castle queenside to activate the rook along the central file."
+      "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
+      "15": "8. O-O-O secures king safety on c1 and brings the rook into the fight, backed by a clean extra pawn and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -935,7 +810,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Nf6 5. d4 exd4",
     "pgn": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Bd2 Bxd2+ 8. Nbxd2",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "8. Nbxd2 recaptures on d2 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk2r/ppp2ppp/3p1n2/8/3PPP2/5N2/PP1N2PP/R2QKB1R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -952,7 +827,8 @@ export const kingsGambitSub2Lines = [
       "11": "6... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
       "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
-      "14": "8. Nbxd2 — Capture on d2 with the knight."
+      "14": "8. Nbxd2 — Capture on d2 with the knight.",
+      "15": "8. Nbxd2 recaptures on d2 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -965,7 +841,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Nc6 5. d4 exd4",
     "pgn": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Nc6 5. d4 exd4 6. cxd4",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "6. cxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4.",
     "previewFEN": "r1bqk1nr/ppp2ppp/2np4/2b5/3PPP2/5N2/PP4PP/RNBQKB1R b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -978,7 +854,8 @@ export const kingsGambitSub2Lines = [
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. cxd4 — Capture on d4 with the c-pawn."
+      "10": "6. cxd4 — Capture on d4 with the c-pawn.",
+      "11": "6. cxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4."
     }
   },
   {
@@ -991,7 +868,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Nf6 5. d4 exd4",
     "pgn": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb6 7. Nc3",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "7. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk2r/ppp2ppp/1b1p1n2/8/3PPP2/2N2N2/PP4PP/R1BQKB1R b KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1006,7 +883,8 @@ export const kingsGambitSub2Lines = [
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
       "10": "6. cxd4 — Capture on d4 with the c-pawn.",
       "11": "6... Bb6 — Place the bishop on b6 to consolidate the repertoire position.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "13": "7. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1019,7 +897,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 d6 3. Nf3 Nc6 4. Bc4 Bg4 5. h3 Bxf3",
     "pgn": "1. e4 e5 2. f4 d6 3. Nf3 Nc6 4. Bc4 Bg4 5. h3 Bxf3 6. Qxf3 Nd4 7. Qd3 Qh4+ 8. g3",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "8. g3 puts immediate pressure on Black's queen on h4, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "r3kbnr/ppp2ppp/3p4/4p3/2BnPP1q/3Q2PP/PPPP4/RNB1K2R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1036,7 +914,8 @@ export const kingsGambitSub2Lines = [
       "11": "6... Nd4 — Develop the knight to d4, improving piece coordination.",
       "12": "7. Qd3 — Develop the queen to d3, improving piece coordination.",
       "13": "7... Qh4+ — Play queen to h4 with check, seizing the initiative.",
-      "14": "8. g3 — Push the pawn to g3 to support your pawn structure."
+      "14": "8. g3 — Push the pawn to g3 to support your pawn structure.",
+      "15": "8. g3 puts immediate pressure on Black's queen on h4, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -1049,7 +928,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 d6 3. Nf3 Bg4 4. h3 Bxf3 5. Qxf3 Nc6",
     "pgn": "1. e4 e5 2. f4 d6 3. Nf3 Bg4 4. h3 Bxf3 5. Qxf3 Nc6 6. c3 Nf6 7. Bb5",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "7. Bb5 puts immediate pressure on Black's knight on c6, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "r2qkb1r/ppp2ppp/2np1n2/1B2p3/4PP2/2P2Q1P/PP1P2P1/RNB1K2R b KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1064,7 +943,8 @@ export const kingsGambitSub2Lines = [
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
       "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "12": "7. Bb5 — Place the bishop on b5 to consolidate the repertoire position."
+      "12": "7. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
+      "13": "7. Bb5 puts immediate pressure on Black's knight on c6, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -1077,7 +957,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 Qh4+ 3. g3 Qf6 4. fxe5 Qxe5",
     "pgn": "1. e4 e5 2. f4 Qh4+ 3. g3 Qf6 4. fxe5 Qxe5",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "4. fxe5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnb1kbnr/pppp1ppp/8/4q3/4P3/6P1/PPPP3P/RNBQKBNR w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1087,7 +967,8 @@ export const kingsGambitSub2Lines = [
       "4": "3. g3 — Push the pawn to g3 to support your pawn structure.",
       "5": "3... Qf6 — Develop the queen to f6, improving piece coordination.",
       "6": "4. fxe5 — Capture on e5 with the f-pawn.",
-      "7": "4... Qxe5 — Capture on e5 with the queen."
+      "7": "4... Qxe5 — Capture on e5 with the queen.",
+      "8": "4. fxe5 puts immediate pressure on Black's queen on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1100,7 +981,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 Qh4+ 3. g3 Qe7 4. fxe5 Qxe5 5. Bg2 Nf6",
     "pgn": "1. e4 e5 2. f4 Qh4+ 3. g3 Qe7 4. fxe5 Qxe5 5. Bg2 Nf6 6. d4",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "6. d4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnb1kb1r/pppp1ppp/5n2/4q3/3PP3/6P1/PPP3BP/RNBQK1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1113,7 +994,8 @@ export const kingsGambitSub2Lines = [
       "7": "4... Qxe5 — Capture on e5 with the queen.",
       "8": "5. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space."
+      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
+      "11": "6. d4 puts immediate pressure on Black's queen on e5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1126,7 +1008,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 Nc6 3. Nf3 Nf6 4. fxe5 Nxe4 5. d3 Nc5",
     "pgn": "1. e4 e5 2. f4 Nc6 3. Nf3 Nf6 4. fxe5 Nxe4 5. d3 Nc5 6. d4 Ne4 7. d5 Nxe5 8. Qe2 Nxf3+ 9. gxf3 Qh4+ 10. Kd1",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "10. Kd1 centralizes the king on d1, backed by rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kb1r/pppp1ppp/8/3P4/4n2q/5P2/PPP1Q2P/RNBK1B1R b kq - 2 10",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1147,7 +1029,8 @@ export const kingsGambitSub2Lines = [
       "15": "8... Nxf3+ — Capture on f3 with the knight with check.",
       "16": "9. gxf3 — Capture on f3 with the g-pawn.",
       "17": "9... Qh4+ — Play queen to h4 with check, seizing the initiative.",
-      "18": "10. Kd1 — Place the king on d1 to consolidate the repertoire position."
+      "18": "10. Kd1 — Place the king on d1 to consolidate the repertoire position.",
+      "19": "10. Kd1 centralizes the king on d1, backed by rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1160,7 +1043,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 f6 3. fxe5 fxe5 4. Qh5+",
     "pgn": "1. e4 e5 2. f4 f6 3. fxe5 fxe5 4. Qh5+",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "4. Qh5+ seizes the initiative as Black's uncastled king is caught on e8. Swing your rooks along the open f-file and prevent Black from castling or untangling.",
     "previewFEN": "rnbqkbnr/pppp2pp/8/4p2Q/4P3/8/PPPP2PP/RNB1KBNR b KQkq - 1 4",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1169,7 +1052,8 @@ export const kingsGambitSub2Lines = [
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
       "4": "3. fxe5 — Capture on e5 with the f-pawn.",
       "5": "3... fxe5 — Capture on e5 with the f-pawn.",
-      "6": "4. Qh5+ — Play queen to h5 with check, seizing the initiative."
+      "6": "4. Qh5+ — Play queen to h5 with check, seizing the initiative.",
+      "7": "4. Qh5+ seizes the initiative as Black's uncastled king is caught on e8. Swing your rooks along the open f-file and prevent Black from castling or untangling."
     }
   },
   {
@@ -1182,7 +1066,7 @@ export const kingsGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. f4 Nf6 3. fxe5 Nxe4 4. Nf3 d5 5. d3 Nc5",
     "pgn": "1. e4 e5 2. f4 Nf6 3. fxe5 Nxe4 4. Nf3 d5 5. d3 Nc5 6. d4 Ne4 7. Bd3",
-    "fullAnnotation": "We now play pawn to f4!, sacrificing a pawn to build a massive centre. We want to deflect the e5-pawn from its control of the d4 square. This is where the King's Gambit and the fun begin!",
+    "fullAnnotation": "7. Bd3 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkb1r/ppp2ppp/8/3pP3/3Pn3/3B1N2/PPP3PP/RNBQK2R b KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — A very warm welcome to this course. This is IM Kushager Krishnater from India, and I present to you a fun and fresh repertoire on the King's Gambit for White! A brief introduction to the history of the opening: The King's Gambit remains one of the most popular aggressive ways of dealing with the 'King's Pawn' opening. While modern engines have neutralised it, it remains occasionally prevalent at the top level due to its element of surprise. Top white players are still able to find ideas to ask uncomfortable questions to black players in certain positions, especially in shorter time controls. At the club level, I think it is a great choice! Most of your opponents would have a superficial understanding of the opening. King's Gambit offers you the chance to gain initiative right out of the opening. And at that level, it is so much easier to play as the attacking side, even if the engine says otherwise. King's Gambit was the favourite of one of the most legendary players of the 19th century, Paul Morphy (who is widely considered the 1st world champion, unofficially). Let's unleash our inner Morphy!",
@@ -1197,7 +1081,8 @@ export const kingsGambitSub2Lines = [
       "9": "5... Nc5 — Develop the knight to c5, improving piece coordination.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... Ne4 — Place the knight on e4 to consolidate the repertoire position.",
-      "12": "7. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
+      "12": "7. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
+      "13": "7. Bd3 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   }
 ];

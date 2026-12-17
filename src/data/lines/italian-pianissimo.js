@@ -13,7 +13,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nxd4 6. Qxd4 d6 7. Nc3 Nf6",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/ppp2pp1/3p1n1p/8/2BQP3/2N5/PPP2PPP/R1B1K2R w KQkq - 2 8",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -29,7 +29,8 @@ export const pianissimoLines = [
       "10": "6. Qxd4 — Now let's play queen captures the knight on d4",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
       "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "14": "7. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -42,7 +43,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 4. Nxd4 exd4 5. O-O Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 4. Nxd4 exd4 5. O-O Bc5 6. Bxf7+ Kxf7 7. Qh5+",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. Qh5+ lands a devastating queen fork against Black's king on f7 and bishop on c5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1bq2nr/pppp1kpp/8/2b4Q/3pP3/8/PPPP1PPP/RNB2RK1 b - - 1 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -57,7 +58,8 @@ export const pianissimoLines = [
       "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "10": "6. Bxf7+ — Capture on f7 with the bishop with check.",
       "11": "6... Kxf7 — Capture on f7 with the king.",
-      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative."
+      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative.",
+      "13": "7. Qh5+ lands a devastating queen fork against Black's king on f7 and bishop on c5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -70,7 +72,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 exd4 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 exd4 5. Nxd4 Nxd4 6. Qxd4 Nf6 7. Nc3 Be7 8. Bf4 O-O 9. O-O-O Be6 10. Kb1",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "10. Kb1 centralizes the king on b1. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2q1rk1/ppp1bppp/3pbn2/8/2BQPB2/2N5/PPP2PPP/1K1R3R b - - 8 10",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -91,7 +93,8 @@ export const pianissimoLines = [
       "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
       "16": "9. O-O-O — Castle queenside to activate the rook along the central file.",
       "17": "9... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "18": "10. Kb1 — Place the king on b1 to consolidate the repertoire position."
+      "18": "10. Kb1 — Place the king on b1 to consolidate the repertoire position.",
+      "19": "10. Kb1 centralizes the king on b1. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -104,7 +107,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nxd4 6. Qxd4 Nf6 7. e5 c5 8. Qf4 d5 9. exf6",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "6. Qxd4 won Black's knight on d4, leaving White up two clean pawns. Consolidate around f6 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1bqk2r/pp2bppp/5P2/2pp4/2B2Q2/8/PPP2PPP/RNB1K2R b KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -123,7 +126,8 @@ export const pianissimoLines = [
       "13": "7... c5 — Advance the pawn to c5 to contest central space.",
       "14": "8. Qf4 — Develop the queen to f4, improving piece coordination.",
       "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. exf6 — Capture on f6 with the e-pawn."
+      "16": "9. exf6 — Capture on f6 with the e-pawn.",
+      "17": "6. Qxd4 won Black's knight on d4, leaving White up two clean pawns. Consolidate around f6 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -136,7 +140,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 d6 5. dxe5 dxe5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 d6 5. dxe5 dxe5 6. Qxd8+ Nxd8 7. Nxe5",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. Nxe5 recaptures on e5 to keep the structure healthy, backed by a clean extra pawn and a lead in development (2 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bnkbnr/ppp2pp1/7p/4N3/2B1P3/8/PPP2PPP/RNB1K2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -151,7 +155,8 @@ export const pianissimoLines = [
       "9": "5... dxe5 — Capture on e5 with the d-pawn.",
       "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
       "11": "6... Nxd8 — Capture on d8 with the knight.",
-      "12": "7. Nxe5 — Capture on e5 with the knight."
+      "12": "7. Nxe5 — Capture on e5 with the knight.",
+      "13": "7. Nxe5 recaptures on e5 to keep the structure healthy, backed by a clean extra pawn and a lead in development (2 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -164,7 +169,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 fxe4 5. Nxe5 Nxe5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 fxe4 5. Nxe5 Nxe5 6. dxe5",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "6. dxe5 recaptures on e5 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/pppp2pp/8/4P3/2B1p3/8/PPP2PPP/RNBQK2R b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -177,7 +182,8 @@ export const pianissimoLines = [
       "7": "4... fxe4 — Capture on e4 with the f-pawn.",
       "8": "5. Nxe5 — Capture on e5 with the knight.",
       "9": "5... Nxe5 — Capture on e5 with the knight.",
-      "10": "6. dxe5 — Capture on e5 with the d-pawn."
+      "10": "6. dxe5 — Capture on e5 with the d-pawn.",
+      "11": "6. dxe5 recaptures on e5 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -190,7 +196,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Bg4 5. h3 Bxf3",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Bg4 5. h3 Bxf3 6. Qxf3 Nf6 7. d5 Nd4 8. Qd3 a6 9. a4",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "9. a4 claims key space on a4 and restricts Black's counterplay, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkb1r/1pp2ppp/p2p1n2/3Pp3/P1BnP3/3Q3P/1PP2PP1/RNB1K2R b KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -209,7 +215,8 @@ export const pianissimoLines = [
       "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
       "14": "8. Qd3 — Develop the queen to d3, improving piece coordination.",
       "15": "8... a6 — Push the pawn to a6 to support your pawn structure.",
-      "16": "9. a4 — Push the pawn to a4 to support your pawn structure."
+      "16": "9. a4 — Push the pawn to a4 to support your pawn structure.",
+      "17": "9. a4 claims key space on a4 and restricts Black's counterplay, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -222,7 +229,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Bc5 6. Bxf7+ Kxf7 7. Qh5+",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. Qh5+ lands a devastating queen fork against Black's king on f7 and bishop on c5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1bq2nr/pppp1kp1/2n4p/2b4Q/3NP3/8/PPP2PPP/RNB1K2R b KQ - 1 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -237,7 +244,8 @@ export const pianissimoLines = [
       "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "10": "6. Bxf7+ — Capture on f7 with the bishop with check.",
       "11": "6... Kxf7 — Capture on f7 with the king.",
-      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative."
+      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative.",
+      "13": "7. Qh5+ lands a devastating queen fork against Black's king on f7 and bishop on c5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -250,7 +258,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f6 4. d4 exd4 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f6 4. d4 exd4 5. Nxd4 Nxd4 6. Qxd4",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "6. Qxd4 recaptures on d4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/pppp2pp/5p2/8/2BQP3/8/PPP2PPP/RNB1K2R b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -263,47 +271,8 @@ export const pianissimoLines = [
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. Nxd4 — Capture on d4 with the knight.",
       "9": "5... Nxd4 — Capture on d4 with the knight.",
-      "10": "6. Qxd4 — Capture on d4 with the queen."
-    }
-  },
-  {
-    "id": "italian-pianissimo-10",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 6. Nc3 Nxd4 7. Qxd4 Line (10)",
-    "shortName": "6. Nc3 Nxd4 7. Qxd4 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nf6 6. Nc3 Nxd4 7. Qxd4 d6 8. Bf4 Be7 9. O-O-O O-O 10. e5 dxe5 11. Qxe5 Bd6 12. Qd4 Bxf4+ 13. Qxf4",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-    "previewFEN": "r1bq1rk1/ppp2pp1/5n1p/8/2B2Q2/2N5/PPP2PPP/2KR3R b - - 0 13",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — We now develop quickly while attacking the e5 pawn, which is also the most popular and natural choice.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-      "5": "3... h6 — Push the pawn to h6 to support your pawn structure.",
-      "6": "4. d4 — From here, let's play pawn to d4",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Nxd4 — Now let's play knight captures the pawn on d4",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... Nxd4 — Capture on d4 with the knight.",
-      "12": "7. Qxd4 — Capture on d4 with the queen.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. O-O-O — Castle queenside to activate the rook along the central file.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. e5 — Advance the pawn to e5 to contest central space.",
-      "19": "10... dxe5 — Capture on e5 with the d-pawn.",
-      "20": "11. Qxe5 — Capture on e5 with the queen.",
-      "21": "11... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "22": "12. Qd4 — Develop the queen to d4, improving piece coordination.",
-      "23": "12... Bxf4+ — Capture on f4 with the bishop with check.",
-      "24": "13. Qxf4 — Capture on f4 with the queen."
+      "10": "6. Qxd4 — Capture on d4 with the queen.",
+      "11": "6. Qxd4 recaptures on d4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -316,7 +285,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nxd4 6. Qxd4 Nf6 7. e5",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkb1r/pppp1pp1/5n1p/4P3/2BQ4/8/PPP2PPP/RNB1K2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -331,7 +300,8 @@ export const pianissimoLines = [
       "9": "5... Nxd4 — Capture on d4 with the knight.",
       "10": "6. Qxd4 — Now let's play queen captures the knight on d4",
       "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "12": "7. e5 — From here, let's play pawn to e5"
+      "12": "7. e5 — From here, let's play pawn to e5",
+      "13": "7. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -366,44 +336,6 @@ export const pianissimoLines = [
     }
   },
   {
-    "id": "italian-pianissimo-13",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 5. h3 Bh5 6. d5 Line (13)",
-    "shortName": "5. h3 Bh5 6. d5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Bg4 5. h3 Bh5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Bg4 5. h3 Bh5 6. d5 Nd4 7. g4 Nxf3+ 8. Qxf3 Bg6 9. h4 h6 10. h5 Bh7 11. Bb5+ Ke7 12. c4",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-    "previewFEN": "r2q1bnr/ppp1kppb/3p3p/1B1Pp2P/2P1P1P1/5Q2/PP3P2/RNB1K2R b KQ - 0 12",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — We now develop quickly while attacking the e5 pawn, which is also the most popular and natural choice.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-      "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. h3 — Push the pawn to h3 to support your pawn structure.",
-      "9": "5... Bh5 — Develop the bishop to h5, improving piece coordination.",
-      "10": "6. d5 — Advance the pawn to d5 to contest central space.",
-      "11": "6... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "12": "7. g4 — Push the pawn to g4 to support your pawn structure.",
-      "13": "7... Nxf3+ — Capture on f3 with the knight with check.",
-      "14": "8. Qxf3 — Capture on f3 with the queen.",
-      "15": "8... Bg6 — Develop the bishop to g6, improving piece coordination.",
-      "16": "9. h4 — Push the pawn to h4 to support your pawn structure.",
-      "17": "9... h6 — Push the pawn to h6 to support your pawn structure.",
-      "18": "10. h5 — Push the pawn to h5 to support your pawn structure.",
-      "19": "10... Bh7 — Develop the bishop to h7, improving piece coordination.",
-      "20": "11. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
-      "21": "11... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "22": "12. c4 — Advance the pawn to c4 to contest central space."
-    }
-  },
-  {
     "id": "italian-pianissimo-14",
     "courseId": "italian-game",
     "subCourseId": "italian-pianissimo",
@@ -413,7 +345,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 4. Nxd4 exd4 5. O-O Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nd4 4. Nxd4 exd4 5. O-O Nf6 6. Re1 d6 7. c3",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. c3 claims key space on c3 and restricts Black's counterplay, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/ppp2ppp/3p1n2/8/2BpP3/2P5/PP1P1PPP/RNBQR1K1 b kq - 0 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -428,7 +360,8 @@ export const pianissimoLines = [
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Re1 — Develop the rook to e1, improving piece coordination.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure."
+      "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
+      "13": "7. c3 claims key space on c3 and restricts Black's counterplay, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -441,7 +374,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Nf6 5. d5 Na5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Nf6 5. d5 Na5 6. Bd3 Bg4 7. b4",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. b4 puts immediate pressure on Black's knight on a5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkb1r/ppp2ppp/3p1n2/n2Pp3/1P2P1b1/3B1N2/P1P2PPP/RNBQK2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -456,7 +389,8 @@ export const pianissimoLines = [
       "9": "5... Na5 — Develop the knight to a5, improving piece coordination.",
       "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "12": "7. b4 — Push the pawn to b4 to support your pawn structure."
+      "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
+      "13": "7. b4 puts immediate pressure on Black's knight on a5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -469,7 +403,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. e5 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. e5 d5 6. exd6 Bxd6 7. O-O",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk1nr/ppp3pp/2nb4/5p2/2Bp4/5N2/PPP2PPP/RNBQ1RK1 b kq - 1 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -484,39 +418,8 @@ export const pianissimoLines = [
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
       "10": "6. exd6 — Capture on d6 with the e-pawn.",
       "11": "6... Bxd6 — Capture on d6 with the bishop.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "italian-pianissimo-17",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 4. d4 d6 5. d5 Line (17)",
-    "shortName": "4. d4 d6 5. d5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 d6 5. d5 Na5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 d6 5. d5 Na5 6. Bd3 b6 7. b4 Nb7 8. Bb5+ Bd7 9. Ba6",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-    "previewFEN": "r2qk1nr/pnpbbppp/Bp1p4/3Pp3/1P2P3/5N2/P1P2PPP/RNBQK2R b KQkq - 4 9",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — We now develop quickly while attacking the e5 pawn, which is also the most popular and natural choice.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-      "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "6": "4. d4 — 3...Be7 avoids the Fried Liver, but concedes central control. Seize space at once with 4.d4 before Black finishes kingside development.",
-      "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
-      "8": "5. d5 — Advance the pawn to d5 to contest central space.",
-      "9": "5... Na5 — Develop the knight to a5, improving piece coordination.",
-      "10": "6. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "11": "6... b6 — Push the pawn to b6 to support your pawn structure.",
-      "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
-      "13": "7... Nb7 — Develop the knight to b7, improving piece coordination.",
-      "14": "8. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
-      "15": "8... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
-      "16": "9. Ba6 — Place the bishop on a6 to consolidate the repertoire position."
+      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "13": "7. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -529,7 +432,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 d6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 d6 6. Nxc6 bxc6 7. e5 dxe5 8. Qh5 g6 9. Qxe5 Nf6 10. Bh6",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "10. Bh6 places the bishop on an active diagonal from h6, backed by targetable doubled pawns on Black's c-file and rook activity on the open d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk2r/p1p1bp1p/2p2npB/4Q3/2B5/8/PPP2PPP/RN2K2R b KQkq - 2 10",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -550,39 +453,8 @@ export const pianissimoLines = [
       "15": "8... g6 — Push the pawn to g6 to support your pawn structure.",
       "16": "9. Qxe5 — Capture on e5 with the queen.",
       "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "18": "10. Bh6 — Place the bishop on h6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "italian-pianissimo-19",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 6. Nxc6 bxc6 7. e5 Line (19)",
-    "shortName": "6. Nxc6 bxc6 7. e5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nf6 6. Nxc6 bxc6 7. e5 Nd5 8. Qg4 O-O 9. Bh6",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-    "previewFEN": "r1bq1rk1/p1ppbppp/2p4B/3nP3/2B3Q1/8/PPP2PPP/RN2K2R b KQ - 4 9",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — We now develop quickly while attacking the e5 pawn, which is also the most popular and natural choice.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-      "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "6": "4. d4 — 3...Be7 avoids the Fried Liver, but concedes central control. Seize space at once with 4.d4 before Black finishes kingside development.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Nxd4 — Capture on d4 with the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nxc6 — Capture on c6 with the knight.",
-      "11": "6... bxc6 — Capture on c6 with the b-pawn.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Bh6 — Place the bishop on h6 to consolidate the repertoire position."
+      "18": "10. Bh6 — Place the bishop on h6 to consolidate the repertoire position.",
+      "19": "10. Bh6 places the bishop on an active diagonal from h6, backed by targetable doubled pawns on Black's c-file and rook activity on the open d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -595,7 +467,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 fxe4 5. Nxe5 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 fxe4 5. Nxe5 d5 6. Bb5 Bd7 7. Bxc6 bxc6 8. Qh5+",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "8. Qh5+ seizes the initiative as Black's uncastled king is caught on e8. Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "r2qkbnr/p1pb2pp/2p5/3pN2Q/3Pp3/8/PPP2PPP/RNB1K2R b KQkq - 1 8",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -612,43 +484,8 @@ export const pianissimoLines = [
       "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "12": "7. Bxc6 — Capture on c6 with the bishop.",
       "13": "7... bxc6 — Capture on c6 with the b-pawn.",
-      "14": "8. Qh5+ — Play queen to h5 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "italian-pianissimo-21",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 6. Qxd4 Bf6 7. e5 Line (21)",
-    "shortName": "6. Qxd4 Bf6 7. e5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nxd4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nxd4 6. Qxd4 Bf6 7. e5 Qe7 8. f4 d6 9. O-O dxe5 10. fxe5 Bxe5 11. Bxf7+",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-    "previewFEN": "r1b1k1nr/ppp1qBpp/8/4b3/3Q4/8/PPP3PP/RNB2RK1 b kq - 0 11",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — We now develop quickly while attacking the e5 pawn, which is also the most popular and natural choice.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-      "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "6": "4. d4 — 3...Be7 avoids the Fried Liver, but concedes central control. Seize space at once with 4.d4 before Black finishes kingside development.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Nxd4 — Capture on d4 with the knight.",
-      "9": "5... Nxd4 — Capture on d4 with the knight.",
-      "10": "6. Qxd4 — Capture on d4 with the queen.",
-      "11": "6... Bf6 — Develop the bishop to f6, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "14": "8. f4 — Push the pawn to f4 to support your pawn structure.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... dxe5 — Capture on e5 with the d-pawn.",
-      "18": "10. fxe5 — Capture on e5 with the f-pawn.",
-      "19": "10... Bxe5 — Capture on e5 with the bishop.",
-      "20": "11. Bxf7+ — Capture on f7 with the bishop with check."
+      "14": "8. Qh5+ — Play queen to h5 with check, seizing the initiative.",
+      "15": "8. Qh5+ seizes the initiative as Black's uncastled king is caught on e8. Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -661,7 +498,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 exd4 5. Nxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 exd4 5. Nxd4 Nf6 6. Nc3 Be7 7. Bf4 O-O 8. O-O",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "8. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/ppp1bppp/2np1n2/8/2BNPB2/2N5/PPP2PPP/R2Q1RK1 b - - 6 8",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -678,7 +515,8 @@ export const pianissimoLines = [
       "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
       "12": "7. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks."
+      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "15": "8. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -691,7 +529,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f6 4. d4 d6 5. h3",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f6 4. d4 d6 5. h3",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "5. h3 provides useful prophylaxis on the flank, denying Black's pieces active outpost squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkbnr/ppp3pp/2np1p2/4p3/2BPP3/5N1P/PPP2PP1/RNBQK2R b KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -702,7 +540,8 @@ export const pianissimoLines = [
       "5": "3... f6 — Push the pawn to f6 to support your pawn structure.",
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
       "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
-      "8": "5. h3 — Push the pawn to h3 to support your pawn structure."
+      "8": "5. h3 — Push the pawn to h3 to support your pawn structure.",
+      "9": "5. h3 provides useful prophylaxis on the flank, denying Black's pieces active outpost squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -715,7 +554,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nf6 6. Nc3 Bc5 7. Nxc6 bxc6 8. e5",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "8. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bqk2r/p1pp1pp1/2p2n1p/2b1P3/2B5/2N5/PPP2PPP/R1BQK2R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -732,7 +571,8 @@ export const pianissimoLines = [
       "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "12": "7. Nxc6 — Capture on c6 with the knight.",
       "13": "7... bxc6 — Capture on c6 with the b-pawn.",
-      "14": "8. e5 — Advance the pawn to e5 to contest central space."
+      "14": "8. e5 — Advance the pawn to e5 to contest central space.",
+      "15": "8. e5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession while maintaining damaged Black pawns on the c-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -745,7 +585,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Be7 5. d5 Nb8",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Be7 5. d5 Nb8 6. Bd3 Nf6 7. c4 O-O 8. Nc3",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "8. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/ppp1bppp/3p1n2/3Pp3/2P1P3/2NB1N2/PP3PPP/R1BQK2R b KQ - 2 8",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -762,39 +602,8 @@ export const pianissimoLines = [
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
       "12": "7. c4 — Advance the pawn to c4 to contest central space.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Nc3 — Place the knight on c3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "italian-pianissimo-26",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 6. Nxc6 dxc6 7. Qxd8+ Line (26)",
-    "shortName": "6. Nxc6 dxc6 7. Qxd8+ Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. Nxd4 Nf6 6. Nxc6 dxc6 7. Qxd8+ Bxd8 8. Nc3 O-O 9. f3",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-    "previewFEN": "r1bb1rk1/ppp2ppp/2p2n2/8/2B1P3/2N2P2/PPP3PP/R1B1K2R b KQ - 0 9",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — We now develop quickly while attacking the e5 pawn, which is also the most popular and natural choice.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-      "5": "3... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "6": "4. d4 — 3...Be7 avoids the Fried Liver, but concedes central control. Seize space at once with 4.d4 before Black finishes kingside development.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Nxd4 — Capture on d4 with the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nxc6 — Capture on c6 with the knight.",
-      "11": "6... dxc6 — Capture on c6 with the d-pawn.",
-      "12": "7. Qxd8+ — Capture on d8 with the queen with check.",
-      "13": "7... Bxd8 — Capture on d8 with the bishop.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. f3 — Push the pawn to f3 to support your pawn structure."
+      "14": "8. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "15": "8. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -807,7 +616,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nf6 6. Nc3 Bb4 7. Nxc6 bxc6 8. O-O",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "8. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk2r/p1pp1pp1/2p2n1p/8/1bB1P3/2N5/PPP2PPP/R1BQ1RK1 b kq - 1 8",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -824,7 +633,8 @@ export const pianissimoLines = [
       "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "12": "7. Nxc6 — Capture on c6 with the knight.",
       "13": "7... bxc6 — Capture on c6 with the b-pawn.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks."
+      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "15": "8. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -837,7 +647,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Nf6 5. d5 Ne7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 Nf6 5. d5 Ne7 6. Bd3",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "6. Bd3 places the bishop on an active diagonal from d3. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/ppp1nppp/3p1n2/3Pp3/4P3/3B1N2/PPP2PPP/RNBQK2R b KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -850,7 +660,8 @@ export const pianissimoLines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. d5 — Advance the pawn to d5 to contest central space.",
       "9": "5... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
-      "10": "6. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
+      "10": "6. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
+      "11": "6. Bd3 places the bishop on an active diagonal from d3. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -863,7 +674,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. e5 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. e5 Bc5 6. O-O",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk1nr/pppp2pp/2n5/2b1Pp2/2Bp4/5N2/PPP2PPP/RNBQ1RK1 b kq - 2 6",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -876,39 +687,8 @@ export const pianissimoLines = [
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Bc5 — Place the bishop on c5 to consolidate the repertoire position.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "italian-pianissimo-30",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 5. Nxd4 Be7 6. Nxc6 Line (30)",
-    "shortName": "5. Nxd4 Be7 6. Nxc6 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 exd4 5. Nxd4 Be7",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 d6 4. d4 exd4 5. Nxd4 Be7 6. Nxc6 bxc6 7. e5 d5 8. Bd3 Be6 9. O-O",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-    "previewFEN": "r2qk1nr/p1p1bppp/2p1b3/3pP3/8/3B4/PPP2PPP/RNBQ1RK1 b kq - 3 9",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — We now develop quickly while attacking the e5 pawn, which is also the most popular and natural choice.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
-      "5": "3... d6 — Push the pawn to d6 to support your pawn structure.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Nxd4 — Capture on d4 with the knight.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. Nxc6 — Trade knights to saddle Black with doubled, isolated pawns on the c-file.",
-      "11": "6... bxc6 — Capture on c6 with the b-pawn.",
-      "12": "7. e5 — A sharp temporary pawn sacrifice that stops Black from developing smoothly with ...Nf6.",
-      "13": "7... d5 — Advance the pawn to d5 to contest central space.",
-      "14": "8. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "15": "8... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks."
+      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "11": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -921,7 +701,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 fxe4 5. Nxe5 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 fxe4 5. Nxe5 d5 6. Bb5 Qd6 7. c4",
-    "fullAnnotation": "We continue development, with short castling prepared at any time. At the same time, aiming at the f7 pawn, which will play a very important role in some variations.",
+    "fullAnnotation": "7. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kbnr/ppp3pp/2nq4/1B1pN3/2PPp3/8/PP3PPP/RNBQK2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -936,7 +716,8 @@ export const pianissimoLines = [
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "11": "6... Qd6 — Place the queen on d6 to consolidate the repertoire position.",
-      "12": "7. c4 — Advance the pawn to c4 to contest central space."
+      "12": "7. c4 — Advance the pawn to c4 to contest central space.",
+      "13": "7. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1031,42 +812,6 @@ export const pianissimoLines = [
     }
   },
   {
-    "id": "italian-pianissimo-35",
-    "courseId": "italian-game",
-    "subCourseId": "italian-pianissimo",
-    "side": "white",
-    "name": "Italian Sidelines – 4. d4 Nf6 5. Nxe5 Line (35)",
-    "shortName": "4. d4 Nf6 5. Nxe5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 Nf6 5. Nxe5 Nxe5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 Nf6 5. Nxe5 Nxe5 6. dxe5 Nxe4 7. Bxf7+ Kxf7 8. Qd5+ Ke8 9. Qxe4 Qe7 10. Nc3 d6 11. Nd5",
-    "fullAnnotation": "Most of the time black puts their knight out to defend their pawn - which brings us to the italian game. We'll have our opponent saying mama mia in no time. First, let's bring our bishop to c4. This targets the f7 pawn: the weakest pawn in black's position.",
-    "previewFEN": "r1b1kb1r/ppp1q1p1/3p3p/3NP3/4Q3/8/PPP2PPP/R1B1K2R b KQ - 1 11",
-    "annotations": {
-      "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Nf3 — When Black responds pawn to e5, now we can go knight to f3, attacking Black's pawn. You've probably done this a million times before.",
-      "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "4": "3. Bc4 — Most of the time black puts their knight out to defend their pawn - which brings us to the italian game. We'll have our opponent saying mama mia in no time. First, let's bring our bishop to c4. This targets the f7 pawn: the weakest pawn in black's position.",
-      "5": "3... h6 — Push the pawn to h6 to support your pawn structure.",
-      "6": "4. d4 — From here, let's play pawn to d4",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxe5 — Capture on e5 with the knight.",
-      "9": "5... Nxe5 — Capture on e5 with the knight.",
-      "10": "6. dxe5 — Capture on e5 with the d-pawn.",
-      "11": "6... Nxe4 — Capture on e4 with the knight.",
-      "12": "7. Bxf7+ — Capture on f7 with the bishop with check.",
-      "13": "7... Kxf7 — Capture on f7 with the king.",
-      "14": "8. Qd5+ — Play queen to d5 with check, seizing the initiative.",
-      "15": "8... Ke8 — Develop the king to e8, improving piece coordination.",
-      "16": "9. Qxe4 — Capture on e4 with the queen.",
-      "17": "9... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "19": "10... d6 — Push the pawn to d6 to support your pawn structure.",
-      "20": "11. Nd5 — Place the knight on d5 to consolidate the repertoire position."
-    }
-  },
-  {
     "id": "italian-pianissimo-36",
     "courseId": "italian-game",
     "subCourseId": "italian-pianissimo",
@@ -1076,7 +821,7 @@ export const pianissimoLines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 f6 5. Nh4 Nxd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 f6 5. Nh4 Nxd4 6. Qh5+ Ke7 7. Qf7+ Kd6 8. Qd5+ Ke7 9. Ng6+",
-    "fullAnnotation": "Most of the time black puts their knight out to defend their pawn - which brings us to the italian game. We'll have our opponent saying mama mia in no time. First, let's bring our bishop to c4. This targets the f7 pawn: the weakest pawn in black's position.",
+    "fullAnnotation": "9. Ng6+ lands a devastating knight fork against Black's king on e7 and rook on h8 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1bq1bnr/ppppk1p1/5pNp/3Qp3/2BnP3/8/PPP2PPP/RNB1K2R b KQ - 7 9",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -1095,7 +840,8 @@ export const pianissimoLines = [
       "13": "7... Kd6 — Develop the king to d6, improving piece coordination.",
       "14": "8. Qd5+ — Play queen to d5 with check, seizing the initiative.",
       "15": "8... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "16": "9. Ng6+ — Play knight to g6 with check, seizing the initiative."
+      "16": "9. Ng6+ — Play knight to g6 with check, seizing the initiative.",
+      "17": "9. Ng6+ lands a devastating knight fork against Black's king on e7 and rook on h8 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1108,7 +854,7 @@ export const pianissimoLines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 exd4 5. Nxd4 Nxd4 6. Qxd4 b6 7. Qd5 c6 8. Qxf7#",
-    "fullAnnotation": "Most of the time black puts their knight out to defend their pawn - which brings us to the italian game. We'll have our opponent saying mama mia in no time. First, let's bring our bishop to c4. This targets the f7 pawn: the weakest pawn in black's position.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 8. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the The Italian Game.",
     "previewFEN": "r1bqkbnr/p2p1Qp1/1pp4p/8/2B1P3/8/PPP2PPP/RNB1K2R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -1125,7 +871,8 @@ export const pianissimoLines = [
       "11": "6... b6 — Push the pawn to b6 to support your pawn structure.",
       "12": "7. Qd5 — Develop the queen to d5, improving piece coordination.",
       "13": "7... c6 — Push the pawn to c6 to support your pawn structure.",
-      "14": "8. Qxf7# — Deliver checkmate on f7!"
+      "14": "8. Qxf7# — Deliver checkmate on f7!",
+      "15": "Exploiting Black's unguarded king on e8, 8. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the The Italian Game."
     }
   },
   {
@@ -1138,7 +885,7 @@ export const pianissimoLines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 f6 5. Nh4 exd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 h6 4. d4 f6 5. Nh4 exd4 6. Qh5+ Ke7 7. Nf5#",
-    "fullAnnotation": "Most of the time black puts their knight out to defend their pawn - which brings us to the italian game. We'll have our opponent saying mama mia in no time. First, let's bring our bishop to c4. This targets the f7 pawn: the weakest pawn in black's position.",
+    "fullAnnotation": "After Black's king was forced to e7 (6... Ke7), 7. Nf5# delivers checkmate with the knight on f5. Always look for forcing king-hunt finishes whenever Black neglects king safety in the The Italian Game.",
     "previewFEN": "r1bq1bnr/ppppk1p1/2n2p1p/5N1Q/2BpP3/8/PPP2PPP/RNB1K2R b KQ - 3 7",
     "annotations": {
       "0": "1. e4 — Hello everyone! Welcome to our course. I'm Wei Yi, a chess Grandmaster from China. In this course, we'll learn together how to deal with 1.e4 e5. Our choice is the Italian Game — a classic yet constantly evolving opening. Here's our strategy: We'll start with 1.e4 e5 2.Nf3 Nc6 3.Bc4. After that, against some sidelines, we'll choose the most orthodox approach to crush them, while against main lines such as 3...Bc5 or 3...Nf6, we'll surprise our opponents with some interesting yet highly challenging side variations, catching them off guard. I'll do my best to help everyone understand the idea and importance behind each move, as well as the main plans and resources for both sides throughout the entire variation. Now, it's time to start our course!",
@@ -1153,7 +900,8 @@ export const pianissimoLines = [
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
       "10": "6. Qh5+ — Play queen to h5 with check, seizing the initiative.",
       "11": "6... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "12": "7. Nf5# — Deliver checkmate on f5!"
+      "12": "7. Nf5# — Deliver checkmate on f5!",
+      "13": "After Black's king was forced to e7 (6... Ke7), 7. Nf5# delivers checkmate with the knight on f5. Always look for forcing king-hunt finishes whenever Black neglects king safety in the The Italian Game."
     }
   }
 ];

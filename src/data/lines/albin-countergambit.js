@@ -70,171 +70,6 @@ export const albinCountergambitSub1Lines = [
     }
   },
   {
-    "id": "albin-countergambit-3-nc3-03",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 12...Bxe2 13. Rxe1 Bd3 Line (3)",
-    "shortName": "12...Bxe2 13. Rxe1 Bd3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nge2 Ne1+ 12. Kg3 Bxe2 13. Rxe1 Bd3",
-    "fullAnnotation": "We're up 5.1 on the eval bar",
-    "previewFEN": "3rkbnr/ppp2ppp/8/8/8/2NbP1K1/PP3PPP/1RB1R3 w k - 1 14",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Nb4 — This is white's most common move and it just LOST them the game. They were trying to defend their c4 pawn, but they missed our even bigger threat: knight to b4, threatening a fork on c2.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — It just gets worse and worse... White moved their rook out of the way, but its the king we care about. Knight to c2 check.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Aaaand with the king blocking his own bishop, now we can play bishop to c4 check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Bxf1 — Why not take a free bishop? Bishop captures on f1.",
-      "20": "11. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "21": "11... Ne1+ — From here, let's play knight to e1",
-      "22": "12. Kg3 — Develop the king to g3, improving piece coordination.",
-      "23": "12... Bxe2 — Now let's play bishop captures the knight on e2",
-      "24": "13. Rxe1 — Capture on e1 with the rook.",
-      "25": "13... Bd3 — From here, let's play bishop to d3",
-      "26": "We're up 5.1 on the eval bar"
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-04",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 13...Nd3 14. Bd2 Nf6 Line (4)",
-    "shortName": "13...Nd3 14. Bd2 Nf6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nge2 Ne1+ 12. Kg3 Bxe2 13. Nxe2 Nd3 14. Bd2 Nf6 15. Bc3 Ne4+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rkb1r/ppp2ppp/8/8/4n3/2BnP1K1/PP2NPPP/1R5R w k - 5 16",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Nb4 — This is white's most common move and it just LOST them the game. They were trying to defend their c4 pawn, but they missed our even bigger threat: knight to b4, threatening a fork on c2.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — It just gets worse and worse... White moved their rook out of the way, but its the king we care about. Knight to c2 check.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Aaaand with the king blocking his own bishop, now we can play bishop to c4 check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Bxf1 — Why not take a free bishop? Bishop captures on f1.",
-      "20": "11. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "21": "11... Ne1+ — From here, let's play knight to e1",
-      "22": "12. Kg3 — Develop the king to g3, improving piece coordination.",
-      "23": "12... Bxe2 — Now let's play bishop captures the knight on e2",
-      "24": "13. Nxe2 — Capture on e2 with the knight.",
-      "25": "13... Nd3 — Develop the knight to d3, improving piece coordination.",
-      "26": "14. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "27": "14... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "28": "15. Bc3 — Place the bishop on c3 to consolidate the repertoire position.",
-      "29": "15... Ne4+ — Play knight to e4 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-05",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 5...d4 6. Nb5 a6 Line (5)",
-    "shortName": "5...d4 6. Nb5 a6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4 6. Nb5 a6 7. Na3 Nf6 8. Nf3 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 Ne4 11. Qd3 Bf5",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "r2qk2r/1pp2ppp/p1n5/5b2/2Ppn3/N2Q1N2/PP2PPPP/R3KB1R w KQkq - 3 12",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qd1 — Develop the queen to d1, improving piece coordination.",
-      "9": "5... d4 — Advance the pawn to d4 to contest central space.",
-      "10": "6. Nb5 — Develop the knight to b5, improving piece coordination.",
-      "11": "6... a6 — Push the pawn to a6 to support your pawn structure.",
-      "12": "7. Na3 — Develop the knight to a3, improving piece coordination.",
-      "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "16": "9. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "17": "9... Bxd2+ — Capture on d2 with the bishop with check.",
-      "18": "10. Qxd2 — Capture on d2 with the queen.",
-      "19": "10... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "20": "11. Qd3 — Place the queen on d3 to consolidate the repertoire position.",
-      "21": "11... Bf5 — Place the bishop on f5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-06",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 10...Nd4+ 11. Kg3 Bxf1 Line (6)",
-    "shortName": "10...Nd4+ 11. Kg3 Bxf1 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e4 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Nd4+ 11. Kg3 Bxf1 12. Bg5 f6 13. Be3 Bc4",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rkbnr/ppp3pp/5p2/8/2bnP3/2N1B1K1/PP3PPP/1R4NR w k - 2 14",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e4 — Advance the pawn to e4 to contest central space.",
-      "13": "7... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — Play knight to c2 with check, seizing the initiative.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Capture on c4 with the bishop with check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Nd4+ — Play knight to d4 with check, seizing the initiative.",
-      "20": "11. Kg3 — Develop the king to g3, improving piece coordination.",
-      "21": "11... Bxf1 — Capture on f1 with the bishop.",
-      "22": "12. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "23": "12... f6 — Push the pawn to f6 to support your pawn structure.",
-      "24": "13. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "25": "13... Bc4 — Place the bishop on c4 to consolidate the repertoire position."
-    }
-  },
-  {
     "id": "albin-countergambit-3-nc3-07",
     "courseId": "albin-countergambit",
     "subCourseId": "albin-countergambit-3-nc3",
@@ -244,7 +79,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. b3 Nb4 8. Bd2 Nc2+ 9. Kd1 Nxa1 10. Kc1 Ba3+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Nc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 10... Ba3+. Consolidate around a3 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "3rk1nr/ppp2ppp/4b3/8/2P5/bPN5/P2BPPPP/n1K2BNR w k - 2 11",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -266,7 +101,8 @@ export const albinCountergambitSub1Lines = [
       "16": "9. Kd1 — Develop the king to d1, improving piece coordination.",
       "17": "9... Nxa1 — Capture on a1 with the knight.",
       "18": "10. Kc1 — Place the king on c1 to consolidate the repertoire position.",
-      "19": "10... Ba3+ — Play bishop to a3 with check, seizing the initiative."
+      "19": "10... Ba3+ — Play bishop to a3 with check, seizing the initiative.",
+      "20": "8... Nc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 10... Ba3+. Consolidate around a3 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -279,7 +115,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Ke2 Bxc4+ 9. Kf3 Bxf1 10. Nh3 Ba6 11. a3 Nd3",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "6... Rxd8 won White's queen on d8, leaving Black up a full bishop. With White's king stranded without castling on f3, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "3rkbnr/ppp2ppp/b7/8/8/P1NnPK1N/1P3PPP/R1B4R w k - 1 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -303,50 +139,8 @@ export const albinCountergambitSub1Lines = [
       "18": "10. Nh3 — Develop the knight to h3, improving piece coordination.",
       "19": "10... Ba6 — Develop the bishop to a6, improving piece coordination.",
       "20": "11. a3 — Push the pawn to a3 to support your pawn structure.",
-      "21": "11... Nd3 — Place the knight on d3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-09",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 11...Ba6 12. a3 Nf6 Line (9)",
-    "shortName": "11...Ba6 12. a3 Nf6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nh3 Ba6 12. a3 Nf6 13. b4 Rd3 14. Bb2 Nd4+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "4kb1r/ppp2ppp/b4n2/8/1P1n4/P1NrPK1N/1B3PPP/1R5R w k - 3 15",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Nb4 — This is white's most common move and it just LOST them the game. They were trying to defend their c4 pawn, but they missed our even bigger threat: knight to b4, threatening a fork on c2.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — It just gets worse and worse... White moved their rook out of the way, but its the king we care about. Knight to c2 check.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Aaaand with the king blocking his own bishop, now we can play bishop to c4 check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Bxf1 — Why not take a free bishop? Bishop captures on f1.",
-      "20": "11. Nh3 — Develop the knight to h3, improving piece coordination.",
-      "21": "11... Ba6 — From here, let's play bishop to a6",
-      "22": "12. a3 — Push the pawn to a3 to support your pawn structure.",
-      "23": "12... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "24": "13. b4 — Push the pawn to b4 to support your pawn structure.",
-      "25": "13... Rd3 — Develop the rook to d3, improving piece coordination.",
-      "26": "14. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
-      "27": "14... Nd4+ — Play knight to d4 with check, seizing the initiative."
+      "21": "11... Nd3 — Place the knight on d3 to consolidate the repertoire position.",
+      "22": "6... Rxd8 won White's queen on d8, leaving Black up a full bishop. With White's king stranded without castling on f3, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -359,7 +153,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. Nf3 Nb4 8. Rb1 Nc2#",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "Exploiting White's unguarded king on e1, 8... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit.",
     "previewFEN": "3rkbnr/ppp2ppp/4b3/8/2P5/2N2N2/PPn1PPPP/1RB1KB1R w Kk - 4 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -377,7 +171,8 @@ export const albinCountergambitSub1Lines = [
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... Nb4 — Develop the knight to b4, improving piece coordination.",
       "14": "8. Rb1 — Place the rook on b1 to consolidate the repertoire position.",
-      "15": "8... Nc2# — Deliver checkmate on c2!"
+      "15": "8... Nc2# — Deliver checkmate on c2!",
+      "16": "Exploiting White's unguarded king on e1, 8... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit."
     }
   },
   {
@@ -390,7 +185,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4 6. Ne4 Qe7 7. Ng3 Nf6",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "7... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/ppp1qppp/2n2n2/8/2Pp4/6N1/PP2PPPP/R1BQKBNR w KQkq - 4 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -406,7 +201,8 @@ export const albinCountergambitSub1Lines = [
       "10": "6. Ne4 — Develop the knight to e4, improving piece coordination.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Ng3 — Place the knight on g3 to consolidate the repertoire position.",
-      "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "14": "7... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -419,7 +215,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. b3 Nb4 8. Rb1 Nc2#",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "Exploiting White's unguarded king on e1, 8... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit.",
     "previewFEN": "3rkbnr/ppp2ppp/4b3/8/2P5/1PN5/P1n1PPPP/1RB1KBNR w Kk - 3 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -437,52 +233,8 @@ export const albinCountergambitSub1Lines = [
       "12": "7. b3 — Push the pawn to b3 to support your pawn structure.",
       "13": "7... Nb4 — Develop the knight to b4, improving piece coordination.",
       "14": "8. Rb1 — Place the rook on b1 to consolidate the repertoire position.",
-      "15": "8... Nc2# — Deliver checkmate on c2!"
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-13",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 13...Nc6 14. b4 Ne5+ Line (13)",
-    "shortName": "13...Nc6 14. b4 Ne5+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nh3 Ba6 12. Nf4 Nb4 13. a3 Nc6 14. b4 Ne5+ 15. Kg3 Bc4",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rkbnr/ppp2ppp/8/4n3/1Pb2N2/P1N1P1K1/5PPP/1RB4R w k - 3 16",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Nb4 — This is white's most common move and it just LOST them the game. They were trying to defend their c4 pawn, but they missed our even bigger threat: knight to b4, threatening a fork on c2.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — It just gets worse and worse... White moved their rook out of the way, but its the king we care about. Knight to c2 check.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Aaaand with the king blocking his own bishop, now we can play bishop to c4 check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Bxf1 — Why not take a free bishop? Bishop captures on f1.",
-      "20": "11. Nh3 — Develop the knight to h3, improving piece coordination.",
-      "21": "11... Ba6 — From here, let's play bishop to a6",
-      "22": "12. Nf4 — Develop the knight to f4, improving piece coordination.",
-      "23": "12... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "24": "13. a3 — Push the pawn to a3 to support your pawn structure.",
-      "25": "13... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "26": "14. b4 — Push the pawn to b4 to support your pawn structure.",
-      "27": "14... Ne5+ — Play knight to e5 with check, seizing the initiative.",
-      "28": "15. Kg3 — Place the king on g3 to consolidate the repertoire position.",
-      "29": "15... Bc4 — Place the bishop on c4 to consolidate the repertoire position."
+      "15": "8... Nc2# — Deliver checkmate on c2!",
+      "16": "Exploiting White's unguarded king on e1, 8... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit."
     }
   },
   {
@@ -495,7 +247,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. Nb5 Bb4+ 8. Nc3 Nd4",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Nd4 develops the knight flexibly to d4 eyeing key central squares, backed by a lead in development (3 vs 1 active minor pieces) and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "3rk1nr/ppp2ppp/4b3/8/1bPn4/2N5/PP2PPPP/R1B1KBNR w KQk - 4 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -513,7 +265,8 @@ export const albinCountergambitSub1Lines = [
       "12": "7. Nb5 — Develop the knight to b5, improving piece coordination.",
       "13": "7... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "14": "8. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "15": "8... Nd4 — Place the knight on d4 to consolidate the repertoire position."
+      "15": "8... Nd4 — Place the knight on d4 to consolidate the repertoire position.",
+      "16": "8... Nd4 develops the knight flexibly to d4 eyeing key central squares, backed by a lead in development (3 vs 1 active minor pieces) and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -526,7 +279,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Ke2 Bxc4+ 9. Kf3 Bxf1 10. a3 Nc2 11. Rb1 Ne1+ 12. Kg3 Bxg2",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "6... Rxd8 won White's queen on d8, leaving Black up a clean bishop and pawns. With White's king stranded without castling on g3, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "3rkbnr/ppp2ppp/8/8/8/P1N1P1K1/1P3PbP/1RB1n1NR w k - 0 13",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -552,42 +305,8 @@ export const albinCountergambitSub1Lines = [
       "20": "11. Rb1 — Develop the rook to b1, improving piece coordination.",
       "21": "11... Ne1+ — Play knight to e1 with check, seizing the initiative.",
       "22": "12. Kg3 — Place the king on g3 to consolidate the repertoire position.",
-      "23": "12... Bxg2 — Capture on g2 with the bishop."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-16",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 6...Rxd8 7. Bd2 Bxc4 Line (16)",
-    "shortName": "6...Rxd8 7. Bd2 Bxc4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. Bd2 Bxc4 8. O-O-O Nb4 9. a3 Na2+ 10. Nxa2 Bxa2",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rkbnr/ppp2ppp/8/8/8/P7/bP1BPPPP/2KR1BNR w k - 0 11",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "13": "7... Bxc4 — Capture on c4 with the bishop.",
-      "14": "8. O-O-O — Castle queenside to activate the rook along the central file.",
-      "15": "8... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "16": "9. a3 — Push the pawn to a3 to support your pawn structure.",
-      "17": "9... Na2+ — Play knight to a2 with check, seizing the initiative.",
-      "18": "10. Nxa2 — Capture on a2 with the knight.",
-      "19": "10... Bxa2 — Capture on a2 with the bishop."
+      "23": "12... Bxg2 — Capture on g2 with the bishop.",
+      "24": "6... Rxd8 won White's queen on d8, leaving Black up a clean bishop and pawns. With White's king stranded without castling on g3, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -600,7 +319,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. a3 Nd4 8. Rb1 Nc2#",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "Exploiting White's unguarded king on e1, 8... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit.",
     "previewFEN": "3rkbnr/ppp2ppp/4b3/8/2P5/P1N5/1Pn1PPPP/1RB1KBNR w Kk - 3 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -618,7 +337,8 @@ export const albinCountergambitSub1Lines = [
       "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
       "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
       "14": "8. Rb1 — Place the rook on b1 to consolidate the repertoire position.",
-      "15": "8... Nc2# — Deliver checkmate on c2!"
+      "15": "8... Nc2# — Deliver checkmate on c2!",
+      "16": "Exploiting White's unguarded king on e1, 8... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit."
     }
   },
   {
@@ -631,7 +351,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e4 Nb4 8. Ke2 Bxc4+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Bxc4+ seizes the initiative as White's king lost castling on e2 (8. Ke2). Swing your rooks along the open d-file and prevent White from castling or untangling.",
     "previewFEN": "3rkbnr/ppp2ppp/8/8/1nb1P3/2N5/PP2KPPP/R1B2BNR w k - 0 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -649,7 +369,8 @@ export const albinCountergambitSub1Lines = [
       "12": "7. e4 — Advance the pawn to e4 to contest central space.",
       "13": "7... Nb4 — Develop the knight to b4, improving piece coordination.",
       "14": "8. Ke2 — Place the king on e2 to consolidate the repertoire position.",
-      "15": "8... Bxc4+ — Capture on c4 with the bishop with check."
+      "15": "8... Bxc4+ — Capture on c4 with the bishop with check.",
+      "16": "8... Bxc4+ seizes the initiative as White's king lost castling on e2 (8. Ke2). Swing your rooks along the open d-file and prevent White from castling or untangling."
     }
   },
   {
@@ -662,7 +383,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. Nf3 Nb4 8. e3 Nc2+ 9. Ke2 Bxc4#",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "After White's king was forced to e2 (9. Ke2), 9... Bxc4# delivers checkmate with the bishop on c4. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit.",
     "previewFEN": "3rkbnr/ppp2ppp/8/8/2b5/2N1PN2/PPn1KPPP/R1B2B1R w k - 0 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -682,7 +403,8 @@ export const albinCountergambitSub1Lines = [
       "14": "8. e3 — Push the pawn to e3 to support your pawn structure.",
       "15": "8... Nc2+ — Play knight to c2 with check, seizing the initiative.",
       "16": "9. Ke2 — Place the king on e2 to consolidate the repertoire position.",
-      "17": "9... Bxc4# — Deliver checkmate on c4!"
+      "17": "9... Bxc4# — Deliver checkmate on c4!",
+      "18": "After White's king was forced to e2 (9. Ke2), 9... Bxc4# delivers checkmate with the bishop on c4. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit."
     }
   },
   {
@@ -695,7 +417,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4 6. Ne4 Qe7 7. Qc2 Nb4",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "7... Nb4 puts immediate pressure on White's queen on c2, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/ppp1qppp/8/8/1nPpN3/8/PPQ1PPPP/R1B1KBNR w KQkq - 4 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -711,7 +433,8 @@ export const albinCountergambitSub1Lines = [
       "10": "6. Ne4 — Develop the knight to e4, improving piece coordination.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qc2 — Place the queen on c2 to consolidate the repertoire position.",
-      "13": "7... Nb4 — Place the knight on b4 to consolidate the repertoire position."
+      "13": "7... Nb4 — Place the knight on b4 to consolidate the repertoire position.",
+      "14": "7... Nb4 puts immediate pressure on White's queen on c2, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -724,7 +447,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 d4 6. Ne4 Qe7 7. Nd2 Nb4",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "7... Nb4 develops the knight flexibly to b4 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kbnr/ppp1qppp/8/8/1nPp4/8/PP1NPPPP/R1BQKBNR w KQkq - 4 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -740,7 +463,8 @@ export const albinCountergambitSub1Lines = [
       "10": "6. Ne4 — Develop the knight to e4, improving piece coordination.",
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "13": "7... Nb4 — Place the knight on b4 to consolidate the repertoire position."
+      "13": "7... Nb4 — Place the knight on b4 to consolidate the repertoire position.",
+      "14": "7... Nb4 develops the knight flexibly to b4 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -753,7 +477,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e4 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Nd4+ 11. Ke3 Bxf1 12. Nf3 Bxg2",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "12... Bxg2 lands a devastating bishop fork against White's rook on h1 and knight on f3 to emerge up a clean bishop and pawns. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "3rkbnr/ppp2ppp/8/8/3nP3/2N1KN2/PP3PbP/1RB4R w k - 0 13",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -779,7 +503,8 @@ export const albinCountergambitSub1Lines = [
       "20": "11. Ke3 — Develop the king to e3, improving piece coordination.",
       "21": "11... Bxf1 — Capture on f1 with the bishop.",
       "22": "12. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "23": "12... Bxg2 — Capture on g2 with the bishop."
+      "23": "12... Bxg2 — Capture on g2 with the bishop.",
+      "24": "12... Bxg2 lands a devastating bishop fork against White's rook on h1 and knight on f3 to emerge up a clean bishop and pawns. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -792,7 +517,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Ke2 Bxc4+ 9. Ke1 Nc2#",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "After White's king was forced to e2 (8. Ke2), 9... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit.",
     "previewFEN": "3rkbnr/ppp2ppp/8/8/2b5/2N1P3/PPn2PPP/R1B1KBNR w k - 2 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -812,7 +537,8 @@ export const albinCountergambitSub1Lines = [
       "14": "8. Ke2 — Develop the king to e2, improving piece coordination.",
       "15": "8... Bxc4+ — Capture on c4 with the bishop with check.",
       "16": "9. Ke1 — Place the king on e1 to consolidate the repertoire position.",
-      "17": "9... Nc2# — Deliver checkmate on c2!"
+      "17": "9... Nc2# — Deliver checkmate on c2!",
+      "18": "After White's king was forced to e2 (8. Ke2), 9... Nc2# delivers checkmate with the knight on c2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Albin Countergambit."
     }
   },
   {
@@ -825,7 +551,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nh3 Ba6 12. Ne4 b6",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "6... Rxd8 won White's queen on d8, leaving Black up a full bishop. With White's king stranded without castling on f3, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "3rkbnr/p1p2ppp/bp6/8/4N3/4PK1N/PPn2PPP/1RB4R w k - 0 13",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -851,50 +577,8 @@ export const albinCountergambitSub1Lines = [
       "20": "11. Nh3 — Develop the knight to h3, improving piece coordination.",
       "21": "11... Ba6 — From here, let's play bishop to a6",
       "22": "12. Ne4 — Place the knight on e4 to consolidate the repertoire position.",
-      "23": "12... b6 — Push the pawn to b6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-25",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 13...Nd3 14. Rd1 Nf6 Line (25)",
-    "shortName": "13...Nd3 14. Rd1 Nf6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nge2 Ne1+ 12. Kg3 Bxe2 13. Nxe2 Nd3 14. Rd1 Nf6",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rkb1r/ppp2ppp/5n2/8/8/3nP1K1/PP2NPPP/1RBR4 w k - 3 15",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Nb4 — This is white's most common move and it just LOST them the game. They were trying to defend their c4 pawn, but they missed our even bigger threat: knight to b4, threatening a fork on c2.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — It just gets worse and worse... White moved their rook out of the way, but its the king we care about. Knight to c2 check.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Aaaand with the king blocking his own bishop, now we can play bishop to c4 check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Bxf1 — Why not take a free bishop? Bishop captures on f1.",
-      "20": "11. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "21": "11... Ne1+ — From here, let's play knight to e1",
-      "22": "12. Kg3 — Develop the king to g3, improving piece coordination.",
-      "23": "12... Bxe2 — Now let's play bishop captures the knight on e2",
-      "24": "13. Nxe2 — Capture on e2 with the knight.",
-      "25": "13... Nd3 — Develop the knight to d3, improving piece coordination.",
-      "26": "14. Rd1 — Place the rook on d1 to consolidate the repertoire position.",
-      "27": "14... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "23": "12... b6 — Push the pawn to b6 to support your pawn structure.",
+      "24": "6... Rxd8 won White's queen on d8, leaving Black up a full bishop. With White's king stranded without castling on f3, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -907,7 +591,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. a3 Nd4 8. Nd5 Nc2+ 9. Kd2 Nxa1 10. Kc3 Bxd5",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Nc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 10... Bxd5. With White's king stranded without castling on c3, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "3rkbnr/ppp2ppp/8/3b4/2P5/P1K5/1P2PPPP/n1B2BNR w k - 0 11",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -929,7 +613,8 @@ export const albinCountergambitSub1Lines = [
       "16": "9. Kd2 — Develop the king to d2, improving piece coordination.",
       "17": "9... Nxa1 — Capture on a1 with the knight.",
       "18": "10. Kc3 — Place the king on c3 to consolidate the repertoire position.",
-      "19": "10... Bxd5 — Capture on d5 with the bishop."
+      "19": "10... Bxd5 — Capture on d5 with the bishop.",
+      "20": "8... Nc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 10... Bxd5. With White's king stranded without castling on c3, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -942,7 +627,7 @@ export const albinCountergambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
     "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. a3 Nd4 8. e3 Nc2+ 9. Ke2 Nxa1",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Nc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 9... Nxa1. With White's king stranded without castling on e2, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "3rkbnr/ppp2ppp/4b3/8/2P5/P1N1P3/1P2KPPP/n1B2BNR w k - 0 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -962,91 +647,8 @@ export const albinCountergambitSub1Lines = [
       "14": "8. e3 — Push the pawn to e3 to support your pawn structure.",
       "15": "8... Nc2+ — Play knight to c2 with check, seizing the initiative.",
       "16": "9. Ke2 — Place the king on e2 to consolidate the repertoire position.",
-      "17": "9... Nxa1 — Capture on a1 with the knight."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-28",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 11...Ba6 12. b4 b6 Line (28)",
-    "shortName": "11...Ba6 12. b4 b6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nh3 Ba6 12. b4 b6 13. b5 Bb7+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rkbnr/pbp2ppp/1p6/1P6/8/2N1PK1N/P1n2PPP/1RB4R w k - 1 14",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Nb4 — This is white's most common move and it just LOST them the game. They were trying to defend their c4 pawn, but they missed our even bigger threat: knight to b4, threatening a fork on c2.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — It just gets worse and worse... White moved their rook out of the way, but its the king we care about. Knight to c2 check.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Aaaand with the king blocking his own bishop, now we can play bishop to c4 check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Bxf1 — Why not take a free bishop? Bishop captures on f1.",
-      "20": "11. Nh3 — Develop the knight to h3, improving piece coordination.",
-      "21": "11... Ba6 — From here, let's play bishop to a6",
-      "22": "12. b4 — Push the pawn to b4 to support your pawn structure.",
-      "23": "12... b6 — Push the pawn to b6 to support your pawn structure.",
-      "24": "13. b5 — Push the pawn to b5 to support your pawn structure.",
-      "25": "13... Bb7+ — Play bishop to b7 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-nc3-29",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-nc3",
-    "side": "black",
-    "name": "Albin Countergambit (3. Nc3) – 13...Nc6 14. Ncd5 Ne5+ Line (29)",
-    "shortName": "13...Nc6 14. Ncd5 Ne5+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6",
-    "pgn": "1. d4 d5 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qxd5 Be6 6. Qxd8+ Rxd8 7. e3 Nb4 8. Rb1 Nc2+ 9. Ke2 Bxc4+ 10. Kf3 Bxf1 11. Nh3 Ba6 12. Nf4 Nb4 13. a3 Nc6 14. Ncd5 Ne5+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rkbnr/ppp2ppp/b7/3Nn3/5N2/P3PK2/1P3PPP/1RB4R w k - 3 15",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... exd4 — OK if white doesn't take us, we take white. Pawn takes on d4.",
-      "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — There are 3 attackers on the d5 pawn - we really have no way to defend it. So instead, lets focus on development. Knight to c6.",
-      "8": "5. Qxd5 — Capture on d5 with the queen.",
-      "9": "5... Be6 — DON'T trade queens here. Instead, keep on developing. Bishop to e6, hitting the queen and giving us a tempo.",
-      "10": "6. Qxd8+ — Capture on d8 with the queen with check.",
-      "11": "6... Rxd8 — Rook takes back on d8, of course. For the price of 1 pawn, we have developed our knight, bishop, and rook - not a bad deal.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Nb4 — This is white's most common move and it just LOST them the game. They were trying to defend their c4 pawn, but they missed our even bigger threat: knight to b4, threatening a fork on c2.",
-      "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
-      "15": "8... Nc2+ — It just gets worse and worse... White moved their rook out of the way, but its the king we care about. Knight to c2 check.",
-      "16": "9. Ke2 — Develop the king to e2, improving piece coordination.",
-      "17": "9... Bxc4+ — Aaaand with the king blocking his own bishop, now we can play bishop to c4 check.",
-      "18": "10. Kf3 — Develop the king to f3, improving piece coordination.",
-      "19": "10... Bxf1 — Why not take a free bishop? Bishop captures on f1.",
-      "20": "11. Nh3 — Develop the knight to h3, improving piece coordination.",
-      "21": "11... Ba6 — From here, let's play bishop to a6",
-      "22": "12. Nf4 — Develop the knight to f4, improving piece coordination.",
-      "23": "12... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "24": "13. a3 — Push the pawn to a3 to support your pawn structure.",
-      "25": "13... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "26": "14. Ncd5 — Place the knight on d5 to consolidate the repertoire position.",
-      "27": "14... Ne5+ — Play knight to e5 with check, seizing the initiative."
+      "17": "9... Nxa1 — Capture on a1 with the knight.",
+      "18": "8... Nc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 9... Nxa1. With White's king stranded without castling on e2, activate your rooks on the d-file and simplify into a won endgame."
     }
   }
 ];
@@ -1062,7 +664,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Kxf2 Qxd1",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "7... Qxd1 lands a devastating queen fork against White's bishop on f1 and knight on b1 to emerge up 6 points of material. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnb1k1nr/ppp2ppp/8/4P3/1BP5/8/PP3KPP/RN1q1BNR w kq - 0 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1078,49 +680,8 @@ export const albinCountergambitSub2Lines = [
       "10": "6. Bxb4 — Capture on b4 with the bishop.",
       "11": "6... exf2+ — We're a bishop down. We have no pieces developed. We have a weak pawn. How are we going to win this? Well, we're going to steal the queen. Right now, we can't take the queen because the king defends her. Let's force the king out of the way with pawn takes f2 with check.",
       "12": "7. Kxf2 — Capture on f2 with the king.",
-      "13": "7... Qxd1 — The king took his eyes off the queen. Now she's ours. Queen takes queen on d1."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-02",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – F2 Spear",
-    "shortName": "F2 Spear",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. Bxb4 exf2+ 8. Ke2 Qxd1+ 9. Kxd1 Nxb4 10. Nc3 Bg4 11. Be2 O-O-O+ 12. Kc1 Bxf3 13. Bxf3 Nh6",
-    "fullAnnotation": "We're up 3.3 on the eval bar",
-    "previewFEN": "2kr3r/ppp2ppp/7n/4P3/1nP5/2N2B2/PP3pPP/R1K4R w - - 1 14",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — White added an attacker on our d4 pawn. We can add a defender with knight to c6.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Bb4+ — Black didn't stop our main threat bishop to b4 check, so now we play bishop to b4 check.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... dxe3 — DON'T trade bishops here. Instead, play pawn captures pawn on e3. White will be forced to take back with the f-pawn which weakens their king.",
-      "12": "7. Bxb4 — Capture on b4 with the bishop.",
-      "13": "7... exf2+ — Don't capture back the bishop here. Instead, play pawn takes pawn on f2 with check. White cannot capture our pawn because then we will win their queen.",
-      "14": "8. Ke2 — Develop the king to e2, improving piece coordination.",
-      "15": "8... Qxd1+ — One more thing before taking our bishop back: let's trade queens. Queen takes queen on d1.",
-      "16": "9. Kxd1 — Capture on d1 with the king.",
-      "17": "9... Nxb4 — NOW we can win our bishop back. Knight takes bishop on b4.",
-      "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "19": "10... Bg4 — From here, let's play bishop to g4",
-      "20": "11. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "21": "11... O-O-O+ — Let's castle queenside.",
-      "22": "12. Kc1 — Develop the king to c1, improving piece coordination.",
-      "23": "12... Bxf3 — Now let's play bishop captures the knight on f3",
-      "24": "13. Bxf3 — Capture on f3 with the bishop.",
-      "25": "13... Nh6 — From here, let's play knight to h6",
-      "26": "We're up 3.3 on the eval bar"
+      "13": "7... Qxd1 — The king took his eyes off the queen. Now she's ours. Queen takes queen on d1.",
+      "14": "7... Qxd1 lands a devastating queen fork against White's bishop on f1 and knight on b1 to emerge up 6 points of material. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1133,7 +694,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ 8. Rxg1 Bg4+ 9. Kf2 Qxd1 10. c5 Qd4+ 11. Kg3 Qe3+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "11... Qe3+ lands a devastating queen fork against White's king on g3 and rook on g1 to emerge up a full queen. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rn2k1nr/ppp2ppp/8/2P1P3/1B4b1/4q1K1/PP4PP/RN3BR1 w kq - 3 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1157,77 +718,8 @@ export const albinCountergambitSub2Lines = [
       "18": "10. c5 — Advance the pawn to c5 to contest central space.",
       "19": "10... Qd4+ — Play queen to d4 with check, seizing the initiative.",
       "20": "11. Kg3 — Place the king on g3 to consolidate the repertoire position.",
-      "21": "11... Qe3+ — Play queen to e3 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-04",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – 7...Bxd2+ 8. Qxd2 Bg4 Line (4)",
-    "shortName": "7...Bxd2+ 8. Qxd2 Bg4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Qxd2 Bg4 9. Qxd8+ Rxd8 10. Nbd2 Nge7",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "3rk2r/ppp1nppp/2n5/4P3/2P3b1/4PN2/PP1N2PP/R3KB1R w KQk - 2 11",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — White added an attacker on our d4 pawn. We can add a defender with knight to c6.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Bb4+ — Black didn't stop our main threat bishop to b4 check, so now we play bishop to b4 check.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... dxe3 — DON'T trade bishops here. Instead, play pawn captures pawn on e3. White will be forced to take back with the f-pawn which weakens their king.",
-      "12": "7. fxe3 — Capture on e3 with the f-pawn.",
-      "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
-      "14": "8. Qxd2 — Capture on d2 with the queen.",
-      "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "16": "9. Qxd8+ — Capture on d8 with the queen with check.",
-      "17": "9... Rxd8 — Capture on d8 with the rook.",
-      "18": "10. Nbd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "19": "10... Nge7 — Place the knight on e7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-05",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – 7...Qe4 8. Nf3 Qxe3+ Line (5)",
-    "shortName": "7...Qe4 8. Nf3 Qxe3+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. fxe3 Qh4+ 7. g3 Qe4 8. Nf3 Qxe3+ 9. Be2 Bxd2+ 10. Nbxd2 Nc6",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "r1b1k1nr/ppp2ppp/2n5/4P3/2P5/4qNP1/PP1NB2P/R2QK2R w KQkq - 1 11",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... Bb4+ — White is trying to trade off our central pawn so they can continue developing. Before we trade pawns, though, let's play a check: bishop to b4.",
-      "8": "5. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "9": "5... dxe3 — Our bishop is hanging. So what do we do? Defend it? NO! We play pawn takes e3, inviting White to take our free bishop. If they do, its game over.",
-      "10": "6. fxe3 — Capture on e3 with the f-pawn.",
-      "11": "6... Qh4+ — Play queen to h4 with check, seizing the initiative.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... Qe4 — Develop the queen to e4, improving piece coordination.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... Qxe3+ — Capture on e3 with the queen with check.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... Bxd2+ — Capture on d2 with the bishop with check.",
-      "18": "10. Nbxd2 — Capture on d2 with the knight.",
-      "19": "10... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "21": "11... Qe3+ — Play queen to e3 with check, seizing the initiative.",
+      "22": "11... Qe3+ lands a devastating queen fork against White's king on g3 and rook on g1 to emerge up a full queen. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1240,7 +732,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. a3 Bg4",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. a3 Bg4 6. Nbd2 Qe7 7. h3 Bxf3 8. Nxf3 O-O-O",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... O-O-O secures king safety on c8 and brings the rook into the fight, backed by king safety on c8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr1bnr/ppp1qppp/2n5/4P3/2Pp4/P4N1P/1P2PPP1/R1BQKB1R w KQ - 1 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1258,48 +750,8 @@ export const albinCountergambitSub2Lines = [
       "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
       "13": "7... Bxf3 — Capture on f3 with the bishop.",
       "14": "8. Nxf3 — Capture on f3 with the knight.",
-      "15": "8... O-O-O — Castle queenside to activate the rook along the central file."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-07",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – 10...Ng4 11. Qb3 Qxe3+ Line (7)",
-    "shortName": "10...Ng4 11. Qb3 Qxe3+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Nbxd2 Qe7 9. Be2 Nxe5 10. O-O Ng4 11. Qb3 Qxe3+ 12. Qxe3+ Nxe3 13. Rfe1 Nc2",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "r1b1k1nr/ppp2ppp/8/8/2P5/5N2/PPnNB1PP/R3R1K1 w kq - 2 14",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — White added an attacker on our d4 pawn. We can add a defender with knight to c6.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Bb4+ — Black didn't stop our main threat bishop to b4 check, so now we play bishop to b4 check.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... dxe3 — DON'T trade bishops here. Instead, play pawn captures pawn on e3. White will be forced to take back with the f-pawn which weakens their king.",
-      "12": "7. fxe3 — Capture on e3 with the f-pawn.",
-      "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
-      "14": "8. Nbxd2 — Capture on d2 with the knight.",
-      "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... Nxe5 — Capture on e5 with the knight.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "20": "11. Qb3 — Develop the queen to b3, improving piece coordination.",
-      "21": "11... Qxe3+ — Capture on e3 with the queen with check.",
-      "22": "12. Qxe3+ — Capture on e3 with the queen with check.",
-      "23": "12... Nxe3 — Capture on e3 with the knight.",
-      "24": "13. Rfe1 — Place the rook on e1 to consolidate the repertoire position.",
-      "25": "13... Nc2 — Place the knight on c2 to consolidate the repertoire position."
+      "15": "8... O-O-O — Castle queenside to activate the rook along the central file.",
+      "16": "8... O-O-O secures king safety on c8 and brings the rook into the fight, backed by king safety on c8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1344,7 +796,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. a3 Ne7 5. e3 Nbc6",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. a3 Ne7 5. e3 Nbc6 6. exd4 Qxd4 7. Qxd4 Nxd4 8. Bd3 Nb3",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Nb3 lands a devastating knight fork against White's rook on a1 and bishop on c1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1kb1r/ppp1nppp/8/4P3/2P5/Pn1B4/1P3PPP/RNB1K1NR w KQkq - 2 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1362,7 +814,8 @@ export const albinCountergambitSub2Lines = [
       "12": "7. Qxd4 — Capture on d4 with the queen.",
       "13": "7... Nxd4 — Capture on d4 with the knight.",
       "14": "8. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
-      "15": "8... Nb3 — Place the knight on b3 to consolidate the repertoire position."
+      "15": "8... Nb3 — Place the knight on b3 to consolidate the repertoire position.",
+      "16": "8... Nb3 lands a devastating knight fork against White's rook on a1 and bishop on c1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1375,7 +828,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. Bxb4 exf2+ 8. Kxf2 Qxd1 9. Nc3 Qxa1",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Qxd1 forked White's knight on f3 and bishop on f1, leaving Black up a full queen after 9... Qxa1. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "r1b1k1nr/ppp2ppp/2n5/4P3/1BP5/2N2N2/PP3KPP/q4B1R w kq - 0 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1395,7 +848,8 @@ export const albinCountergambitSub2Lines = [
       "14": "8. Kxf2 — Capture on f2 with the king.",
       "15": "8... Qxd1 — Capture on d1 with the queen.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... Qxa1 — Capture on a1 with the queen."
+      "17": "9... Qxa1 — Capture on a1 with the queen.",
+      "18": "8... Qxd1 forked White's knight on f3 and bishop on f1, leaving Black up a full queen after 9... Qxa1. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -1408,7 +862,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. fxe3 Qh4+ 7. g3 Qe4 8. Qf3 Bxd2+ 9. Nxd2 Qxe5",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "9... Qxe5 recaptures on e5 to keep the structure healthy, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb1k1nr/ppp2ppp/8/4q3/2P5/4PQP1/PP1N3P/R3KBNR w KQkq - 0 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1428,42 +882,8 @@ export const albinCountergambitSub2Lines = [
       "14": "8. Qf3 — Develop the queen to f3, improving piece coordination.",
       "15": "8... Bxd2+ — Capture on d2 with the bishop with check.",
       "16": "9. Nxd2 — Capture on d2 with the knight.",
-      "17": "9... Qxe5 — Capture on e5 with the queen."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-12",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – 9...Nh6 10. O-O-O Ng4 Line (12)",
-    "shortName": "9...Nh6 10. O-O-O Ng4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Nbxd2 Qe7 9. Qa4 Nh6 10. O-O-O Ng4",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "r1b1k2r/ppp1qppp/2n5/4P3/Q1P3n1/4PN2/PP1N2PP/2KR1B1R w kq - 5 11",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — White added an attacker on our d4 pawn. We can add a defender with knight to c6.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Bb4+ — Black didn't stop our main threat bishop to b4 check, so now we play bishop to b4 check.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... dxe3 — DON'T trade bishops here. Instead, play pawn captures pawn on e3. White will be forced to take back with the f-pawn which weakens their king.",
-      "12": "7. fxe3 — Capture on e3 with the f-pawn.",
-      "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
-      "14": "8. Nbxd2 — Capture on d2 with the knight.",
-      "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "16": "9. Qa4 — Develop the queen to a4, improving piece coordination.",
-      "17": "9... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "18": "10. O-O-O — Castle queenside to activate the rook along the central file.",
-      "19": "10... Ng4 — Place the knight on g4 to consolidate the repertoire position."
+      "17": "9... Qxe5 — Capture on e5 with the queen.",
+      "18": "9... Qxe5 recaptures on e5 to keep the structure healthy, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1512,7 +932,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ 8. Rxg1 Bg4+ 9. Kf2 Qxd1 10. h3 Qd4+ 11. Kg3 Qxe5+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "9... Qxd1 forked White's bishop on f1 and knight on b1, leaving Black up a full queen after 11... Qxe5+. With White's king stranded without castling on g3, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "rn2k1nr/ppp2ppp/8/4q3/1BP3b1/6KP/PP4P1/RN3BR1 w kq - 0 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1536,7 +956,8 @@ export const albinCountergambitSub2Lines = [
       "18": "10. h3 — Push the pawn to h3 to support your pawn structure.",
       "19": "10... Qd4+ — Play queen to d4 with check, seizing the initiative.",
       "20": "11. Kg3 — Place the king on g3 to consolidate the repertoire position.",
-      "21": "11... Qxe5+ — Capture on e5 with the queen with check."
+      "21": "11... Qxe5+ — Capture on e5 with the queen with check.",
+      "22": "9... Qxd1 forked White's bishop on f1 and knight on b1, leaving Black up a full queen after 11... Qxe5+. With White's king stranded without castling on g3, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -1549,7 +970,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. Bxb4 exf2+ 8. Kxf2 Qxd1 9. Be2 Qxh1",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Qxd1 forked White's knight on f3 and bishop on f1, leaving Black up a full queen after 9... Qxh1. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "r1b1k1nr/ppp2ppp/2n5/4P3/1BP5/5N2/PP2BKPP/RN5q w kq - 0 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1569,7 +990,8 @@ export const albinCountergambitSub2Lines = [
       "14": "8. Kxf2 — Capture on f2 with the king.",
       "15": "8... Qxd1 — Capture on d1 with the queen.",
       "16": "9. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "17": "9... Qxh1 — Capture on h1 with the queen."
+      "17": "9... Qxh1 — Capture on h1 with the queen.",
+      "18": "8... Qxd1 forked White's knight on f3 and bishop on f1, leaving Black up a full queen after 9... Qxh1. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -1582,7 +1004,7 @@ export const albinCountergambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3",
     "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3 6. Bxb4 exf2+ 7. Ke2 fxg1=N+ 8. Rxg1 Bg4+ 9. Kf2 Qxd1 10. Nc3 Qd4+ 11. Kg3 Qe3+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "11... Qe3+ lands a devastating queen fork against White's king on g3 and rook on g1 to emerge up a full queen. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rn2k1nr/ppp2ppp/8/4P3/1BP3b1/2N1q1K1/PP4PP/R4BR1 w kq - 4 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1606,114 +1028,8 @@ export const albinCountergambitSub2Lines = [
       "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
       "19": "10... Qd4+ — Play queen to d4 with check, seizing the initiative.",
       "20": "11. Kg3 — Place the king on g3 to consolidate the repertoire position.",
-      "21": "11... Qe3+ — Play queen to e3 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-17",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – 9...Nh6 10. Bd3 Bd7 Line (17)",
-    "shortName": "9...Nh6 10. Bd3 Bd7 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Nbxd2 Qe7 9. Qa4 Nh6 10. Bd3 Bd7",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "r3k2r/pppbqppp/2n4n/4P3/Q1P5/3BPN2/PP1N2PP/R3K2R w KQkq - 5 11",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — White added an attacker on our d4 pawn. We can add a defender with knight to c6.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Bb4+ — Black didn't stop our main threat bishop to b4 check, so now we play bishop to b4 check.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... dxe3 — DON'T trade bishops here. Instead, play pawn captures pawn on e3. White will be forced to take back with the f-pawn which weakens their king.",
-      "12": "7. fxe3 — Capture on e3 with the f-pawn.",
-      "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
-      "14": "8. Nbxd2 — Capture on d2 with the knight.",
-      "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "16": "9. Qa4 — Develop the queen to a4, improving piece coordination.",
-      "17": "9... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "18": "10. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
-      "19": "10... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-18",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – 9...Nh6 10. Be2 Ng4 Line (18)",
-    "shortName": "9...Nh6 10. Be2 Ng4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Nbxd2 Qe7 9. Qa4 Nh6 10. Be2 Ng4",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "r1b1k2r/ppp1qppp/2n5/4P3/Q1P3n1/4PN2/PP1NB1PP/R3K2R w KQkq - 5 11",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — White added an attacker on our d4 pawn. We can add a defender with knight to c6.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Bb4+ — Black didn't stop our main threat bishop to b4 check, so now we play bishop to b4 check.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... dxe3 — DON'T trade bishops here. Instead, play pawn captures pawn on e3. White will be forced to take back with the f-pawn which weakens their king.",
-      "12": "7. fxe3 — Capture on e3 with the f-pawn.",
-      "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
-      "14": "8. Nbxd2 — Capture on d2 with the knight.",
-      "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "16": "9. Qa4 — Develop the queen to a4, improving piece coordination.",
-      "17": "9... Nh6 — Develop the knight to h6, improving piece coordination.",
-      "18": "10. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "19": "10... Ng4 — Place the knight on g4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "albin-countergambit-3-dxe5-19",
-    "courseId": "albin-countergambit",
-    "subCourseId": "albin-countergambit-3-dxe5",
-    "side": "black",
-    "name": "Albin Countergambit (3. dxe5) – 10...Ng4 11. Re1 Qxe3+ Line (19)",
-    "shortName": "10...Ng4 11. Re1 Qxe3+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+",
-    "pgn": "1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. e3 Bb4+ 6. Bd2 dxe3 7. fxe3 Bxd2+ 8. Nbxd2 Qe7 9. Be2 Nxe5 10. O-O Ng4 11. Re1 Qxe3+",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-    "previewFEN": "r1b1k1nr/ppp2ppp/8/8/2P3n1/4qN2/PP1NB1PP/R2QR1K1 w kq - 0 12",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... d5 — Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — And we have arrived at the Queen's Gambit, where white is giving away their c4 pawn. Usually we either take or defend. In the Albin Countergambit, we actually gambit a pawn of our own with pawn to e5.",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... d4 — White accepted our countergambit. Great. Now we push our pawn to d4 to stop them from developing their knight to c3.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — White added an attacker on our d4 pawn. We can add a defender with knight to c6.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Bb4+ — Black didn't stop our main threat bishop to b4 check, so now we play bishop to b4 check.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... dxe3 — DON'T trade bishops here. Instead, play pawn captures pawn on e3. White will be forced to take back with the f-pawn which weakens their king.",
-      "12": "7. fxe3 — Capture on e3 with the f-pawn.",
-      "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
-      "14": "8. Nbxd2 — Capture on d2 with the knight.",
-      "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... Nxe5 — Capture on e5 with the knight.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "20": "11. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "21": "11... Qxe3+ — Capture on e3 with the queen with check."
+      "21": "11... Qe3+ — Play queen to e3 with check, seizing the initiative.",
+      "22": "11... Qe3+ lands a devastating queen fork against White's king on g3 and rook on g1 to emerge up a full queen. Convert cleanly by trading down once the material is secured."
     }
   }
 ];
@@ -1729,7 +1045,7 @@ export const albinCountergambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nc3 Qxd4 5. Qxd4 exd4",
     "pgn": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nc3 Qxd4 5. Qxd4 exd4 6. Nb5 Bb4+ 7. Bd2 Bxd2+ 8. Kxd2 Na6",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "8... Na6 seizes the initiative as White's king lost castling on d2 (8. Kxd2). Swing your rooks down the central lines and prevent White from castling or untangling.",
     "previewFEN": "r1b1k1nr/ppp2ppp/n7/1N6/3p4/8/PP1KPPPP/R4BNR w kq - 1 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1747,7 +1063,8 @@ export const albinCountergambitSub3Lines = [
       "12": "7. Bd2 — Develop the bishop to d2, improving piece coordination.",
       "13": "7... Bxd2+ — Capture on d2 with the bishop with check.",
       "14": "8. Kxd2 — Capture on d2 with the king.",
-      "15": "8... Na6 — Place the knight on a6 to consolidate the repertoire position."
+      "15": "8... Na6 — Place the knight on a6 to consolidate the repertoire position.",
+      "16": "8... Na6 seizes the initiative as White's king lost castling on d2 (8. Kxd2). Swing your rooks down the central lines and prevent White from castling or untangling."
     }
   },
   {
@@ -1760,7 +1077,7 @@ export const albinCountergambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nf3 e4 5. Nc3 Bb4",
     "pgn": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nf3 e4 5. Nc3 Bb4 6. Ne5 Bxc3+ 7. bxc3 f6 8. Qa4+ b5 9. c4 Qxd4 10. Qxb5+ c6 11. Nxc6 Qxa1",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "9... Qxd4 forked White's rook on a1 and knight on e5, leaving Black up a clean rook after 11... Qxa1. Consolidate around a1 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "rnb1k1nr/p5pp/2N2p2/1Q6/2P1p3/8/P3PPPP/q1B1KB1R w Kkq - 0 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1784,7 +1101,8 @@ export const albinCountergambitSub3Lines = [
       "18": "10. Qxb5+ — Capture on b5 with the queen with check.",
       "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
       "20": "11. Nxc6 — Capture on c6 with the knight.",
-      "21": "11... Qxa1 — Capture on a1 with the queen."
+      "21": "11... Qxa1 — Capture on a1 with the queen.",
+      "22": "9... Qxd4 forked White's rook on a1 and knight on e5, leaving Black up a clean rook after 11... Qxa1. Consolidate around a1 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1797,7 +1115,7 @@ export const albinCountergambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. e3 exd4 5. exd4 Nc6",
     "pgn": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. e3 exd4 5. exd4 Nc6 6. Nf3 Bg4 7. Be2 Bb4+ 8. Nc3 Bxf3 9. Bxf3 Qc4 10. Bxc6+ bxc6 11. Qe2+ Qxe2+ 12. Kxe2 O-O-O 13. Be3 Ne7",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "13... Ne7 seizes the initiative as White's king lost castling on e2 (12. Kxe2). Swing your rooks along the open e-file and prevent White from castling or untangling.",
     "previewFEN": "2kr3r/p1p1nppp/2p5/8/1b1P4/2N1B3/PP2KPPP/R6R w - - 3 14",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1825,7 +1143,8 @@ export const albinCountergambitSub3Lines = [
       "22": "12. Kxe2 — Capture on e2 with the king.",
       "23": "12... O-O-O — Castle queenside to activate the rook along the central file.",
       "24": "13. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "25": "13... Ne7 — Place the knight on e7 to consolidate the repertoire position."
+      "25": "13... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
+      "26": "13... Ne7 seizes the initiative as White's king lost castling on e2 (12. Kxe2). Swing your rooks along the open e-file and prevent White from castling or untangling."
     }
   },
   {
@@ -1838,7 +1157,7 @@ export const albinCountergambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nf3 e4 5. Nc3 Bb4",
     "pgn": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nf3 e4 5. Nc3 Bb4 6. Ne5 Bxc3+ 7. bxc3 f6 8. Qa4+ b5 9. Qa5 fxe5 10. Qxc7 Bd7",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "9... fxe5 won White's knight on e5, leaving Black up two clean pawns. Consolidate around d7 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "rn2k1nr/p1Qb2pp/8/1p1qp3/3Pp3/2P5/P3PPPP/R1B1KB1R w KQkq - 1 11",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1860,7 +1179,8 @@ export const albinCountergambitSub3Lines = [
       "16": "9. Qa5 — Develop the queen to a5, improving piece coordination.",
       "17": "9... fxe5 — Capture on e5 with the f-pawn.",
       "18": "10. Qxc7 — Capture on c7 with the queen.",
-      "19": "10... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
+      "19": "10... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
+      "20": "9... fxe5 won White's knight on e5, leaving Black up two clean pawns. Consolidate around d7 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1873,7 +1193,7 @@ export const albinCountergambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nf3 e4 5. Nc3 Bb4",
     "pgn": "1. d4 d5 2. c4 e5 3. cxd5 Qxd5 4. Nf3 e4 5. Nc3 Bb4 6. Ne5 Bxc3+ 7. bxc3 f6 8. Qa4+ b5 9. Qb4 a5",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "9... a5 puts immediate pressure on White's queen on b4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnb1k1nr/2p3pp/5p2/pp1qN3/1Q1Pp3/2P5/P3PPPP/R1B1KB1R w KQkq - 0 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1893,7 +1213,8 @@ export const albinCountergambitSub3Lines = [
       "14": "8. Qa4+ — Play queen to a4 with check, seizing the initiative.",
       "15": "8... b5 — This... doesn't matter. It's just delaying the inevitable. Simply pawn to b5 here to block check.",
       "16": "9. Qb4 — Place the queen on b4 to consolidate the repertoire position.",
-      "17": "9... a5 — Push the pawn to a5 to support your pawn structure."
+      "17": "9... a5 — Push the pawn to a5 to support your pawn structure.",
+      "18": "9... a5 puts immediate pressure on White's queen on b4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1906,7 +1227,7 @@ export const albinCountergambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 e5 3. e3 exd4 4. exd4 Nf6 5. Nc3 Bb4",
     "pgn": "1. d4 d5 2. c4 e5 3. e3 exd4 4. exd4 Nf6 5. Nc3 Bb4 6. Nf3 O-O",
-    "fullAnnotation": "Look, I like the Queen's Gambit. It was a good TV show. But I HATE playing against the opening. Let's crush the Queen's Gambit with the Albin Countergambit. When they try to give us a pawn, we flip the script and gambit our OWN pawn. First step: play into the Queen's Gambit with pawn to d5.",
+    "fullAnnotation": "6... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/ppp2ppp/5n2/3p4/1bPP4/2N2N2/PP3PPP/R1BQKB1R w KQ - 5 7",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1920,7 +1241,8 @@ export const albinCountergambitSub3Lines = [
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
       "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks."
+      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "12": "6... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];

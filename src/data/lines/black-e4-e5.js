@@ -13,7 +13,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. O-O Nxe4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. O-O Nxe4",
-    "fullAnnotation": "We have an extra pawn.",
+    "fullAnnotation": "4... Nxe4 recaptures on e4 to keep the structure healthy, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/pppp1ppp/2n5/4p3/2B1n3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -24,37 +24,7 @@ export const blackE4E5Sub1Lines = [
       "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
       "6": "4. O-O — Castle kingside to secure king safety and connect the rooks.",
       "7": "4... Nxe4 — This move ignores our threat of taking the pawn on e4.",
-      "8": "We have an extra pawn."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-02",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – Closed Italian Line 1",
-    "shortName": "Closed Italian Line 1",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Nc3 d6 7. h3 Na5",
-    "fullAnnotation": "Our knight move to a5 guarantees the bishop pair for us and gives us a slight advantage.",
-    "previewFEN": "r1bq1rk1/ppp1bppp/3p1n2/n3p3/2B1P3/2NP1N1P/PPP2PP1/R1BQ1RK1 w - - 1 8",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Be7 — White defends the d3-pawn; this is called the Closed Italian. Against the Closed Italian, we play the bishop to e7, a very sound alternative to the main line Bc5.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... O-O — Let's castle and get the king to safety. In such positions, typical ideas for us include pawn to d6, followed by developing our bishop to e6 or playing knight to a5 and then pawn to c5.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... d6 — White controls d5 and develops the knight.",
-      "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
-      "13": "7... Na5 — This move is played very often because it's intuitive. White prevents our bishop from going to g4, which actually isn't very dangerous. White missed a key idea, though: knight to a5.",
-      "14": "Our knight move to a5 guarantees the bishop pair for us and gives us a slight advantage."
+      "8": "4... Nxe4 recaptures on e4 to keep the structure healthy, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -89,48 +59,6 @@ export const blackE4E5Sub1Lines = [
       "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
       "17": "9... Bh5 — White attacks the bishop.",
       "18": "We have the more pleasant game given the pin on the f3-knight and our more active pieces."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-04",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – Fried Liver Line 1",
-    "shortName": "Fried Liver Line 1",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. Bxb5 Qxd5 7. Bxc6+ Qxc6 8. O-O Bb7 9. f3 Bc5+ 10. Kh1 h6 11. Nh3 O-O-O 12. d3 g5 13. Nf2 g4",
-    "fullAnnotation": "The two bishops, the queen on c6 and the pawn on g4 make White's life very difficult. We're winning here.",
-    "previewFEN": "2kr3r/pbp2p2/2q2n1p/2b1p3/6p1/3P1P2/PPP2NPP/RNBQ1R1K w - - 0 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "7": "4... d5 — This is called the Fried Liver Attack. White attacks f7 and forces us to play pawn to d5. On the one hand, this line gives us less flexibility compared to White playing pawn to d3 on move 4, but on the other hand the game becomes sharper and gives us more chances.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... b5 — Here the main move is knight to a5, but there is an interesting alternative, pawn to b5. When looking at the database statistics, I found that this move can result in completely winning positions very quickly if White plays seemingly normal but careless moves. It's also very sound.",
-      "10": "6. Bxb5 — Capture on b5 with the bishop.",
-      "11": "6... Qxd5 — Taking on b5 with the bishop looks like a no-brainer, but it's inaccurate because it allows us to take on d5 with the queen. Our queen on d5 attacks both the b5-bishop and the pawn on g2.",
-      "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
-      "13": "7... Qxc6 — White decides to give up the bishop pair.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Bb7 — Normally castling gets the king to safety, but here it doesn't. Bishop to b7 threatens checkmate on g2.",
-      "16": "9. f3 — Push the pawn to f3 to support your pawn structure.",
-      "17": "9... Bc5+ — Bishop to c5 gives check and develops the bishop.",
-      "18": "10. Kh1 — Develop the king to h1, improving piece coordination.",
-      "19": "10... h6 — If we castle, White can take on f7 with the knight, so we should play pawn to h6.",
-      "20": "11. Nh3 — Develop the knight to h3, improving piece coordination.",
-      "21": "11... O-O-O — White retreats the knight. White doesn't have great development.",
-      "22": "12. d3 — Push the pawn to d3 to support your pawn structure.",
-      "23": "12... g5 — We should put pressure on White before White can manage to consolidate.",
-      "24": "13. Nf2 — Place the knight on f2 to consolidate the repertoire position.",
-      "25": "13... g4 — White is just not in time to save the position. Pawn to g4 is crushing.",
-      "26": "The two bishops, the queen on c6 and the pawn on g4 make White's life very difficult. We're winning here."
     }
   },
   {
@@ -179,7 +107,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. dxc6 bxc4 7. Qe2 Qd5 8. Nc3 Qxg2 9. Qxe5+ Be7 10. Rf1 O-O 11. Qg3 Qxc6",
-    "fullAnnotation": "We're winning.",
+    "fullAnnotation": "11... Qxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair and king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b2rk1/p1p1bppp/2q2n2/6N1/2p5/2N3Q1/PPPP1P1P/R1B1KR2 w Q - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -204,48 +132,7 @@ export const blackE4E5Sub1Lines = [
       "19": "10... O-O — We can castle here, as if their queen takes on e7, we answer with rook to e8.",
       "20": "11. Qg3 — Place the queen on g3 to consolidate the repertoire position.",
       "21": "11... Qxc6 — White offers the queen trade, but instead we can just take the pawn on c6.",
-      "22": "We're winning."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-07",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 6...Nc5 7. Bxc6 dxc6 Line (7)",
-    "shortName": "6...Nc5 7. Bxc6 dxc6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. Re1 Nc5 7. Bxc6 dxc6 8. Nxe5 Be7 9. d4 Ne6 10. Be3 O-O 11. c4 Re8 12. Nc3 f6 13. Nf3 Nf8",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1bqrnk1/1pp1b1pp/p1p2p2/8/2PP4/2N1BN2/PP3PPP/R2QR1K1 w - - 2 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. Re1 — Develop the rook to e1, improving piece coordination.",
-      "11": "6... Nc5 — Develop the knight to c5, improving piece coordination.",
-      "12": "7. Bxc6 — Capture on c6 with the bishop.",
-      "13": "7... dxc6 — Capture on c6 with the d-pawn.",
-      "14": "8. Nxe5 — Capture on e5 with the knight.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. d4 — Advance the pawn to d4 to contest central space.",
-      "17": "9... Ne6 — Develop the knight to e6, improving piece coordination.",
-      "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. c4 — Advance the pawn to c4 to contest central space.",
-      "21": "11... Re8 — Develop the rook to e8, improving piece coordination.",
-      "22": "12. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "23": "12... f6 — Push the pawn to f6 to support your pawn structure.",
-      "24": "13. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "25": "13... Nf8 — Place the knight on f8 to consolidate the repertoire position."
+      "22": "11... Qxc6 recaptures on c6 to keep the structure healthy, backed by the bishop pair and king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -258,7 +145,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5 Qe7 7. Qe2 Nd5 8. c4 Nb6 9. Nc3 Ba6 10. b3 O-O-O 11. Bb2 f6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "11... f6 claims key space on f6 and restricts White's counterplay, backed by king safety on c8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr1b1r/p1ppq1pp/bnp2p2/4P3/2P5/1PN5/PB2QPPP/R3KB1R w KQ - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -282,7 +169,8 @@ export const blackE4E5Sub1Lines = [
       "18": "10. b3 — Push the pawn to b3 to support your pawn structure.",
       "19": "10... O-O-O — Castle queenside to activate the rook along the central file.",
       "20": "11. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
-      "21": "11... f6 — Push the pawn to f6 to support your pawn structure."
+      "21": "11... f6 — Push the pawn to f6 to support your pawn structure.",
+      "22": "11... f6 claims key space on f6 and restricts White's counterplay, backed by king safety on c8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -295,7 +183,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Nxe4 5. Nxe4 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Nxe4 5. Nxe4 d5",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "5... d5 lands a devastating pawn fork against White's bishop on c4 and knight on e4 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1bqkb1r/ppp2ppp/2n5/3pp3/2B1N3/5N2/PPPP1PPP/R1BQK2R w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -307,7 +195,8 @@ export const blackE4E5Sub1Lines = [
       "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "7": "4... Nxe4 — The most played move. The position resembles the Italian Game, but with an important difference! Just as when White played the bishop to c4 on move three, we can capture on e4!",
       "8": "5. Nxe4 — Capture on e4 with the knight.",
-      "9": "5... d5 — The best option for White is to accept that we have played all the most precise moves and capture on e4. We take the chance to fork the knight and the bishop with our d-pawn."
+      "9": "5... d5 — The best option for White is to accept that we have played all the most precise moves and capture on e4. We take the chance to fork the knight and the bishop with our d-pawn.",
+      "10": "5... d5 lands a devastating pawn fork against White's bishop on c4 and knight on e4 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -320,7 +209,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. Nxe5 Qd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. Nxe5 Qd4 6. Nf3 Qxe4+",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "6... Qxe4+ lands a devastating queen fork against White's king on e1 and knight on f3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1kbnr/1pp2ppp/p1p5/8/4q3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -334,7 +223,8 @@ export const blackE4E5Sub1Lines = [
       "8": "5. Nxe5 — Capture on e5 with the knight.",
       "9": "5... Qd4 — Develop the queen to d4, improving piece coordination.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Qxe4+ — Capture on e4 with the queen with check."
+      "11": "6... Qxe4+ — Capture on e4 with the queen with check.",
+      "12": "6... Qxe4+ lands a devastating queen fork against White's king on e1 and knight on f3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -347,7 +237,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 cxd5 9. O-O O-O 10. Bg5 c6 11. Qf3 Bd6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "11... Bd6 places the bishop on an active diagonal from d6, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/p4ppp/2pb1n2/3p2B1/8/2NB1Q2/PPP2PPP/R4RK1 w - - 2 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -371,7 +261,8 @@ export const blackE4E5Sub1Lines = [
       "18": "10. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "19": "10... c6 — The most active plan for White is to pin our knight and try to double the f‑pawns. But in the process, they will lose the bishop pair. Now we have to defend the d5 pawn with our c-pawn.",
       "20": "11. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "21": "11... Bd6 — White continues with their idea. There’s no need to panic! Since the white knight on c3 is no longer pinned, we can retreat our bishop to d6, where it will be much more active."
+      "21": "11... Bd6 — White continues with their idea. There’s no need to panic! Since the white knight on c3 is no longer pinned, we can retreat our bishop to d6, where it will be much more active.",
+      "22": "11... Bd6 places the bishop on an active diagonal from d6, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -384,7 +275,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 f6 5. Bb5 Ne7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 f6 5. Bb5 Ne7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "5... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/ppp1n1pp/2n2p2/1B1pp3/Q3P3/2P2N2/PP1P1PPP/RNB1K2R w KQkq - 2 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -396,7 +287,8 @@ export const blackE4E5Sub1Lines = [
       "6": "4. Qa4 — Develop the queen to a4, improving piece coordination.",
       "7": "4... f6 — Push the pawn to f6 to support your pawn structure.",
       "8": "5. Bb5 — Place the bishop on b5 to consolidate the repertoire position.",
-      "9": "5... Ne7 — Place the knight on e7 to consolidate the repertoire position."
+      "9": "5... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
+      "10": "5... Ne7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -409,7 +301,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 6. h3 h5 7. d3 Qf6 8. Nbd2 g5 9. Nc4 Bxf3 10. Qxf3 Qxf3 11. gxf3 f6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "11... f6 reinforces the e5-pawn and opens diagonals for your remaining pieces, backed by targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r3kbnr/1pp5/p1p2p2/4p1pp/2N1P3/3P1P1P/PPP2P2/R1B2RK1 w kq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -433,7 +325,8 @@ export const blackE4E5Sub1Lines = [
       "18": "10. Qxf3 — Capture on f3 with the queen.",
       "19": "10... Qxf3 — Capture on f3 with the queen.",
       "20": "11. gxf3 — Capture on f3 with the g-pawn.",
-      "21": "11... f6 — Push the pawn to f6 to support your pawn structure."
+      "21": "11... f6 — Push the pawn to f6 to support your pawn structure.",
+      "22": "11... f6 reinforces the e5-pawn and opens diagonals for your remaining pieces, backed by targetable doubled pawns on White's f-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -446,7 +339,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bd6 5. O-O O-O",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bd6 5. O-O O-O 6. d4 Nxd4 7. Nxd4 exd4 8. Qxd4 Re8",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "8... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/pppp1ppp/3b1n2/1B6/3QP3/2N5/PPP2PPP/R1B2RK1 w - - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -464,7 +357,8 @@ export const blackE4E5Sub1Lines = [
       "12": "7. Nxd4 — Capture on d4 with the knight.",
       "13": "7... exd4 — Capture on d4 with the e-pawn.",
       "14": "8. Qxd4 — Capture on d4 with the queen.",
-      "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position."
+      "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position.",
+      "16": "8... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -477,7 +371,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. d3 Bc5 6. O-O d6 7. c3 O-O 8. h3 h6 9. Re1 b5 10. Bc2 Re8 11. Nbd2 a5",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "11... a5 claims key space on a5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/2p2pp1/2np1n1p/ppb1p3/4P3/2PP1N1P/PPBN1PP1/R1BQR1K1 w - - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -501,7 +395,8 @@ export const blackE4E5Sub1Lines = [
       "18": "10. Bc2 — Develop the bishop to c2, improving piece coordination.",
       "19": "10... Re8 — Develop the rook to e8, improving piece coordination.",
       "20": "11. Nbd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "21": "11... a5 — Push the pawn to a5 to support your pawn structure."
+      "21": "11... a5 — Push the pawn to a5 to support your pawn structure.",
+      "22": "11... a5 claims key space on a5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -514,7 +409,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. Nc3 Be7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. Nc3 Be7 6. O-O b5 7. Bb3 d6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "7... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/2p1bppp/p1np1n2/1p2p3/4P3/1BN2N2/PPPP1PPP/R1BQ1RK1 w kq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -530,7 +425,8 @@ export const blackE4E5Sub1Lines = [
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
       "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
       "12": "7. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure."
+      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
+      "14": "7... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -543,7 +439,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. Bb3 Nd4",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "6... Nd4 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkb1r/p1p2ppp/5n2/1p1Pp1N1/3n4/1B6/PPPP1PPP/RNBQK2R w KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -557,44 +453,8 @@ export const blackE4E5Sub1Lines = [
       "8": "5. exd5 — Capture on d5 with the e-pawn.",
       "9": "5... b5 — Here the main move is knight to a5, but there is an interesting alternative, pawn to b5. When looking at the database statistics, I found that this move can result in completely winning positions very quickly if White plays seemingly normal but careless moves. It's also very sound.",
       "10": "6. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "11": "6... Nd4 — Place the knight on d4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-18",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 4...exd4 5. e5 Ne4 Line (18)",
-    "shortName": "4...exd4 5. e5 Ne4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 Ne4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 Ne4 6. O-O d5 7. exd6 Nxd6 8. Re1+ Be7 9. Bd5 O-O 10. Bxc6 bxc6 11. Nxd4 Qd7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1b2rk1/p1pqbppp/2pn4/8/3N4/8/PPP2PPP/RNBQR1K1 w - - 1 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. e5 — Advance the pawn to e5 to contest central space.",
-      "9": "5... Ne4 — Develop the knight to e4, improving piece coordination.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. exd6 — Capture on d6 with the e-pawn.",
-      "13": "7... Nxd6 — Capture on d6 with the knight.",
-      "14": "8. Re1+ — Play rook to e1 with check, seizing the initiative.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. Bd5 — Develop the bishop to d5, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Bxc6 — Capture on c6 with the bishop.",
-      "19": "10... bxc6 — Capture on c6 with the b-pawn.",
-      "20": "11. Nxd4 — Capture on d4 with the knight.",
-      "21": "11... Qd7 — Place the queen on d7 to consolidate the repertoire position."
+      "11": "6... Nd4 — Place the knight on d4 to consolidate the repertoire position.",
+      "12": "6... Nd4 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the d-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -607,7 +467,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Bd3 d5 7. exd5 cxd5 8. O-O Be7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "8... Be7 places the bishop on an active diagonal from e7, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/p1p1bppp/5n2/3p4/8/3B4/PPP2PPP/RNBQ1RK1 w kq - 2 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -625,738 +485,8 @@ export const blackE4E5Sub1Lines = [
       "12": "7. exd5 — Capture on d5 with the e-pawn.",
       "13": "7... cxd5 — Capture on d5 with the c-pawn.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Be7 — Place the bishop on e7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-20",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 7...b5 8. Bb3 d5 Line (20)",
-    "shortName": "7...b5 8. Bb3 d5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. Re1 b5 8. Bb3 d5 9. dxe5 Be6 10. c3 O-O 11. Nbd2 Nc5 12. Bc2 d4",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r2q1rk1/2p1bppp/p1n1b3/1pn1P3/3p4/2P2N2/PPBN1PPP/R1BQR1K1 w - - 0 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Re1 — Develop the rook to e1, improving piece coordination.",
-      "13": "7... b5 — Push the pawn to b5 to support your pawn structure.",
-      "14": "8. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. dxe5 — Capture on e5 with the d-pawn.",
-      "17": "9... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "21": "11... Nc5 — Develop the knight to c5, improving piece coordination.",
-      "22": "12. Bc2 — Place the bishop on c2 to consolidate the repertoire position.",
-      "23": "12... d4 — Advance the pawn to d4 to contest central space."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-21",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 6...Nc5 7. Nxe5 Nxe5 Line (21)",
-    "shortName": "6...Nc5 7. Nxe5 Nxe5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. Re1 Nc5 7. Nxe5 Nxe5 8. Rxe5+ Be7 9. Nc3 O-O",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1bq1rk1/1pppbppp/p7/2n1R3/B7/2N5/PPPP1PPP/R1BQ2K1 w - - 3 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. Re1 — Develop the rook to e1, improving piece coordination.",
-      "11": "6... Nc5 — Develop the knight to c5, improving piece coordination.",
-      "12": "7. Nxe5 — Capture on e5 with the knight.",
-      "13": "7... Nxe5 — Capture on e5 with the knight.",
-      "14": "8. Rxe5+ — Capture on e5 with the rook with check.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-22",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 10...Nd4 11. Nxd4 exd4 Line (22)",
-    "shortName": "10...Nd4 11. Nxd4 exd4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. Bf1 Nxd5 7. Bxb5 Bb7 8. d3 Be7 9. Nf3 O-O 10. O-O Nd4 11. Nxd4 exd4",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r2q1rk1/pbp1bppp/8/1B1n4/3p4/3P4/PPP2PPP/RNBQ1RK1 w - - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "7": "4... d5 — This is called the Fried Liver Attack. White attacks f7 and forces us to play pawn to d5. On the one hand, this line gives us less flexibility compared to White playing pawn to d3 on move 4, but on the other hand the game becomes sharper and gives us more chances.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... b5 — Here the main move is knight to a5, but there is an interesting alternative, pawn to b5. When looking at the database statistics, I found that this move can result in completely winning positions very quickly if White plays seemingly normal but careless moves. It's also very sound.",
-      "10": "6. Bf1 — Develop the bishop to f1, improving piece coordination.",
-      "11": "6... Nxd5 — Capture on d5 with the knight.",
-      "12": "7. Bxb5 — Capture on b5 with the bishop.",
-      "13": "7... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "20": "11. Nxd4 — Capture on d4 with the knight.",
-      "21": "11... exd4 — Capture on d4 with the e-pawn."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-23",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 8...Qd7 9. Nxe4 Be7 Line (23)",
-    "shortName": "8...Qd7 9. Nxe4 Be7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. O-O Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8. Nc3 Qd7 9. Nxe4 Be7 10. Bg5 O-O 11. Bxe7 Qxe7 12. Nxd4 Bd7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r4rk1/pppbqppp/2n5/8/3NN3/8/PPP2PPP/R2QR1K1 w - - 1 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. Re1 — Develop the rook to e1, improving piece coordination.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. Bxd5 — Capture on d5 with the bishop.",
-      "13": "7... Qxd5 — Capture on d5 with the queen.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "16": "9. Nxe4 — Capture on e4 with the knight.",
-      "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "18": "10. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. Bxe7 — Capture on e7 with the bishop.",
-      "21": "11... Qxe7 — Capture on e7 with the queen.",
-      "22": "12. Nxd4 — Capture on d4 with the knight.",
-      "23": "12... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-24",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 6...Be7 7. dxe5 Nc5 Line (24)",
-    "shortName": "6...Be7 7. dxe5 Nc5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. dxe5 Nc5 8. Bxc6 dxc6 9. Qe2 Qd7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1b1k2r/1ppqbppp/p1p5/2n1P3/8/5N2/PPP1QPPP/RNB2RK1 w kq - 2 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. dxe5 — Capture on e5 with the d-pawn.",
-      "13": "7... Nc5 — Develop the knight to c5, improving piece coordination.",
-      "14": "8. Bxc6 — Capture on c6 with the bishop.",
-      "15": "8... dxc6 — Capture on c6 with the d-pawn.",
-      "16": "9. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "17": "9... Qd7 — Place the queen on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-25",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 5...O-O 6. d3 h6 Line (25)",
-    "shortName": "5...O-O 6. d3 h6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bd6 5. O-O O-O",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bd6 5. O-O O-O 6. d3 h6 7. h3 Re8 8. a3 Bf8 9. Bc4 d6 10. Be3 Ne7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1bqrbk1/ppp1npp1/3p1n1p/4p3/2B1P3/P1NPBN1P/1PP2PP1/R2Q1RK1 w - - 2 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "7": "4... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... h6 — Push the pawn to h6 to support your pawn structure.",
-      "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. a3 — Push the pawn to a3 to support your pawn structure.",
-      "15": "8... Bf8 — Develop the bishop to f8, improving piece coordination.",
-      "16": "9. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
-      "18": "10. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "19": "10... Ne7 — Place the knight on e7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-26",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 7...Qf6 8. Be3 Bxf3 Line (26)",
-    "shortName": "7...Qf6 8. Be3 Bxf3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 6. h3 h5 7. d3 Qf6 8. Be3 Bxf3 9. Qxf3 Qxf3 10. gxf3 Bd6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r3k1nr/1pp2pp1/p1pb4/4p2p/4P3/3PBP1P/PPP2P2/RN3RK1 w kq - 1 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Bxc6 — Capture on c6 with the bishop.",
-      "7": "4... dxc6 — Capture on c6 with the d-pawn.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "10": "6. h3 — Push the pawn to h3 to support your pawn structure.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
-      "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
-      "13": "7... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "15": "8... Bxf3 — Capture on f3 with the bishop.",
-      "16": "9. Qxf3 — Capture on f3 with the queen.",
-      "17": "9... Qxf3 — Capture on f3 with the queen.",
-      "18": "10. gxf3 — Capture on f3 with the g-pawn.",
-      "19": "10... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-27",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 8...Nb6 9. b3 a5 Line (27)",
-    "shortName": "8...Nb6 9. b3 a5 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5 Qe7 7. Qe2 Nd5 8. c4 Nb6 9. b3 a5",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1b1kb1r/2ppqppp/1np5/p3P3/2P5/1P6/P3QPPP/RNB1KB1R w KQkq - 0 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Capture on d4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Capture on c6 with the knight.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
-      "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. c4 — Advance the pawn to c4 to contest central space.",
-      "15": "8... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "16": "9. b3 — Push the pawn to b3 to support your pawn structure.",
-      "17": "9... a5 — Push the pawn to a5 to support your pawn structure."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-28",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 12...Bd6 13. Bf4 Be6 Line (28)",
-    "shortName": "12...Bd6 13. Bf4 Be6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. Re1 b5 8. Rxe4 d5 9. Nxe5 Nxe5 10. Rxe5 bxa4 11. Nc3 O-O 12. Rxd5 Bd6 13. Bf4 Be6 14. Bxd6 cxd6 15. Rh5 g6 16. Rh6 a3 17. bxa3 Rc8",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "2rq1rk1/5p1p/p2pb1pR/8/3P4/P1N5/P1P2PPP/R2Q2K1 w - - 1 18",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Re1 — Develop the rook to e1, improving piece coordination.",
-      "13": "7... b5 — Push the pawn to b5 to support your pawn structure.",
-      "14": "8. Rxe4 — Capture on e4 with the rook.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nxe5 — Capture on e5 with the knight.",
-      "17": "9... Nxe5 — Capture on e5 with the knight.",
-      "18": "10. Rxe5 — Capture on e5 with the rook.",
-      "19": "10... bxa4 — Capture on a4 with the b-pawn.",
-      "20": "11. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "22": "12. Rxd5 — Capture on d5 with the rook.",
-      "23": "12... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "24": "13. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "25": "13... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "26": "14. Bxd6 — Capture on d6 with the bishop.",
-      "27": "14... cxd6 — Capture on d6 with the c-pawn.",
-      "28": "15. Rh5 — Develop the rook to h5, improving piece coordination.",
-      "29": "15... g6 — Push the pawn to g6 to support your pawn structure.",
-      "30": "16. Rh6 — Develop the rook to h6, improving piece coordination.",
-      "31": "16... a3 — Push the pawn to a3 to support your pawn structure.",
-      "32": "17. bxa3 — Capture on a3 with the b-pawn.",
-      "33": "17... Rc8 — Place the rook on c8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-29",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 7...Bb7 8. d4 exd4 Line (29)",
-    "shortName": "7...Bb7 8. d4 exd4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. Bf1 Nxd5 7. Bxb5 Bb7 8. d4 exd4 9. O-O Be7 10. Qh5 g6 11. Qh6 Qd7 12. Re1 a6 13. Ba4 Qf5",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r3k2r/1bp1bp1p/p1n3pQ/3n1qN1/B2p4/8/PPP2PPP/RNB1R1K1 w kq - 2 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "7": "4... d5 — This is called the Fried Liver Attack. White attacks f7 and forces us to play pawn to d5. On the one hand, this line gives us less flexibility compared to White playing pawn to d3 on move 4, but on the other hand the game becomes sharper and gives us more chances.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... b5 — Here the main move is knight to a5, but there is an interesting alternative, pawn to b5. When looking at the database statistics, I found that this move can result in completely winning positions very quickly if White plays seemingly normal but careless moves. It's also very sound.",
-      "10": "6. Bf1 — Develop the bishop to f1, improving piece coordination.",
-      "11": "6... Nxd5 — Capture on d5 with the knight.",
-      "12": "7. Bxb5 — Capture on b5 with the bishop.",
-      "13": "7... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "14": "8. d4 — Advance the pawn to d4 to contest central space.",
-      "15": "8... exd4 — Capture on d4 with the e-pawn.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "18": "10. Qh5 — Develop the queen to h5, improving piece coordination.",
-      "19": "10... g6 — Push the pawn to g6 to support your pawn structure.",
-      "20": "11. Qh6 — Develop the queen to h6, improving piece coordination.",
-      "21": "11... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "22": "12. Re1 — Develop the rook to e1, improving piece coordination.",
-      "23": "12... a6 — Push the pawn to a6 to support your pawn structure.",
-      "24": "13. Ba4 — Place the bishop on a4 to consolidate the repertoire position.",
-      "25": "13... Qf5 — Place the queen on f5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-30",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 8...Qd7 9. Rxe4+ Be7 Line (30)",
-    "shortName": "8...Qd7 9. Rxe4+ Be7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. O-O Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8. Nc3 Qd7 9. Rxe4+ Be7 10. Nxd4 f5 11. Rf4 O-O",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1b2rk1/pppqb1pp/2n5/5p2/3N1R2/2N5/PPP2PPP/R1BQ2K1 w - - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. Re1 — Develop the rook to e1, improving piece coordination.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. Bxd5 — Capture on d5 with the bishop.",
-      "13": "7... Qxd5 — Capture on d5 with the queen.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... Qd7 — Develop the queen to d7, improving piece coordination.",
-      "16": "9. Rxe4+ — Capture on e4 with the rook with check.",
-      "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "18": "10. Nxd4 — Capture on d4 with the knight.",
-      "19": "10... f5 — Push the pawn to f5 to support your pawn structure.",
-      "20": "11. Rf4 — Place the rook on f4 to consolidate the repertoire position.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-31",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 7...Nd5 8. h4 Qe6 Line (31)",
-    "shortName": "7...Nd5 8. h4 Qe6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5 Qe7 7. Qe2 Nd5 8. h4 Qe6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1b1kb1r/p1pp1ppp/2p1q3/3nP3/7P/8/PPP1QPP1/RNB1KB1R w KQkq - 1 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Capture on d4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Capture on c6 with the knight.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
-      "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. h4 — Push the pawn to h4 to support your pawn structure.",
-      "15": "8... Qe6 — Place the queen on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-32",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 9...Ba6 10. Qe4 f6 Line (32)",
-    "shortName": "9...Ba6 10. Qe4 f6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5 Qe7 7. Qe2 Nd5 8. c4 Nb6 9. Nc3 Ba6 10. Qe4 f6 11. exf6 gxf6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r3kb1r/p1ppq2p/bnp2p2/8/2P1Q3/2N5/PP3PPP/R1B1KB1R w KQkq - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Capture on d4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nxc6 — Capture on c6 with the knight.",
-      "9": "5... bxc6 — Capture on c6 with the b-pawn.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
-      "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. c4 — Advance the pawn to c4 to contest central space.",
-      "15": "8... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "16": "9. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "17": "9... Ba6 — Develop the bishop to a6, improving piece coordination.",
-      "18": "10. Qe4 — Develop the queen to e4, improving piece coordination.",
-      "19": "10... f6 — Push the pawn to f6 to support your pawn structure.",
-      "20": "11. exf6 — Capture on f6 with the e-pawn.",
-      "21": "11... gxf6 — Capture on f6 with the g-pawn."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-33",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 7...Bb7 8. Qf3 Qd7 Line (33)",
-    "shortName": "7...Bb7 8. Qf3 Qd7 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. Bf1 Nxd5 7. Bxb5 Bb7 8. Qf3 Qd7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r3kb1r/pbpq1ppp/2n5/1B1np1N1/8/5Q2/PPPP1PPP/RNB1K2R w KQkq - 3 9",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "7": "4... d5 — This is called the Fried Liver Attack. White attacks f7 and forces us to play pawn to d5. On the one hand, this line gives us less flexibility compared to White playing pawn to d3 on move 4, but on the other hand the game becomes sharper and gives us more chances.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... b5 — Here the main move is knight to a5, but there is an interesting alternative, pawn to b5. When looking at the database statistics, I found that this move can result in completely winning positions very quickly if White plays seemingly normal but careless moves. It's also very sound.",
-      "10": "6. Bf1 — Develop the bishop to f1, improving piece coordination.",
-      "11": "6... Nxd5 — Capture on d5 with the knight.",
-      "12": "7. Bxb5 — Capture on b5 with the bishop.",
-      "13": "7... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "14": "8. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "15": "8... Qd7 — Place the queen on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-34",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 9...O-O 10. h3 c6 Line (34)",
-    "shortName": "9...O-O 10. h3 c6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 cxd5 9. O-O O-O 10. h3 c6 11. Qf3 Bd6 12. Bf4 Re8 13. Rfe1 Be6 14. Ne2 Bxf4 15. Nxf4 Qb6 16. b3 Bd7",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r3r1k1/p2b1ppp/1qp2n2/3p4/5N2/1P1B1Q1P/P1P2PP1/R3R1K1 w - - 1 17",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Capture on d4 with the knight.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bb4 — White is forced to capture the pawn. Now we use the inserted move, knight to c3, to pin White’s knight and threaten to double their pawns and capture on e4.",
-      "10": "6. Nxc6 — Capture on c6 with the knight.",
-      "11": "6... bxc6 — No other move allows White to deal with our threats. Since complications suit us, because we are the ones with doubled pawns, we don’t recapture with the d‑pawn but with the b‑pawn. This keeps our d‑pawn in the center, which we’ll soon push to d5 to activate our pieces.",
-      "12": "7. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "13": "7... d5 — White develops their kingside and reinforces the e4 square, preparing to castle. To keep the position balanced, the best move is to strike in the center immediately with our d‑pawn!",
-      "14": "8. exd5 — Capture on d5 with the e-pawn.",
-      "15": "8... cxd5 — Since we threatened both to take on e4 with our pawn and to push it to d4, most opponents decide to capture on d5. We recapture with our c-pawn in order to undouble our pawns.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... O-O — White brings their king to safety, and we will do the same.",
-      "18": "10. h3 — Push the pawn to h3 to support your pawn structure.",
-      "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
-      "20": "11. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "21": "11... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "22": "12. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "23": "12... Re8 — Develop the rook to e8, improving piece coordination.",
-      "24": "13. Rfe1 — Develop the rook to e1, improving piece coordination.",
-      "25": "13... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "26": "14. Ne2 — Develop the knight to e2, improving piece coordination.",
-      "27": "14... Bxf4 — Capture on f4 with the bishop.",
-      "28": "15. Nxf4 — Capture on f4 with the knight.",
-      "29": "15... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "30": "16. b3 — Push the pawn to b3 to support your pawn structure.",
-      "31": "16... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-35",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 10...Nd4 11. Bc4 Nb6 Line (35)",
-    "shortName": "10...Nd4 11. Bc4 Nb6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 b5 6. Bf1 Nxd5 7. Bxb5 Bb7 8. d3 Be7 9. Nf3 O-O 10. O-O Nd4 11. Bc4 Nb6 12. Nxd4 exd4 13. Nd2 a5 14. a4 Bb4 15. Bb3 Qf6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r4rk1/1bp2ppp/1n3q2/p7/Pb1p4/1B1P4/1PPN1PPP/R1BQ1RK1 w - - 3 16",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Nf6 — This is the Italian Opening. White puts pressure on f7 and prepares kingside castling. Against the Italian I prefer the Two Knights Defense with knight to f6 because we keep our options open as to where to move the dark-squared bishop.",
-      "6": "4. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "7": "4... d5 — This is called the Fried Liver Attack. White attacks f7 and forces us to play pawn to d5. On the one hand, this line gives us less flexibility compared to White playing pawn to d3 on move 4, but on the other hand the game becomes sharper and gives us more chances.",
-      "8": "5. exd5 — Capture on d5 with the e-pawn.",
-      "9": "5... b5 — Here the main move is knight to a5, but there is an interesting alternative, pawn to b5. When looking at the database statistics, I found that this move can result in completely winning positions very quickly if White plays seemingly normal but careless moves. It's also very sound.",
-      "10": "6. Bf1 — Develop the bishop to f1, improving piece coordination.",
-      "11": "6... Nxd5 — Capture on d5 with the knight.",
-      "12": "7. Bxb5 — Capture on b5 with the bishop.",
-      "13": "7... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "20": "11. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "21": "11... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "22": "12. Nxd4 — Capture on d4 with the knight.",
-      "23": "12... exd4 — Capture on d4 with the e-pawn.",
-      "24": "13. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "25": "13... a5 — Push the pawn to a5 to support your pawn structure.",
-      "26": "14. a4 — Push the pawn to a4 to support your pawn structure.",
-      "27": "14... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "28": "15. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "29": "15... Qf6 — Place the queen on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-36",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 10...bxa4 11. Qe2 Be6 Line (36)",
-    "shortName": "10...bxa4 11. Qe2 Be6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. Re1 b5 8. Rxe4 d5 9. Nxe5 Nxe5 10. Rxe5 bxa4 11. Qe2 Be6 12. f4 Kf8 13. f5 Bd7 14. Nc3 f6 15. Re3 Bxf5",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r2q1k1r/2p1b1pp/p4p2/3p1b2/p2P4/2N1R3/PPP1Q1PP/R1B3K1 w - - 0 16",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Re1 — Develop the rook to e1, improving piece coordination.",
-      "13": "7... b5 — Push the pawn to b5 to support your pawn structure.",
-      "14": "8. Rxe4 — Capture on e4 with the rook.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nxe5 — Capture on e5 with the knight.",
-      "17": "9... Nxe5 — Capture on e5 with the knight.",
-      "18": "10. Rxe5 — Capture on e5 with the rook.",
-      "19": "10... bxa4 — Capture on a4 with the b-pawn.",
-      "20": "11. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "21": "11... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "22": "12. f4 — Push the pawn to f4 to support your pawn structure.",
-      "23": "12... Kf8 — Develop the king to f8, improving piece coordination.",
-      "24": "13. f5 — Push the pawn to f5 to support your pawn structure.",
-      "25": "13... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "26": "14. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "27": "14... f6 — Push the pawn to f6 to support your pawn structure.",
-      "28": "15. Re3 — Place the rook on e3 to consolidate the repertoire position.",
-      "29": "15... Bxf5 — Capture on f5 with the bishop."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-37",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 10...bxa4 11. b3 O-O Line (37)",
-    "shortName": "10...bxa4 11. b3 O-O Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. Re1 b5 8. Rxe4 d5 9. Nxe5 Nxe5 10. Rxe5 bxa4 11. b3 O-O 12. Ba3 Bxa3 13. Nxa3 Re8",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1bqr1k1/2p2ppp/p7/3pR3/p2P4/NP6/P1P2PPP/R2Q2K1 w - - 1 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Re1 — Develop the rook to e1, improving piece coordination.",
-      "13": "7... b5 — Push the pawn to b5 to support your pawn structure.",
-      "14": "8. Rxe4 — Capture on e4 with the rook.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nxe5 — Capture on e5 with the knight.",
-      "17": "9... Nxe5 — Capture on e5 with the knight.",
-      "18": "10. Rxe5 — Capture on e5 with the rook.",
-      "19": "10... bxa4 — Capture on a4 with the b-pawn.",
-      "20": "11. b3 — Push the pawn to b3 to support your pawn structure.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "22": "12. Ba3 — Develop the bishop to a3, improving piece coordination.",
-      "23": "12... Bxa3 — Capture on a3 with the bishop.",
-      "24": "13. Nxa3 — Capture on a3 with the knight.",
-      "25": "13... Re8 — Place the rook on e8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-38",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 12...Bd6 13. Bg5 Qe8 Line (38)",
-    "shortName": "12...Bd6 13. Bg5 Qe8 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. Re1 b5 8. Rxe4 d5 9. Nxe5 Nxe5 10. Rxe5 bxa4 11. Nc3 O-O 12. Rxd5 Bd6 13. Bg5 Qe8 14. Qd3 Rb8",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "1rb1qrk1/2p2ppp/p2b4/3R2B1/p2P4/2NQ4/PPP2PPP/R5K1 w - - 5 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — Knight to f3 is the most principled move. White is attacking the e5-pawn. Therefore we play knight to c6.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "12": "7. Re1 — Develop the rook to e1, improving piece coordination.",
-      "13": "7... b5 — Push the pawn to b5 to support your pawn structure.",
-      "14": "8. Rxe4 — Capture on e4 with the rook.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nxe5 — Capture on e5 with the knight.",
-      "17": "9... Nxe5 — Capture on e5 with the knight.",
-      "18": "10. Rxe5 — Capture on e5 with the rook.",
-      "19": "10... bxa4 — Capture on a4 with the b-pawn.",
-      "20": "11. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "22": "12. Rxd5 — Capture on d5 with the rook.",
-      "23": "12... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "24": "13. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "25": "13... Qe8 — Develop the queen to e8, improving piece coordination.",
-      "26": "14. Qd3 — Place the queen on d3 to consolidate the repertoire position.",
-      "27": "14... Rb8 — Place the rook on b8 to consolidate the repertoire position."
+      "15": "8... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
+      "16": "8... Be7 places the bishop on an active diagonal from e7, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1369,7 +499,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 Nxe4 8. O-O Bxc3 9. bxc3 d5 10. Bd3 O-O 11. Qc2 Re8 12. Re1 Bf5",
-    "fullAnnotation": "White has a development advantage, with four development tempi to our three. I count O-O as a development tempo. When we're behind in development with less space and e4 is hanging, we should be more conservative. 8...Nxc3?! 9.bxc3 Bxc3?? would be disastrous after 10.Ba3! The point is if 10...Bxa1, then 11.Re1+ wins. I point this out to illustrate the dangers when behind in development with our king in the center, and to show you why to exercise caution. 8...Bxc3 does give up the bishop pair, but in chess, very often it's give and take. You can't get everything you want without giving anything up. The only downside of a bishop is it only covers one color square, which is why the bishop pair is an advantage, because each bishop compensates for the other's weakness.",
+    "fullAnnotation": "12... Bf5 places the bishop on an active diagonal from f5, backed by a clean extra pawn and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qr1k1/ppp2ppp/2n5/3p1b2/3Pn3/2PB1N2/P1Q2PPP/R1B1R1K1 w - - 6 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1395,7 +525,8 @@ export const blackE4E5Sub1Lines = [
       "20": "11. Qc2 — Develop the queen to c2, improving piece coordination.",
       "21": "11... Re8 — We develop our f8-rook to its best square while protecting our e4-knight.",
       "22": "12. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "23": "12... Bf5 — We develop our bishop to a good diagonal while protecting our strong e4-knight again."
+      "23": "12... Bf5 — We develop our bishop to a good diagonal while protecting our strong e4-knight again.",
+      "24": "12... Bf5 places the bishop on an active diagonal from f5, backed by a clean extra pawn and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1408,7 +539,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. h3 Ne7 8. b4 Bb6 9. a4 a5",
-    "fullAnnotation": "The general advice for White is to play pawn to h3 before rook to e1, so that we can't meet rook to e1 with knight to g4. Then it can get very fun for us after something like rook to e2 and king to h8, unpinning our f-pawn so we can push it to f5! After knight to c6 on move 2, our c6-knight is a bit misplaced because White wants pawn to c3, dominating our c6-knight. In an ideal world, we would play pawn to c6 ourselves, with the idea of pawn to d5. To solve this problem, a typical maneuver in 1.e4 e5 openings is knight to e7, with several ideas: knight to g6, where we still protect e5 and where knight to f4 could be an idea, and which brings another defender near our king. And we vacate c6 for pawn to c6 and pawn to d5, and/or queen to c7 or bishop to b6 and on to c7.",
+    "fullAnnotation": "9... a5 claims key space on a5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/1pp1nppp/1b1p1n2/p3p3/PPB1P3/2PP1N1P/5PP1/RNBQ1RK1 w - - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1428,7 +559,8 @@ export const blackE4E5Sub1Lines = [
       "14": "8. b4 — Push the pawn to b4 to support your pawn structure.",
       "15": "8... Bb6 — It strikes me as a bit strange to start with pawn to b4. The top players, if they're going to touch their queenside pawns in the Italian with White, usually start with pawn to a4, threatening pawn to b4 and, after our bishop goes to b6, pawn to a5, trapping our dark-squared bishop. Pawn to b4 looks a little committal to me. I suppose pawn to a5 becomes an idea for us.",
       "16": "9. a4 — Push the pawn to a4 to support your pawn structure.",
-      "17": "9... a5 — Remember not to get your dark-squared bishop trapped in the Italian! I prefer pawn to a5 to introduce the idea of pawn takes on b4, trading our a-pawn for their c-pawn. Generally, the closer to the center a pawn is, the more valuable it is."
+      "17": "9... a5 — Remember not to get your dark-squared bishop trapped in the Italian! I prefer pawn to a5 to introduce the idea of pawn takes on b4, trading our a-pawn for their c-pawn. Generally, the closer to the center a pawn is, the more valuable it is.",
+      "18": "9... a5 claims key space on a5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1441,7 +573,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 O-O",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 O-O 6. c3 d6",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "6... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQ1RK1 w - - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1455,7 +587,8 @@ export const blackE4E5Sub1Lines = [
       "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
       "9": "5... O-O — It's quicker to castle short.",
       "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... d6 — I prefer facing the Slow Italian with pawn to d6."
+      "11": "6... d6 — I prefer facing the Slow Italian with pawn to d6.",
+      "12": "6... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1468,7 +601,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 Nf6 5. O-O O-O",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 Nf6 5. O-O O-O 6. c3 d6",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "6... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2np1n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQ1RK1 w - - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1482,7 +615,8 @@ export const blackE4E5Sub1Lines = [
       "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
       "9": "5... O-O — It's quicker to castle short.",
       "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... d6 — I prefer facing the Slow Italian with pawn to d6."
+      "11": "6... d6 — I prefer facing the Slow Italian with pawn to d6.",
+      "12": "6... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1526,49 +660,6 @@ export const blackE4E5Sub1Lines = [
     }
   },
   {
-    "id": "black-e4-e5-2-nf3-44",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 5. O-O Be7 6. Re1 Line (44)",
-    "shortName": "5. O-O Be7 6. Re1 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3 d5 9. exd5 Nxd5 10. Nxe5 Nxe5 11. Rxe5 c6 12. d4 Bd6 13. Re1 Qh4 14. g3 Qh3",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-    "previewFEN": "r1b2rk1/5ppp/p1pb4/1p1n4/3P4/1BP3Pq/PP3P1P/RNBQR1K1 w - - 1 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. Re1 — Develop the rook to e1, improving piece coordination.",
-      "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
-      "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. c3 — Push the pawn to c3 to support your pawn structure.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. exd5 — Capture on d5 with the e-pawn.",
-      "17": "9... Nxd5 — Capture on d5 with the knight.",
-      "18": "10. Nxe5 — Capture on e5 with the knight.",
-      "19": "10... Nxe5 — Capture on e5 with the knight.",
-      "20": "11. Rxe5 — Capture on e5 with the rook.",
-      "21": "11... c6 — Push the pawn to c6 to support your pawn structure.",
-      "22": "12. d4 — Advance the pawn to d4 to contest central space.",
-      "23": "12... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "24": "13. Re1 — Develop the rook to e1, improving piece coordination.",
-      "25": "13... Qh4 — Develop the queen to h4, improving piece coordination.",
-      "26": "14. g3 — Push the pawn to g3 to support your pawn structure.",
-      "27": "14... Qh3 — Place the queen on h3 to consolidate the repertoire position."
-    }
-  },
-  {
     "id": "black-e4-e5-2-nf3-45",
     "courseId": "black-e4-e5",
     "subCourseId": "black-e4-e5-2-nf3",
@@ -1578,7 +669,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Nxc6 Qf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Nxc6 Qf6 6. Qf3 bxc6 7. Qxf6 Nxf6 8. Bd3 O-O 9. O-O Re8 10. Nc3 Bd4 11. Re1 Rb8 12. Ne2 Bb6",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "12... Bb6 places the bishop on an active diagonal from b6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "1rb1r1k1/p1pp1ppp/1bp2n2/8/4P3/3B4/PPP1NPPP/R1B1R1K1 w - - 10 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1604,7 +695,8 @@ export const blackE4E5Sub1Lines = [
       "20": "11. Re1 — Develop the rook to e1, improving piece coordination.",
       "21": "11... Rb8 — Develop the rook to b8, improving piece coordination.",
       "22": "12. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "23": "12... Bb6 — Place the bishop on b6 to consolidate the repertoire position."
+      "23": "12... Bb6 — Place the bishop on b6 to consolidate the repertoire position.",
+      "24": "12... Bb6 places the bishop on an active diagonal from b6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1617,7 +709,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Nxe4 5. Nxe4 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Nxe4 5. Nxe4 d5 6. Bd3 dxe4 7. Bxe4 Bd6 8. O-O O-O",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "8... O-O secures king safety on g8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2nb4/4p3/4B3/5N2/PPPP1PPP/R1BQ1RK1 w - - 3 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1635,7 +727,8 @@ export const blackE4E5Sub1Lines = [
       "12": "7. Bxe4 — Capture on e4 with the bishop.",
       "13": "7... Bd6 — White is now ready to castle. We also need to think about our king, but before castling we must first develop our dark‑squared bishop. The best way to do this is to place it on d6, from where we will have ideas connected to pawn advances and an attack on White’s king.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... O-O — White brings their king to safety, and we do the same."
+      "15": "8... O-O — White brings their king to safety, and we do the same.",
+      "16": "8... O-O secures king safety on g8 and brings the rook into the fight. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1648,7 +741,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. Nxe5 Qd4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. Nxe5 Qd4 6. Nf3 Qxe4+ 7. Qe2 Qxe2+ 8. Kxe2 b6",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "8... b6 seizes the initiative as White's king lost castling on e2 (8. Kxe2). Swing your rooks along the open e-file and prevent White from castling or untangling.",
     "previewFEN": "r1b1kbnr/2p2ppp/ppp5/8/8/5N2/PPPPKPPP/RNB4R w kq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1666,7 +759,8 @@ export const blackE4E5Sub1Lines = [
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Qxe2+ — Capture on e2 with the queen with check.",
       "14": "8. Kxe2 — Capture on e2 with the king.",
-      "15": "8... b6 — Push the pawn to b6 to support your pawn structure."
+      "15": "8... b6 — Push the pawn to b6 to support your pawn structure.",
+      "16": "8... b6 seizes the initiative as White's king lost castling on e2 (8. Kxe2). Swing your rooks along the open e-file and prevent White from castling or untangling."
     }
   },
   {
@@ -1679,7 +773,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. exd5 Qxd5 5. d4 Bf5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. exd5 Qxd5 5. d4 Bf5 6. Be2 exd4 7. cxd4 Bxb1 8. Rxb1 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O-O",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "10... O-O-O secures king safety on c8 and brings the rook into the fight, backed by king safety on c8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr2nr/ppp2ppp/2n5/3q4/3P4/5N2/PP1QBPPP/1R2K2R w K - 1 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1701,58 +795,8 @@ export const blackE4E5Sub1Lines = [
       "16": "9. Bd2 — Develop the bishop to d2, improving piece coordination.",
       "17": "9... Bxd2+ — Capture on d2 with the bishop with check.",
       "18": "10. Qxd2 — Capture on d2 with the queen.",
-      "19": "10... O-O-O — Castle queenside to activate the rook along the central file."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-49",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 4...Bc5 5. Be3 Qf6 Line (49)",
-    "shortName": "4...Bc5 5. Be3 Qf6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 Ne5 8. Be2 d5 9. Nd2 Qg6 10. O-O Bh3 11. Bf3 O-O-O 12. Kh1 Nxf3 13. Qxf3 Bg4 14. Qg3 Bxd4 15. Bxd4 dxe4 16. Nxe4 Nf5 17. Qf4 Nxd4 18. cxd4 Rxd4",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-    "previewFEN": "2k4r/ppp2ppp/6q1/8/3rNQb1/8/PP3PPP/R4R1K w - - 0 19",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-      "4": "3. d4 — Advance the pawn to d4 to contest central space.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Nxd4 — Capture on d4 with the knight.",
-      "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "8": "5. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "9": "5... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
-      "11": "6... Nge7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "13": "7... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... Qg6 — Develop the queen to g6, improving piece coordination.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Bh3 — Develop the bishop to h3, improving piece coordination.",
-      "20": "11. Bf3 — Develop the bishop to f3, improving piece coordination.",
-      "21": "11... O-O-O — Castle queenside to activate the rook along the central file.",
-      "22": "12. Kh1 — Develop the king to h1, improving piece coordination.",
-      "23": "12... Nxf3 — Capture on f3 with the knight.",
-      "24": "13. Qxf3 — Capture on f3 with the queen.",
-      "25": "13... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "26": "14. Qg3 — Develop the queen to g3, improving piece coordination.",
-      "27": "14... Bxd4 — Capture on d4 with the bishop.",
-      "28": "15. Bxd4 — Capture on d4 with the bishop.",
-      "29": "15... dxe4 — Capture on e4 with the d-pawn.",
-      "30": "16. Nxe4 — Capture on e4 with the knight.",
-      "31": "16... Nf5 — Develop the knight to f5, improving piece coordination.",
-      "32": "17. Qf4 — Develop the queen to f4, improving piece coordination.",
-      "33": "17... Nxd4 — Capture on d4 with the knight.",
-      "34": "18. cxd4 — Capture on d4 with the c-pawn.",
-      "35": "18... Rxd4 — Capture on d4 with the rook."
+      "19": "10... O-O-O — Castle queenside to activate the rook along the central file.",
+      "20": "10... O-O-O secures king safety on c8 and brings the rook into the fight, backed by king safety on c8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1765,7 +809,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Be7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Be7 6. d4 Na5 7. Bd3 d6 8. dxe5 dxe5 9. Nxe5 Nf6 10. O-O O-O",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "10... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/ppp1bppp/5n2/n3N3/4P3/2PB4/P4PPP/RNBQ1RK1 w - - 3 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1787,7 +831,8 @@ export const blackE4E5Sub1Lines = [
       "16": "9. Nxe5 — Capture on e5 with the knight.",
       "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks."
+      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "20": "10... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1800,7 +845,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. Bxc6 dxc6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 Bb4 5. Bxc6 dxc6 6. Nxe5 Qe7 7. d4 Nxe4 8. O-O Nxc3 9. bxc3 Bd6 10. Re1 Be6 11. c4 Bxe5 12. Rxe5 O-O-O",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "12... O-O-O secures king safety on c8 and brings the rook into the fight, backed by targetable doubled pawns on White's c-file and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr3r/ppp1qppp/2p1b3/4R3/2PP4/8/P1P2PPP/R1BQ2K1 w - - 1 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1826,7 +871,8 @@ export const blackE4E5Sub1Lines = [
       "20": "11. c4 — Advance the pawn to c4 to contest central space.",
       "21": "11... Bxe5 — Capture on e5 with the bishop.",
       "22": "12. Rxe5 — Capture on e5 with the rook.",
-      "23": "12... O-O-O — Castle queenside to activate the rook along the central file."
+      "23": "12... O-O-O — Castle queenside to activate the rook along the central file.",
+      "24": "12... O-O-O secures king safety on c8 and brings the rook into the fight, backed by targetable doubled pawns on White's c-file and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1839,7 +885,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bc5 5. c3 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bc5 5. c3 Nf6",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BpP3/2P2N2/PP3PPP/RNBQK2R w KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1851,87 +897,8 @@ export const blackE4E5Sub1Lines = [
       "6": "4. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "8": "5. c3 — Push the pawn to c3 to support your pawn structure.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-53",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 5. d3 b5 6. Bb3 Line (53)",
-    "shortName": "5. d3 b5 6. Bb3 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. d3 b5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. d3 b5 6. Bb3 Bc5 7. O-O d6 8. c3 h6 9. h3 O-O 10. Re1 Re8 11. d4 Bb6 12. d5 Ne7 13. a4 Bd7 14. axb5 axb5 15. Rxa8 Qxa8",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-    "previewFEN": "q3r1k1/2pbnpp1/1b1p1n1p/1p1Pp3/4P3/1BP2N1P/1P3PP1/1NBQR1K1 w - - 0 16",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
-      "9": "5... b5 — Push the pawn to b5 to support your pawn structure.",
-      "10": "6. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. c3 — Push the pawn to c3 to support your pawn structure.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
-      "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Re1 — Develop the rook to e1, improving piece coordination.",
-      "19": "10... Re8 — Develop the rook to e8, improving piece coordination.",
-      "20": "11. d4 — Advance the pawn to d4 to contest central space.",
-      "21": "11... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "22": "12. d5 — Advance the pawn to d5 to contest central space.",
-      "23": "12... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "24": "13. a4 — Push the pawn to a4 to support your pawn structure.",
-      "25": "13... Bd7 — Develop the bishop to d7, improving piece coordination.",
-      "26": "14. axb5 — Capture on b5 with the a-pawn.",
-      "27": "14... axb5 — Capture on b5 with the a-pawn.",
-      "28": "15. Rxa8 — Capture on a8 with the rook.",
-      "29": "15... Qxa8 — Capture on a8 with the queen."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-54",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 5. O-O Bd6 6. d4 Line (54)",
-    "shortName": "5. O-O Bd6 6. d4 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bd6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bd6 6. d4 exd4 7. Qxd4 f6 8. e5 fxe5 9. Nxe5 Qf6 10. Re1 Ne7",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-    "previewFEN": "r1b1k2r/1pp1n1pp/p1pb1q2/4N3/3Q4/8/PPP2PPP/RNB1R1K1 w kq - 3 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-      "4": "3. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Bxc6 — Capture on c6 with the bishop.",
-      "7": "4... dxc6 — Capture on c6 with the d-pawn.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... exd4 — Capture on d4 with the e-pawn.",
-      "12": "7. Qxd4 — Capture on d4 with the queen.",
-      "13": "7... f6 — Push the pawn to f6 to support your pawn structure.",
-      "14": "8. e5 — Advance the pawn to e5 to contest central space.",
-      "15": "8... fxe5 — Capture on e5 with the f-pawn.",
-      "16": "9. Nxe5 — Capture on e5 with the knight.",
-      "17": "9... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "18": "10. Re1 — Place the rook on e1 to consolidate the repertoire position.",
-      "19": "10... Ne7 — Place the knight on e7 to consolidate the repertoire position."
+      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "10": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1944,7 +911,7 @@ export const blackE4E5Sub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d4 exd4 5. c3 Nf6",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d4 exd4 5. c3 Nf6",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
+    "fullAnnotation": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/pppp1ppp/2n2n2/2b5/2BpP3/2P2N2/PP3PPP/RNBQK2R w KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1956,44 +923,8 @@ export const blackE4E5Sub1Lines = [
       "6": "4. d4 — Advance the pawn to d4 to contest central space.",
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. c3 — Push the pawn to c3 to support your pawn structure.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-2-nf3-56",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-2-nf3",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire (2. Nf3) – 9...Na5 10. Bb5 c6 Line (56)",
-    "shortName": "9...Na5 10. Bb5 c6 Variation",
-    "category": "Main Line",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Nc3 Nf6 5. d3 O-O",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Nc3 Nf6 5. d3 O-O 6. Bg5 h6 7. Bh4 Be7 8. O-O d6 9. h3 Na5 10. Bb5 c6 11. Ba4 b5",
-    "fullAnnotation": "The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-    "previewFEN": "r1bq1rk1/p3bpp1/2pp1n1p/np2p3/B3P2B/2NP1N1P/PPP2PP1/R2Q1RK1 w - - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — The most popular and best move. White controls the center, develops a piece, prepares to castle short, and threatens our e5-pawn all in one move! You can see why it's an advantage to be White: we're already on the back foot because e5 is hanging. I recommend a knight to c6 to simply defend e5 as well as develop a piece and control the center.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... Bc5 — The Italian Game, and one of their best moves. The best moves are now knight to f6 and bishop to c5, but I've always recommended bishop to c5 to avoid the Fried Liver Attack, which is knight to f6 answered by knight to g5.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... Nf6 — The Symmetrical Italian, so-called because we should play knight to f6, reaching a symmetrical position.",
-      "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
-      "9": "5... O-O — It's quicker to castle short.",
-      "10": "6. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "11": "6... h6 — First we should kick this bishop to clarify its intentions. If White maintains the pin by moving the bishop to h4, we can regard the h4-bishop as stuck. It would still pin, but it wouldn't do much from g3, so it would lack flexibility.",
-      "12": "7. Bh4 — Develop the bishop to h4, improving piece coordination.",
-      "13": "7... Be7 — It's great to know that we should unpin with bishop to e7. It may look passive to move back and shut in our bishop once our pawn goes to d6, but it nullifies the h4-bishop. We can also consider a future knight move to h5 or h7, offering a trade.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... d6 — Of course we should open the c8-bishop with pawn to d6. That threatens knight to a5, taking White's two bishops.",
-      "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
-      "17": "9... Na5 — An inaccuracy, allowing knight to a5.",
-      "18": "10. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
-      "20": "11. Ba4 — Place the bishop on a4 to consolidate the repertoire position.",
-      "21": "11... b5 — Push the pawn to b5 to support your pawn structure."
+      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "10": "5... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];
@@ -2009,7 +940,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Na5 5. Bb3 Nxb3",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Na5 5. Bb3 Nxb3 6. axb3 d5 7. Bg5 d4 8. Nd5 Qd6 9. Nxf6+ gxf6 10. Bd2 Rg8",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "10... Rg8 activates the rook on the g-file, backed by the bishop pair and targetable doubled pawns on White's b-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kbr1/ppp2p1p/3q1p2/4p3/3pP3/1P1P4/1PPB1PPP/R2QK1NR w KQq - 2 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2031,75 +962,8 @@ export const blackE4E5Sub2Lines = [
       "16": "9. Nxf6+ — Capture on f6 with the knight with check.",
       "17": "9... gxf6 — Capture on f6 with the g-pawn.",
       "18": "10. Bd2 — Place the bishop on d2 to consolidate the repertoire position.",
-      "19": "10... Rg8 — Place the rook on g8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-sidelines-02",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-sidelines",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire Sidelines – 7...dxe4 8. dxe4 Qxd1+ Line (2)",
-    "shortName": "7...dxe4 8. dxe4 Qxd1+ Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Na5 5. Bb3 Nxb3",
-    "pgn": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Na5 5. Bb3 Nxb3 6. axb3 d5 7. Nf3 dxe4 8. dxe4 Qxd1+ 9. Kxd1 Bd6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1b1k2r/ppp2ppp/3b1n2/4p3/4P3/1PN2N2/1PP2PPP/R1BK3R w kq - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... Na5 — Develop the knight to a5, improving piece coordination.",
-      "8": "5. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "9": "5... Nxb3 — Capture on b3 with the knight.",
-      "10": "6. axb3 — Capture on b3 with the a-pawn.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... dxe4 — Capture on e4 with the d-pawn.",
-      "14": "8. dxe4 — Capture on e4 with the d-pawn.",
-      "15": "8... Qxd1+ — Capture on d1 with the queen with check.",
-      "16": "9. Kxd1 — Capture on d1 with the king.",
-      "17": "9... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-sidelines-03",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-sidelines",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire Sidelines – 7...dxe4 8. Nxe5 exd3 Line (3)",
-    "shortName": "7...dxe4 8. Nxe5 exd3 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Na5 5. Bb3 Nxb3",
-    "pgn": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Na5 5. Bb3 Nxb3 6. axb3 d5 7. Nf3 dxe4 8. Nxe5 exd3 9. O-O Be7 10. Nxd3 Bg4",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r2qk2r/ppp1bppp/5n2/8/6b1/1PNN4/1PP2PPP/R1BQ1RK1 w kq - 1 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. d3 — Push the pawn to d3 to support your pawn structure.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... Na5 — Develop the knight to a5, improving piece coordination.",
-      "8": "5. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "9": "5... Nxb3 — Capture on b3 with the knight.",
-      "10": "6. axb3 — Capture on b3 with the a-pawn.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "13": "7... dxe4 — Capture on e4 with the d-pawn.",
-      "14": "8. Nxe5 — Capture on e5 with the knight.",
-      "15": "8... exd3 — Capture on d3 with the e-pawn.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "18": "10. Nxd3 — Capture on d3 with the knight.",
-      "19": "10... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "19": "10... Rg8 — Place the rook on g8 to consolidate the repertoire position.",
+      "20": "10... Rg8 activates the rook on the g-file, backed by the bishop pair and targetable doubled pawns on White's b-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2112,7 +976,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. exd5 cxd5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. exd5 cxd5 6. Bb5+ Bd7 7. Bxd7+ Nbxd7",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "7... Nbxd7 recaptures on d7 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/pp1n1ppp/5n2/3pp3/8/3P1N2/PPP2PPP/RNBQK2R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2128,7 +992,8 @@ export const blackE4E5Sub2Lines = [
       "10": "6. Bb5+ — Play bishop to b5 with check, seizing the initiative.",
       "11": "6... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "12": "7. Bxd7+ — Capture on d7 with the bishop with check.",
-      "13": "7... Nbxd7 — Capture on d7 with the knight."
+      "13": "7... Nbxd7 — Capture on d7 with the knight.",
+      "14": "7... Nbxd7 recaptures on d7 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2141,7 +1006,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. Nf3 Nxe4 4. Nxe5 d5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. Nf3 Nxe4 4. Nxe5 d5",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "4... d5 puts immediate pressure on White's bishop on c4, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkb1r/ppp2ppp/8/3pN3/2B1n3/8/PPPP1PPP/RNBQK2R w KQkq - 0 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2151,7 +1016,8 @@ export const blackE4E5Sub2Lines = [
       "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
       "5": "3... Nxe4 — If we are given the opportunity to capture the pawn, we do.",
       "6": "4. Nxe5 — Capture on e5 with the knight.",
-      "7": "4... d5 — White is threatening f7. We defend and, simultaneously, win a tempo by attacking the bishop."
+      "7": "4... d5 — White is threatening f7. We defend and, simultaneously, win a tempo by attacking the bishop.",
+      "8": "4... d5 puts immediate pressure on White's bishop on c4, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -2164,7 +1030,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. d3 c6 5. Bg5 h6",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. d3 c6 5. Bg5 h6 6. Bxf6 Qxf6 7. Nf3 d6",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "7... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb1k2r/pp3pp1/2pp1q1p/2b1p3/2B1P3/2NP1N2/PPP2PPP/R2QK2R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2180,7 +1046,8 @@ export const blackE4E5Sub2Lines = [
       "10": "6. Bxf6 — Capture on f6 with the bishop.",
       "11": "6... Qxf6 — Capture on f6 with the queen.",
       "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure."
+      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
+      "14": "7... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2193,7 +1060,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. exd5 cxd5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. exd5 cxd5 6. Bb3 Nc6",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/pp3ppp/2n2n2/3pp3/8/1B1P1N2/PPP2PPP/RNBQK2R w KQkq - 2 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2207,7 +1074,8 @@ export const blackE4E5Sub2Lines = [
       "8": "5. exd5 — Capture on d5 with the e-pawn.",
       "9": "5... cxd5 — Capture on d5 with the c-pawn.",
       "10": "6. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "12": "6... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2220,7 +1088,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6",
     "pgn": "1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. e5 d5 7. exf6 Bb4+ 8. Bc3 Bxc3+ 9. Nxc3 dxc4 10. fxg7 Rg8 11. Qf3 Nc6 12. Nge2 Be6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "12... Be6 places the bishop on an active diagonal from e6, backed by a cramping passed pawn on c4 and a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qk1r1/ppp2pPp/2n1b3/8/2p5/2N2Q2/P3NPPP/R3K2R w KQq - 5 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2246,93 +1114,8 @@ export const blackE4E5Sub2Lines = [
       "20": "11. Qf3 — Develop the queen to f3, improving piece coordination.",
       "21": "11... Nc6 — Develop the knight to c6, improving piece coordination.",
       "22": "12. Nge2 — Place the knight on e2 to consolidate the repertoire position.",
-      "23": "12... Be6 — Place the bishop on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-sidelines-09",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-sidelines",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire Sidelines – 7...Re8 8. Bc4 d6 Line (9)",
-    "shortName": "7...Re8 8. Bc4 d6 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 d6 9. f3 Ne5 10. Bb3 a5 11. a3 Bc5 12. Qe1 b5 13. Nxb5 a4 14. Ba2 c6 15. Nc3 Qb6 16. Nge2 Be6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r3r1k1/5ppp/1qppbn2/2b1n3/p3P3/P1N2P2/BPPBN1PP/2KRQ2R w - - 4 17",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — Capture on d4 with the queen.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Develop the queen to e3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. f3 — Push the pawn to f3 to support your pawn structure.",
-      "17": "9... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "18": "10. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "19": "10... a5 — Push the pawn to a5 to support your pawn structure.",
-      "20": "11. a3 — Push the pawn to a3 to support your pawn structure.",
-      "21": "11... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "22": "12. Qe1 — Develop the queen to e1, improving piece coordination.",
-      "23": "12... b5 — Push the pawn to b5 to support your pawn structure.",
-      "24": "13. Nxb5 — Capture on b5 with the knight.",
-      "25": "13... a4 — Push the pawn to a4 to support your pawn structure.",
-      "26": "14. Ba2 — Develop the bishop to a2, improving piece coordination.",
-      "27": "14... c6 — Push the pawn to c6 to support your pawn structure.",
-      "28": "15. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "29": "15... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "30": "16. Nge2 — Place the knight on e2 to consolidate the repertoire position.",
-      "31": "16... Be6 — Place the bishop on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-sidelines-10",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-sidelines",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire Sidelines – 7...Re8 8. Qf4 Bxc3 Line (10)",
-    "shortName": "7...Re8 8. Qf4 Bxc3 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
-    "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Qf4 Bxc3 9. Bxc3 Rxe4 10. Qg3 d5 11. f3 Re6 12. Ne2 Rd6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1bq2k1/ppp2ppp/2nr1n2/3p4/8/2B2PQ1/PPP1N1PP/2KR1B1R w - - 3 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. d4 — Advance the pawn to d4 to contest central space.",
-      "3": "2... exd4 — Capture on d4 with the e-pawn.",
-      "4": "3. Qxd4 — Capture on d4 with the queen.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Qe3 — Develop the queen to e3, improving piece coordination.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
-      "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
-      "14": "8. Qf4 — Develop the queen to f4, improving piece coordination.",
-      "15": "8... Bxc3 — Capture on c3 with the bishop.",
-      "16": "9. Bxc3 — Capture on c3 with the bishop.",
-      "17": "9... Rxe4 — Capture on e4 with the rook.",
-      "18": "10. Qg3 — Develop the queen to g3, improving piece coordination.",
-      "19": "10... d5 — Advance the pawn to d5 to contest central space.",
-      "20": "11. f3 — Push the pawn to f3 to support your pawn structure.",
-      "21": "11... Re6 — Develop the rook to e6, improving piece coordination.",
-      "22": "12. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "23": "12... Rd6 — Place the rook on d6 to consolidate the repertoire position."
+      "23": "12... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
+      "24": "12... Be6 places the bishop on an active diagonal from e6, backed by a cramping passed pawn on c4 and a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2345,7 +1128,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4",
     "pgn": "1. e4 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qe3 Nf6 5. Nc3 Bb4 6. Bd2 O-O 7. O-O-O Re8 8. Bc4 d6",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "8... d6 claims key space on d6 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/ppp2ppp/2np1n2/8/1bB1P3/2N1Q3/PPPB1PPP/2KR2NR w - - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2363,7 +1146,8 @@ export const blackE4E5Sub2Lines = [
       "12": "7. O-O-O — Castle queenside to activate the rook along the central file.",
       "13": "7... Re8 — Develop the rook to e8, improving piece coordination.",
       "14": "8. Bc4 — Place the bishop on c4 to consolidate the repertoire position.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure."
+      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
+      "16": "8... d6 claims key space on d6 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2376,7 +1160,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 exd4 3. c3 Qe7 4. Bd3 d5 5. Qe2 dxe4",
     "pgn": "1. e4 e5 2. d4 exd4 3. c3 Qe7 4. Bd3 d5 5. Qe2 dxe4 6. Bxe4 Nf6",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "6... Nf6 puts immediate pressure on White's bishop on e4, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rnb1kb1r/ppp1qppp/5n2/8/3pB3/2P5/PP2QPPP/RNB1K1NR w KQkq - 1 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2390,7 +1174,8 @@ export const blackE4E5Sub2Lines = [
       "8": "5. Qe2 — Develop the queen to e2, improving piece coordination.",
       "9": "5... dxe4 — Capture on e4 with the d-pawn.",
       "10": "6. Bxe4 — Capture on e4 with the bishop.",
-      "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "12": "6... Nf6 puts immediate pressure on White's bishop on e4, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -2403,7 +1188,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d4 exd4 3. c3 Qe7 4. Qxd4 Nc6",
     "pgn": "1. e4 e5 2. d4 exd4 3. c3 Qe7 4. Qxd4 Nc6",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "4... Nc6 puts immediate pressure on White's queen on d4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/ppppqppp/2n5/8/3QP3/2P5/PP3PPP/RNB1KBNR w KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2413,87 +1198,8 @@ export const blackE4E5Sub2Lines = [
       "4": "3. c3 — Push the pawn to c3 to support your pawn structure.",
       "5": "3... Qe7 — Develop the queen to e7, improving piece coordination.",
       "6": "4. Qxd4 — Capture on d4 with the queen.",
-      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-sidelines-14",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-sidelines",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire Sidelines – 9. Be2 g6 10. Bf3 Line (14)",
-    "shortName": "9. Be2 g6 10. Bf3 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Qf3 f5",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Qf3 f5 6. d3 Nxc3 7. bxc3 d4 8. Qg3 dxc3 9. Be2 g6 10. Bf3 Nc6 11. Bxc6+ bxc6 12. Ne2 Be7 13. O-O g5 14. Qf3 Qd5 15. Qh5+ Qf7 16. Qf3 Qd5",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "r1b1k2r/p1p1b2p/2p5/3qPpp1/8/2pP1Q2/P1P1N1PP/R1B2RK1 w kq - 6 17",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... Nf6 — Instead of the most common knight to f3, with which White attacks our pawn and forces us to respond to the threat, White develops the knight to c3 and waits to see how we continue. This is known as the Vienna, and the point is that White still keeps the option of pushing the f-pawn to f4 on the next move, since the knight on g1 isn't blocking it. This is a relatively straightforward opening for White to play, which is why many players adopt it. We are not afraid of White’s threats and begin to put pressure on the e4 pawn with our knight from g8!",
-      "4": "3. f4 — Push the pawn to f4 to support your pawn structure.",
-      "5": "3... d5 — Aaaaand there's the gambit. Here, a lot of people take the pawn on f4 - and those people have no idea what they're doing. Taking the pawn just invites a huge attack from white, so instead we'll play pawn to d5.",
-      "6": "4. fxe5 — Capture on e5 with the f-pawn.",
-      "7": "4... Nxe4 — We continue down the Vienna gambit mainline. We lost a pawn and our knight is under attack, so knight takes e4.",
-      "8": "5. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "9": "5... f5 — Push the pawn to f5 to support your pawn structure.",
-      "10": "6. d3 — Push the pawn to d3 to support your pawn structure.",
-      "11": "6... Nxc3 — Capture on c3 with the knight.",
-      "12": "7. bxc3 — Capture on c3 with the b-pawn.",
-      "13": "7... d4 — Advance the pawn to d4 to contest central space.",
-      "14": "8. Qg3 — Develop the queen to g3, improving piece coordination.",
-      "15": "8... dxc3 — Capture on c3 with the d-pawn.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... g6 — Push the pawn to g6 to support your pawn structure.",
-      "18": "10. Bf3 — Develop the bishop to f3, improving piece coordination.",
-      "19": "10... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "20": "11. Bxc6+ — Capture on c6 with the bishop with check.",
-      "21": "11... bxc6 — Capture on c6 with the b-pawn.",
-      "22": "12. Ne2 — Develop the knight to e2, improving piece coordination.",
-      "23": "12... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "24": "13. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "25": "13... g5 — Push the pawn to g5 to support your pawn structure.",
-      "26": "14. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "27": "14... Qd5 — Develop the queen to d5, improving piece coordination.",
-      "28": "15. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "29": "15... Qf7 — Develop the queen to f7, improving piece coordination.",
-      "30": "16. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "31": "16... Qd5 — Place the queen on d5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "black-e4-e5-sidelines-15",
-    "courseId": "black-e4-e5",
-    "subCourseId": "black-e4-e5-sidelines",
-    "side": "black",
-    "name": "1. e4 e5 Repertoire Sidelines – 2...Nf6 3. g3 Bc5 Line (15)",
-    "shortName": "2...Nf6 3. g3 Bc5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Nc3 Nf6 3. g3 Bc5 4. Bg2 O-O 5. Nge2 c6",
-    "pgn": "1. e4 e5 2. Nc3 Nf6 3. g3 Bc5 4. Bg2 O-O 5. Nge2 c6 6. O-O d5 7. exd5 cxd5 8. d4 exd4 9. Nxd4 Bg4",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-    "previewFEN": "rn1q1rk1/pp3ppp/5n2/2bp4/3N2b1/2N3P1/PPP2PBP/R1BQ1RK1 w - - 1 10",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
-      "2": "2. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "3": "2... Nf6 — Instead of the most common knight to f3, with which White attacks our pawn and forces us to respond to the threat, White develops the knight to c3 and waits to see how we continue. This is known as the Vienna, and the point is that White still keeps the option of pushing the f-pawn to f4 on the next move, since the knight on g1 isn't blocking it. This is a relatively straightforward opening for White to play, which is why many players adopt it. We are not afraid of White’s threats and begin to put pressure on the e4 pawn with our knight from g8!",
-      "4": "3. g3 — Push the pawn to g3 to support your pawn structure.",
-      "5": "3... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "6": "4. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "8": "5. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. exd5 — Capture on d5 with the e-pawn.",
-      "13": "7... cxd5 — Capture on d5 with the c-pawn.",
-      "14": "8. d4 — Advance the pawn to d4 to contest central space.",
-      "15": "8... exd4 — Capture on d4 with the e-pawn.",
-      "16": "9. Nxd4 — Capture on d4 with the knight.",
-      "17": "9... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "7": "4... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "8": "4... Nc6 puts immediate pressure on White's queen on d4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2506,7 +1212,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Qf3 f5",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. Qf3 f5 6. d3 Nxc3 7. bxc3 d4 8. Qg3 dxc3 9. Be2 Be6 10. Bf3 Nc6 11. Rb1 Nd4",
-    "fullAnnotation": "Instead of the most common knight to f3, with which White attacks our pawn and forces us to respond to the threat, White develops the knight to c3 and waits to see how we continue. This is known as the Vienna, and the point is that White still keeps the option of pushing the f-pawn to f4 on the next move, since the knight on g1 isn't blocking it. This is a relatively straightforward opening for White to play, which is why many players adopt it. We are not afraid of White’s threats and begin to put pressure on the e4 pawn with our knight from g8!",
+    "fullAnnotation": "11... Nd4 puts immediate pressure on White's bishop on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qkb1r/ppp3pp/4b3/4Pp2/3n4/2pP1BQ1/P1P3PP/1RB1K1NR w Kkq - 6 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2530,7 +1236,8 @@ export const blackE4E5Sub2Lines = [
       "18": "10. Bf3 — Develop the bishop to f3, improving piece coordination.",
       "19": "10... Nc6 — Develop the knight to c6, improving piece coordination.",
       "20": "11. Rb1 — Place the rook on b1 to consolidate the repertoire position.",
-      "21": "11... Nd4 — Place the knight on d4 to consolidate the repertoire position."
+      "21": "11... Nd4 — Place the knight on d4 to consolidate the repertoire position.",
+      "22": "11... Nd4 puts immediate pressure on White's bishop on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2543,7 +1250,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 Bb4",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 cxd5 9. O-O O-O 10. Bg5 Be6 11. a3 Be7",
-    "fullAnnotation": "Instead of the most common knight to f3, with which White attacks our pawn and forces us to respond to the threat, White develops the knight to c3 and waits to see how we continue. This is known as the Vienna, and the point is that White still keeps the option of pushing the f-pawn to f4 on the next move, since the knight on g1 isn't blocking it. This is a relatively straightforward opening for White to play, which is why many players adopt it. We are not afraid of White’s threats and begin to put pressure on the e4 pawn with our knight from g8!",
+    "fullAnnotation": "11... Be7 places the bishop on an active diagonal from e7, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2q1rk1/p1p1bppp/4bn2/3p2B1/8/P1NB4/1PP2PPP/R2Q1RK1 w - - 1 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2567,7 +1274,8 @@ export const blackE4E5Sub2Lines = [
       "18": "10. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "19": "10... Be6 — Develop the bishop to e6, improving piece coordination.",
       "20": "11. a3 — Push the pawn to a3 to support your pawn structure.",
-      "21": "11... Be7 — Place the bishop on e7 to consolidate the repertoire position."
+      "21": "11... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
+      "22": "11... Be7 places the bishop on an active diagonal from e7, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2580,7 +1288,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. Bc4 Nxe4 5. Nxe4 d5",
     "pgn": "1. e4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. Bc4 Nxe4 5. Nxe4 d5 6. Bxd5 Qxd5 7. Nc3 Qd6",
-    "fullAnnotation": "Instead of the most common knight to f3, with which White attacks our pawn and forces us to respond to the threat, White develops the knight to c3 and waits to see how we continue. This is known as the Vienna, and the point is that White still keeps the option of pushing the f-pawn to f4 on the next move, since the knight on g1 isn't blocking it. This is a relatively straightforward opening for White to play, which is why many players adopt it. We are not afraid of White’s threats and begin to put pressure on the e4 pawn with our knight from g8!",
+    "fullAnnotation": "7... Qd6 centralizes the queen on d6, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1kb1r/ppp2ppp/2nq4/4p3/8/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 2 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2596,7 +1304,8 @@ export const blackE4E5Sub2Lines = [
       "10": "6. Bxd5 — Capture on d5 with the bishop.",
       "11": "6... Qxd5 — Most players choose this imprecise move. Now we can immediately activate our queen on the d5 square.",
       "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... Qd6 — White doesn’t want to just defend but instead attacks our queen. We calmly retreat the queen to d6, where it remains active in the center and no longer interferes with our king’s plan to castle long."
+      "13": "7... Qd6 — White doesn’t want to just defend but instead attacks our queen. We calmly retreat the queen to d6, where it remains active in the center and no longer interferes with our king’s plan to castle long.",
+      "14": "7... Qd6 centralizes the queen on d6, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2609,7 +1318,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. f4 d5 3. exd5 exf4 4. Nf3 Nf6 5. c4 c6",
     "pgn": "1. e4 e5 2. f4 d5 3. exd5 exf4 4. Nf3 Nf6 5. c4 c6 6. d4 Bb4+ 7. Nc3 cxd5 8. Bxf4 O-O",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/pp3ppp/5n2/3p4/1bPP1B2/2N2N2/PP4PP/R2QKB1R w KQ - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2627,7 +1336,8 @@ export const blackE4E5Sub2Lines = [
       "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
       "13": "7... cxd5 — Capture on d5 with the c-pawn.",
       "14": "8. Bxf4 — Capture on f4 with the bishop.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks."
+      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "16": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2640,7 +1350,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Nf6 5. c4 c6",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Nf6 5. c4 c6 6. dxc6 Nxc6 7. d4 Bg4",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "r2qkb1r/pp3ppp/2n2n2/8/2PP1pb1/5N2/PP4PP/RNBQKB1R w KQkq - 1 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2656,7 +1366,8 @@ export const blackE4E5Sub2Lines = [
       "10": "6. dxc6 — Capture on c6 with the d-pawn.",
       "11": "6... Nxc6 — Capture on c6 with the knight.",
       "12": "7. d4 — Advance the pawn to d4 to contest central space.",
-      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "13": "7... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "14": "7... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -2669,7 +1380,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. e5 g5 5. h4 g4",
     "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. e5 g5 5. h4 g4",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "5... g4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkbnr/ppp2p1p/8/3pP3/5ppP/5N2/PPPP2P1/RNBQKB1R w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2681,7 +1392,8 @@ export const blackE4E5Sub2Lines = [
       "6": "4. e5 — Advance the pawn to e5 to contest central space.",
       "7": "4... g5 — Push the pawn to g5 to support your pawn structure.",
       "8": "5. h4 — Push the pawn to h4 to support your pawn structure.",
-      "9": "5... g4 — Push the pawn to g4 to support your pawn structure."
+      "9": "5... g4 — Push the pawn to g4 to support your pawn structure.",
+      "10": "5... g4 puts immediate pressure on White's knight on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -2694,7 +1406,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Qh5 Nc6 3. Bc4 g6 4. Qf3 Nf6",
     "pgn": "1. e4 e5 2. Qh5 Nc6 3. Bc4 g6 4. Qf3 Nf6",
-    "fullAnnotation": "I have played many games, including ones with 1.e4 e5. I would like to show you in this course how to play it in a dynamic and simple way that doesn't involve lots of theory and keeps winning chances alive while keeping things solid overall. First, I would like to give some information that I think is useful to know before you delve into this course. Firstly, this course is approved by the engine. Secondly, this course does not go into the full depth of every line. You will need to analyze some things a little bit further. Lastly, it's important to realize that courses such as this one are a starting point for learning. The only real way of fully learning an opening is to practice it in games. I hope this helps. Now let's get learning. Play e5!",
+    "fullAnnotation": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/pppp1p1p/2n2np1/4p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR w KQkq - 2 5",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2704,7 +1416,8 @@ export const blackE4E5Sub2Lines = [
       "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
       "5": "3... g6 — Push the pawn to g6 to support your pawn structure.",
       "6": "4. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "8": "4... Nf6 develops the knight flexibly to f6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -2717,7 +1430,7 @@ export const blackE4E5Sub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. d3 Nf6 3. Nf3 Nc6",
     "pgn": "1. e4 e5 2. d3 Nf6 3. Nf3 Nc6",
-    "fullAnnotation": "White threatens d4, creating the perfect pawn center with pawns on e4 and d4. Our best moves are pawn to c5 and pawn to e5, with the idea of meeting d4 by taking it. I prefer pawn to e5 because it helps us develop our f8-bishop, and it's more solid than the Sicilian Defense.",
+    "fullAnnotation": "3... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/pppp1ppp/2n2n2/4p3/4P3/3P1N2/PPP2PPP/RNBQKB1R w KQkq - 3 4",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -2725,7 +1438,8 @@ export const blackE4E5Sub2Lines = [
       "2": "2. d3 — Push the pawn to d3 to support your pawn structure.",
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action."
+      "5": "3... Nc6 — When White defends e4 quietly with 3.d3, simply develop and protect e5 before taking central action.",
+      "6": "3... Nc6 develops the knight flexibly to c6 eyeing key central squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];

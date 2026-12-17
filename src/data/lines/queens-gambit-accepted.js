@@ -30,117 +30,6 @@ export const queensGambitAcceptedSub1Lines = [
     }
   },
   {
-    "id": "queens-gambit-accepted-3-nf3-02",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 7...Be7 8. Nc3 O-O Line (2)",
-    "shortName": "7...Be7 8. Nc3 O-O Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O cxd4 7. exd4 Be7 8. Nc3 O-O 9. Re1 a6 10. Bg5 b5 11. Bb3 Bb7",
-    "fullAnnotation": "Followed by the b8-knight to d7, pawn to h6, and rook to c8, with a nice positional battle around the isolated queen's pawn.",
-    "previewFEN": "rn1q1rk1/1b2bppp/p3pn2/1p4B1/3P4/1BN2N2/PP3PPP/R2QR1K1 w - - 2 12",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... e6 — White's plan is to regain the pawn on c4 and castle quickly. Trying to hold on to the pawn would only create unnecessary weaknesses, so our priority should be to develop our pieces and fight for the center.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop.",
-      "9": "5... c5 — Don't let White get full control of the centre. Let's strike back immediately!",
-      "10": "6. O-O — This is the main tabiya of the Queen's Gambit Accepted. We will go for the rare setup of taking on d4 immediately, creating an isolated queen's pawn, and follow up with bishop to e7 and castling short.",
-      "11": "6... cxd4 — White has completed the development of his kingside, and we have now reached the critical position of the entire course. We have several good options at our disposal. The most common continuation is pawn to a6, which leads to massive theoretical battles. We're always fine in these lines, but we need to be ready to face 12 different possibilities from White. For the practical purposes of this course, I’ve chosen to recommend a different move. It leads to full equality while requiring almost no memorization. It really does sound like a dream.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Be7 — Now White has an IQP (isolated queen's pawn). In the long run, we would like to trade pieces so that there will be fewer pieces for White to defend the weak pawn. Let's get our king castled!",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... O-O — And suddenly we transpose back to the main lines.",
-      "16": "9. Re1 — We have finished our kingside development. Next, we will focus on queenside development with pawn to a6, pawn to b5, and bishop to b7.",
-      "17": "9... a6 — White has nothing better than this when we transpose back to the 8.Nc3 lines.",
-      "18": "10. Bg5 — Now we can follow up with our typical expansion on the queenside: pawn to b5 and bishop to b7, after which we have great control of the d5 square.",
-      "19": "10... b5 — This is the most active square for the bishop; however, White does not do anything about our plan.",
-      "20": "11. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "21": "11... Bb7 — Let's develop our light-squared bishop.",
-      "22": "Followed by the b8-knight to d7, pawn to h6, and rook to c8, with a nice positional battle around the isolated queen's pawn."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-03",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 7...Be7 8. Re1 O-O Line (3)",
-    "shortName": "7...Be7 8. Re1 O-O Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O cxd4 7. exd4 Be7 8. Re1 O-O 9. Nc3",
-    "fullAnnotation": "White has nothing better than this when we transpose back to the 8.Nc3 lines.",
-    "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 b - - 4 9",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... e6 — White's plan is to regain the pawn on c4 and castle quickly. Trying to hold on to the pawn would only create unnecessary weaknesses, so our priority should be to develop our pieces and fight for the center.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop.",
-      "9": "5... c5 — Don't let White get full control of the centre. Let's strike back immediately!",
-      "10": "6. O-O — This is the main tabiya of the Queen's Gambit Accepted. We will go for the rare setup of taking on d4 immediately, creating an isolated queen's pawn, and follow up with bishop to e7 and castling short.",
-      "11": "6... cxd4 — White has completed the development of his kingside, and we have now reached the critical position of the entire course. We have several good options at our disposal. The most common continuation is pawn to a6, which leads to massive theoretical battles. We're always fine in these lines, but we need to be ready to face 12 different possibilities from White. For the practical purposes of this course, I’ve chosen to recommend a different move. It leads to full equality while requiring almost no memorization. It really does sound like a dream.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Be7 — Now White has an IQP (isolated queen's pawn). In the long run, we would like to trade pieces so that there will be fewer pieces for White to defend the weak pawn. Let's get our king castled!",
-      "14": "8. Re1 — Develop the rook to e1, improving piece coordination.",
-      "15": "8... O-O — White can start with this move too, but sooner rather than later, we will transpose to 8.Nc3, the main line.",
-      "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "White has nothing better than this when we transpose back to the 8.Nc3 lines."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-04",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 8...O-O 9. a3 a6 Line (4)",
-    "shortName": "8...O-O 9. a3 a6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O cxd4 7. Nxd4 Be7 8. Nc3 O-O 9. a3 a6 10. b4 b5 11. Bb3 Bb7 12. Bb2 Nbd7",
-    "fullAnnotation": "With an equal position and chances for both sides.",
-    "previewFEN": "r2q1rk1/1b1nbppp/p3pn2/1p6/1P1N4/PBN1P3/1B3PPP/R2Q1RK1 w - - 4 13",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... e6 — White's plan is to regain the pawn on c4 and castle quickly. Trying to hold on to the pawn would only create unnecessary weaknesses, so our priority should be to develop our pieces and fight for the center.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop.",
-      "9": "5... c5 — Don't let White get full control of the centre. Let's strike back immediately!",
-      "10": "6. O-O — This is the main tabiya of the Queen's Gambit Accepted. We will go for the rare setup of taking on d4 immediately, creating an isolated queen's pawn, and follow up with bishop to e7 and castling short.",
-      "11": "6... cxd4 — White has completed the development of his kingside, and we have now reached the critical position of the entire course. We have several good options at our disposal. The most common continuation is pawn to a6, which leads to massive theoretical battles. We're always fine in these lines, but we need to be ready to face 12 different possibilities from White. For the practical purposes of this course, I’ve chosen to recommend a different move. It leads to full equality while requiring almost no memorization. It really does sound like a dream.",
-      "12": "7. Nxd4 — Capture on d4 with the knight.",
-      "13": "7... Be7 — White does not want to be stuck with a weak IQP on d4 and takes back with the knight. However, we're doing well with simple moves.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... O-O — Let's bring our king to safety.",
-      "16": "9. a3 — Push the pawn to a3 to support your pawn structure.",
-      "17": "9... a6 — White wants to push the pawn to b4 and bring the bishop to b2 next. This is another way for White to complete the development of his queenside pieces. Our plan remains the same.",
-      "18": "10. b4 — Push the pawn to b4 to support your pawn structure.",
-      "19": "10... b5 — The pawn structure gets very symmetrical.",
-      "20": "11. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "21": "11... Bb7 — And we are finally going to activate our worst-placed piece: the light-squared bishop.",
-      "22": "12. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
-      "23": "12... Nbd7 — Here we get to a critical moment. Where to develop the b8 knight? We have two possible squares. The more active square seems to be c6; however, the knight on c6 blocks our strong light-squared bishop, so actually, a better square for our knight is d7, where it can later go to b6 and occupy the weak c4 outpost at the right moment.",
-      "24": "With an equal position and chances for both sides."
-    }
-  },
-  {
     "id": "queens-gambit-accepted-3-nf3-05",
     "courseId": "queens-gambit-accepted",
     "subCourseId": "queens-gambit-accepted-3-nf3",
@@ -188,7 +77,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 b5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 b5 6. a4 b4 7. Na2 Nxe4 8. Bxc4 e6 9. O-O Bb7",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "9... Bb7 places the bishop on an active diagonal from b7, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn1qkb1r/1bp2ppp/p3p3/8/PpBPn3/5N2/NP3PPP/R1BQ1RK1 w kq - 2 10",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -208,7 +97,8 @@ export const queensGambitAcceptedSub1Lines = [
       "14": "8. Bxc4 — Capture on c4 with the bishop.",
       "15": "8... e6 — Push the pawn to e6 to support your pawn structure.",
       "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Bb7 — Place the bishop on b7 to consolidate the repertoire position."
+      "17": "9... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
+      "18": "9... Bb7 places the bishop on an active diagonal from b7, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -221,7 +111,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. g3 Nc6 5. Bg2 e5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. g3 Nc6 5. Bg2 e5 6. dxe5 Qxd1+ 7. Kxd1 Ng4 8. Ke1 Ngxe5",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... Ngxe5 eliminates White's pawn on e5, clearing White's active pawn from e5 and simplifying into a favorable structure. Stay active on the d-file after Nxe5.",
     "previewFEN": "r1b1kb1r/ppp2ppp/2n5/4n3/2p5/5NP1/PP2PPBP/RNB1K2R w kq - 0 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -239,40 +129,8 @@ export const queensGambitAcceptedSub1Lines = [
       "12": "7. Kxd1 — Capture on d1 with the king.",
       "13": "7... Ng4 — Develop the knight to g4, improving piece coordination.",
       "14": "8. Ke1 — Place the king on e1 to consolidate the repertoire position.",
-      "15": "8... Ngxe5 — Capture on e5 with the knight."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-08",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 5...e6 6. e3 c5 Line (8)",
-    "shortName": "5...e6 6. e3 c5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. a4 e6",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. a4 e6 6. e3 c5 7. Bxc4 cxd4 8. exd4 Be7 9. O-O O-O",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rnbq1rk1/1p2bppp/p3pn2/8/P1BP4/2N2N2/1P3PPP/R1BQ1RK1 w - - 3 10",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... a6 — Push the pawn to a6 to support your pawn structure.",
-      "8": "5. a4 — Push the pawn to a4 to support your pawn structure.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
-      "11": "6... c5 — Advance the pawn to c5 to contest central space.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... cxd4 — Capture on d4 with the c-pawn.",
-      "14": "8. exd4 — Capture on d4 with the e-pawn.",
-      "15": "8... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks."
+      "15": "8... Ngxe5 — Capture on e5 with the knight.",
+      "16": "8... Ngxe5 eliminates White's pawn on e5, clearing White's active pawn from e5 and simplifying into a favorable structure. Stay active on the d-file after Nxe5."
     }
   },
   {
@@ -285,7 +143,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Qa4+ Nbd7 5. Qxc4 e6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Qa4+ Nbd7 5. Qxc4 e6 6. Nc3 a6 7. e4 b5 8. Qd3 Bb7",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... Bb7 places the bishop on an active diagonal from b7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qkb1r/1bpn1ppp/p3pn2/1p6/3PP3/2NQ1N2/PP3PPP/R1B1KB1R w KQkq - 2 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -303,40 +161,8 @@ export const queensGambitAcceptedSub1Lines = [
       "12": "7. e4 — Advance the pawn to e4 to contest central space.",
       "13": "7... b5 — Push the pawn to b5 to support your pawn structure.",
       "14": "8. Qd3 — Place the queen on d3 to consolidate the repertoire position.",
-      "15": "8... Bb7 — Place the bishop on b7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-10",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 6...b4 7. Na2 e6 Line (10)",
-    "shortName": "6...b4 7. Na2 e6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e3 b5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e3 b5 6. a4 b4 7. Na2 e6 8. Bxc4 Bb7 9. O-O c5",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rn1qkb1r/1b3ppp/p3pn2/2p5/PpBP4/4PN2/NP3PPP/R1BQ1RK1 w kq - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... a6 — Push the pawn to a6 to support your pawn structure.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... b5 — Push the pawn to b5 to support your pawn structure.",
-      "10": "6. a4 — Push the pawn to a4 to support your pawn structure.",
-      "11": "6... b4 — Push the pawn to b4 to support your pawn structure.",
-      "12": "7. Na2 — Develop the knight to a2, improving piece coordination.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. Bxc4 — Capture on c4 with the bishop.",
-      "15": "8... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... c5 — Advance the pawn to c5 to contest central space."
+      "15": "8... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
+      "16": "8... Bb7 places the bishop on an active diagonal from b7. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -349,7 +175,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Bg5 Ne4 5. Bh4 c5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Bg5 Ne4 5. Bh4 c5 6. e3 Qa5+",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "6... Qa5+ seizes the initiative as White's uncastled king is caught on e1. Swing your rooks down the central lines and prevent White from castling or untangling.",
     "previewFEN": "rnb1kb1r/pp2pppp/8/q1p5/2pPn2B/4PN2/PP3PPP/RN1QKB1R w KQkq - 1 7",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -363,87 +189,8 @@ export const queensGambitAcceptedSub1Lines = [
       "8": "5. Bh4 — Develop the bishop to h4, improving piece coordination.",
       "9": "5... c5 — Advance the pawn to c5 to contest central space.",
       "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
-      "11": "6... Qa5+ — Play queen to a5 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-12",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 8...Nb6 9. bxa6 Rxa6 Line (12)",
-    "shortName": "8...Nb6 9. bxa6 Rxa6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 b5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 b5 6. e5 Nd5 7. a4 e6 8. axb5 Nb6 9. bxa6 Rxa6 10. Rxa6 Nxa6 11. Be2 Bb7 12. O-O Be7",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "3qk2r/1bp1bppp/nn2p3/4P3/2pP4/2N2N2/1P2BPPP/2BQ1RK1 w k - 4 13",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... a6 — Push the pawn to a6 to support your pawn structure.",
-      "8": "5. e4 — Advance the pawn to e4 to contest central space.",
-      "9": "5... b5 — Push the pawn to b5 to support your pawn structure.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
-      "11": "6... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "12": "7. a4 — Push the pawn to a4 to support your pawn structure.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. axb5 — Capture on b5 with the a-pawn.",
-      "15": "8... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "16": "9. bxa6 — Capture on a6 with the b-pawn.",
-      "17": "9... Rxa6 — Capture on a6 with the rook.",
-      "18": "10. Rxa6 — Capture on a6 with the rook.",
-      "19": "10... Nxa6 — Capture on a6 with the knight.",
-      "20": "11. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "21": "11... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "23": "12... Be7 — Place the bishop on e7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-13",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 6...Bb4 7. e5 Nd5 Line (13)",
-    "shortName": "6...Bb4 7. e5 Nd5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. a4 e6",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. a4 e6 6. e4 Bb4 7. e5 Nd5 8. Bd2 b5 9. axb5 Nb6 10. bxa6 Rxa6 11. Rxa6 Bxa6 12. Be2 O-O 13. O-O Nc6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "3q1rk1/2p2ppp/bnn1p3/4P3/1bpP4/2N2N2/1P1BBPPP/3Q1RK1 w - - 4 14",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... a6 — Push the pawn to a6 to support your pawn structure.",
-      "8": "5. a4 — Push the pawn to a4 to support your pawn structure.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. e4 — Advance the pawn to e4 to contest central space.",
-      "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
-      "12": "7. e5 — Advance the pawn to e5 to contest central space.",
-      "13": "7... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "14": "8. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "15": "8... b5 — Push the pawn to b5 to support your pawn structure.",
-      "16": "9. axb5 — Capture on b5 with the a-pawn.",
-      "17": "9... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "18": "10. bxa6 — Capture on a6 with the b-pawn.",
-      "19": "10... Rxa6 — Capture on a6 with the rook.",
-      "20": "11. Rxa6 — Capture on a6 with the rook.",
-      "21": "11... Bxa6 — Capture on a6 with the bishop.",
-      "22": "12. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "23": "12... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "24": "13. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "25": "13... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "11": "6... Qa5+ — Play queen to a5 with check, seizing the initiative.",
+      "12": "6... Qa5+ seizes the initiative as White's uncastled king is caught on e1. Swing your rooks down the central lines and prevent White from castling or untangling."
     }
   },
   {
@@ -456,7 +203,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. g3 Nc6 5. Bg2 e5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. g3 Nc6 5. Bg2 e5 6. Nxe5 Nxe5 7. dxe5 Qxd1+ 8. Kxd1 Ng4",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... Ng4 seizes the initiative as White's king lost castling on d1 (8. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling.",
     "previewFEN": "r1b1kb1r/ppp2ppp/8/4P3/2p3n1/6P1/PP2PPBP/RNBK3R w kq - 1 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -474,7 +221,8 @@ export const queensGambitAcceptedSub1Lines = [
       "12": "7. dxe5 — Capture on e5 with the d-pawn.",
       "13": "7... Qxd1+ — Capture on d1 with the queen with check.",
       "14": "8. Kxd1 — Capture on d1 with the king.",
-      "15": "8... Ng4 — Place the knight on g4 to consolidate the repertoire position."
+      "15": "8... Ng4 — Place the knight on g4 to consolidate the repertoire position.",
+      "16": "8... Ng4 seizes the initiative as White's king lost castling on d1 (8. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling."
     }
   },
   {
@@ -487,7 +235,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. g3 Nc6 5. Bg2 e5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. g3 Nc6 5. Bg2 e5 6. O-O exd4",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "6... exd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after Nxd4.",
     "previewFEN": "r1bqkb1r/ppp2ppp/2n2n2/8/2pp4/5NP1/PP2PPBP/RNBQ1RK1 w kq - 0 7",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -501,40 +249,8 @@ export const queensGambitAcceptedSub1Lines = [
       "8": "5. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "9": "5... e5 — Advance the pawn to e5 to contest central space.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... exd4 — Capture on d4 with the e-pawn."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-16",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 6...b4 7. Nb1 e6 Line (16)",
-    "shortName": "6...b4 7. Nb1 e6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e3 b5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e3 b5 6. a4 b4 7. Nb1 e6 8. Bxc4 Bb7 9. O-O c5",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rn1qkb1r/1b3ppp/p3pn2/2p5/PpBP4/4PN2/1P3PPP/RNBQ1RK1 w kq - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... a6 — Push the pawn to a6 to support your pawn structure.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... b5 — Push the pawn to b5 to support your pawn structure.",
-      "10": "6. a4 — Push the pawn to a4 to support your pawn structure.",
-      "11": "6... b4 — Push the pawn to b4 to support your pawn structure.",
-      "12": "7. Nb1 — Develop the knight to b1, improving piece coordination.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. Bxc4 — Capture on c4 with the bishop.",
-      "15": "8... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... c5 — Advance the pawn to c5 to contest central space."
+      "11": "6... exd4 — Capture on d4 with the e-pawn.",
+      "12": "6... exd4 eliminates White's pawn on d4, clearing White's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after Nxd4."
     }
   },
   {
@@ -547,7 +263,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. a4 e6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. a4 e6 6. e4 Bb4 7. Bxc4 Nxe4 8. O-O Nf6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/1pp2ppp/p3pn2/8/PbBP4/2N2N2/1P3PPP/R1BQ1RK1 w kq - 2 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -565,7 +281,8 @@ export const queensGambitAcceptedSub1Lines = [
       "12": "7. Bxc4 — Capture on c4 with the bishop.",
       "13": "7... Nxe4 — Capture on e4 with the knight.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "15": "8... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "16": "8... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -578,7 +295,7 @@ export const queensGambitAcceptedSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Qa4+ Nbd7 5. Qxc4 e6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Qa4+ Nbd7 5. Qxc4 e6 6. Bf4 c5 7. e3 a6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "7... a6 provides useful prophylaxis on the flank, denying White's pieces active outpost squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/1p1n1ppp/p3pn2/2p5/2QP1B2/4PN2/PP3PPP/RN2KB1R w KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -594,79 +311,8 @@ export const queensGambitAcceptedSub1Lines = [
       "10": "6. Bf4 — Develop the bishop to f4, improving piece coordination.",
       "11": "6... c5 — Advance the pawn to c5 to contest central space.",
       "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... a6 — Push the pawn to a6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-19",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 8...Nb6 9. Be3 Bb7 Line (19)",
-    "shortName": "8...Nb6 9. Be3 Bb7 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 b5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4 b5 6. e5 Nd5 7. a4 e6 8. axb5 Nb6 9. Be3 Bb7 10. Be2 Be7 11. O-O O-O 12. bxa6 Rxa6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "1n1q1rk1/1bp1bppp/rn2p3/4P3/2pP4/2N1BN2/1P2BPPP/R2Q1RK1 w - - 0 13",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... a6 — Push the pawn to a6 to support your pawn structure.",
-      "8": "5. e4 — Advance the pawn to e4 to contest central space.",
-      "9": "5... b5 — Push the pawn to b5 to support your pawn structure.",
-      "10": "6. e5 — Advance the pawn to e5 to contest central space.",
-      "11": "6... Nd5 — Develop the knight to d5, improving piece coordination.",
-      "12": "7. a4 — Push the pawn to a4 to support your pawn structure.",
-      "13": "7... e6 — Push the pawn to e6 to support your pawn structure.",
-      "14": "8. axb5 — Capture on b5 with the a-pawn.",
-      "15": "8... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "16": "9. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "17": "9... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "18": "10. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "19": "10... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "22": "12. bxa6 — Capture on a6 with the b-pawn.",
-      "23": "12... Rxa6 — Capture on a6 with the rook."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-nf3-20",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-nf3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. Nf3) – 5...c5 6. Nc3 cxd4 Line (20)",
-    "shortName": "5...c5 6. Nc3 cxd4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. Nc3 cxd4 7. exd4 Be7 8. O-O O-O 9. Re1",
-    "fullAnnotation": "White has nothing better than this when we transpose back to the 8.Nc3 lines.",
-    "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 b - - 4 9",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "5": "3... Nf6 — This is the most common move. White delays regaining the pawn and instead chooses to develop the knight. We should follow the same principle and continue developing our pieces.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... e6 — White's plan is to regain the pawn on c4 and castle quickly. Trying to hold on to the pawn would only create unnecessary weaknesses, so our priority should be to develop our pieces and fight for the center.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop.",
-      "9": "5... c5 — Don't let White get full control of the centre. Let's strike back immediately!",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... cxd4 — Capture on d4 with the c-pawn.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... O-O — And suddenly we transpose back to the main lines.",
-      "16": "9. Re1 — We have finished our kingside development. Next, we will focus on queenside development with pawn to a6, pawn to b5, and bishop to b7.",
-      "17": "White has nothing better than this when we transpose back to the 8.Nc3 lines."
+      "13": "7... a6 — Push the pawn to a6 to support your pawn structure.",
+      "14": "7... a6 provides useful prophylaxis on the flank, denying White's pieces active outpost squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];
@@ -682,7 +328,7 @@ export const queensGambitAcceptedSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. d5 Nf6 5. Nc3 c6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. d5 Nf6 5. Nc3 c6 6. Bxc4 cxd5 7. Bxd5 Nxd5 8. Nxd5 Bd6 9. Nf3 O-O 10. O-O Nc6 11. Be3 Be6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "11... Be6 puts immediate pressure on White's knight on d5, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "r2q1rk1/pp3ppp/2nbb3/3Np3/4P3/4BN2/PP3PPP/R2Q1RK1 w - - 7 12",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -706,52 +352,8 @@ export const queensGambitAcceptedSub2Lines = [
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
       "19": "10... Nc6 — Develop the knight to c6, improving piece coordination.",
       "20": "11. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "21": "11... Be6 — Place the bishop on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e4-02",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e4",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e4) – 13...Na5 14. Bb3 Nxb3 Line (2)",
-    "shortName": "13...Na5 14. Bb3 Nxb3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4 6. Nxd4 Ne7 7. Bxc4 Nbc6 8. Be3 O-O 9. O-O Nxd4 10. Bxd4 Nc6 11. Be3 Bxc3 12. bxc3 Qxd1 13. Rfxd1 Na5 14. Bb3 Nxb3 15. axb3 Be6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "r4rk1/ppp2ppp/4b3/8/4P3/1PP1B3/5PPP/R2R2K1 w - - 1 16",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. Nxd4 — Capture on d4 with the knight.",
-      "11": "6... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... Nbc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Nxd4 — Capture on d4 with the knight.",
-      "18": "10. Bxd4 — Capture on d4 with the bishop.",
-      "19": "10... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "20": "11. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "21": "11... Bxc3 — Capture on c3 with the bishop.",
-      "22": "12. bxc3 — Capture on c3 with the b-pawn.",
-      "23": "12... Qxd1 — Capture on d1 with the queen.",
-      "24": "13. Rfxd1 — Capture on d1 with the rook.",
-      "25": "13... Na5 — Develop the knight to a5, improving piece coordination.",
-      "26": "14. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "27": "14... Nxb3 — Capture on b3 with the knight.",
-      "28": "15. axb3 — Capture on b3 with the a-pawn.",
-      "29": "15... Be6 — Place the bishop on e6 to consolidate the repertoire position."
+      "21": "11... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
+      "22": "11... Be6 puts immediate pressure on White's knight on d5, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -764,7 +366,7 @@ export const queensGambitAcceptedSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Bd2 Bxd2+",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Bd2 Bxd2+ 6. Qxd2 exd4 7. Nxd4 Ne7 8. Bxc4 Nbc6 9. Nxc6 Nxc6 10. Qxd8+ Nxd8",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "10... Nxd8 recaptures on d8 to keep the structure healthy, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bnk2r/ppp2ppp/8/8/2B1P3/8/PP3PPP/RN2K2R w KQkq - 0 11",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -786,7 +388,8 @@ export const queensGambitAcceptedSub2Lines = [
       "16": "9. Nxc6 — Capture on c6 with the knight.",
       "17": "9... Nxc6 — Capture on c6 with the knight.",
       "18": "10. Qxd8+ — Capture on d8 with the queen with check.",
-      "19": "10... Nxd8 — Capture on d8 with the knight."
+      "19": "10... Nxd8 — Capture on d8 with the knight.",
+      "20": "10... Nxd8 recaptures on d8 to keep the structure healthy, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -799,7 +402,7 @@ export const queensGambitAcceptedSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Bxc4 Qxd4 5. Qxd4 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Bxc4 Qxd4 5. Qxd4 exd4",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "5... exd4 recaptures on d4 to keep the structure healthy, backed by a cramping passed pawn on d4 and a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb1kbnr/ppp2ppp/8/8/2BpP3/8/PP3PPP/RNB1K1NR w KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -811,50 +414,8 @@ export const queensGambitAcceptedSub2Lines = [
       "6": "4. Bxc4 — Capture on c4 with the bishop.",
       "7": "4... Qxd4 — Capture on d4 with the queen.",
       "8": "5. Qxd4 — Capture on d4 with the queen.",
-      "9": "5... exd4 — Capture on d4 with the e-pawn."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e4-05",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e4",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e4) – 8...Bc5 9. Be3 Nc6 Line (5)",
-    "shortName": "8...Bc5 9. Be3 Nc6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4 6. Qxd4 Qxd4 7. Nxd4 Nf6 8. f3 Bc5 9. Be3 Nc6 10. O-O-O Nxd4 11. Bxd4 Bxd4 12. Rxd4 Be6 13. Bxc4 Bxc4 14. Rxc4 O-O-O",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "2kr3r/ppp2ppp/5n2/8/2R1P3/2N2P2/PP4PP/2K4R w - - 1 15",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. Qxd4 — Capture on d4 with the queen.",
-      "11": "6... Qxd4 — Capture on d4 with the queen.",
-      "12": "7. Nxd4 — Capture on d4 with the knight.",
-      "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "14": "8. f3 — Push the pawn to f3 to support your pawn structure.",
-      "15": "8... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "16": "9. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "17": "9... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "18": "10. O-O-O — Castle queenside to activate the rook along the central file.",
-      "19": "10... Nxd4 — Capture on d4 with the knight.",
-      "20": "11. Bxd4 — Capture on d4 with the bishop.",
-      "21": "11... Bxd4 — Capture on d4 with the bishop.",
-      "22": "12. Rxd4 — Capture on d4 with the rook.",
-      "23": "12... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "24": "13. Bxc4 — Capture on c4 with the bishop.",
-      "25": "13... Bxc4 — Capture on c4 with the bishop.",
-      "26": "14. Rxc4 — Capture on c4 with the rook.",
-      "27": "14... O-O-O — Castle queenside to activate the rook along the central file."
+      "10": "5... exd4 recaptures on d4 to keep the structure healthy, backed by a cramping passed pawn on d4 and a clean extra pawn. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -867,7 +428,7 @@ export const queensGambitAcceptedSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. dxe5 Qxd1+ 5. Kxd1 Nc6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. dxe5 Qxd1+ 5. Kxd1 Nc6 6. Nf3 Be6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "6... Be6 seizes the initiative as White's king lost castling on d1 (5. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling.",
     "previewFEN": "r3kbnr/ppp2ppp/2n1b3/4P3/2p1P3/5N2/PP3PPP/RNBK1B1R w kq - 3 7",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -881,75 +442,8 @@ export const queensGambitAcceptedSub2Lines = [
       "8": "5. Kxd1 — Capture on d1 with the king.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Be6 — Place the bishop on e6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e4-07",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e4",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e4) – 5...Bxd2+ 6. Nbxd2 exd4 Line (7)",
-    "shortName": "5...Bxd2+ 6. Nbxd2 exd4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Bd2 Bxd2+",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Bd2 Bxd2+ 6. Nbxd2 exd4 7. Bxc4 Nc6 8. O-O Nf6 9. e5 Nd5",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "r1bqk2r/ppp2ppp/2n5/3nP3/2Bp4/5N2/PP1N1PPP/R2Q1RK1 w kq - 1 10",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "9": "5... Bxd2+ — Capture on d2 with the bishop with check.",
-      "10": "6. Nbxd2 — Capture on d2 with the knight.",
-      "11": "6... exd4 — Capture on d4 with the e-pawn.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "16": "9. e5 — Advance the pawn to e5 to contest central space.",
-      "17": "9... Nd5 — Place the knight on d5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e4-08",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e4",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e4) – 6...exd4 7. Qxd4 Qxd4 Line (8)",
-    "shortName": "6...exd4 7. Qxd4 Qxd4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Bd2 Bxd2+",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Bd2 Bxd2+ 6. Qxd2 exd4 7. Qxd4 Qxd4 8. Nxd4 Ne7 9. Bxc4 O-O 10. O-O Rd8",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rnbr2k1/ppp1nppp/8/8/2BNP3/8/PP3PPP/RN3RK1 w - - 3 11",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "9": "5... Bxd2+ — Capture on d2 with the bishop with check.",
-      "10": "6. Qxd2 — Capture on d2 with the queen.",
-      "11": "6... exd4 — Capture on d4 with the e-pawn.",
-      "12": "7. Qxd4 — Capture on d4 with the queen.",
-      "13": "7... Qxd4 — Capture on d4 with the queen.",
-      "14": "8. Nxd4 — Capture on d4 with the knight.",
-      "15": "8... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "16": "9. Bxc4 — Capture on c4 with the bishop.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Rd8 — Place the rook on d8 to consolidate the repertoire position."
+      "11": "6... Be6 — Place the bishop on e6 to consolidate the repertoire position.",
+      "12": "6... Be6 seizes the initiative as White's king lost castling on d1 (5. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling."
     }
   },
   {
@@ -962,7 +456,7 @@ export const queensGambitAcceptedSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4 6. Nxd4 Ne7 7. Qa4+ Nbc6 8. Be3 O-O",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by a clean extra pawn and king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/ppp1nppp/2n5/8/QbpNP3/2N1B3/PP3PPP/R3KB1R w KQ - 5 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -980,7 +474,8 @@ export const queensGambitAcceptedSub2Lines = [
       "12": "7. Qa4+ — Play queen to a4 with check, seizing the initiative.",
       "13": "7... Nbc6 — Develop the knight to c6, improving piece coordination.",
       "14": "8. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks."
+      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "16": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by a clean extra pawn and king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -993,7 +488,7 @@ export const queensGambitAcceptedSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nbd2 c3",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nbd2 c3 6. bxc3 Bxc3",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "6... Bxc3 lands a devastating bishop fork against White's rook on a1 and knight on d2 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnbqk1nr/ppp2ppp/8/4p3/3PP3/2b2N2/P2N1PPP/R1BQKB1R w KQkq - 0 7",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1007,89 +502,8 @@ export const queensGambitAcceptedSub2Lines = [
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... c3 — Push the pawn to c3 to support your pawn structure.",
       "10": "6. bxc3 — Capture on c3 with the b-pawn.",
-      "11": "6... Bxc3 — Capture on c3 with the bishop."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e4-11",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e4",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e4) – 8...Bc5 9. Ndb5 Na6 Line (11)",
-    "shortName": "8...Bc5 9. Ndb5 Na6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4 6. Qxd4 Qxd4 7. Nxd4 Nf6 8. f3 Bc5 9. Ndb5 Na6 10. Bxc4 c6 11. Na3 b5 12. Be2 b4",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "r1b1k2r/p4ppp/n1p2n2/2b5/1p2P3/N1N2P2/PP2B1PP/R1B1K2R w KQkq - 0 13",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. Qxd4 — Capture on d4 with the queen.",
-      "11": "6... Qxd4 — Capture on d4 with the queen.",
-      "12": "7. Nxd4 — Capture on d4 with the knight.",
-      "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "14": "8. f3 — Push the pawn to f3 to support your pawn structure.",
-      "15": "8... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "16": "9. Ndb5 — Develop the knight to b5, improving piece coordination.",
-      "17": "9... Na6 — Develop the knight to a6, improving piece coordination.",
-      "18": "10. Bxc4 — Capture on c4 with the bishop.",
-      "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
-      "20": "11. Na3 — Develop the knight to a3, improving piece coordination.",
-      "21": "11... b5 — Push the pawn to b5 to support your pawn structure.",
-      "22": "12. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "23": "12... b4 — Push the pawn to b4 to support your pawn structure."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e4-12",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e4",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e4) – 13...Na5 14. Be2 Be6 Line (12)",
-    "shortName": "13...Na5 14. Be2 Be6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e4 e5 4. Nf3 Bb4+ 5. Nc3 exd4 6. Nxd4 Ne7 7. Bxc4 Nbc6 8. Be3 O-O 9. O-O Nxd4 10. Bxd4 Nc6 11. Be3 Bxc3 12. bxc3 Qxd1 13. Rfxd1 Na5 14. Be2 Be6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "r4rk1/ppp2ppp/4b3/n7/4P3/2P1B3/P3BPPP/R2R2K1 w - - 3 15",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e4 — Black has taken our pawn, which means we are now in the Queen's Gambit Accepted line. This is actually good for us, because we have a very nice move: pawn to e4. We get the entire center, and open up our bishop to take Black's pawn back on the next move.",
-      "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... exd4 — Capture on d4 with the e-pawn.",
-      "10": "6. Nxd4 — Capture on d4 with the knight.",
-      "11": "6... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... Nbc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Nxd4 — Capture on d4 with the knight.",
-      "18": "10. Bxd4 — Capture on d4 with the bishop.",
-      "19": "10... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "20": "11. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "21": "11... Bxc3 — Capture on c3 with the bishop.",
-      "22": "12. bxc3 — Capture on c3 with the b-pawn.",
-      "23": "12... Qxd1 — Capture on d1 with the queen.",
-      "24": "13. Rfxd1 — Capture on d1 with the rook.",
-      "25": "13... Na5 — Develop the knight to a5, improving piece coordination.",
-      "26": "14. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "27": "14... Be6 — Place the bishop on e6 to consolidate the repertoire position."
+      "11": "6... Bxc3 — Capture on c3 with the bishop.",
+      "12": "6... Bxc3 lands a devastating bishop fork against White's rook on a1 and knight on d2 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   }
 ];
@@ -1105,7 +519,7 @@ export const queensGambitAcceptedSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5 6. O-O cxd4 7. Qxd4 Qxd4 8. Nxd4 Be7 9. Nc3 O-O 10. b3 a6 11. Bb2 b5 12. Be2 Bb7",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "12... Bb7 places the bishop on an active diagonal from b7, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rn3rk1/1b2bppp/p3pn2/1p6/3N4/1PN1P3/PB2BPPP/R4RK1 w - - 2 13",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1131,7 +545,8 @@ export const queensGambitAcceptedSub3Lines = [
       "20": "11. Bb2 — Develop the bishop to b2, improving piece coordination.",
       "21": "11... b5 — Push the pawn to b5 to support your pawn structure.",
       "22": "12. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "23": "12... Bb7 — Place the bishop on b7 to consolidate the repertoire position."
+      "23": "12... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
+      "24": "12... Bb7 places the bishop on an active diagonal from b7, backed by rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1144,7 +559,7 @@ export const queensGambitAcceptedSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nc3 c5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nc3 c5 6. Nf3 cxd4 7. exd4 Be7 8. O-O O-O 9. Re1 a6 10. a4 Nc6 11. Bg5 h6 12. Bh4 Bd7",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "12... Bd7 places the bishop on an active diagonal from d7, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2q1rk1/1p1bbpp1/p1n1pn1p/8/P1BP3B/2N2N2/1P3PPP/R2QR1K1 w - - 2 13",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1170,7 +585,8 @@ export const queensGambitAcceptedSub3Lines = [
       "20": "11. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "21": "11... h6 — Push the pawn to h6 to support your pawn structure.",
       "22": "12. Bh4 — Place the bishop on h4 to consolidate the repertoire position.",
-      "23": "12... Bd7 — Place the bishop on d7 to consolidate the repertoire position."
+      "23": "12... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
+      "24": "12... Bd7 places the bishop on an active diagonal from d7, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1183,7 +599,7 @@ export const queensGambitAcceptedSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5 6. Nc3 cxd4 7. exd4 Be7 8. O-O O-O",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQ1RK1 w - - 3 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1201,143 +617,8 @@ export const queensGambitAcceptedSub3Lines = [
       "12": "7. exd4 — Capture on d4 with the e-pawn.",
       "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... O-O — And suddenly we transpose back to the main lines."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e3-04",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e3) – 7...Be7 8. Nc3 O-O Line (4)",
-    "shortName": "7...Be7 8. Nc3 O-O Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5 6. O-O cxd4 7. exd4 Be7 8. Nc3 O-O 9. Re1 a6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rnbq1rk1/1p2bppp/p3pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 w - - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. Bxc4 — Capture on c4 with the bishop.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... c5 — Don't let White get full control of the centre. Let's strike back immediately!",
-      "10": "6. O-O — This is the main tabiya of the Queen's Gambit Accepted. We will go for the rare setup of taking on d4 immediately, creating an isolated queen's pawn, and follow up with bishop to e7 and castling short.",
-      "11": "6... cxd4 — White has completed the development of his kingside, and we have now reached the critical position of the entire course. We have several good options at our disposal. The most common continuation is pawn to a6, which leads to massive theoretical battles. We're always fine in these lines, but we need to be ready to face 12 different possibilities from White. For the practical purposes of this course, I’ve chosen to recommend a different move. It leads to full equality while requiring almost no memorization. It really does sound like a dream.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Be7 — Now White has an IQP (isolated queen's pawn). In the long run, we would like to trade pieces so that there will be fewer pieces for White to defend the weak pawn. Let's get our king castled!",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
       "15": "8... O-O — And suddenly we transpose back to the main lines.",
-      "16": "9. Re1 — We have finished our kingside development. Next, we will focus on queenside development with pawn to a6, pawn to b5, and bishop to b7.",
-      "17": "9... a6 — White has nothing better than this when we transpose back to the 8.Nc3 lines."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e3-05",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e3) – 5...c5 6. Nge2 cxd4 Line (5)",
-    "shortName": "5...c5 6. Nge2 cxd4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nc3 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nc3 c5 6. Nge2 cxd4 7. exd4 Be7 8. O-O O-O 9. Bf4 a6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rnbq1rk1/1p2bppp/p3pn2/8/2BP1B2/2N5/PP2NPPP/R2Q1RK1 w - - 0 10",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. Bxc4 — Capture on c4 with the bishop.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. Nge2 — Develop the knight to e2, improving piece coordination.",
-      "11": "6... cxd4 — Capture on d4 with the c-pawn.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. Bf4 — Place the bishop on f4 to consolidate the repertoire position.",
-      "17": "9... a6 — Push the pawn to a6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e3-06",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e3) – 7...Be7 8. Re1 O-O Line (6)",
-    "shortName": "7...Be7 8. Re1 O-O Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5 6. O-O cxd4 7. exd4 Be7 8. Re1 O-O 9. Nc3 a6 10. Bf4 b5 11. Bb3 Bb7",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rn1q1rk1/1b2bppp/p3pn2/1p6/3P1B2/1BN2N2/PP3PPP/R2QR1K1 w - - 2 12",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. Bxc4 — Capture on c4 with the bishop.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... c5 — Don't let White get full control of the centre. Let's strike back immediately!",
-      "10": "6. O-O — This is the main tabiya of the Queen's Gambit Accepted. We will go for the rare setup of taking on d4 immediately, creating an isolated queen's pawn, and follow up with bishop to e7 and castling short.",
-      "11": "6... cxd4 — White has completed the development of his kingside, and we have now reached the critical position of the entire course. We have several good options at our disposal. The most common continuation is pawn to a6, which leads to massive theoretical battles. We're always fine in these lines, but we need to be ready to face 12 different possibilities from White. For the practical purposes of this course, I’ve chosen to recommend a different move. It leads to full equality while requiring almost no memorization. It really does sound like a dream.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Be7 — Now White has an IQP (isolated queen's pawn). In the long run, we would like to trade pieces so that there will be fewer pieces for White to defend the weak pawn. Let's get our king castled!",
-      "14": "8. Re1 — Develop the rook to e1, improving piece coordination.",
-      "15": "8... O-O — White can start with this move too, but sooner rather than later, we will transpose to 8.Nc3, the main line.",
-      "16": "9. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "17": "9... a6 — White has nothing better than this when we transpose back to the 8.Nc3 lines.",
-      "18": "10. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "19": "10... b5 — Push the pawn to b5 to support your pawn structure.",
-      "20": "11. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "21": "11... Bb7 — Place the bishop on b7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-3-e3-07",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-3-e3",
-    "side": "black",
-    "name": "Queen's Gambit Accepted (3. e3) – 5...c5 6. Nc3 cxd4 Line (7)",
-    "shortName": "5...c5 6. Nc3 cxd4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5 6. Nc3 cxd4 7. exd4 Be7 8. O-O O-O 9. Re1",
-    "fullAnnotation": "White has nothing better than this when we transpose back to the 8.Nc3 lines.",
-    "previewFEN": "rnbq1rk1/pp2bppp/4pn2/8/2BP4/2N2N2/PP3PPP/R1BQR1K1 b - - 4 9",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. Bxc4 — Capture on c4 with the bishop.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "9": "5... c5 — Don't let White get full control of the centre. Let's strike back immediately!",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... cxd4 — Capture on d4 with the c-pawn.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... O-O — And suddenly we transpose back to the main lines.",
-      "16": "9. Re1 — We have finished our kingside development. Next, we will focus on queenside development with pawn to a6, pawn to b5, and bishop to b7.",
-      "17": "White has nothing better than this when we transpose back to the 8.Nc3 lines."
+      "16": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];
@@ -1383,7 +664,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. d5 Nf6 5. e4 c6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. d5 Nf6 5. e4 c6 6. Bxc4 cxd5 7. exd5 Bd6 8. Nf3 O-O",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/pp3ppp/3b1n2/3Pp3/2B5/2N2N2/PP3PPP/R1BQK2R w KQ - 3 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1401,7 +682,8 @@ export const queensGambitAcceptedSub4Lines = [
       "12": "7. exd5 — Capture on d5 with the e-pawn.",
       "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "14": "8. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks."
+      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "16": "8... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and rook activity on the open c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1414,7 +696,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. e3 exd4 5. exd4 Nf6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. e3 exd4 5. exd4 Nf6 6. Bxc4 Bd6 7. Nf3 O-O 8. O-O Nc6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2nb1n2/8/2BP4/2N2N2/PP3PPP/R1BQ1RK1 w - - 5 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1432,7 +714,8 @@ export const queensGambitAcceptedSub4Lines = [
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "15": "8... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "16": "8... Nc6 develops the knight flexibly to c6 eyeing key central squares, backed by rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1445,7 +728,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. dxe5 Qxd1+ 5. Nxd1 Nc6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. dxe5 Qxd1+ 5. Nxd1 Nc6 6. Nf3 Be6 7. Nc3 O-O-O 8. e3 Nge7",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "8... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by king safety on c8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "2kr1b1r/ppp1nppp/2n1b3/4P3/2p5/2N1PN2/PP3PPP/R1B1KB1R w KQ - 1 9",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1463,7 +746,8 @@ export const queensGambitAcceptedSub4Lines = [
       "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
       "13": "7... O-O-O — Castle queenside to activate the rook along the central file.",
       "14": "8. e3 — Push the pawn to e3 to support your pawn structure.",
-      "15": "8... Nge7 — Place the knight on e7 to consolidate the repertoire position."
+      "15": "8... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
+      "16": "8... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks, backed by king safety on c8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1476,7 +760,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. d5 Nf6 5. e4 c6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. d5 Nf6 5. e4 c6 6. Bxc4 cxd5 7. Nxd5 Nxe4",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "7... Nxe4 recaptures on e4 to keep the structure healthy, backed by a clean extra pawn and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqkb1r/pp3ppp/8/3Np3/2B1n3/8/PP3PPP/R1BQK1NR w KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1492,40 +776,8 @@ export const queensGambitAcceptedSub4Lines = [
       "10": "6. Bxc4 — Capture on c4 with the bishop.",
       "11": "6... cxd5 — Capture on d5 with the c-pawn.",
       "12": "7. Nxd5 — Capture on d5 with the knight.",
-      "13": "7... Nxe4 — Capture on e4 with the knight."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-sidelines-06",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-sidelines",
-    "side": "black",
-    "name": "Queen's Gambit Accepted Sidelines – 4...exd4 5. Qxd4 Qxd4 Line (6)",
-    "shortName": "4...exd4 5. Qxd4 Qxd4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. e3 exd4 5. Qxd4 Qxd4",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Nc3 e5 4. e3 exd4 5. Qxd4 Qxd4 6. exd4 Nf6 7. Bxc4 Bd6 8. Nf3 O-O 9. O-O Nc6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "r1b2rk1/ppp2ppp/2nb1n2/8/2BP4/2N2N2/PP3PPP/R1B2RK1 w - - 5 10",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "5": "3... e5 — This move is actually the most common in Lichess online games played among intermediate-level players, but that doesn't mean it's good! In OTB games, this move is only fourth in popularity, which means that most club players are not familiar with the Queen's Gambit Accepted. White contributes neither to his kingside development nor to the centre. That's why we have a very strong move here that is not available against knight to f3. Punish White for not developing properly and take action in the centre immediately!",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. Qxd4 — Capture on d4 with the queen.",
-      "9": "5... Qxd4 — Capture on d4 with the queen.",
-      "10": "6. exd4 — Capture on d4 with the e-pawn.",
-      "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "12": "7. Bxc4 — Capture on c4 with the bishop.",
-      "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "14": "8. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "15": "8... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "13": "7... Nxe4 — Capture on e4 with the knight.",
+      "14": "7... Nxe4 recaptures on e4 to keep the structure healthy, backed by a clean extra pawn and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1538,7 +790,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. g3 e5 4. Bg2 Qxd4 5. Qxd4 exd4",
     "pgn": "1. d4 d5 2. c4 dxc4 3. g3 e5 4. Bg2 Qxd4 5. Qxd4 exd4 6. Nf3 Nc6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "5... exd4 won White's queen on d4, leaving Black up two clean pawns. Consolidate around c6 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kbnr/ppp2ppp/2n5/8/2pp4/5NP1/PP2PPBP/RNB1K2R w KQkq - 2 7",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1552,7 +804,8 @@ export const queensGambitAcceptedSub4Lines = [
       "8": "5. Qxd4 — Capture on d4 with the queen.",
       "9": "5... exd4 — Capture on d4 with the e-pawn.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position."
+      "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "12": "5... exd4 won White's queen on d4, leaving Black up two clean pawns. Consolidate around c6 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1565,7 +818,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. g3 e5 4. Nf3 exd4 5. Nxd4 Bc5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. g3 e5 4. Nf3 exd4 5. Nxd4 Bc5",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "5... Bc5 puts immediate pressure on White's knight on d4, forcing a retreat or concession while maintaining open play on the d-file. Follow up with rapid development and central control.",
     "previewFEN": "rnbqk1nr/ppp2ppp/8/2b5/2pN4/6P1/PP2PP1P/RNBQKB1R w KQkq - 1 6",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1577,7 +830,8 @@ export const queensGambitAcceptedSub4Lines = [
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... exd4 — Capture on d4 with the e-pawn.",
       "8": "5. Nxd4 — Capture on d4 with the knight.",
-      "9": "5... Bc5 — Place the bishop on c5 to consolidate the repertoire position."
+      "9": "5... Bc5 — Place the bishop on c5 to consolidate the repertoire position.",
+      "10": "5... Bc5 puts immediate pressure on White's knight on d4, forcing a retreat or concession while maintaining open play on the d-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1590,7 +844,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. g3 e5 4. dxe5 Qxd1+ 5. Kxd1 Nc6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. g3 e5 4. dxe5 Qxd1+ 5. Kxd1 Nc6 6. Nf3 Bg4",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "6... Bg4 seizes the initiative as White's king lost castling on d1 (5. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling.",
     "previewFEN": "r3kbnr/ppp2ppp/2n5/4P3/2p3b1/5NP1/PP2PP1P/RNBK1B1R w kq - 3 7",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1604,7 +858,8 @@ export const queensGambitAcceptedSub4Lines = [
       "8": "5. Kxd1 — Capture on d1 with the king.",
       "9": "5... Nc6 — Develop the knight to c6, improving piece coordination.",
       "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "12": "6... Bg4 seizes the initiative as White's king lost castling on d1 (5. Kxd1). Swing your rooks along the open d-file and prevent White from castling or untangling."
     }
   },
   {
@@ -1617,7 +872,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Qa4+ Nd7 4. Qxc4 e5 5. dxe5 Nxe5",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Qa4+ Nd7 4. Qxc4 e5 5. dxe5 Nxe5 6. Qc2 Nf6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "6... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a lead in development (2 vs 0 active minor pieces) and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqkb1r/ppp2ppp/5n2/4n3/8/8/PPQ1PPPP/RNB1KBNR w KQkq - 2 7",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1631,7 +886,8 @@ export const queensGambitAcceptedSub4Lines = [
       "8": "5. dxe5 — Capture on e5 with the d-pawn.",
       "9": "5... Nxe5 — Capture on e5 with the knight.",
       "10": "6. Qc2 — Place the queen on c2 to consolidate the repertoire position.",
-      "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "12": "6... Nf6 develops the knight flexibly to f6 eyeing key central squares, backed by a lead in development (2 vs 0 active minor pieces) and rook activity on the open d-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1644,7 +900,7 @@ export const queensGambitAcceptedSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 d5 2. c4 dxc4 3. Qa4+ Nd7 4. Qxc4 e5 5. d5 Nb6",
     "pgn": "1. d4 d5 2. c4 dxc4 3. Qa4+ Nd7 4. Qxc4 e5 5. d5 Nb6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
+    "fullAnnotation": "5... Nb6 puts immediate pressure on White's queen on c4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqkbnr/ppp2ppp/1n6/3Pp3/2Q5/8/PP2PPPP/RNB1KBNR w KQkq - 1 6",
     "annotations": {
       "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
@@ -1656,42 +912,8 @@ export const queensGambitAcceptedSub4Lines = [
       "6": "4. Qxc4 — Capture on c4 with the queen.",
       "7": "4... e5 — Advance the pawn to e5 to contest central space.",
       "8": "5. d5 — Advance the pawn to d5 to contest central space.",
-      "9": "5... Nb6 — Place the knight on b6 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "queens-gambit-accepted-sidelines-12",
-    "courseId": "queens-gambit-accepted",
-    "subCourseId": "queens-gambit-accepted-sidelines",
-    "side": "black",
-    "name": "Queen's Gambit Accepted Sidelines – 2...dxc4 3. Bf4 Nf6 Line (12)",
-    "shortName": "2...dxc4 3. Bf4 Nf6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 d5 2. c4 dxc4 3. Bf4 Nf6 4. e3 e6 5. Bxc4 c5",
-    "pgn": "1. d4 d5 2. c4 dxc4 3. Bf4 Nf6 4. e3 e6 5. Bxc4 c5 6. Nf3 cxd4 7. exd4 Bd6 8. Bxd6 Qxd6 9. O-O O-O 10. Nc3 a6",
-    "fullAnnotation": "Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-    "previewFEN": "rnb2rk1/1p3ppp/p2qpn2/8/2BP4/2N2N2/PP3PPP/R2Q1RK1 w - - 0 11",
-    "annotations": {
-      "0": "1. d4 — OK Beth, let's learn the Queen's Gambit (accepted). We start with, of course, the queen's pawn to d4.",
-      "1": "1... d5 — Hello, dear chess friends! I decided to make the first course on the Queen's Gambit Accepted for the Black pieces. I have actively been playing it since 2019, and it has served me well. It's the simplest and one of the soundest openings against 1.d4, and a nightmare for 1.d4 players of all levels, because we achieve full equality without needing to memorize many lines. I tried to make this course as consistent as possible so that it's easy to understand the recurring patterns and to remember the lines. I hope this course will help you, and I wish you luck in learning it!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... dxc4 — The famous Queen's Gambit. White is challenging our centre, and we have two options: 1. To keep the tension or to release it. We choose the latter option.",
-      "4": "3. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop.",
-      "9": "5... c5 — Advance the pawn to c5 to contest central space.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... cxd4 — Capture on d4 with the c-pawn.",
-      "12": "7. exd4 — Capture on d4 with the e-pawn.",
-      "13": "7... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "14": "8. Bxd6 — Capture on d6 with the bishop.",
-      "15": "8... Qxd6 — Capture on d6 with the queen.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "18": "10. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "19": "10... a6 — Push the pawn to a6 to support your pawn structure."
+      "9": "5... Nb6 — Place the knight on b6 to consolidate the repertoire position.",
+      "10": "5... Nb6 puts immediate pressure on White's queen on c4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   }
 ];

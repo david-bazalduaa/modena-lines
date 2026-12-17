@@ -34,40 +34,6 @@ export const budapestGambitSub1Lines = [
     }
   },
   {
-    "id": "budapest-gambit-3-dxe5-02",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 5. Nc3",
-    "shortName": "5. Nc3",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e3 Nxe5 5. Nc3 Bb4",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e3 Nxe5 5. Nc3 Bb4 6. Bd2 d6 7. a3 Bc5 8. b4 Bb6 9. Nd5 O-O",
-    "fullAnnotation": "In this position White can get the advantage of the two bishops, but they still have to finish development. What is good for us: if White takes the bishop, our rook would become active. We can play c6+Nbd7+Bf5+Re8 with comfortable play.",
-    "previewFEN": "rnbq1rk1/ppp2ppp/1b1p4/3Nn3/1PP5/P3P3/3B1PPP/R2QKBNR w KQ - 3 10",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
-      "7": "4... Nxe5 — A quiet move with no idea of fighting for an opening advantage. We capture the pawn back.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bb4 — A more natural move than knight to h3. Here we can develop our bishop to b4 and pin the white knight.",
-      "10": "6. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "11": "6... d6 — Here we play pawn to d6 to prepare a safe place for our dark-squared bishop on the queenside.",
-      "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... Bc5 — We keep the bishop on the chessboard as long as possible, so we retreat to the c5 square.",
-      "14": "8. b4 — Push the pawn to b4 to support your pawn structure.",
-      "15": "8... Bb6 — The only move is bishop to b6.",
-      "16": "9. Nd5 — Place the knight on d5 to consolidate the repertoire position.",
-      "17": "9... O-O — Now we can castle and let white to trade our bishop. Compact pawn structure will help us and our rook on a8 would be happy when a file opens.",
-      "18": "In this position White can get the advantage of the two bishops, but they still have to finish development. What is good for us: if White takes the bishop, our rook would become active. We can play c6+Nbd7+Bf5+Re8 with comfortable play."
-    }
-  },
-  {
     "id": "budapest-gambit-3-dxe5-03",
     "courseId": "budapest-gambit",
     "subCourseId": "budapest-gambit-3-dxe5",
@@ -159,7 +125,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. h3 Ngxe5 7. Nxe5 Nxe5 8. Nc3 O-O 9. Be2 d6 10. O-O Re8",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "10... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/ppp2ppp/3p4/2b1n3/2P5/2N1P2P/PP2BPP1/R1BQ1RK1 w - - 2 11",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -181,7 +147,8 @@ export const budapestGambitSub1Lines = [
       "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
       "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... Re8 — Place the rook on e8 to consolidate the repertoire position."
+      "19": "10... Re8 — Place the rook on e8 to consolidate the repertoire position.",
+      "20": "10... Re8 activates the rook on the e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -234,7 +201,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nc3 Nc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nc3 Nc6 6. Nf3 Qe7 7. Qd5 Bxc3+ 8. bxc3 f6 9. exf6 Nxf6 10. Qd3 d6 11. e3 O-O 12. Be2 Ne4",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "12... Ne4 develops the knight flexibly to e4 eyeing key central squares, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b2rk1/ppp1q1pp/2np4/8/2P1nB2/2PQPN2/P3BPPP/R3K2R w KQ - 3 13",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -260,7 +227,8 @@ export const budapestGambitSub1Lines = [
       "20": "11. e3 — Push the pawn to e3 to support your pawn structure.",
       "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
       "22": "12. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "23": "12... Ne4 — Place the knight on e4 to consolidate the repertoire position."
+      "23": "12... Ne4 — Place the knight on e4 to consolidate the repertoire position.",
+      "24": "12... Ne4 develops the knight flexibly to e4 eyeing key central squares, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's c-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -273,7 +241,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. Qd5 Qe7 7. Nc3 Ncxe5 8. Nxe5 Nxe5 9. Be2 O-O 10. O-O c6 11. Qd1 d6",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "11... d6 claims key space on d6 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b2rk1/pp2qppp/2pp4/2b1n3/2P5/2N1P3/PP2BPPP/R1BQ1RK1 w - - 0 12",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -297,7 +265,8 @@ export const budapestGambitSub1Lines = [
       "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
       "19": "10... c6 — Push the pawn to c6 to support your pawn structure.",
       "20": "11. Qd1 — Place the queen on d1 to consolidate the repertoire position.",
-      "21": "11... d6 — Push the pawn to d6 to support your pawn structure."
+      "21": "11... d6 — Push the pawn to d6 to support your pawn structure.",
+      "22": "11... d6 claims key space on d6 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -310,7 +279,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. Be2 O-O 7. O-O Ngxe5 8. Nc3 Nxf3+ 9. Bxf3 Ne5 10. Be2",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "9... Ne5 puts immediate pressure on White's bishop on f3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bq1rk1/pppp1ppp/8/2b1n3/2P5/2N1P3/PP2BPPP/R1BQ1RK1 b - - 2 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -331,7 +300,8 @@ export const budapestGambitSub1Lines = [
       "15": "8... Nxf3+ — After castling first and regaining the pawn with 7...Ngxe5, exchange the knight on f3 before bringing your other knight into the center.",
       "16": "9. Bxf3 — Capture on f3 with the bishop.",
       "17": "9... Ne5 — Bring your remaining knight to e5, where it attacks the bishop on f3 and eyes c4, supported soon by 10...d6.",
-      "18": "10. Be2 — Place the bishop on e2 to consolidate the repertoire position."
+      "18": "10. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
+      "19": "9... Ne5 puts immediate pressure on White's bishop on f3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -404,7 +374,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. a3 a5 7. Nc3 O-O",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/1ppp1ppp/2n5/p1b1P3/2P3n1/P1N1PN2/1P3PPP/R1BQKB1R w KQ - 2 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -420,7 +390,8 @@ export const budapestGambitSub1Lines = [
       "10": "6. a3 — Push the pawn to a3 to support your pawn structure.",
       "11": "6... a5 — Push the pawn to a5 to support your pawn structure.",
       "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks."
+      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "14": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -433,7 +404,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nc3 Nxe5 5. e4 Bb4",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nc3 Nxe5 5. e4 Bb4 6. Bd2 d6 7. Nf3 O-O 8. Be2 Nbc6",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "8... Nbc6 develops the knight flexibly to c6 eyeing key central squares, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1rk1/ppp2ppp/2np4/4n3/1bP1P3/2N2N2/PP1BBPPP/R2QK2R w KQ - 4 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -451,7 +422,8 @@ export const budapestGambitSub1Lines = [
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
       "14": "8. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "15": "8... Nbc6 — Place the knight on c6 to consolidate the repertoire position."
+      "15": "8... Nbc6 — Place the knight on c6 to consolidate the repertoire position.",
+      "16": "8... Nbc6 develops the knight flexibly to c6 eyeing key central squares, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -464,7 +436,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. Nf3 Nbc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. Nf3 Nbc6 6. Nc3 Bb4 7. Bd2 d6",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "7... d6 claims key space on d6 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/ppp2ppp/2np4/4n3/1bP1P3/2N2N2/PP1B1PPP/R2QKB1R w KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -480,7 +452,8 @@ export const budapestGambitSub1Lines = [
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "12": "7. Bd2 — Place the bishop on d2 to consolidate the repertoire position.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure."
+      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
+      "14": "7... d6 claims key space on d6 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -493,7 +466,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. b3 O-O 7. Bb2 Re8",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "7... Re8 activates the rook on the e-file, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/pppp1ppp/2n5/2b1P3/2P3n1/1P2PN2/PB3PPP/RN1QKB1R w KQ - 3 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -509,40 +482,8 @@ export const budapestGambitSub1Lines = [
       "10": "6. b3 — Push the pawn to b3 to support your pawn structure.",
       "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
       "12": "7. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
-      "13": "7... Re8 — Place the rook on e8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-17",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 7...Ngxe5 8. Nxe5 Nxe5 Line (17)",
-    "shortName": "7...Ngxe5 8. Nxe5 Nxe5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. Nc3 O-O 7. Be2 Ngxe5 8. Nxe5 Nxe5 9. O-O a5",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-    "previewFEN": "r1bq1rk1/1ppp1ppp/8/p1b1n3/2P5/2N1P3/PP2BPPP/R1BQ1RK1 w - - 0 10",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bc5 — Against 4.Nf3, White normally gives the pawn back and tries to develop quickly. Play bishop to c5 immediately to force 5.e3 and prevent Bf4.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Nc6 — Develop your second knight to win the e5-pawn back. In this line you usually concentrate your pieces around White’s kingside.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "13": "7... Ngxe5 — Capture on e5 with the knight.",
-      "14": "8. Nxe5 — Capture on e5 with the knight.",
-      "15": "8... Nxe5 — Capture on e5 with the knight.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... a5 — Push the pawn to a5 to support your pawn structure."
+      "13": "7... Re8 — Place the rook on e8 to consolidate the repertoire position.",
+      "14": "7... Re8 activates the rook on the e-file, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -555,7 +496,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. f4 Nec6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. f4 Nec6 6. Nf3 Bc5 7. Nc3 O-O",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/pppp1ppp/2n5/2b5/2P1PP2/2N2N2/PP4PP/R1BQKB1R w KQ - 5 8",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -571,113 +512,8 @@ export const budapestGambitSub1Lines = [
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-19",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 7...Ngxe5 8. Nxe5 Nxe5 Line (19)",
-    "shortName": "7...Ngxe5 8. Nxe5 Nxe5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. Be2 O-O 7. O-O Ngxe5 8. Nxe5 Nxe5 9. Nc3",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-    "previewFEN": "r1bq1rk1/pppp1ppp/8/2b1n3/2P5/2N1P3/PP2BPPP/R1BQ1RK1 b - - 1 9",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bc5 — Against 4.Nf3, White normally gives the pawn back and tries to develop quickly. Play bishop to c5 immediately to force 5.e3 and prevent Bf4.",
-      "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
-      "9": "5... Nc6 — Develop your second knight to win the e5-pawn back. In this line you usually concentrate your pieces around White’s kingside.",
-      "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Ngxe5 — Capture on e5 with the knight.",
-      "14": "8. Nxe5 — Capture on e5 with the knight.",
-      "15": "8... Nxe5 — Capture on e5 with the knight.",
-      "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-20",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 7...Ngxe5 8. Nxe5 Nxe5 Line (20)",
-    "shortName": "7...Ngxe5 8. Nxe5 Nxe5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7 6. Nf3 Nc6 7. e3 Ngxe5 8. Nxe5 Nxe5 9. Be2 d6 10. O-O a5 11. Nb3 a4 12. a3 Bc3",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-    "previewFEN": "r1b1k2r/1pp1qppp/3p4/4n3/p1P2B2/PNb1P3/1P2BPPP/R2Q1RK1 w kq - 1 13",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "7": "4... Bb4+ — 4.Bf4 is the most principled move against the Budapest Gambit, protecting the pawn and trying to hold it. Bishop to c5 does not work here, so play 4...Bb4+, giving check.",
-      "8": "5. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "9": "5... Qe7 — 5.Nd2 is a solid move where White gives the pawn back to keep a healthy pawn structure. Play queen to e7 now, attacking the e5-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Ngxe5 — Capture on e5 with the knight.",
-      "14": "8. Nxe5 — Capture on e5 with the knight.",
-      "15": "8... Nxe5 — Capture on e5 with the knight.",
-      "16": "9. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "17": "9... d6 — Push the pawn to d6 to support your pawn structure.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "19": "10... a5 — Push the pawn to a5 to support your pawn structure.",
-      "20": "11. Nb3 — Develop the knight to b3, improving piece coordination.",
-      "21": "11... a4 — Push the pawn to a4 to support your pawn structure.",
-      "22": "12. a3 — Push the pawn to a3 to support your pawn structure.",
-      "23": "12... Bc3 — Place the bishop on c3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-21",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 8...Nxe5 9. Bxe5 Bxd2+ Line (21)",
-    "shortName": "8...Nxe5 9. Bxe5 Bxd2+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7 6. Nf3 Nc6 7. a3 Ncxe5 8. Nxe5 Nxe5 9. Bxe5 Bxd2+ 10. Qxd2 Qxe5",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-    "previewFEN": "r1b1k2r/pppp1ppp/8/4q3/2P5/P7/1P1QPPPP/R3KB1R w KQkq - 0 11",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "7": "4... Bb4+ — 4.Bf4 is the most principled move against the Budapest Gambit, protecting the pawn and trying to hold it. Bishop to c5 does not work here, so play 4...Bb4+, giving check.",
-      "8": "5. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "9": "5... Qe7 — 5.Nd2 is a solid move where White gives the pawn back to keep a healthy pawn structure. Play queen to e7 now, attacking the e5-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... Ncxe5 — The idea of 7.a3 is to get the advantage of the two bishops. Take on e5 as an in-between move and set a trap (8.axb4?? walks into 8...Nd3#).",
-      "14": "8. Nxe5 — Capture on e5 with the knight.",
-      "15": "8... Nxe5 — Recapture on e5 with the other knight and repeat the exact same Nd3# smothered mate trap if White takes the b4-bishop.",
-      "16": "9. Bxe5 — Capture on e5 with the bishop.",
-      "17": "9... Bxd2+ — Capture on d2 with the bishop with check.",
-      "18": "10. Qxd2 — Capture on d2 with the queen.",
-      "19": "10... Qxe5 — Capture on e5 with the queen."
+      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
+      "14": "7... O-O secures king safety on g8 and brings the rook into the fight, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -690,7 +526,7 @@ export const budapestGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Bc5 5. e3 Nc6 6. a3 a5 7. b3 O-O 8. Bb2 Re8",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "8... Re8 activates the rook on the e-file, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/1ppp1ppp/2n5/p1b1P3/2P3n1/PP2PN2/1B3PPP/RN1QKB1R w KQ - 3 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -708,155 +544,8 @@ export const budapestGambitSub1Lines = [
       "12": "7. b3 — Push the pawn to b3 to support your pawn structure.",
       "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
       "14": "8. Bb2 — Place the bishop on b2 to consolidate the repertoire position.",
-      "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-23",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 6...Bb4+ 7. Nc3 Qh4+ Line (23)",
-    "shortName": "6...Bb4+ 7. Nc3 Qh4+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. f4 Nec6",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. f4 Nec6 6. Be3 Bb4+ 7. Nc3 Qh4+ 8. g3 Bxc3+ 9. bxc3 Qe7 10. Bd3 d6 11. Nf3 O-O 12. O-O Bg4",
-    "fullAnnotation": "Keep your knight well-placed on c6, damage White’s pawn structure with 6...Bb4+ and 8...Bxc3+, and pressure the weak e4-pawn.",
-    "previewFEN": "rn3rk1/ppp1qppp/2np4/8/2P1PPb1/2PBBNP1/P6P/R2Q1RK1 w - - 4 13",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. e4 — Advance the pawn to e4 to contest central space.",
-      "7": "4... Nxe5 — Capture on e5 with the knight.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... Nec6 — White grabs space with Alexander Alekhine’s 4.e4 and 5.f4. Instead of 5...Ng6, where the knight looks misplaced, retreat solidly to c6 and aim at the weak dark squares in White’s position.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Bb4+ — White’s 6.Be3 covers the c5-square so your bishop cannot go there. Give check on b4 first, preparing to check White’s king from h4 as well.",
-      "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "13": "7... Qh4+ — Provoke White’s pawn to g3 by playing queen to h4 with check, creating weaknesses around the white king.",
-      "14": "8. g3 — Push the pawn to g3 to support your pawn structure.",
-      "15": "8... Bxc3+ — Before retreating your queen, ruin White’s pawn structure on the queenside. White has more space, but those pawns need extra protection.",
-      "16": "9. bxc3 — Capture on c3 with the b-pawn.",
-      "17": "9... Qe7 — Move your queen to e7 and focus on the e4-pawn. White has the two bishops but a bad pawn structure, so put your pawns on dark squares starting with 10...d6.",
-      "18": "10. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "19": "10... d6 — Push the pawn to d6 to support your pawn structure.",
-      "20": "11. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "21": "11... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "23": "12... Bg4 — After castling, pin the f3-knight with 12...Bg4. Follow with ...Nd7, ...Rae8, and ...b6 with ...Nc5 to build pressure against the weak e4-pawn.",
-      "24": "Keep your knight well-placed on c6, damage White’s pawn structure with 6...Bb4+ and 8...Bxc3+, and pressure the weak e4-pawn."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-24",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 7...Ngxe5 8. Be2 d6 Line (24)",
-    "shortName": "7...Ngxe5 8. Be2 d6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7 6. Nf3 Nc6 7. e3 Ngxe5 8. Be2 d6 9. O-O a5",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-    "previewFEN": "r1b1k2r/1pp1qppp/2np4/p3n3/1bP2B2/4PN2/PP1NBPPP/R2Q1RK1 w kq - 0 10",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "7": "4... Bb4+ — 4.Bf4 is the most principled move against the Budapest Gambit, protecting the pawn and trying to hold it. Bishop to c5 does not work here, so play 4...Bb4+, giving check.",
-      "8": "5. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "9": "5... Qe7 — 5.Nd2 is a solid move where White gives the pawn back to keep a healthy pawn structure. Play queen to e7 now, attacking the e5-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. e3 — Push the pawn to e3 to support your pawn structure.",
-      "13": "7... Ngxe5 — Capture on e5 with the knight.",
-      "14": "8. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "17": "9... a5 — Push the pawn to a5 to support your pawn structure."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-25",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 8...Nxe5 9. e3 Bxd2+ Line (25)",
-    "shortName": "8...Nxe5 9. e3 Bxd2+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Bf4 Bb4+ 5. Nd2 Qe7 6. Nf3 Nc6 7. a3 Ncxe5 8. Nxe5 Nxe5 9. e3 Bxd2+ 10. Qxd2 d6 11. Be2 b6 12. O-O Bb7 13. b4 Nd7",
-    "fullAnnotation": "Win the e5-pawn back with an in-between capture that threatens Nd3#, then build a solid dark-square structure if White sidesteps it.",
-    "previewFEN": "r3k2r/pbpnqppp/1p1p4/8/1PP2B2/P3P3/3QBPPP/R4RK1 w kq - 1 14",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "7": "4... Bb4+ — 4.Bf4 is the most principled move against the Budapest Gambit, protecting the pawn and trying to hold it. Bishop to c5 does not work here, so play 4...Bb4+, giving check.",
-      "8": "5. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "9": "5... Qe7 — 5.Nd2 is a solid move where White gives the pawn back to keep a healthy pawn structure. Play queen to e7 now, attacking the e5-pawn.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... Ncxe5 — The idea of 7.a3 is to get the advantage of the two bishops. Take on e5 as an in-between move and set a trap (8.axb4?? walks into 8...Nd3#).",
-      "14": "8. Nxe5 — Capture on e5 with the knight.",
-      "15": "8... Nxe5 — Recapture on e5 with the other knight and repeat the exact same Nd3# smothered mate trap if White takes the b4-bishop.",
-      "16": "9. e3 — Push the pawn to e3 to support your pawn structure.",
-      "17": "9... Bxd2+ — When White plays accurately with 9.e3, trade your bishop on d2 and prepare to put your pawns on the dark squares with 10...d6.",
-      "18": "10. Qxd2 — Capture on d2 with the queen.",
-      "19": "10... d6 — Push the pawn to d6 to support your pawn structure.",
-      "20": "11. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "21": "11... b6 — Push the pawn to b6 to support your pawn structure.",
-      "22": "12. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "23": "12... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "24": "13. b4 — Push the pawn to b4 to support your pawn structure.",
-      "25": "13... Nd7 — After developing your light-squared bishop on the long diagonal with 11...b6 and 12...Bb7, cover the c5-square with 13...Nd7 against White’s 13.b4. Keep a solid position and follow with ...a5, ...O-O, and ...Ne5.",
-      "26": "Win the e5-pawn back with an in-between capture that threatens Nd3#, then build a solid dark-square structure if White sidesteps it."
-    }
-  },
-  {
-    "id": "budapest-gambit-3-dxe5-26",
-    "courseId": "budapest-gambit",
-    "subCourseId": "budapest-gambit-3-dxe5",
-    "side": "black",
-    "name": "Budapest Gambit (3. dxe5) – 6...Bb4+ 7. Nd2 Qe7 Line (26)",
-    "shortName": "6...Bb4+ 7. Nd2 Qe7 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. f4 Nec6",
-    "pgn": "1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. e4 Nxe5 5. f4 Nec6 6. Be3 Bb4+ 7. Nd2 Qe7 8. Bd3 d6 9. Nf3 Bg4",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-    "previewFEN": "rn2k2r/ppp1qppp/2np4/8/1bP1PPb1/3BBN2/PP1N2PP/R2QK2R w KQkq - 2 10",
-    "annotations": {
-      "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
-      "1": "1... Nf6 — Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
-      "2": "2. c4 — Advance the pawn to c4 to contest central space.",
-      "3": "2... e5 — If our opponent wants to avoid the Budapest Gambit, he can play knight to f3 or bishop to f4 instead of pawn to c4. That's why it's important to have some additional openings for these cases. But if he plays pawn to c4, we attack the centre by playing pawn to e5 right now!",
-      "4": "3. dxe5 — Capture on e5 with the d-pawn.",
-      "5": "3... Ng4 — Now we have two options: knight to e4 and knight to g4. From my point of view, knight to g4 is more dangerous for White, so we will focus on it.",
-      "6": "4. e4 — Advance the pawn to e4 to contest central space.",
-      "7": "4... Nxe5 — Capture on e5 with the knight.",
-      "8": "5. f4 — Push the pawn to f4 to support your pawn structure.",
-      "9": "5... Nec6 — White grabs space with Alexander Alekhine’s 4.e4 and 5.f4. Instead of 5...Ng6, where the knight looks misplaced, retreat solidly to c6 and aim at the weak dark squares in White’s position.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Bb4+ — White’s 6.Be3 covers the c5-square so your bishop cannot go there. Give check on b4 first, preparing to check White’s king from h4 as well.",
-      "12": "7. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "13": "7... Qe7 — Develop the queen to e7, improving piece coordination.",
-      "14": "8. Bd3 — Develop the bishop to d3, improving piece coordination.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
-      "17": "9... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position.",
+      "16": "8... Re8 activates the rook on the e-file, backed by king safety on g8 while White is still uncastled on e1 and targetable doubled pawns on White's e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -914,7 +603,7 @@ export const budapestGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. d5 Bc5 4. Nc3 d6 5. e4 Ng4",
     "pgn": "1. d4 Nf6 2. c4 e5 3. d5 Bc5 4. Nc3 d6 5. e4 Ng4 6. Nh3 O-O 7. Be2 Qh4 8. O-O h6",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "8... h6 provides useful prophylaxis on the flank, denying White's pieces active outpost squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnb2rk1/ppp2pp1/3p3p/2bPp3/2P1P1nq/2N4N/PP2BPPP/R1BQ1RK1 w - - 0 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -932,7 +621,8 @@ export const budapestGambitSub2Lines = [
       "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
       "13": "7... Qh4 — Develop the queen to h4, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure."
+      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
+      "16": "8... h6 provides useful prophylaxis on the flank, denying White's pieces active outpost squares. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -945,7 +635,7 @@ export const budapestGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. d5 Bc5 4. e3 O-O 5. Nc3 d6",
     "pgn": "1. d4 Nf6 2. c4 e5 3. d5 Bc5 4. e3 O-O 5. Nc3 d6",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "5... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbq1rk1/ppp2ppp/3p1n2/2bPp3/2P5/2N1P3/PP3PPP/R1BQKBNR w KQ - 0 6",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -957,7 +647,8 @@ export const budapestGambitSub2Lines = [
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... O-O — Castle kingside to secure king safety and connect the rooks.",
       "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "9": "5... d6 — Push the pawn to d6 to support your pawn structure."
+      "9": "5... d6 — Push the pawn to d6 to support your pawn structure.",
+      "10": "5... d6 reinforces the e5-pawn and opens diagonals for your remaining pieces, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -970,7 +661,7 @@ export const budapestGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 Bb4",
     "pgn": "1. d4 Nf6 2. c4 e5 3. Nc3 exd4 4. Qxd4 Nc6 5. Qd1 Bb4 6. Bd2 O-O 7. Nf3 Re8 8. e3 d6 9. Be2 a5",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "9... a5 claims key space on a5 and restricts White's counterplay, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqr1k1/1pp2ppp/2np1n2/p7/1bP5/2N1PN2/PP1BBPPP/R2QK2R w KQ - 0 10",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -990,7 +681,8 @@ export const budapestGambitSub2Lines = [
       "14": "8. e3 — Push the pawn to e3 to support your pawn structure.",
       "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
       "16": "9. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "17": "9... a5 — Push the pawn to a5 to support your pawn structure."
+      "17": "9... a5 — Push the pawn to a5 to support your pawn structure.",
+      "18": "9... a5 claims key space on a5 and restricts White's counterplay, backed by king safety on g8 while White is still uncastled on e1. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1003,7 +695,7 @@ export const budapestGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. e3 exd4 4. exd4 d5 5. Nc3 Be7",
     "pgn": "1. d4 Nf6 2. c4 e5 3. e3 exd4 4. exd4 d5 5. Nc3 Be7 6. Nf3 O-O 7. Be2 dxc4 8. Bxc4 Bg4",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "8... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control.",
     "previewFEN": "rn1q1rk1/ppp1bppp/5n2/8/2BP2b1/2N2N2/PP3PPP/R1BQK2R w KQ - 1 9",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1021,7 +713,8 @@ export const budapestGambitSub2Lines = [
       "12": "7. Be2 — Develop the bishop to e2, improving piece coordination.",
       "13": "7... dxc4 — Capture on c4 with the d-pawn.",
       "14": "8. Bxc4 — Capture on c4 with the bishop.",
-      "15": "8... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "15": "8... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "16": "8... Bg4 puts immediate pressure on White's knight on f3, forcing a retreat or concession while maintaining open play on the e-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1034,7 +727,7 @@ export const budapestGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. d4 Nf6 2. c4 e5 3. Nf3 e4 4. Nfd2 c6 5. e3 d5",
     "pgn": "1. d4 Nf6 2. c4 e5 3. Nf3 e4 4. Nfd2 c6 5. e3 d5 6. Nc3 Bd6",
-    "fullAnnotation": "Welcome to my new course about the crazy, extravagant Budapest Gambit! This opening is good for attacking players and full of interesting tactical and dynamic ideas. Also, this gambit could be a good surprise for your opponent, because it's quite rare but tricky. When we play the Budapest Gambit, we try to avoid closed pawn structures and open the position immediately. Our idea is to get the initiative early in the opening through a pawn sacrifice and create an unclear, complicated position. This gambit was first played by Géza Maróczy in a tournament in Budapest. That's the origin of its name! So, let's start and play knight to f6 now!",
+    "fullAnnotation": "6... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "rnbqk2r/pp3ppp/2pb1n2/3p4/2PPp3/2N1P3/PP1N1PPP/R1BQKB1R w KQkq - 2 7",
     "annotations": {
       "0": "1. d4 — Open with the Queen's pawn, establishing firm central control on d4 and e5.",
@@ -1048,7 +741,8 @@ export const budapestGambitSub2Lines = [
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... d5 — Advance the pawn to d5 to contest central space.",
       "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
+      "12": "6... Bd6 places the bishop on an active diagonal from d6. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];

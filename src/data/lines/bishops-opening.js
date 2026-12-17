@@ -81,7 +81,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Bc5 5. Qd5 Bxf2+",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Bc5 5. Qd5 Bxf2+ 6. Kf1 O-O 7. Qxe4 Bb6 8. Nc3 c6 9. Bd3 g6 10. Nf3 d5 11. exd6 Qxd6 12. Qh4",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "5. Qd5 forked Black's knight on e4 and bishop on c5, leaving White up two clean pawns after 12. Qh4. Consolidate around h4 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "rnb2rk1/pp3p1p/1bpq2p1/8/7Q/2NB1N2/PPP3PP/R1B2K1R b - - 1 12",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -106,7 +106,8 @@ export const bishopsOpeningSub1Lines = [
       "19": "10... d5 — Advance the pawn to d5 to contest central space.",
       "20": "11. exd6 — Capture on d6 with the e-pawn.",
       "21": "11... Qxd6 — Capture on d6 with the queen.",
-      "22": "12. Qh4 — Place the queen on h4 to consolidate the repertoire position."
+      "22": "12. Qh4 — Place the queen on h4 to consolidate the repertoire position.",
+      "23": "5. Qd5 forked Black's knight on e4 and bishop on c5, leaving White up two clean pawns after 12. Qh4. Consolidate around h4 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -119,7 +120,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 d6 4. dxe5 dxe5 5. Qxd8+ Kxd8",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 d6 4. dxe5 dxe5 5. Qxd8+ Kxd8 6. Nf3 Nc6 7. Ng5 Be6 8. Bxe6 fxe6 9. Nf7+ Ke7 10. Nxh8",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "9. Nf7+ forked Black's king on d8 and rook on h8, leaving White up a clean rook after 10. Nxh8. With Black's king stranded without castling on e7, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "r4b1N/ppp1k1pp/2n1pn2/4p3/4P3/8/PPP2PPP/RNB1K2R b KQ - 0 10",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -140,7 +141,8 @@ export const bishopsOpeningSub1Lines = [
       "15": "8... fxe6 — Capture on e6 with the f-pawn.",
       "16": "9. Nf7+ — Play knight to f7 with check, seizing the initiative.",
       "17": "9... Ke7 — Place the king on e7 to consolidate the repertoire position.",
-      "18": "10. Nxh8 — Capture on h8 with the knight."
+      "18": "10. Nxh8 — Capture on h8 with the knight.",
+      "19": "9. Nf7+ forked Black's king on d8 and rook on h8, leaving White up a clean rook after 10. Nxh8. With Black's king stranded without castling on e7, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -184,7 +186,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 d5 4. dxe5 dxc4 5. Qxd8+ Kxd8",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 d5 4. dxe5 dxc4 5. Qxd8+ Kxd8 6. exf6 gxf6 7. Nc3",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "7. Nc3 seizes the initiative as Black's king lost castling on d8 (5... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling.",
     "previewFEN": "rnbk1b1r/ppp2p1p/5p2/8/2p1P3/2N5/PPP2PPP/R1B1K1NR b KQ - 1 7",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -199,7 +201,8 @@ export const bishopsOpeningSub1Lines = [
       "9": "5... Kxd8 — Capture on d8 with the king.",
       "10": "6. exf6 — Capture on f6 with the e-pawn.",
       "11": "6... gxf6 — Capture on f6 with the g-pawn.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "13": "7. Nc3 seizes the initiative as Black's king lost castling on d8 (5... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling."
     }
   },
   {
@@ -212,7 +215,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nc6 5. e5 d5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nc6 5. e5 d5 6. Bb5 Ne4 7. Nxd4 Bd7 8. Bxc6 bxc6 9. O-O",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "9. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkb1r/p1pb1ppp/2p5/3pP3/3Nn3/8/PPP2PPP/RNBQ1RK1 b kq - 1 9",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -231,7 +234,8 @@ export const bishopsOpeningSub1Lines = [
       "13": "7... Bd7 — Develop the bishop to d7, improving piece coordination.",
       "14": "8. Bxc6 — Capture with your bishop so your knight on d4 remains strong, then castle short (9.O-O) for development.",
       "15": "8... bxc6 — Capture on c6 with the b-pawn.",
-      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks."
+      "16": "9. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "17": "9. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -244,7 +248,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nd6",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nd6 6. O-O Nxc4 7. Re1+ Be7 8. Qxg7 Rf8 9. Bh6 d5 10. Qxf8+ Kd7 11. Qxf7 Nc6 12. Nc3",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "10. Qxf8+ forked Black's king on e8 and bishop on e7, leaving White up the exchange after 12. Nc3. With Black's king stranded without castling on d7, activate your rooks on the e-file and simplify into a won endgame.",
     "previewFEN": "r1bq4/pppkbQ1p/2n4B/3p4/2n5/2N2N2/PPP2PPP/R3R1K1 b - - 2 12",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -269,7 +273,8 @@ export const bishopsOpeningSub1Lines = [
       "19": "10... Kd7 — Develop the king to d7, improving piece coordination.",
       "20": "11. Qxf7 — Capture on f7 with the queen.",
       "21": "11... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "22": "12. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "22": "12. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "23": "10. Qxf8+ forked Black's king on e8 and bishop on e7, leaving White up the exchange after 12. Nc3. With Black's king stranded without castling on d7, activate your rooks on the e-file and simplify into a won endgame."
     }
   },
   {
@@ -282,7 +287,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Nc6 5. Bxf7+ Kxf7",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Nc6 5. Bxf7+ Kxf7 6. Qd5+ Ke8 7. Qxe4",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "7. Qxe4 seizes the initiative as Black's king lost castling on e8 (5... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "r1bqkb1r/pppp2pp/2n5/4P3/4Q3/8/PPP2PPP/RNB1K1NR b KQ - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -297,7 +302,8 @@ export const bishopsOpeningSub1Lines = [
       "9": "5... Kxf7 — Capture on f7 with the king.",
       "10": "6. Qd5+ — Play queen to d5 with check, seizing the initiative.",
       "11": "6... Ke8 — Place the king on e8 to consolidate the repertoire position.",
-      "12": "7. Qxe4 — Capture on e4 with the queen."
+      "12": "7. Qxe4 — Capture on e4 with the queen.",
+      "13": "7. Qxe4 seizes the initiative as Black's king lost castling on e8 (5... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -310,7 +316,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Qe7",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Qe7 6. O-O",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnb1kb1r/ppppqppp/8/8/2BQn3/5N2/PPP2PPP/RNB2RK1 b kq - 2 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -323,7 +329,8 @@ export const bishopsOpeningSub1Lines = [
       "7": "4... Nxe4 — Capture on e4 with the knight.",
       "8": "5. Qxd4 — Well, now we're TWO pawns down... let's win one back AND win a tempo with queen takes pawn on d4. Black has to either retreat or defend their knight now.",
       "9": "5... Qe7 — Place the queen on e7 to consolidate the repertoire position.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks."
+      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "11": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and rook activity on the open e-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -336,7 +343,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Bb4+ 4. c3 Ba5 5. dxe5 Nxe4",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Bb4+ 4. c3 Ba5 5. dxe5 Nxe4 6. Qd5",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "6. Qd5 lands a devastating queen fork against Black's knight on e4 and bishop on a5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnbqk2r/pppp1ppp/8/b2QP3/2B1n3/2P5/PP3PPP/RNB1K1NR b KQkq - 1 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -349,7 +356,8 @@ export const bishopsOpeningSub1Lines = [
       "7": "4... Ba5 — Develop the bishop to a5, improving piece coordination.",
       "8": "5. dxe5 — Capture on e5 with the d-pawn.",
       "9": "5... Nxe4 — Capture on e4 with the knight.",
-      "10": "6. Qd5 — Place the queen on d5 to consolidate the repertoire position."
+      "10": "6. Qd5 — Place the queen on d5 to consolidate the repertoire position.",
+      "11": "6. Qd5 lands a devastating queen fork against Black's knight on e4 and bishop on a5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -362,7 +370,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Bc5 5. e5 Qe7",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Bc5 5. e5 Qe7 6. O-O Ng4 7. h3 Nh6 8. c3",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "8. c3 claims key space on c3 and restricts Black's counterplay, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnb1k2r/ppppqppp/7n/2b1P3/2Bp4/2P2N1P/PP3PP1/RNBQ1RK1 b kq - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -379,7 +387,8 @@ export const bishopsOpeningSub1Lines = [
       "11": "6... Ng4 — Develop the knight to g4, improving piece coordination.",
       "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
       "13": "7... Nh6 — Place the knight on h6 to consolidate the repertoire position.",
-      "14": "8. c3 — Push the pawn to c3 to support your pawn structure."
+      "14": "8. c3 — Push the pawn to c3 to support your pawn structure.",
+      "15": "8. c3 claims key space on c3 and restricts Black's counterplay, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -423,7 +432,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nd6",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nd6 6. O-O Nc6 7. Re1+ Be7 8. Qxg7 Rf8 9. Bh6 Nxc4 10. Qxf8#",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 10. Qxf8# delivers checkmate with the queen on f8. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening.",
     "previewFEN": "r1bqkQ2/ppppbp1p/2n4B/8/2n5/5N2/PPP2PPP/RN2R1K1 b q - 0 10",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -444,7 +453,8 @@ export const bishopsOpeningSub1Lines = [
       "15": "8... Rf8 — Develop the rook to f8, improving piece coordination.",
       "16": "9. Bh6 — Develop the bishop to h6, improving piece coordination.",
       "17": "9... Nxc4 — Capture on c4 with the knight.",
-      "18": "10. Qxf8# — Deliver checkmate on f8!"
+      "18": "10. Qxf8# — Deliver checkmate on f8!",
+      "19": "Exploiting Black's unguarded king on e8, 10. Qxf8# delivers checkmate with the queen on f8. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening."
     }
   },
   {
@@ -457,7 +467,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Bc5 5. e5 Ng4",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Bc5 5. e5 Ng4 6. h3 Nh6 7. Bg5 f6 8. exf6",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "8. exf6 eliminates Black's pawn on f6, clearing Black's active pawn from f6 and simplifying into a favorable structure. Stay active on the e-file after ...Qxf6.",
     "previewFEN": "rnbqk2r/pppp2pp/5P1n/2b3B1/2Bp4/5N1P/PPP2PP1/RN1QK2R b KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -474,7 +484,8 @@ export const bishopsOpeningSub1Lines = [
       "11": "6... Nh6 — Develop the knight to h6, improving piece coordination.",
       "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "13": "7... f6 — Push the pawn to f6 to support your pawn structure.",
-      "14": "8. exf6 — Capture on f6 with the e-pawn."
+      "14": "8. exf6 — Capture on f6 with the e-pawn.",
+      "15": "8. exf6 eliminates Black's pawn on f6, clearing Black's active pawn from f6 and simplifying into a favorable structure. Stay active on the e-file after ...Qxf6."
     }
   },
   {
@@ -487,7 +498,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 d6 4. dxe5 dxe5 5. Qxd8+ Kxd8",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 d6 4. dxe5 dxe5 5. Qxd8+ Kxd8 6. Nf3 Nxe4 7. Nxe5",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "7. Nxe5 seizes the initiative as Black's king lost castling on d8 (5... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling.",
     "previewFEN": "rnbk1b1r/ppp2ppp/8/4N3/2B1n3/8/PPP2PPP/RNB1K2R b KQ - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -502,7 +513,8 @@ export const bishopsOpeningSub1Lines = [
       "9": "5... Kxd8 — Capture on d8 with the king.",
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Nxe4 — Capture on e4 with the knight.",
-      "12": "7. Nxe5 — Capture on e5 with the knight."
+      "12": "7. Nxe5 — Capture on e5 with the knight.",
+      "13": "7. Nxe5 seizes the initiative as Black's king lost castling on d8 (5... Kxd8). Swing your rooks along the open d-file and prevent Black from castling or untangling."
     }
   },
   {
@@ -515,7 +527,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5 Ng5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5 Ng5 6. exd6",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "6. exd6 eliminates Black's pawn on d6, clearing Black's active pawn from d6 and simplifying into a favorable structure. Stay active on the e-file after ...Qxd6.",
     "previewFEN": "rnbqkb1r/ppp2ppp/3P4/3Q2n1/2B5/8/PPP2PPP/RNB1K1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -528,7 +540,8 @@ export const bishopsOpeningSub1Lines = [
       "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
       "8": "5. Qd5 — Develop the queen to d5, improving piece coordination.",
       "9": "5... Ng5 — Place the knight on g5 to consolidate the repertoire position.",
-      "10": "6. exd6 — Capture on d6 with the e-pawn."
+      "10": "6. exd6 — Capture on d6 with the e-pawn.",
+      "11": "6. exd6 eliminates Black's pawn on d6, clearing Black's active pawn from d6 and simplifying into a favorable structure. Stay active on the e-file after ...Qxd6."
     }
   },
   {
@@ -541,7 +554,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nc6 5. e5 Qe7",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nc6 5. e5 Qe7 6. O-O",
-    "fullAnnotation": "Where can I start with how awful this response is! One: it brings the queen out early. Two: it thwarts Black's development by making a traffic jam, since the dark-squared bishop cannot move. Three: it gives us an incredible space advantage.",
+    "fullAnnotation": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1kb1r/ppppqppp/2n2n2/4P3/2Bp4/5N2/PPP2PPP/RNBQ1RK1 b kq - 2 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -554,7 +567,8 @@ export const bishopsOpeningSub1Lines = [
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
       "8": "5. e5 — Here we play pawn to e5 to gain space and to attack the black knight.",
       "9": "5... Qe7 — Place the queen on e7 to consolidate the repertoire position.",
-      "10": "6. O-O — Where can I start with how awful this response is! One: it brings the queen out early. Two: it thwarts Black's development by making a traffic jam, since the dark-squared bishop cannot move. Three: it gives us an incredible space advantage."
+      "10": "6. O-O — Where can I start with how awful this response is! One: it brings the queen out early. Two: it thwarts Black's development by making a traffic jam, since the dark-squared bishop cannot move. Three: it gives us an incredible space advantage.",
+      "11": "6. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8 and targetable doubled pawns on Black's d-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -567,7 +581,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nd6",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nxe4 5. Qxd4 Nd6 6. O-O Be7 7. Qxg7 Bf6 8. Re1+ Qe7 9. Rxe7+ Kxe7 10. Bg5",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "10. Bg5 completes the tactical refutation, emerging up 4 points of material. With Black's king stranded without castling on e7, activate your rooks on the e-file and simplify into a won endgame.",
     "previewFEN": "rnb4r/ppppkpQp/3n1b2/6B1/2B5/5N2/PPP2PPP/RN4K1 b - - 1 10",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -588,7 +602,8 @@ export const bishopsOpeningSub1Lines = [
       "15": "8... Qe7 — Develop the queen to e7, improving piece coordination.",
       "16": "9. Rxe7+ — Capture on e7 with the rook with check.",
       "17": "9... Kxe7 — Capture on e7 with the king.",
-      "18": "10. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
+      "18": "10. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
+      "19": "10. Bg5 completes the tactical refutation, emerging up 4 points of material. With Black's king stranded without castling on e7, activate your rooks on the e-file and simplify into a won endgame."
     }
   },
   {
@@ -601,7 +616,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Bc5 5. Qd5 Bxf2+",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Bc5 5. Qd5 Bxf2+ 6. Kf1 Ng5 7. Bxg5",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "7. Bxg5 eliminates Black's knight on g5, clearing Black's active knight from g5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxg5.",
     "previewFEN": "rnbqk2r/pppp1ppp/8/3QP1B1/2B5/8/PPP2bPP/RN3KNR b kq - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -616,7 +631,8 @@ export const bishopsOpeningSub1Lines = [
       "9": "5... Bxf2+ — Capture on f2 with the bishop with check.",
       "10": "6. Kf1 — This check is harmless. We need only move the King and keep pressure on the Bishop.",
       "11": "6... Ng5 — Place the knight on g5 to consolidate the repertoire position.",
-      "12": "7. Bxg5 — Capture on g5 with the bishop."
+      "12": "7. Bxg5 — Capture on g5 with the bishop.",
+      "13": "7. Bxg5 eliminates Black's knight on g5, clearing Black's active knight from g5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxg5."
     }
   },
   {
@@ -629,7 +645,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Bc5 5. Qd5 Nxf2",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 Bc5 5. Qd5 Nxf2 6. Qxf7#",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening.",
     "previewFEN": "rnbqk2r/pppp1Qpp/8/2b1P3/2B5/8/PPP2nPP/RNB1K1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -642,7 +658,8 @@ export const bishopsOpeningSub1Lines = [
       "7": "4... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "8": "5. Qd5 — This move looks tempting as it attacks f2, but it is incorrect. This is because we can fork Black's weak f7 square and the unprotected e4-Knight.",
       "9": "5... Nxf2 — Capture on f2 with the knight.",
-      "10": "6. Qxf7# — Deliver checkmate on f7!"
+      "10": "6. Qxf7# — Deliver checkmate on f7!",
+      "11": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening."
     }
   },
   {
@@ -655,7 +672,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 f6 5. Qd5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 f6 5. Qd5",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "5. Qd5 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkb1r/pppp2pp/5p2/3QP3/2B1n3/8/PPP2PPP/RNB1K1NR b KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -666,7 +683,8 @@ export const bishopsOpeningSub1Lines = [
       "5": "3... Nxe4 — Capture on e4 with the knight.",
       "6": "4. dxe5 — Black took our pawn - but now we can take theirs and put black in a lot of trouble: pawn takes e5.",
       "7": "4... f6 — Push the pawn to f6 to support your pawn structure.",
-      "8": "5. Qd5 — Place the queen on d5 to consolidate the repertoire position."
+      "8": "5. Qd5 — Place the queen on d5 to consolidate the repertoire position.",
+      "9": "5. Qd5 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -679,7 +697,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5 Nc5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5 Nc5 6. Qxf7#",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening.",
     "previewFEN": "rnbqkb1r/ppp2Qpp/3p4/2n1P3/2B5/8/PPP2PPP/RNB1K1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -692,7 +710,8 @@ export const bishopsOpeningSub1Lines = [
       "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
       "8": "5. Qd5 — Develop the queen to d5, improving piece coordination.",
       "9": "5... Nc5 — Place the knight on c5 to consolidate the repertoire position.",
-      "10": "6. Qxf7# — Deliver checkmate on f7!"
+      "10": "6. Qxf7# — Deliver checkmate on f7!",
+      "11": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening."
     }
   },
   {
@@ -705,7 +724,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d5 5. Bxd5 Nc5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d5 5. Bxd5 Nc5 6. Bxf7+ Kxf7 7. Qxd8",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "7. Qxd8 lands a devastating queen fork against Black's bishop on f8 and bishop on c8 to emerge up a full queen. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnbQ1b1r/ppp2kpp/8/2n1P3/8/8/PPP2PPP/RNB1K1NR b KQ - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -720,7 +739,8 @@ export const bishopsOpeningSub1Lines = [
       "9": "5... Nc5 — Develop the knight to c5, improving piece coordination.",
       "10": "6. Bxf7+ — Ya know what I could really go for right now? A queen. Notice that the black queen is only defended by the black king. We can deflect the king away from his queen by sacrificing our bishop on f7. After that - free queen!",
       "11": "6... Kxf7 — Capture on f7 with the king.",
-      "12": "7. Qxd8 — Capture on d8 with the queen."
+      "12": "7. Qxd8 — Capture on d8 with the queen.",
+      "13": "7. Qxd8 lands a devastating queen fork against Black's bishop on f8 and bishop on c8 to emerge up a full queen. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -733,7 +753,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5 Bf5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5 Bf5 6. Qxf7#",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening.",
     "previewFEN": "rn1qkb1r/ppp2Qpp/3p4/4Pb2/2B1n3/8/PPP2PPP/RNB1K1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -746,7 +766,8 @@ export const bishopsOpeningSub1Lines = [
       "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
       "8": "5. Qd5 — Develop the queen to d5, improving piece coordination.",
       "9": "5... Bf5 — Place the bishop on f5 to consolidate the repertoire position.",
-      "10": "6. Qxf7# — Deliver checkmate on f7!"
+      "10": "6. Qxf7# — Deliver checkmate on f7!",
+      "11": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening."
     }
   },
   {
@@ -759,7 +780,7 @@ export const bishopsOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5",
     "pgn": "1. e4 e5 2. Bc4 Nf6 3. d4 Nxe4 4. dxe5 d6 5. Qd5",
-    "fullAnnotation": "Black is attacking our e4 pawn. The boring way to play would be knight to c3, defending our pawn. But are we boring? NO! Pawn to d4, counterattacking black.",
+    "fullAnnotation": "5. Qd5 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkb1r/ppp2ppp/3p4/3QP3/2B1n3/8/PPP2PPP/RNB1K1NR b KQkq - 1 5",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -770,7 +791,8 @@ export const bishopsOpeningSub1Lines = [
       "5": "3... Nxe4 — Capture on e4 with the knight.",
       "6": "4. dxe5 — Black took our pawn - but now we can take theirs and put black in a lot of trouble: pawn takes e5.",
       "7": "4... d6 — Push the pawn to d6 to support your pawn structure.",
-      "8": "5. Qd5 — Place the queen on d5 to consolidate the repertoire position."
+      "8": "5. Qd5 — Place the queen on d5 to consolidate the repertoire position.",
+      "9": "5. Qd5 puts immediate pressure on Black's knight on e4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   }
 ];
@@ -804,41 +826,6 @@ export const bishopsOpeningSub2Lines = [
     }
   },
   {
-    "id": "bishops-opening-2-bc5-02",
-    "courseId": "bishops-opening",
-    "subCourseId": "bishops-opening-2-bc5",
-    "side": "white",
-    "name": "Bishop's Opening (2...Bc5) – Copycat Crusher",
-    "shortName": "Copycat Crusher",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
-    "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 d6 7. Qd5+ Be6 8. Qxb7 Nd7 9. Nf3 Nc5 10. Qb4",
-    "fullAnnotation": "We're up 2.9 on the eval bar",
-    "previewFEN": "r2q2nr/p1p2k1p/3pb1p1/2n5/1Q1pP3/5N2/PPP2PPP/RNB1K2R b KQ - 4 10",
-    "annotations": {
-      "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Bc4 — No, it's not because we play our knight on the second move. Bishop to c4.",
-      "3": "2... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "4": "3. d4 — Black just copied us - zero points for creativity. Let's punish them with pawn to d4.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Bxf7+ — Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
-      "7": "4... Kxf7 — Capture on f7 with the king.",
-      "8": "5. Qh5+ — OK so how do we win the bishop back? Easy. Queen to h5 check, forking the king and bishop.",
-      "9": "5... g6 — Push the pawn to g6 to support your pawn structure.",
-      "10": "6. Qxc5 — Now we just take the bishop! Queen to c5.",
-      "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. Qd5+ — From here, let's play queen to d5",
-      "13": "7... Be6 — Develop the bishop to e6, improving piece coordination.",
-      "14": "8. Qxb7 — Now let's play queen captures the pawn on b7",
-      "15": "8... Nd7 — Develop the knight to d7, improving piece coordination.",
-      "16": "9. Nf3 — From here, let's play knight to f3",
-      "17": "9... Nc5 — Place the knight on c5 to consolidate the repertoire position.",
-      "18": "10. Qb4 — From here, let's play queen to b4",
-      "19": "We're up 2.9 on the eval bar"
-    }
-  },
-  {
     "id": "bishops-opening-2-bc5-03",
     "courseId": "bishops-opening",
     "subCourseId": "bishops-opening-2-bc5",
@@ -848,7 +835,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Nc6 7. Nf3 d6 8. Qd5+ Be6 9. Ng5+ Kf6 10. Qxe6+ Kg7 11. Qf7+ Kh6 12. Ne6+ Kh5 13. Qf3+ Kh4 14. Qh3#",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "After Black's king was forced to f7 (4... Kxf7), 14. Qh3# delivers checkmate with the queen on h3. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening.",
     "previewFEN": "r2q2nr/ppp4p/2npN1p1/8/3pP2k/7Q/PPP2PPP/RNB1K2R b KQ - 8 14",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -877,49 +864,8 @@ export const bishopsOpeningSub2Lines = [
       "23": "12... Kh5 — Develop the king to h5, improving piece coordination.",
       "24": "13. Qf3+ — Play queen to f3 with check, seizing the initiative.",
       "25": "13... Kh4 — Place the king on h4 to consolidate the repertoire position.",
-      "26": "14. Qh3# — Deliver checkmate on h3!"
-    }
-  },
-  {
-    "id": "bishops-opening-2-bc5-04",
-    "courseId": "bishops-opening",
-    "subCourseId": "bishops-opening-2-bc5",
-    "side": "white",
-    "name": "Bishop's Opening (2...Bc5) – 11. Nxc7+ Kd8 12. Nxa8 Line (4)",
-    "shortName": "11. Nxc7+ Kd8 12. Nxa8 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 Bxd4 4. Nf3 Nc6 5. Nxd4 Nxd4",
-    "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 Bxd4 4. Nf3 Nc6 5. Nxd4 Nxd4 6. Be3 Nc6 7. Qg4 Qf6 8. Nc3 d5 9. Qg3 dxc4 10. Nd5 Qg6 11. Nxc7+ Kd8 12. Nxa8 Qxg3 13. O-O-O+ Bd7 14. fxg3",
-    "fullAnnotation": "Black just copied us - zero points for creativity. Let's punish them with pawn to d4.",
-    "previewFEN": "N2k2nr/pp1b1ppp/2n5/4p3/2p1P3/4B1P1/PPP3PP/2KR3R b - - 0 14",
-    "annotations": {
-      "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Bc4 — No, it's not because we play our knight on the second move. Bishop to c4.",
-      "3": "2... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "4": "3. d4 — Black just copied us - zero points for creativity. Let's punish them with pawn to d4.",
-      "5": "3... Bxd4 — Capture on d4 with the bishop.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Nxd4 — Capture on d4 with the knight.",
-      "9": "5... Nxd4 — Capture on d4 with the knight.",
-      "10": "6. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "11": "6... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "12": "7. Qg4 — Develop the queen to g4, improving piece coordination.",
-      "13": "7... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Qg3 — Develop the queen to g3, improving piece coordination.",
-      "17": "9... dxc4 — Capture on c4 with the d-pawn.",
-      "18": "10. Nd5 — Develop the knight to d5, improving piece coordination.",
-      "19": "10... Qg6 — Develop the queen to g6, improving piece coordination.",
-      "20": "11. Nxc7+ — Capture on c7 with the knight with check.",
-      "21": "11... Kd8 — Develop the king to d8, improving piece coordination.",
-      "22": "12. Nxa8 — Capture on a8 with the knight.",
-      "23": "12... Qxg3 — Capture on g3 with the queen.",
-      "24": "13. O-O-O+ — Castle queenside to activate the rook along the central file.",
-      "25": "13... Bd7 — Place the bishop on d7 to consolidate the repertoire position.",
-      "26": "14. fxg3 — Capture on g3 with the f-pawn."
+      "26": "14. Qh3# — Deliver checkmate on h3!",
+      "27": "After Black's king was forced to f7 (4... Kxf7), 14. Qh3# delivers checkmate with the queen on h3. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening."
     }
   },
   {
@@ -932,7 +878,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 d6 7. Qd5+ Be6 8. Qxb7 Nd7 9. Nf3 Ngf6 10. Nxd4 Nxe4 11. Qxe4",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "11. Qxe4 lands a devastating queen fork against Black's rook on a8 and bishop on e6 to emerge up a clean knight and pawns. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r2q3r/p1pn1k1p/3pb1p1/8/3NQ3/8/PPP2PPP/RNB1K2R b KQ - 0 11",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -955,7 +901,8 @@ export const bishopsOpeningSub2Lines = [
       "17": "9... Ngf6 — Develop the knight to f6, improving piece coordination.",
       "18": "10. Nxd4 — Capture on d4 with the knight.",
       "19": "10... Nxe4 — Capture on e4 with the knight.",
-      "20": "11. Qxe4 — Capture on e4 with the queen."
+      "20": "11. Qxe4 — Capture on e4 with the queen.",
+      "21": "11. Qxe4 lands a devastating queen fork against Black's rook on a8 and bishop on e6 to emerge up a clean knight and pawns. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -968,7 +915,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kf8 5. Bb3 Qf6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kf8 5. Bb3 Qf6 6. Ne2 d3 7. Nf4 g5 8. Nxd3",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "8. Nxd3 seizes the initiative as Black's king lost castling on f8 (4... Kf8). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "rnb2knr/pppp3p/5q2/2b3p1/4P3/1B1N4/PPP2PPP/RNBQK2R b KQ - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -985,41 +932,8 @@ export const bishopsOpeningSub2Lines = [
       "11": "6... d3 — Push the pawn to d3 to support your pawn structure.",
       "12": "7. Nf4 — Develop the knight to f4, improving piece coordination.",
       "13": "7... g5 — Push the pawn to g5 to support your pawn structure.",
-      "14": "8. Nxd3 — Capture on d3 with the knight."
-    }
-  },
-  {
-    "id": "bishops-opening-2-bc5-07",
-    "courseId": "bishops-opening",
-    "subCourseId": "bishops-opening-2-bc5",
-    "side": "white",
-    "name": "Bishop's Opening (2...Bc5) – 6. Qxc5 Qf6 7. Bg5 Line (7)",
-    "shortName": "6. Qxc5 Qf6 7. Bg5 Variation",
-    "category": "1. e4 Openings",
-    "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
-    "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Qf6 7. Bg5 Qd6 8. Qxd6 cxd6 9. Na3 a6 10. Nc4",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
-    "previewFEN": "rnb3nr/1p1p1k1p/p2p2p1/6B1/2NpP3/8/PPP2PPP/R3K1NR b KQ - 1 10",
-    "annotations": {
-      "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Bc4 — No, it's not because we play our knight on the second move. Bishop to c4.",
-      "3": "2... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "4": "3. d4 — Black just copied us - zero points for creativity. Let's punish them with pawn to d4.",
-      "5": "3... exd4 — Capture on d4 with the e-pawn.",
-      "6": "4. Bxf7+ — Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
-      "7": "4... Kxf7 — Capture on f7 with the king.",
-      "8": "5. Qh5+ — OK so how do we win the bishop back? Easy. Queen to h5 check, forking the king and bishop.",
-      "9": "5... g6 — Push the pawn to g6 to support your pawn structure.",
-      "10": "6. Qxc5 — Now we just take the bishop! Queen to c5.",
-      "11": "6... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "12": "7. Bg5 — Develop the bishop to g5, improving piece coordination.",
-      "13": "7... Qd6 — Develop the queen to d6, improving piece coordination.",
-      "14": "8. Qxd6 — Capture on d6 with the queen.",
-      "15": "8... cxd6 — Capture on d6 with the c-pawn.",
-      "16": "9. Na3 — Develop the knight to a3, improving piece coordination.",
-      "17": "9... a6 — Push the pawn to a6 to support your pawn structure.",
-      "18": "10. Nc4 — Place the knight on c4 to consolidate the repertoire position."
+      "14": "8. Nxd3 — Capture on d3 with the knight.",
+      "15": "8. Nxd3 seizes the initiative as Black's king lost castling on f8 (4... Kf8). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1032,7 +946,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Nf6 7. Nf3 d6 8. Qxd4",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "8. Qxd4 seizes the initiative as Black's king lost castling on f7 (4... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "rnbq3r/ppp2k1p/3p1np1/8/3QP3/5N2/PPP2PPP/RNB1K2R b KQ - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1049,7 +963,8 @@ export const bishopsOpeningSub2Lines = [
       "11": "6... Nf6 — Develop the knight to f6, improving piece coordination.",
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. Qxd4 — Capture on d4 with the queen."
+      "14": "8. Qxd4 — Capture on d4 with the queen.",
+      "15": "8. Qxd4 seizes the initiative as Black's king lost castling on f7 (4... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1062,7 +977,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ Ke6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ Ke6 6. Qd5+ Kf6 7. Bg5+ Kg6 8. Qf5+",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "8. Qf5+ lands a devastating queen fork against Black's king on g6 and bishop on c5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnbq2nr/pppp2pp/6k1/2b2QB1/3pP3/8/PPP2PPP/RN2K1NR b KQ - 7 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1079,7 +994,8 @@ export const bishopsOpeningSub2Lines = [
       "11": "6... Kf6 — Develop the king to f6, improving piece coordination.",
       "12": "7. Bg5+ — Play bishop to g5 with check, seizing the initiative.",
       "13": "7... Kg6 — Place the king on g6 to consolidate the repertoire position.",
-      "14": "8. Qf5+ — Play queen to f5 with check, seizing the initiative."
+      "14": "8. Qf5+ — Play queen to f5 with check, seizing the initiative.",
+      "15": "8. Qf5+ lands a devastating queen fork against Black's king on g6 and bishop on c5 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1092,7 +1008,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kf8 5. Bb3 Nf6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kf8 5. Bb3 Nf6 6. e5 Qe7 7. Qe2 Ne8 8. Kd1",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "8. Kd1 seizes the initiative as Black's king lost castling on f8 (4... Kf8). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "rnb1nk1r/ppppq1pp/8/2b1P3/3p4/1B6/PPP1QPPP/RNBK2NR b - - 4 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1109,7 +1025,8 @@ export const bishopsOpeningSub2Lines = [
       "11": "6... Qe7 — Develop the queen to e7, improving piece coordination.",
       "12": "7. Qe2 — Develop the queen to e2, improving piece coordination.",
       "13": "7... Ne8 — Place the knight on e8 to consolidate the repertoire position.",
-      "14": "8. Kd1 — Place the king on d1 to consolidate the repertoire position."
+      "14": "8. Kd1 — Place the king on d1 to consolidate the repertoire position.",
+      "15": "8. Kd1 seizes the initiative as Black's king lost castling on f8 (4... Kf8). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1122,7 +1039,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Ne7 7. Nf3 d6 8. Ng5+",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "8. Ng5+ seizes the initiative as Black's king lost castling on f7 (4... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "rnbq3r/ppp1nk1p/3p2p1/2Q3N1/3pP3/8/PPP2PPP/RNB1K2R b KQ - 1 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1139,7 +1056,8 @@ export const bishopsOpeningSub2Lines = [
       "11": "6... Ne7 — Develop the knight to e7, improving piece coordination.",
       "12": "7. Nf3 — Develop the knight to f3, improving piece coordination.",
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. Ng5+ — Play knight to g5 with check, seizing the initiative."
+      "14": "8. Ng5+ — Play knight to g5 with check, seizing the initiative.",
+      "15": "8. Ng5+ seizes the initiative as Black's king lost castling on f7 (4... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1152,7 +1070,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Nc6 7. Nf3 d6 8. Qd5+ Be6 9. Ng5+ Qxg5 10. Qxg5 Nf6 11. Qb5 Nxe4 12. Qxb7",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "12. Qxb7 lands a devastating queen fork against Black's rook on a8 and knight on c6 to emerge up 6 points of material. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r6r/pQp2k1p/2npb1p1/8/3pn3/8/PPP2PPP/RNB1K2R b KQ - 0 12",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1177,7 +1095,8 @@ export const bishopsOpeningSub2Lines = [
       "19": "10... Nf6 — Develop the knight to f6, improving piece coordination.",
       "20": "11. Qb5 — Develop the queen to b5, improving piece coordination.",
       "21": "11... Nxe4 — Capture on e4 with the knight.",
-      "22": "12. Qxb7 — Capture on b7 with the queen."
+      "22": "12. Qxb7 — Capture on b7 with the queen.",
+      "23": "12. Qxb7 lands a devastating queen fork against Black's rook on a8 and knight on c6 to emerge up 6 points of material. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1190,7 +1109,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Nc6 7. Nf3 d6 8. Qd5+ Be6 9. Ng5+ Ke8 10. Nxe6 Qe7 11. Nxd4",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "11. Nxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4.",
     "previewFEN": "r3k1nr/ppp1q2p/2np2p1/3Q4/3NP3/8/PPP2PPP/RNB1K2R b KQ - 0 11",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1213,7 +1132,8 @@ export const bishopsOpeningSub2Lines = [
       "17": "9... Ke8 — Develop the king to e8, improving piece coordination.",
       "18": "10. Nxe6 — Capture on e6 with the knight.",
       "19": "10... Qe7 — Place the queen on e7 to consolidate the repertoire position.",
-      "20": "11. Nxd4 — Capture on d4 with the knight."
+      "20": "11. Nxd4 — Capture on d4 with the knight.",
+      "21": "11. Nxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4."
     }
   },
   {
@@ -1261,7 +1181,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Nc6 7. Nf3 d6 8. Qd5+ Be6 9. Ng5+ Kg7 10. Nxe6+ Kf6 11. Bg5+",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "10. Nxe6+ forked Black's king on g7 and queen on d8, leaving White up a full bishop after 11. Bg5+. With Black's king stranded without castling on f6, activate your rooks on the central files and simplify into a won endgame.",
     "previewFEN": "r2q2nr/ppp4p/2npNkp1/3Q2B1/3pP3/8/PPP2PPP/RN2K2R b KQ - 2 11",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1284,7 +1204,8 @@ export const bishopsOpeningSub2Lines = [
       "17": "9... Kg7 — Develop the king to g7, improving piece coordination.",
       "18": "10. Nxe6+ — Capture on e6 with the knight with check.",
       "19": "10... Kf6 — Place the king on f6 to consolidate the repertoire position.",
-      "20": "11. Bg5+ — Play bishop to g5 with check, seizing the initiative."
+      "20": "11. Bg5+ — Play bishop to g5 with check, seizing the initiative.",
+      "21": "10. Nxe6+ forked Black's king on g7 and queen on d8, leaving White up a full bishop after 11. Bg5+. With Black's king stranded without castling on f6, activate your rooks on the central files and simplify into a won endgame."
     }
   },
   {
@@ -1297,7 +1218,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 d6 7. Qd5+ Ke8 8. Bg5",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "8. Bg5 seizes the initiative as Black's king lost castling on e8 (4... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "rnbqk1nr/ppp4p/3p2p1/3Q2B1/3pP3/8/PPP2PPP/RN2K1NR b KQ - 3 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1314,7 +1235,8 @@ export const bishopsOpeningSub2Lines = [
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
       "12": "7. Qd5+ — From here, let's play queen to d5",
       "13": "7... Ke8 — Place the king on e8 to consolidate the repertoire position.",
-      "14": "8. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
+      "14": "8. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
+      "15": "8. Bg5 seizes the initiative as Black's king lost castling on e8 (4... Kxf7). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1327,7 +1249,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 exd4 4. Bxf7+ Kxf7 5. Qh5+ g6 6. Qxc5 Nc6 7. Nf3 d6 8. Qd5+ Be6 9. Ng5+ Kf8 10. Nxe6+",
-    "fullAnnotation": "Did someone say sacrifice? Bishop takes pawn on f7. Don't worry - we'll win a bishop back :)",
+    "fullAnnotation": "10. Nxe6+ lands a devastating knight fork against Black's king on f8 and queen on d8 to emerge up a full bishop. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r2q1knr/ppp4p/2npN1p1/3Q4/3pP3/8/PPP2PPP/RNB1K2R b KQ - 0 10",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1348,7 +1270,8 @@ export const bishopsOpeningSub2Lines = [
       "15": "8... Be6 — Develop the bishop to e6, improving piece coordination.",
       "16": "9. Ng5+ — Against 8...Be6?, jump in with knight to g5 check, forking the king and bishop before 10.Qxe6+ forces checkmate next move.",
       "17": "9... Kf8 — Place the king on f8 to consolidate the repertoire position.",
-      "18": "10. Nxe6+ — Capture on e6 with the knight with check."
+      "18": "10. Nxe6+ — Capture on e6 with the knight with check.",
+      "19": "10. Nxe6+ lands a devastating knight fork against Black's king on f8 and queen on d8 to emerge up a full bishop. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1361,7 +1284,7 @@ export const bishopsOpeningSub2Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Bc5 3. d4 Bxd4 4. Nf3 Nc6 5. Nxd4 Nxd4",
     "pgn": "1. e4 e5 2. Bc4 Bc5 3. d4 Bxd4 4. Nf3 Nc6 5. Nxd4 Nxd4 6. Be3 Nc6 7. Qg4 Qf6 8. Nc3 d5 9. Qg3 dxc4 10. Nd5 Qg6 11. Nxc7+ Kd7 12. Nxa8",
-    "fullAnnotation": "Black just copied us - zero points for creativity. Let's punish them with pawn to d4.",
+    "fullAnnotation": "11. Nxc7+ forked Black's king on e8 and rook on a8, leaving White up the exchange after 12. Nxa8. With Black's king stranded without castling on d7, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "N1b3nr/pp1k1ppp/2n3q1/4p3/2p1P3/4B1Q1/PPP2PPP/R3K2R b KQ - 0 12",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1386,7 +1309,8 @@ export const bishopsOpeningSub2Lines = [
       "19": "10... Qg6 — Develop the queen to g6, improving piece coordination.",
       "20": "11. Nxc7+ — Capture on c7 with the knight with check.",
       "21": "11... Kd7 — Place the king on d7 to consolidate the repertoire position.",
-      "22": "12. Nxa8 — Capture on a8 with the knight."
+      "22": "12. Nxa8 — Capture on a8 with the knight.",
+      "23": "11. Nxc7+ forked Black's king on e8 and rook on a8, leaving White up the exchange after 12. Nxa8. With Black's king stranded without castling on d7, activate your rooks on the d-file and simplify into a won endgame."
     }
   }
 ];
@@ -1402,7 +1326,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Nf6 5. Qxg7 Rg8",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Nf6 5. Qxg7 Rg8 6. Qxf7#",
-    "fullAnnotation": "Checkmate.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening.",
     "previewFEN": "r1bqk1r1/pppp1Q1p/2n2n2/2b1p3/2B1P3/2N5/PPPP1PPP/R1B1K1NR b KQq - 0 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1416,7 +1340,7 @@ export const bishopsOpeningSub3Lines = [
       "8": "5. Qxg7 — Now let's play queen captures the pawn on g7",
       "9": "5... Rg8 — Place the rook on g8 to consolidate the repertoire position.",
       "10": "6. Qxf7# — Now let's play queen captures the pawn on f7",
-      "11": "Checkmate."
+      "11": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening."
     }
   },
   {
@@ -1456,7 +1380,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 h6",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 h6 6. Bh4 g5 7. Bg3 d6 8. h4 g4 9. h5",
-    "fullAnnotation": "When black plays knight to c6 here, we'll copy them with knight to c3. We'll wait on doing anything on the kingside for now, because we're unsure if we want to play knight to f3 or pawn break on f4.",
+    "fullAnnotation": "9. h5 claims key space on h5 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk2r/ppp2p2/2np1n1p/2b1p2P/2B1P1p1/2NP2B1/PPP2PP1/R2QK1NR b KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1475,7 +1399,8 @@ export const bishopsOpeningSub3Lines = [
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
       "14": "8. h4 — Push the pawn to h4 to support your pawn structure.",
       "15": "8... g4 — Push the pawn to g4 to support your pawn structure.",
-      "16": "9. h5 — Push the pawn to h5 to support your pawn structure."
+      "16": "9. h5 — Push the pawn to h5 to support your pawn structure.",
+      "17": "9. h5 claims key space on h5 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1488,7 +1413,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+ 6. Kd1 Nf6 7. Qxg7 Rg8 8. Nxf6+ Ke7 9. Nxg8+ Kd6 10. Qh6+ f6 11. Qf8+ Ne7 12. Nxe7",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "11. Qf8+ forked Black's king on d6 and bishop on c8, leaving White up a clean rook after 12. Nxe7. With Black's king stranded without castling on d6, activate your rooks on the central files and simplify into a won endgame.",
     "previewFEN": "r1b2Q2/ppppN2p/3k1p2/2b1p3/2B1P3/8/PPPP1qPP/R1BK2NR b - - 0 12",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1513,7 +1438,8 @@ export const bishopsOpeningSub3Lines = [
       "19": "10... f6 — Push the pawn to f6 to support your pawn structure.",
       "20": "11. Qf8+ — Play queen to f8 with check, seizing the initiative.",
       "21": "11... Ne7 — Place the knight on e7 to consolidate the repertoire position.",
-      "22": "12. Nxe7 — Capture on e7 with the knight."
+      "22": "12. Nxe7 — Capture on e7 with the knight.",
+      "23": "11. Qf8+ forked Black's king on d6 and bishop on c8, leaving White up a clean rook after 12. Nxe7. With Black's king stranded without castling on d6, activate your rooks on the central files and simplify into a won endgame."
     }
   },
   {
@@ -1526,7 +1452,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bb4 5. Ne2 O-O",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bb4 5. Ne2 O-O 6. O-O",
-    "fullAnnotation": "When black plays knight to c6 here, we'll copy them with knight to c3. We'll wait on doing anything on the kingside for now, because we're unsure if we want to play knight to f3 or pawn break on f4.",
+    "fullAnnotation": "6. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/pppp1ppp/2n2n2/4p3/1bB1P3/2NP4/PPP1NPPP/R1BQ1RK1 b - - 4 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1539,7 +1465,8 @@ export const bishopsOpeningSub3Lines = [
       "7": "4... Bb4 — Develop the bishop to b4, improving piece coordination.",
       "8": "5. Ne2 — Develop the knight to e2, improving piece coordination.",
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks."
+      "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "11": "6. O-O secures king safety on g1 and brings the rook into the fight. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1552,7 +1479,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 g6 5. Qf3 Nf6",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 g6 5. Qf3 Nf6 6. Nge2 O-O 7. d3 d6 8. Bg5 Kg7 9. Nd5",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "9. Nd5 seizes the initiative as Black's king lost castling on g7 (8... Kg7). Swing your rooks down the central lines and prevent Black from castling or untangling.",
     "previewFEN": "r1bq1r2/ppp2pkp/2np1np1/2bNp1B1/2B1P3/3P1Q2/PPP1NPPP/R3K2R b KQ - 3 9",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1571,7 +1498,8 @@ export const bishopsOpeningSub3Lines = [
       "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
       "14": "8. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "15": "8... Kg7 — Place the king on g7 to consolidate the repertoire position.",
-      "16": "9. Nd5 — Place the knight on d5 to consolidate the repertoire position."
+      "16": "9. Nd5 — Place the knight on d5 to consolidate the repertoire position.",
+      "17": "9. Nd5 seizes the initiative as Black's king lost castling on g7 (8... Kg7). Swing your rooks down the central lines and prevent Black from castling or untangling."
     }
   },
   {
@@ -1584,7 +1512,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 O-O",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 O-O 6. Nd5 Be7 7. Nxe7+ Qxe7 8. Ne2",
-    "fullAnnotation": "When black plays knight to c6 here, we'll copy them with knight to c3. We'll wait on doing anything on the kingside for now, because we're unsure if we want to play knight to f3 or pawn break on f4.",
+    "fullAnnotation": "8. Ne2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b2rk1/ppppqppp/2n2n2/4p1B1/2B1P3/3P4/PPP1NPPP/R2QK2R b KQ - 1 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1601,7 +1529,8 @@ export const bishopsOpeningSub3Lines = [
       "11": "6... Be7 — Develop the bishop to e7, improving piece coordination.",
       "12": "7. Nxe7+ — Capture on e7 with the knight with check.",
       "13": "7... Qxe7 — Capture on e7 with the queen.",
-      "14": "8. Ne2 — Place the knight on e2 to consolidate the repertoire position."
+      "14": "8. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
+      "15": "8. Ne2 develops the knight flexibly to e2 without blocking your bishops or pawn breaks, backed by the bishop pair. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1680,7 +1609,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+ 6. Kd1 g6 7. Nh3 Qd4 8. d3 d6 9. Qh4",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "9. Qh4 centralizes the queen on h4. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1k1nr/ppp2p1p/2np2p1/2bNp3/2BqP2Q/3P3N/PPP3PP/R1BK3R b kq - 1 9",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1699,7 +1628,8 @@ export const bishopsOpeningSub3Lines = [
       "13": "7... Qd4 — Develop the queen to d4, improving piece coordination.",
       "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
       "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
-      "16": "9. Qh4 — Place the queen on h4 to consolidate the repertoire position."
+      "16": "9. Qh4 — Place the queen on h4 to consolidate the repertoire position.",
+      "17": "9. Qh4 centralizes the queen on h4. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1712,7 +1642,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 O-O",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. Bg5 O-O 6. Nd5 h6 7. Nxf6+ gxf6 8. Bxh6 Re8 9. Qg4+",
-    "fullAnnotation": "When black plays knight to c6 here, we'll copy them with knight to c3. We'll wait on doing anything on the kingside for now, because we're unsure if we want to play knight to f3 or pawn break on f4.",
+    "fullAnnotation": "9. Qg4+ puts immediate pressure on Black's king on g8, forcing a retreat or concession while maintaining damaged Black pawns on the f-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bqr1k1/pppp1p2/2n2p1B/2b1p3/2B1P1Q1/3P4/PPP2PPP/R3K1NR b KQ - 2 9",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1731,7 +1661,8 @@ export const bishopsOpeningSub3Lines = [
       "13": "7... gxf6 — Capture on f6 with the g-pawn.",
       "14": "8. Bxh6 — Capture on h6 with the bishop.",
       "15": "8... Re8 — Place the rook on e8 to consolidate the repertoire position.",
-      "16": "9. Qg4+ — Play queen to g4 with check, seizing the initiative."
+      "16": "9. Qg4+ — Play queen to g4 with check, seizing the initiative.",
+      "17": "9. Qg4+ puts immediate pressure on Black's king on g8, forcing a retreat or concession while maintaining damaged Black pawns on the f-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -1744,7 +1675,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 g6 5. Qf3 Nf6",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 g6 5. Qf3 Nf6 6. Nge2 d6 7. h3",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "7. h3 provides useful prophylaxis on the flank, denying Black's pieces active outpost squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk2r/ppp2p1p/2np1np1/2b1p3/2B1P3/2N2Q1P/PPPPNPP1/R1B1K2R b KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1759,7 +1690,8 @@ export const bishopsOpeningSub3Lines = [
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Nge2 — Develop the knight to e2, improving piece coordination.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. h3 — Push the pawn to h3 to support your pawn structure."
+      "12": "7. h3 — Push the pawn to h3 to support your pawn structure.",
+      "13": "7. h3 provides useful prophylaxis on the flank, denying Black's pieces active outpost squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1772,7 +1704,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Qxf2+ 6. Kd1 Bd6 7. Nh3",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "7. Nh3 puts immediate pressure on Black's queen on f2, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k1nr/pppp1ppp/2nb4/3Np3/2B1P1Q1/7N/PPPP1qPP/R1BK3R b kq - 3 7",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1787,7 +1719,8 @@ export const bishopsOpeningSub3Lines = [
       "9": "5... Qxf2+ — Capture on f2 with the queen with check.",
       "10": "6. Kd1 — King to d1 is the only move, and Black’s attack stops here with no real follow-up.",
       "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
-      "12": "7. Nh3 — Place the knight on h3 to consolidate the repertoire position."
+      "12": "7. Nh3 — Place the knight on h3 to consolidate the repertoire position.",
+      "13": "7. Nh3 puts immediate pressure on Black's queen on f2, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1829,7 +1762,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "1. e4 Openings",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Bxf2+",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 Qf6 5. Nd5 Bxf2+ 6. Kf1",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "6. Kf1 centralizes the king on f1. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1b1k1nr/pppp1ppp/2n2q2/3Np3/2B1P1Q1/8/PPPP1bPP/R1B2KNR b kq - 1 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1842,7 +1775,8 @@ export const bishopsOpeningSub3Lines = [
       "7": "4... Qf6 — Develop the queen to f6, improving piece coordination.",
       "8": "5. Nd5 — Black has a double attack on our weak f2 pawn. If we don't defend it, we lose on the spot. That's why we play... knight to d5. Yes that's right we completely ignore the attack and just play knight to d5. Trust me and do it.",
       "9": "5... Bxf2+ — Capture on f2 with the bishop with check.",
-      "10": "6. Kf1 — Place the king on f1 to consolidate the repertoire position."
+      "10": "6. Kf1 — Place the king on f1 to consolidate the repertoire position.",
+      "11": "6. Kf1 centralizes the king on f1. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1855,7 +1789,7 @@ export const bishopsOpeningSub3Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 g6 5. Qf3 Nd4",
     "pgn": "1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. Qg4 g6 5. Qf3 Nd4 6. Qxf7#",
-    "fullAnnotation": "For those who have taken the Vienna Game course, this position will look VERY familiar. That's because we've just transposed into one of my favorite lines from it! From here, we play queen to g4 and attack the now-undefended g7 pawn.",
+    "fullAnnotation": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening.",
     "previewFEN": "r1bqk1nr/pppp1Q1p/6p1/2b1p3/2BnP3/2N5/PPPP1PPP/R1B1K1NR b KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1868,7 +1802,8 @@ export const bishopsOpeningSub3Lines = [
       "7": "4... g6 — Push the pawn to g6 to support your pawn structure.",
       "8": "5. Qf3 — Black is only thinking one move ahead. Yes, they saved their g pawn, but now we put our queen on f3 and put a ton of pressure on their f pawn.",
       "9": "5... Nd4 — Place the knight on d4 to consolidate the repertoire position.",
-      "10": "6. Qxf7# — Deliver checkmate on f7!"
+      "10": "6. Qxf7# — Deliver checkmate on f7!",
+      "11": "Exploiting Black's unguarded king on e8, 6. Qxf7# delivers checkmate with the queen on f7. Always look for forcing king-hunt finishes whenever Black neglects king safety in the Bishop's Opening."
     }
   }
 ];
@@ -1908,40 +1843,6 @@ export const bishopsOpeningSub4Lines = [
     }
   },
   {
-    "id": "bishops-opening-sidelines-02",
-    "courseId": "bishops-opening",
-    "subCourseId": "bishops-opening-sidelines",
-    "side": "white",
-    "name": "Bishop's Opening Sidelines – 7. Ne5+ Ke6 8. Qd5+ Line (2)",
-    "shortName": "7. Ne5+ Ke6 8. Qd5+ Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. e4 e5 2. Bc4 d6 3. Nf3 h6 4. d4 exd4 5. c3 dxc3",
-    "pgn": "1. e4 e5 2. Bc4 d6 3. Nf3 h6 4. d4 exd4 5. c3 dxc3 6. Bxf7+ Kxf7 7. Ne5+ Ke6 8. Qd5+ Kf6 9. Qf7+ Kxe5 10. Bf4+",
-    "fullAnnotation": "No, it's not because we play our knight on the second move. Bishop to c4.",
-    "previewFEN": "rnbq1bnr/ppp2Qp1/3p3p/4k3/4PB2/2p5/PP3PPP/RN2K2R b KQ - 1 10",
-    "annotations": {
-      "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
-      "1": "1... e5 — Advance the pawn to e5 to contest central space.",
-      "2": "2. Bc4 — No, it's not because we play our knight on the second move. Bishop to c4.",
-      "3": "2... d6 — Push the pawn to d6 to support your pawn structure.",
-      "4": "3. Nf3 — Dang... black played slow and safe, and now they've basically shut down all our opening tricks. From this position, I recommend knight to f3. This transposes to a sideline in the Philidor Defense (course coming soon!)",
-      "5": "3... h6 — Push the pawn to h6 to support your pawn structure.",
-      "6": "4. d4 — Black shut down a potential knight-to-g5, but that move was a little TOO slow. With 2 pieces developed to black's 0, let's crash open the center with pawn to d4.",
-      "7": "4... exd4 — Capture on d4 with the e-pawn.",
-      "8": "5. c3 — Alright, should I show you a crazy line? This is the Bishop's Opening after all. Three sacrifices in a row. Ready? First sacrifice: pawn to c3.",
-      "9": "5... dxc3 — Capture on c3 with the d-pawn.",
-      "10": "6. Bxf7+ — Second sacrifice: bishop to f7",
-      "11": "6... Kxf7 — Capture on f7 with the king.",
-      "12": "7. Ne5+ — Third sacrifice: Knight to e5. If black takes, we win their queen.",
-      "13": "7... Ke6 — Develop the king to e6, improving piece coordination.",
-      "14": "8. Qd5+ — Play queen to d5 with check, seizing the initiative.",
-      "15": "8... Kf6 — Develop the king to f6, improving piece coordination.",
-      "16": "9. Qf7+ — Play queen to f7 with check, seizing the initiative.",
-      "17": "9... Kxe5 — Capture on e5 with the king.",
-      "18": "10. Bf4+ — Play bishop to f4 with check, seizing the initiative."
-    }
-  },
-  {
     "id": "bishops-opening-sidelines-03",
     "courseId": "bishops-opening",
     "subCourseId": "bishops-opening-sidelines",
@@ -1951,7 +1852,7 @@ export const bishopsOpeningSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. e4 e5 2. Bc4 d6 3. Nf3 h6 4. d4 exd4 5. c3 dxc3",
     "pgn": "1. e4 e5 2. Bc4 d6 3. Nf3 h6 4. d4 exd4 5. c3 dxc3 6. Bxf7+ Kxf7 7. Ne5+ dxe5 8. Qxd8",
-    "fullAnnotation": "No, it's not because we play our knight on the second move. Bishop to c4.",
+    "fullAnnotation": "8. Qxd8 lands a devastating queen fork against Black's bishop on f8 and bishop on c8 to emerge up two clean pawns. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "rnbQ1bnr/ppp2kp1/7p/4p3/4P3/2p5/PP3PPP/RNB1K2R b KQ - 0 8",
     "annotations": {
       "0": "1. e4 — Let's learn the Bishop's Opening! It's one of the trappiest openings I've ever seen, and you'll pretty much always be winning in the first few moves. First step: pawn to e4.",
@@ -1968,7 +1869,8 @@ export const bishopsOpeningSub4Lines = [
       "11": "6... Kxf7 — Capture on f7 with the king.",
       "12": "7. Ne5+ — Third sacrifice: Knight to e5. If black takes, we win their queen.",
       "13": "7... dxe5 — Capture on e5 with the d-pawn.",
-      "14": "8. Qxd8 — Capture on d8 with the queen."
+      "14": "8. Qxd8 — Capture on d8 with the queen.",
+      "15": "8. Qxd8 lands a devastating queen fork against Black's bishop on f8 and bishop on c8 to emerge up two clean pawns. Convert cleanly by trading down once the material is secured."
     }
   }
 ];

@@ -35,35 +35,6 @@ export const retiOpeningSub1Lines = [
     }
   },
   {
-    "id": "reti-opening-1-d5-02",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-1-d5",
-    "side": "white",
-    "name": "Réti Opening (1...d5) – 5. Ne5 Bf5 6. c4 Line (2)",
-    "shortName": "5. Ne5 Bf5 6. c4 Variation",
-    "category": "Main Line",
-    "eco": "1. Nf3 d5 2. g3 Nf6 3. Bg2 Nc6 4. d4 Bg4 5. Ne5 Bf5",
-    "pgn": "1. Nf3 d5 2. g3 Nf6 3. Bg2 Nc6 4. d4 Bg4 5. Ne5 Bf5 6. c4 e6 7. Qa4",
-    "fullAnnotation": "We've achieved a big advantage out of the opening, with big pressure on Black's position. We're ready to pile on even more pressure with moves like knight to c3 and bishop to g5, attacking Black's whole centre at multiple points.",
-    "previewFEN": "r2qkb1r/ppp2ppp/2n1pn2/3pNb2/Q1PP4/6P1/PP2PPBP/RNB1K2R b KQkq - 1 7",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. g3 — Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bg2 — We complete the fianchetto with bishop to g2.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. d4 — We often face this move, which is not accurate. The knight blocks the c-pawn, a situation known not to be ideal in closed games. To take advantage of that, we occupy the centre with pawn to d4, switching to central play.",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. Ne5 — A common but wrong move. The lack of harmony in Black's setup can already be exploited with a knight jump to e5, hitting multiple targets.",
-      "9": "5... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "10": "6. c4 — The bishop drops back, but now we continue the offensive against Black's centre, with all our pieces wonderfully placed to support the pawn break on c4.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
-      "12": "7. Qa4 — Now it's time for the queen to join the pressure against Black's position. Queen to a4 immediately attacks and pins the c6-knight and makes Black's defence hard to handle.",
-      "13": "We've achieved a big advantage out of the opening, with big pressure on Black's position. We're ready to pile on even more pressure with moves like knight to c3 and bishop to g5, attacking Black's whole centre at multiple points."
-    }
-  },
-  {
     "id": "reti-opening-1-d5-03",
     "courseId": "reti-opening",
     "subCourseId": "reti-opening-1-d5",
@@ -100,45 +71,6 @@ export const retiOpeningSub1Lines = [
       "21": "11... Qxd5 — Capture on d5 with the queen.",
       "22": "12. d4 — If Black recaptures with the pawn, then we play pawn to d4 all the same, with a nice stable edge against Black's isolani or hanging pawns. Now an important idea is the knight's discovered attack against Black's queen, but we start with pawn to d4 so that the knight jump has more power on the next move.",
       "23": "The idea is knight to e5, leaving Black with problems with his hanging pieces. We have managed to obtain a position with a lot of pressure on the opponent out of the opening."
-    }
-  },
-  {
-    "id": "reti-opening-1-d5-04",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-1-d5",
-    "side": "white",
-    "name": "Réti Opening (1...d5) – 8. Be3 Bc5 9. Bxc5 Line (4)",
-    "shortName": "8. Be3 Bc5 9. Bxc5 Variation",
-    "category": "Main Line",
-    "eco": "1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bf5 5. c4 e6",
-    "pgn": "1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bf5 5. c4 e6 6. Qb3 Qb6 7. d3 Nbd7 8. Be3 Bc5 9. Bxc5 Nxc5 10. Qc3 O-O 11. b4 Ncd7 12. Nbd2",
-    "fullAnnotation": "We have obtained a great position with a space advantage on the queenside and excellent long-term prospects to attack there.",
-    "previewFEN": "r4rk1/pp1n1ppp/1qp1pn2/3p1b2/1PP5/2QP1NP1/P2NPPBP/R4RK1 b - - 2 12",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. g3 — Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bg2 — We complete the fianchetto with bishop to g2.",
-      "5": "3... c6 — Push the pawn to c6 to support your pawn structure.",
-      "6": "4. O-O — This is a very solid setup for Black, based on developing the queenside bishop out of the pawn chain and fortifying the d5-point. It resembles a reversed London or Torre setup. First, we continue with castling, and then it is time to undermine Black's centre with the thematic push to c4.",
-      "7": "4... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "8": "5. c4 — Having developed the knight, fianchettoed the bishop and castled, it's time for our pawn break on c4.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Qb3 — Black completes the solid pawn triangle. It's time to pose Black some opening problems by going after the weak b7-pawn with a queen sortie to b3.",
-      "11": "6... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "12": "7. d3 — We play pawn to d3 next, preparing to attack Black's queen with an unpleasant bishop to e3, an important part of our plan to fight for an opening advantage.",
-      "13": "7... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "14": "8. Be3 — Black develops in the meantime. We attack Black's queen with bishop to e3, provoking a beneficial exchange of queens on b3.",
-      "15": "8... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "16": "9. Bxc5 — Black declines the queen trade. Now we switch gears a bit, trading on c5 and moving the queen to c3, hoping to exploit the newly weakened dark squares in Black's camp.",
-      "17": "9... Nxc5 — Capture on c5 with the knight.",
-      "18": "10. Qc3 — Our queen goes to the best square, c3, influencing the dark squares on both sides of the board.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. b4 — Most often Black just castles. We can grab space and force the knight away from c5 with the energetic pawn push to b4.",
-      "21": "11... Ncd7 — Place the knight on d7 to consolidate the repertoire position.",
-      "22": "12. Nbd2 — Finally, it's time to complete our piece development with the b1-knight to d2.",
-      "23": "We have obtained a great position with a space advantage on the queenside and excellent long-term prospects to attack there."
     }
   },
   {
@@ -188,7 +120,7 @@ export const retiOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. Nf3 d5 2. g3 Nc6 3. d4 Nf6 4. Bg2",
     "pgn": "1. Nf3 d5 2. g3 Nc6 3. d4 Nf6 4. Bg2",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
+    "fullAnnotation": "4. Bg2 places the bishop on an active diagonal from g2. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/ppp1pppp/2n2n2/3p4/3P4/5NP1/PPP1PPBP/RNBQK2R b KQkq - 2 4",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -197,7 +129,8 @@ export const retiOpeningSub1Lines = [
       "3": "2... Nc6 — Develop the knight to c6, improving piece coordination.",
       "4": "3. d4 — Advance the pawn to d4 to contest central space.",
       "5": "3... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "6": "4. Bg2 — Place the bishop on g2 to consolidate the repertoire position."
+      "6": "4. Bg2 — Place the bishop on g2 to consolidate the repertoire position.",
+      "7": "4. Bg2 places the bishop on an active diagonal from g2. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -247,7 +180,7 @@ export const retiOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. Nf3 d5 2. g3 Bg4 3. Bg2 Bxf3 4. Bxf3 e5 5. c4 e4",
     "pgn": "1. Nf3 d5 2. g3 Bg4 3. Bg2 Bxf3 4. Bxf3 e5 5. c4 e4 6. Bg2 c6 7. cxd5 cxd5 8. Nc3",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
+    "fullAnnotation": "8. Nc3 develops the knight flexibly to c3 eyeing key central squares, backed by the bishop pair and a lead in development (2 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkbnr/pp3ppp/8/3p4/4p3/2N3P1/PP1PPPBP/R1BQK2R b KQkq - 1 8",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -264,7 +197,8 @@ export const retiOpeningSub1Lines = [
       "11": "6... c6 — Push the pawn to c6 to support your pawn structure.",
       "12": "7. cxd5 — Capture on d5 with the c-pawn.",
       "13": "7... cxd5 — Capture on d5 with the c-pawn.",
-      "14": "8. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "14": "8. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "15": "8. Nc3 develops the knight flexibly to c3 eyeing key central squares, backed by the bishop pair and a lead in development (2 vs 0 active minor pieces). White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -277,7 +211,7 @@ export const retiOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. Nf3 d5 2. g3 e6 3. Bg2 Nf6 4. O-O",
     "pgn": "1. Nf3 d5 2. g3 e6 3. Bg2 Nf6 4. O-O",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
+    "fullAnnotation": "4. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/ppp2ppp/4pn2/3p4/8/5NP1/PPPPPPBP/RNBQ1RK1 b kq - 3 4",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -286,7 +220,8 @@ export const retiOpeningSub1Lines = [
       "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
       "4": "3. Bg2 — Develop the bishop to g2, improving piece coordination.",
       "5": "3... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "6": "4. O-O — In this line Black builds a solid position by developing the bishop to e7 and castling. We proceed with our main plan. Let's start by castling short."
+      "6": "4. O-O — In this line Black builds a solid position by developing the bishop to e7 and castling. We proceed with our main plan. Let's start by castling short.",
+      "7": "4. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -299,7 +234,7 @@ export const retiOpeningSub1Lines = [
     "category": "Main Line",
     "eco": "1. Nf3 d5 2. g3 c5 3. Bg2 Nc6 4. d4 Nf6 5. O-O",
     "pgn": "1. Nf3 d5 2. g3 c5 3. Bg2 Nc6 4. d4 Nf6 5. O-O",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
+    "fullAnnotation": "5. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/pp2pppp/2n2n2/2pp4/3P4/5NP1/PPP1PPBP/RNBQ1RK1 b kq - 2 5",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -310,165 +245,8 @@ export const retiOpeningSub1Lines = [
       "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
       "6": "4. d4 — Do not allow Black to play ...e5 freely into a reversed King’s Indian. Strike back with pawn to d4 to enter a pleasant Reversed Grünfeld where your extra tempo matters.",
       "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "reti-opening-1-d5-11",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-1-d5",
-    "side": "white",
-    "name": "Réti Opening (1...d5) – 2. g3 c6 3. Bg2 Line (11)",
-    "shortName": "2. g3 c6 3. Bg2 Variation",
-    "category": "Main Line",
-    "eco": "1. Nf3 d5 2. g3 c6 3. Bg2 Nf6 4. O-O",
-    "pgn": "1. Nf3 d5 2. g3 c6 3. Bg2 Nf6 4. O-O",
-    "fullAnnotation": "This is a very solid setup for Black, based on developing the queenside bishop out of the pawn chain and fortifying the d5-point. It resembles a reversed London or Torre setup. First, we continue with castling, and then it is time to undermine Black's centre with the thematic push to c4.",
-    "previewFEN": "rnbqkb1r/pp2pppp/2p2n2/3p4/8/5NP1/PPPPPPBP/RNBQ1RK1 b kq - 3 4",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. g3 — Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-      "3": "2... c6 — Push the pawn to c6 to support your pawn structure.",
-      "4": "3. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "5": "3... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "6": "4. O-O — This is a very solid setup for Black, based on developing the queenside bishop out of the pawn chain and fortifying the d5-point. It resembles a reversed London or Torre setup. First, we continue with castling, and then it is time to undermine Black's centre with the thematic push to c4."
-    }
-  },
-  {
-    "id": "reti-opening-1-d5-12",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-1-d5",
-    "side": "white",
-    "name": "Réti Opening (1...d5) – 4. c4 Bg7 5. cxd5 Line (12)",
-    "shortName": "4. c4 Bg7 5. cxd5 Variation",
-    "category": "Main Line",
-    "eco": "1. Nf3 d5 2. g3 Nf6 3. Bg2 g6 4. c4 Bg7 5. cxd5 Nxd5",
-    "pgn": "1. Nf3 d5 2. g3 Nf6 3. Bg2 g6 4. c4 Bg7 5. cxd5 Nxd5 6. d4 O-O 7. O-O Nc6 8. e4 Nb6 9. d5 Na5 10. Qe1 Nac4 11. Nc3",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-    "previewFEN": "r1bq1rk1/ppp1ppbp/1n4p1/3P4/2n1P3/2N2NP1/PP3PBP/R1B1QRK1 b - - 4 11",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. g3 — Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bg2 — We complete the fianchetto with bishop to g2.",
-      "5": "3... g6 — Push the pawn to g6 to support your pawn structure.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "8": "5. cxd5 — Capture on d5 with the c-pawn.",
-      "9": "5... Nxd5 — Capture on d5 with the knight.",
-      "10": "6. d4 — Advance the pawn to d4 to contest central space.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "14": "8. e4 — Advance the pawn to e4 to contest central space.",
-      "15": "8... Nb6 — Develop the knight to b6, improving piece coordination.",
-      "16": "9. d5 — Advance the pawn to d5 to contest central space.",
-      "17": "9... Na5 — Develop the knight to a5, improving piece coordination.",
-      "18": "10. Qe1 — Develop the queen to e1, improving piece coordination.",
-      "19": "10... Nac4 — Place the knight on c4 to consolidate the repertoire position.",
-      "20": "11. Nc3 — Place the knight on c3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "reti-opening-1-d5-13",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-1-d5",
-    "side": "white",
-    "name": "Réti Opening (1...d5) – 2. g3 g6 3. c4 Line (13)",
-    "shortName": "2. g3 g6 3. c4 Variation",
-    "category": "Main Line",
-    "eco": "1. Nf3 d5 2. g3 g6 3. c4 dxc4 4. Na3 Bg7 5. Nxc4 Nf6",
-    "pgn": "1. Nf3 d5 2. g3 g6 3. c4 dxc4 4. Na3 Bg7 5. Nxc4 Nf6 6. Bg2 O-O 7. O-O",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-    "previewFEN": "rnbq1rk1/ppp1ppbp/5np1/8/2N5/5NP1/PP1PPPBP/R1BQ1RK1 b - - 4 7",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. g3 — Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-      "3": "2... g6 — Push the pawn to g6 to support your pawn structure.",
-      "4": "3. c4 — Advance the pawn to c4 to contest central space.",
-      "5": "3... dxc4 — Capture on c4 with the d-pawn.",
-      "6": "4. Na3 — Develop the knight to a3, improving piece coordination.",
-      "7": "4... Bg7 — Develop the bishop to g7, improving piece coordination.",
-      "8": "5. Nxc4 — Capture on c4 with the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "reti-opening-1-d5-14",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-1-d5",
-    "side": "white",
-    "name": "Réti Opening (1...d5) – 3. Bg2 c5 4. O-O Line (14)",
-    "shortName": "3. Bg2 c5 4. O-O Variation",
-    "category": "Main Line",
-    "eco": "1. Nf3 d5 2. g3 Nf6 3. Bg2 c5 4. O-O Nc6 5. d4 e6",
-    "pgn": "1. Nf3 d5 2. g3 Nf6 3. Bg2 c5 4. O-O Nc6 5. d4 e6 6. c4 dxc4 7. dxc5 Qxd1 8. Rxd1 Bxc5 9. Nbd2 c3 10. bxc3 O-O 11. Nb3 Be7 12. c4",
-    "fullAnnotation": "Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-    "previewFEN": "r1b2rk1/pp2bppp/2n1pn2/8/2P5/1N3NP1/P3PPBP/R1BR2K1 b - - 0 12",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. g3 — Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bg2 — We complete the fianchetto with bishop to g2.",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. c4 — Advance the pawn to c4 to contest central space.",
-      "11": "6... dxc4 — Capture on c4 with the d-pawn.",
-      "12": "7. dxc5 — Capture on c5 with the d-pawn.",
-      "13": "7... Qxd1 — Capture on d1 with the queen.",
-      "14": "8. Rxd1 — Capture on d1 with the rook.",
-      "15": "8... Bxc5 — Capture on c5 with the bishop.",
-      "16": "9. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "17": "9... c3 — Push the pawn to c3 to support your pawn structure.",
-      "18": "10. bxc3 — Capture on c3 with the b-pawn.",
-      "19": "10... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "20": "11. Nb3 — Develop the knight to b3, improving piece coordination.",
-      "21": "11... Be7 — Place the bishop on e7 to consolidate the repertoire position.",
-      "22": "12. c4 — Advance the pawn to c4 to contest central space."
-    }
-  },
-  {
-    "id": "reti-opening-1-d5-15",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-1-d5",
-    "side": "white",
-    "name": "Réti Opening (1...d5) – 4. O-O Bg4 5. d3 Line (15)",
-    "shortName": "4. O-O Bg4 5. d3 Variation",
-    "category": "Main Line",
-    "eco": "1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bg4 5. d3 e6",
-    "pgn": "1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. O-O Bg4 5. d3 e6 6. Nbd2 Bd6 7. e4 O-O 8. h3 Bxf3 9. Qxf3 Nbd7 10. d4",
-    "fullAnnotation": "This is a very solid setup for Black, based on developing the queenside bishop out of the pawn chain and fortifying the d5-point. It resembles a reversed London or Torre setup. First, we continue with castling, and then it is time to undermine Black's centre with the thematic push to c4.",
-    "previewFEN": "r2q1rk1/pp1n1ppp/2pbpn2/3p4/3PP3/5QPP/PPPN1PB1/R1B2RK1 b - - 0 10",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. g3 — Black's most common response to knight to f3 is taking the centre with pawn to d5. The Reti setup is based on the solid kingside fianchetto and a later pawn move to c4 to undermine Black's centre. We start with pawn to g3.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. Bg2 — We complete the fianchetto with bishop to g2.",
-      "5": "3... c6 — Push the pawn to c6 to support your pawn structure.",
-      "6": "4. O-O — This is a very solid setup for Black, based on developing the queenside bishop out of the pawn chain and fortifying the d5-point. It resembles a reversed London or Torre setup. First, we continue with castling, and then it is time to undermine Black's centre with the thematic push to c4.",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Nbd2 — Develop the knight to d2, improving piece coordination.",
-      "11": "6... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "12": "7. e4 — Advance the pawn to e4 to contest central space.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Bxf3 — Capture on f3 with the bishop.",
-      "16": "9. Qxf3 — Capture on f3 with the queen.",
-      "17": "9... Nbd7 — Place the knight on d7 to consolidate the repertoire position.",
-      "18": "10. d4 — Advance the pawn to d4 to contest central space."
+      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "9": "5. O-O secures king safety on g1 and brings the rook into the fight, backed by king safety on g1 while Black is still uncastled on e8. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -513,7 +291,7 @@ export const retiOpeningSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. Nf3 Nf6 2. g3 g6 3. Bg2 Bg7 4. c4 O-O 5. Nc3 d6",
     "pgn": "1. Nf3 Nf6 2. g3 g6 3. Bg2 Bg7 4. c4 O-O 5. Nc3 d6 6. O-O e5 7. d3 Nc6 8. Rb1 a5 9. a3",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
+    "fullAnnotation": "9. a3 provides useful prophylaxis on the flank, denying Black's pieces active outpost squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/1pp2pbp/2np1np1/p3p3/2P5/P1NP1NP1/1P2PPBP/1RBQ1RK1 b - - 0 9",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -532,7 +310,8 @@ export const retiOpeningSub2Lines = [
       "13": "7... Nc6 — Develop the knight to c6, improving piece coordination.",
       "14": "8. Rb1 — Develop the rook to b1, improving piece coordination.",
       "15": "8... a5 — Push the pawn to a5 to support your pawn structure.",
-      "16": "9. a3 — Push the pawn to a3 to support your pawn structure."
+      "16": "9. a3 — Push the pawn to a3 to support your pawn structure.",
+      "17": "9. a3 provides useful prophylaxis on the flank, denying Black's pieces active outpost squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -545,7 +324,7 @@ export const retiOpeningSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. Nf3 Nf6 2. g3 g6 3. Bg2 Bg7 4. c4 O-O 5. Nc3 c6",
     "pgn": "1. Nf3 Nf6 2. g3 g6 3. Bg2 Bg7 4. c4 O-O 5. Nc3 c6 6. e4 d5 7. cxd5 cxd5 8. e5 Ne4 9. d4 Nc6 10. O-O",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
+    "fullAnnotation": "10. O-O secures king safety on g1 and brings the rook into the fight, backed by rook activity on the open c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bq1rk1/pp2ppbp/2n3p1/3pP3/3Pn3/2N2NP1/PP3PBP/R1BQ1RK1 b - - 2 10",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -566,43 +345,8 @@ export const retiOpeningSub2Lines = [
       "15": "8... Ne4 — Develop the knight to e4, improving piece coordination.",
       "16": "9. d4 — Advance the pawn to d4 to contest central space.",
       "17": "9... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks."
-    }
-  },
-  {
-    "id": "reti-opening-sidelines-03",
-    "courseId": "reti-opening",
-    "subCourseId": "reti-opening-sidelines",
-    "side": "white",
-    "name": "Réti Opening Sidelines – 2. g3 b6 3. Bg2 Line (3)",
-    "shortName": "2. g3 b6 3. Bg2 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. Nf3 Nf6 2. g3 b6 3. Bg2 Bb7 4. O-O e6 5. c4 Be7",
-    "pgn": "1. Nf3 Nf6 2. g3 b6 3. Bg2 Bb7 4. O-O e6 5. c4 Be7 6. Nc3 O-O 7. Re1 d5 8. cxd5 Nxd5 9. e4 Nxc3 10. bxc3 c5 11. d4",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
-    "previewFEN": "rn1q1rk1/pb2bppp/1p2p3/2p5/3PP3/2P2NP1/P4PBP/R1BQR1K1 b - - 0 11",
-    "annotations": {
-      "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
-      "1": "1... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "2": "2. g3 — Push the pawn to g3 to support your pawn structure.",
-      "3": "2... b6 — Push the pawn to b6 to support your pawn structure.",
-      "4": "3. Bg2 — Develop the bishop to g2, improving piece coordination.",
-      "5": "3... Bb7 — Develop the bishop to b7, improving piece coordination.",
-      "6": "4. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. c4 — Advance the pawn to c4 to contest central space.",
-      "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "12": "7. Re1 — Develop the rook to e1, improving piece coordination.",
-      "13": "7... d5 — Advance the pawn to d5 to contest central space.",
-      "14": "8. cxd5 — Capture on d5 with the c-pawn.",
-      "15": "8... Nxd5 — Capture on d5 with the knight.",
-      "16": "9. e4 — Advance the pawn to e4 to contest central space.",
-      "17": "9... Nxc3 — Capture on c3 with the knight.",
-      "18": "10. bxc3 — Capture on c3 with the b-pawn.",
-      "19": "10... c5 — Advance the pawn to c5 to contest central space.",
-      "20": "11. d4 — Advance the pawn to d4 to contest central space."
+      "18": "10. O-O — Castle kingside to secure king safety and connect the rooks.",
+      "19": "10. O-O secures king safety on g1 and brings the rook into the fight, backed by rook activity on the open c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -615,7 +359,7 @@ export const retiOpeningSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. Nf3 f5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O",
     "pgn": "1. Nf3 f5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O 6. Nc3 d6 7. b4",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
+    "fullAnnotation": "7. b4 claims key space on b4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/ppp1b1pp/3ppn2/5p2/1PP5/2N2NP1/P2PPPBP/R1BQ1RK1 b - - 0 7",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -630,7 +374,8 @@ export const retiOpeningSub2Lines = [
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. b4 — Push the pawn to b4 to support your pawn structure."
+      "12": "7. b4 — Push the pawn to b4 to support your pawn structure.",
+      "13": "7. b4 claims key space on b4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -643,7 +388,7 @@ export const retiOpeningSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. Nf3 f5 2. g3 Nf6 3. Bg2 g6 4. O-O Bg7 5. c4 O-O",
     "pgn": "1. Nf3 f5 2. g3 Nf6 3. Bg2 g6 4. O-O Bg7 5. c4 O-O 6. Nc3 d6 7. d4",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
+    "fullAnnotation": "7. d4 claims key space on d4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbq1rk1/ppp1p1bp/3p1np1/5p2/2PP4/2N2NP1/PP2PPBP/R1BQ1RK1 b - - 0 7",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -658,7 +403,8 @@ export const retiOpeningSub2Lines = [
       "9": "5... O-O — Castle kingside to secure king safety and connect the rooks.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... d6 — Push the pawn to d6 to support your pawn structure.",
-      "12": "7. d4 — Advance the pawn to d4 to contest central space."
+      "12": "7. d4 — Advance the pawn to d4 to contest central space.",
+      "13": "7. d4 claims key space on d4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -708,13 +454,14 @@ export const retiOpeningSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. Nf3 e6 2. g3 d5",
     "pgn": "1. Nf3 e6 2. g3 d5",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
+    "fullAnnotation": "2. g3 claims key space on g3 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkbnr/ppp2ppp/4p3/3p4/8/5NP1/PPPPPP1P/RNBQKB1R w KQkq - 0 3",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
       "1": "1... e6 — Push the pawn to e6 to support your pawn structure.",
       "2": "2. g3 — Push the pawn to g3 to support your pawn structure.",
-      "3": "2... d5 — Advance the pawn to d5 to contest central space."
+      "3": "2... d5 — Advance the pawn to d5 to contest central space.",
+      "4": "2. g3 claims key space on g3 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -766,7 +513,7 @@ export const retiOpeningSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. Nf3 d6 2. g3 e5 3. Bg2 Nc6 4. c4 Nf6 5. Nc3 Be7",
     "pgn": "1. Nf3 d6 2. g3 e5 3. Bg2 Nc6 4. c4 Nf6 5. Nc3 Be7 6. d4 exd4 7. Nxd4",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
+    "fullAnnotation": "7. Nxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4.",
     "previewFEN": "r1bqk2r/ppp1bppp/2np1n2/8/2PN4/2N3P1/PP2PPBP/R1BQK2R b KQkq - 0 7",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
@@ -781,7 +528,8 @@ export const retiOpeningSub2Lines = [
       "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... exd4 — Capture on d4 with the e-pawn.",
-      "12": "7. Nxd4 — Capture on d4 with the knight."
+      "12": "7. Nxd4 — Capture on d4 with the knight.",
+      "13": "7. Nxd4 eliminates Black's pawn on d4, clearing Black's active pawn from d4 and simplifying into a favorable structure. Stay active on the open lines after ...Nxd4."
     }
   },
   {
@@ -794,14 +542,15 @@ export const retiOpeningSub2Lines = [
     "category": "Sideline Refutation",
     "eco": "1. Nf3 g6 2. g3 Bg7 3. Bg2",
     "pgn": "1. Nf3 g6 2. g3 Bg7 3. Bg2",
-    "fullAnnotation": "Flexible hypermodern 1. Nf3 repertoire fighting for central dominance from the flanks with c4 and g3.",
+    "fullAnnotation": "3. Bg2 places the bishop on an active diagonal from g2. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk1nr/ppppppbp/6p1/8/8/5NP1/PPPPPPBP/RNBQK2R b KQkq - 2 3",
     "annotations": {
       "0": "1. Nf3 — Develop the kingside knight flexibly, controlling d4 and e5.",
       "1": "1... g6 — Push the pawn to g6 to support your pawn structure.",
       "2": "2. g3 — Push the pawn to g3 to support your pawn structure.",
       "3": "2... Bg7 — Place the bishop on g7 to consolidate the repertoire position.",
-      "4": "3. Bg2 — Place the bishop on g2 to consolidate the repertoire position."
+      "4": "3. Bg2 — Place the bishop on g2 to consolidate the repertoire position.",
+      "5": "3. Bg2 places the bishop on an active diagonal from g2. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];

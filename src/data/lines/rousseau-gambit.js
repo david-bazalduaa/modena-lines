@@ -130,43 +130,6 @@ export const rousseauGambitSub1Lines = [
     }
   },
   {
-    "id": "rousseau-gambit-4-exf5-05",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 8...Qxf5 9. d3 Nf6 Line (5)",
-    "shortName": "8...Qxf5 9. d3 Nf6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb5 Qg5 7. Bxc6+ bxc6 8. g3 Qxf5 9. d3 Nf6 10. dxe4 Nxe4 11. Qe2 Bb4+",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r1b1k2r/p1p3pp/2p5/3p1q2/1b2n3/6P1/PPP1QP1P/RNB1K1NR w KQkq - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "9": "5... d5 — We scared the knight away, now let's scare the bishop. Pawn to d5 wins us the whole center.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "11": "6... Qg5 — Boring people would just capture the f5 pawn here. But we're not boring, are we? Queen to g5, attacking the undefended g2 pawn.",
-      "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
-      "13": "7... bxc6 — That's totally fine - pawn takes bishop on c6.",
-      "14": "8. g3 — Push the pawn to g3 to support your pawn structure.",
-      "15": "8... Qxf5 — Time to grab the f5 pawn. We could take it with the bishop, but the queen’s sitting a little uncomfortably where she is. Queen takes f5 cleans things up and puts her on a better square.",
-      "16": "9. d3 — Push the pawn to d3 to support your pawn structure.",
-      "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "18": "10. dxe4 — Capture on e4 with the d-pawn.",
-      "19": "10... Nxe4 — Capture on e4 with the knight.",
-      "20": "11. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "21": "11... Bb4+ — Play bishop to b4 with check, seizing the initiative."
-    }
-  },
-  {
     "id": "rousseau-gambit-4-exf5-06",
     "courseId": "rousseau-gambit",
     "subCourseId": "rousseau-gambit-4-exf5",
@@ -176,7 +139,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. d3 Nd4 8. Qd2 Nxc2+ 9. Qxc2 exd3+ 10. Qe2 dxe2 11. Nxe2 d5 12. Bd3 Ne4 13. O-O Nc5",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "13... Nc5 completes the tactical refutation, emerging up 6 points of material. Consolidate around c5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kb1r/ppp1q1pp/8/2np1P2/8/3B4/PP2NPPP/RNB2RK1 w kq - 4 14",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -204,85 +167,8 @@ export const rousseauGambitSub1Lines = [
       "22": "12. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "23": "12... Ne4 — Develop the knight to e4, improving piece coordination.",
       "24": "13. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "25": "13... Nc5 — Place the knight on c5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-exf5-07",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 9...Ne5 10. cxb4 Nxd3+ Line (7)",
-    "shortName": "9...Ne5 10. cxb4 Nxd3+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. g3 Qxf5 8. d3 Bb4+ 9. c3 Ne5 10. cxb4 Nxd3+",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r1b1k1nr/ppp3pp/8/3p1q2/1P2p3/1B1n2P1/PP3P1P/RNBQK1NR w KQkq - 0 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "9": "5... d5 — We scared the knight away, now let's scare the bishop. Pawn to d5 wins us the whole center.",
-      "10": "6. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "11": "6... Qg5 — Now we COULD play bishop takes pawn on f4, to even out the material. But I have a better idea: let's play queen to g5 and attack white's undefended g2 pawn.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... Qxf5 — It’s time to capture the f5 pawn. Both the bishop and queen could take it, but the queen is exposed on g5 and needs to move soon. Queen takes f5 is best, solving both problems at once.",
-      "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
-      "15": "8... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
-      "17": "9... Ne5 — Develop the knight to e5, improving piece coordination.",
-      "18": "10. cxb4 — Capture on b4 with the c-pawn.",
-      "19": "10... Nxd3+ — Capture on d3 with the knight with check."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-exf5-08",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 10...Bxf5 11. c3 Nf3+ Line (8)",
-    "shortName": "10...Bxf5 11. c3 Nf3+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. Nc3 Nd4 8. Qd1 d5 9. Nxd5 Nxd5 10. Bxd5 Bxf5 11. c3 Nf3+ 12. gxf3 exf3+ 13. Kf1 Bd3+ 14. Ne2 fxe2+",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-    "previewFEN": "r3kb1r/ppp1q1pp/8/3B4/8/2Pb4/PP1PpP1P/R1BQ1K1R w kq - 0 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "9": "5... Qe7 — Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-      "10": "6. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "11": "6... Nf6 — White ran away like the cowards they are. Let's play knight to f6 here, to stop white's queen from ever coming to h5, and also to set up a pawn-to-d5 in the future.",
-      "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "14": "8. Qd1 — Develop the queen to d1, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nxd5 — Capture on d5 with the knight.",
-      "17": "9... Nxd5 — Capture on d5 with the knight.",
-      "18": "10. Bxd5 — Capture on d5 with the bishop.",
-      "19": "10... Bxf5 — Capture on f5 with the bishop.",
-      "20": "11. c3 — Push the pawn to c3 to support your pawn structure.",
-      "21": "11... Nf3+ — Play knight to f3 with check, seizing the initiative.",
-      "22": "12. gxf3 — Capture on f3 with the g-pawn.",
-      "23": "12... exf3+ — Capture on f3 with the e-pawn with check.",
-      "24": "13. Kf1 — Develop the king to f1, improving piece coordination.",
-      "25": "13... Bd3+ — Play bishop to d3 with check, seizing the initiative.",
-      "26": "14. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "27": "14... fxe2+ — Capture on e2 with the f-pawn with check."
+      "25": "13... Nc5 — Place the knight on c5 to consolidate the repertoire position.",
+      "26": "13... Nc5 completes the tactical refutation, emerging up 6 points of material. Consolidate around c5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -295,7 +181,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Qh5+ Ke7 7. Bb3 Nf6 8. Qg5 h6",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "8... h6 puts immediate pressure on White's queen on g5, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bq1b1r/ppp1k1p1/2n2n1p/3p1PQ1/4p3/1B6/PPPP1PPP/RNB1K1NR w KQ - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -313,7 +199,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
       "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
       "14": "8. Qg5 — Place the queen on g5 to consolidate the repertoire position.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure."
+      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
+      "16": "8... h6 puts immediate pressure on White's queen on g5, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -326,7 +213,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. d3 Qxg2 8. Qh5+ g6 9. fxg6 Nf6 10. g7+ Nxh5",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "7... Qxg2 forked White's rook on h1 and knight on g1, leaving Black up a full queen after 10... Nxh5. Consolidate around h5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kb1r/ppp3Pp/2n5/3p3n/4p3/1B1P4/PPP2PqP/RNB1K1NR w KQkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -348,42 +235,8 @@ export const rousseauGambitSub1Lines = [
       "16": "9. fxg6 — Capture on g6 with the f-pawn.",
       "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
       "18": "10. g7+ — Play pawn to g7 with check, seizing the initiative.",
-      "19": "10... Nxh5 — Capture on h5 with the knight."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-exf5-11",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 6...Qg5 7. d3 Qxg2 Line (11)",
-    "shortName": "6...Qg5 7. d3 Qxg2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb5 Qg5 7. d3 Qxg2 8. Qh5+ Kd7 9. Qf7+ Ne7 10. Qe6+ Kd8",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r1bk1b1r/ppp1n1pp/2n1Q3/1B1p1P2/4p3/3P4/PPP2PqP/RNB1K1NR w KQ - 6 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "9": "5... d5 — We scared the knight away, now let's scare the bishop. Pawn to d5 wins us the whole center.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "11": "6... Qg5 — Boring people would just capture the f5 pawn here. But we're not boring, are we? Queen to g5, attacking the undefended g2 pawn.",
-      "12": "7. d3 — Push the pawn to d3 to support your pawn structure.",
-      "13": "7... Qxg2 — Capture on g2 with the queen.",
-      "14": "8. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "15": "8... Kd7 — Develop the king to d7, improving piece coordination.",
-      "16": "9. Qf7+ — Play queen to f7 with check, seizing the initiative.",
-      "17": "9... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "18": "10. Qe6+ — Play queen to e6 with check, seizing the initiative.",
-      "19": "10... Kd8 — Place the king on d8 to consolidate the repertoire position."
+      "19": "10... Nxh5 — Capture on h5 with the knight.",
+      "20": "7... Qxg2 forked White's rook on h1 and knight on g1, leaving Black up a full queen after 10... Nxh5. Consolidate around h5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -424,7 +277,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. d3 exf3 7. Qxe7+ Ngxe7 8. gxf3 d5 9. Bb3 Nd4",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "9... Nd4 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kb1r/ppp1n1pp/8/3p1P2/3n4/1B1P1P2/PPP2P1P/RNB1K2R w KQkq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -444,7 +297,8 @@ export const rousseauGambitSub1Lines = [
       "14": "8. gxf3 — Capture on f3 with the g-pawn.",
       "15": "8... d5 — Advance the pawn to d5 to contest central space.",
       "16": "9. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "17": "9... Nd4 — Place the knight on d4 to consolidate the repertoire position."
+      "17": "9... Nd4 — Place the knight on d4 to consolidate the repertoire position.",
+      "18": "9... Nd4 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -457,7 +311,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. f6 Nxf6 7. Ng5 Nd4 8. Qd1 h6",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "8... h6 puts immediate pressure on White's knight on g5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kb1r/ppppq1p1/5n1p/6N1/2Bnp3/8/PPPP1PPP/RNBQK2R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -475,44 +329,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. Ng5 — Develop the knight to g5, improving piece coordination.",
       "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
       "14": "8. Qd1 — Place the queen on d1 to consolidate the repertoire position.",
-      "15": "8... h6 — Push the pawn to h6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-exf5-15",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 8...d5 9. Bb3 Nxb3 Line (15)",
-    "shortName": "8...d5 9. Bb3 Nxb3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. Nc3 Nd4 8. Qd1 d5 9. Bb3 Nxb3 10. axb3 d4 11. Nb5 Qe5",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-    "previewFEN": "r1b1kb1r/ppp3pp/5n2/1N2qP2/3pp3/1P6/1PPP1PPP/R1BQK1NR w KQkq - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "9": "5... Qe7 — Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-      "10": "6. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "11": "6... Nf6 — White ran away like the cowards they are. Let's play knight to f6 here, to stop white's queen from ever coming to h5, and also to set up a pawn-to-d5 in the future.",
-      "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "14": "8. Qd1 — Develop the queen to d1, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "17": "9... Nxb3 — Capture on b3 with the knight.",
-      "18": "10. axb3 — Capture on b3 with the a-pawn.",
-      "19": "10... d4 — Advance the pawn to d4 to contest central space.",
-      "20": "11. Nb5 — Place the knight on b5 to consolidate the repertoire position.",
-      "21": "11... Qe5 — Place the queen on e5 to consolidate the repertoire position."
+      "15": "8... h6 — Push the pawn to h6 to support your pawn structure.",
+      "16": "8... h6 puts immediate pressure on White's knight on g5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -525,7 +343,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. d3 Nd4 8. Qd1 Nxc2+ 9. Kf1 Nxa1 10. Nc3 b5",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "8... Nxc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 10... b5. With White's king stranded without castling on f1, activate your rooks on the central files and simplify into a won endgame.",
     "previewFEN": "r1b1kb1r/p1ppq1pp/5n2/1p3P2/2B1p3/2NP4/PP3PPP/n1BQ1KNR w kq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -547,42 +365,8 @@ export const rousseauGambitSub1Lines = [
       "16": "9. Kf1 — Develop the king to f1, improving piece coordination.",
       "17": "9... Nxa1 — Capture on a1 with the knight.",
       "18": "10. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "19": "10... b5 — Push the pawn to b5 to support your pawn structure."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-exf5-17",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 7...bxc6 8. d3 Qxg2 Line (17)",
-    "shortName": "7...bxc6 8. d3 Qxg2 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb5 Qg5 7. Bxc6+ bxc6 8. d3 Qxg2 9. Qh5+ Kd7 10. Qf7+ Ne7",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r1b2b1r/p1pknQpp/2p5/3p1P2/4p3/3P4/PPP2PqP/RNB1K1NR w KQ - 4 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "9": "5... d5 — We scared the knight away, now let's scare the bishop. Pawn to d5 wins us the whole center.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "11": "6... Qg5 — Boring people would just capture the f5 pawn here. But we're not boring, are we? Queen to g5, attacking the undefended g2 pawn.",
-      "12": "7. Bxc6+ — Capture on c6 with the bishop with check.",
-      "13": "7... bxc6 — That's totally fine - pawn takes bishop on c6.",
-      "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
-      "15": "8... Qxg2 — Capture on g2 with the queen.",
-      "16": "9. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "17": "9... Kd7 — Develop the king to d7, improving piece coordination.",
-      "18": "10. Qf7+ — Play queen to f7 with check, seizing the initiative.",
-      "19": "10... Ne7 — Place the knight on e7 to consolidate the repertoire position."
+      "19": "10... b5 — Push the pawn to b5 to support your pawn structure.",
+      "20": "8... Nxc2+ forked White's king on e1 and rook on a1, leaving Black up a clean rook after 10... b5. With White's king stranded without castling on f1, activate your rooks on the central files and simplify into a won endgame."
     }
   },
   {
@@ -595,7 +379,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. Bxd5 Qxg2 8. Qh5+ Kd8 9. Qf7 Nf6",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "9... Nf6 puts immediate pressure on White's bishop on d5, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control.",
     "previewFEN": "r1bk1b1r/ppp2Qpp/2n2n2/3B1P2/4p3/8/PPPP1PqP/RNB1K1NR w KQ - 4 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -615,7 +399,8 @@ export const rousseauGambitSub1Lines = [
       "14": "8. Qh5+ — Play queen to h5 with check, seizing the initiative.",
       "15": "8... Kd8 — Develop the king to d8, improving piece coordination.",
       "16": "9. Qf7 — Place the queen on f7 to consolidate the repertoire position.",
-      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "18": "9... Nf6 puts immediate pressure on White's bishop on d5, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -628,7 +413,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. d3 Nd4 8. Qe3 Nxc2+ 9. Kd2 Nxe3 10. fxe3 d5 11. Bb3 exd3",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "8... Nxc2+ forked White's king on e1 and queen on e3, leaving Black up 6 points of material after 11... exd3. With White's king stranded without castling on d2, activate your rooks on the central files and simplify into a won endgame.",
     "previewFEN": "r1b1kb1r/ppp1q1pp/5n2/3p1P2/8/1B1pP3/PP1K2PP/RNB3NR w kq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -652,7 +437,8 @@ export const rousseauGambitSub1Lines = [
       "18": "10. fxe3 — Capture on e3 with the f-pawn.",
       "19": "10... d5 — Advance the pawn to d5 to contest central space.",
       "20": "11. Bb3 — Place the bishop on b3 to consolidate the repertoire position.",
-      "21": "11... exd3 — Capture on d3 with the e-pawn."
+      "21": "11... exd3 — Capture on d3 with the e-pawn.",
+      "22": "8... Nxc2+ forked White's king on e1 and queen on e3, leaving Black up 6 points of material after 11... exd3. With White's king stranded without castling on d2, activate your rooks on the central files and simplify into a won endgame."
     }
   },
   {
@@ -665,7 +451,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. f3 Nd4 8. Qd1 exf3+ 9. Kf2 Ne4+ 10. Kf1 fxg2+",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "10... fxg2+ lands a devastating pawn fork against White's king on f1 and rook on h1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1kb1r/ppppq1pp/8/5P2/2Bnn3/8/PPPP2pP/RNBQ1KNR w kq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -687,7 +473,8 @@ export const rousseauGambitSub1Lines = [
       "16": "9. Kf2 — Develop the king to f2, improving piece coordination.",
       "17": "9... Ne4+ — Play knight to e4 with check, seizing the initiative.",
       "18": "10. Kf1 — Place the king on f1 to consolidate the repertoire position.",
-      "19": "10... fxg2+ — Capture on g2 with the f-pawn with check."
+      "19": "10... fxg2+ — Capture on g2 with the f-pawn with check.",
+      "20": "10... fxg2+ lands a devastating pawn fork against White's king on f1 and rook on h1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -700,7 +487,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. g3 Qxf5 8. Nc3 d4 9. Nd5 Nf6",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "9... Nf6 puts immediate pressure on White's knight on d5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kb1r/ppp3pp/2n2n2/3N1q2/3pp3/1B4P1/PPPP1P1P/R1BQK1NR w KQkq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -720,7 +507,8 @@ export const rousseauGambitSub1Lines = [
       "14": "8. Nc3 — Develop the knight to c3, improving piece coordination.",
       "15": "8... d4 — Advance the pawn to d4 to contest central space.",
       "16": "9. Nd5 — Place the knight on d5 to consolidate the repertoire position.",
-      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position."
+      "17": "9... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
+      "18": "9... Nf6 puts immediate pressure on White's knight on d5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -733,7 +521,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. c3 Ne5 8. d4 exd3",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "8... exd3 eliminates White's pawn on d3, clearing White's active pawn from d3 and simplifying into a favorable structure. Stay active on the e-file after Bxd3.",
     "previewFEN": "r1b1kb1r/ppppq1pp/5n2/4nP2/2B5/2Pp4/PP2QPPP/RNB1K1NR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -751,7 +539,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. c3 — Push the pawn to c3 to support your pawn structure.",
       "13": "7... Ne5 — Develop the knight to e5, improving piece coordination.",
       "14": "8. d4 — Advance the pawn to d4 to contest central space.",
-      "15": "8... exd3 — Capture on d3 with the e-pawn."
+      "15": "8... exd3 — Capture on d3 with the e-pawn.",
+      "16": "8... exd3 eliminates White's pawn on d3, clearing White's active pawn from d3 and simplifying into a favorable structure. Stay active on the e-file after Bxd3."
     }
   },
   {
@@ -764,7 +553,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb5 Qg5 7. g3 Qxf5 8. Nc3 d4",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "8... d4 puts immediate pressure on White's knight on c3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/ppp3pp/2n5/1B3q2/3pp3/2N3P1/PPPP1P1P/R1BQK1NR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -782,48 +571,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
       "13": "7... Qxf5 — We’ve already messed up Black’s pawn structure, so now we can go after the f5 pawn. Our queen’s not looking too comfy on g5—she’s just wide open to attacks. So let’s solve both problems at once with queen takes pawn on f5.",
       "14": "8. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "15": "8... d4 — Advance the pawn to d4 to contest central space."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-exf5-24",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 10...Bxf5 11. Bxb7 Rb8 Line (24)",
-    "shortName": "10...Bxf5 11. Bxb7 Rb8 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. Nc3 Nd4 8. Qd1 d5 9. Nxd5 Nxd5 10. Bxd5 Bxf5 11. Bxb7 Rb8 12. Bd5 Qg5 13. g3 Bg4",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-    "previewFEN": "1r2kb1r/p1p3pp/8/3B2q1/3np1b1/6P1/PPPP1P1P/R1BQK1NR w KQk - 1 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "9": "5... Qe7 — Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-      "10": "6. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "11": "6... Nf6 — White ran away like the cowards they are. Let's play knight to f6 here, to stop white's queen from ever coming to h5, and also to set up a pawn-to-d5 in the future.",
-      "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "14": "8. Qd1 — Develop the queen to d1, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nxd5 — Capture on d5 with the knight.",
-      "17": "9... Nxd5 — Capture on d5 with the knight.",
-      "18": "10. Bxd5 — Capture on d5 with the bishop.",
-      "19": "10... Bxf5 — Capture on f5 with the bishop.",
-      "20": "11. Bxb7 — Capture on b7 with the bishop.",
-      "21": "11... Rb8 — Develop the rook to b8, improving piece coordination.",
-      "22": "12. Bd5 — Develop the bishop to d5, improving piece coordination.",
-      "23": "12... Qg5 — Develop the queen to g5, improving piece coordination.",
-      "24": "13. g3 — Push the pawn to g3 to support your pawn structure.",
-      "25": "13... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "15": "8... d4 — Advance the pawn to d4 to contest central space.",
+      "16": "8... d4 puts immediate pressure on White's knight on c3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -836,7 +585,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb5 Qg5 7. Bxc6+ bxc6 8. g3 Qxf5 9. Nc3 d4",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "9... d4 puts immediate pressure on White's knight on c3, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/p1p3pp/2p5/5q2/3pp3/2N3P1/PPPP1P1P/R1BQK1NR w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -856,7 +605,8 @@ export const rousseauGambitSub1Lines = [
       "14": "8. g3 — Push the pawn to g3 to support your pawn structure.",
       "15": "8... Qxf5 — Time to grab the f5 pawn. We could take it with the bishop, but the queen’s sitting a little uncomfortably where she is. Queen takes f5 cleans things up and puts her on a better square.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... d4 — Advance the pawn to d4 to contest central space."
+      "17": "9... d4 — Advance the pawn to d4 to contest central space.",
+      "18": "9... d4 puts immediate pressure on White's knight on c3, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -869,7 +619,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. Ne2 Qxg2 8. Rg1 Qh3",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "8... Qh3 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/ppp3pp/2n5/3p1P2/4p3/1B5q/PPPPNP1P/RNBQK1R1 w Qkq - 2 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -887,7 +637,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. Ne2 — Develop the knight to e2, improving piece coordination.",
       "13": "7... Qxg2 — Capture on g2 with the queen.",
       "14": "8. Rg1 — Place the rook on g1 to consolidate the repertoire position.",
-      "15": "8... Qh3 — Place the queen on h3 to consolidate the repertoire position."
+      "15": "8... Qh3 — Place the queen on h3 to consolidate the repertoire position.",
+      "16": "8... Qh3 puts immediate pressure on White's bishop on b3, forcing a retreat or concession while maintaining damaged White pawns on the f-file. Follow up with rapid development and central control."
     }
   },
   {
@@ -900,7 +651,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb5 Qg5 7. g3 Qxf5 8. Ne2 a6",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "8... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1kbnr/1pp3pp/p1n5/1B1p1q2/4p3/6P1/PPPPNP1P/RNBQK2R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -918,50 +669,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
       "13": "7... Qxf5 — We’ve already messed up Black’s pawn structure, so now we can go after the f5 pawn. Our queen’s not looking too comfy on g5—she’s just wide open to attacks. So let’s solve both problems at once with queen takes pawn on f5.",
       "14": "8. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "15": "8... a6 — Push the pawn to a6 to support your pawn structure."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-exf5-28",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-exf5",
-    "side": "black",
-    "name": "Rousseau Gambit (4. exf5) – 10...Bxf5 11. Ne2 Bg4 Line (28)",
-    "shortName": "10...Bxf5 11. Ne2 Bg4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. Nc3 Nd4 8. Qd1 d5 9. Nxd5 Nxd5 10. Bxd5 Bxf5 11. Ne2 Bg4 12. Bc4 Qc5 13. c3 Qxc4 14. cxd4 O-O-O",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-    "previewFEN": "2kr1b1r/ppp3pp/8/8/2qPp1b1/8/PP1PNPPP/R1BQK2R w KQ - 1 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. exf5 — Capture on f5 with the e-pawn.",
-      "7": "4... e4 — OK so we gambited our pawn, now what? Well, now we can push our pawn to e4 and attack that helpless knight on f3.",
-      "8": "5. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "9": "5... Qe7 — Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
-      "10": "6. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "11": "6... Nf6 — White ran away like the cowards they are. Let's play knight to f6 here, to stop white's queen from ever coming to h5, and also to set up a pawn-to-d5 in the future.",
-      "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "14": "8. Qd1 — Develop the queen to d1, improving piece coordination.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Nxd5 — Capture on d5 with the knight.",
-      "17": "9... Nxd5 — Capture on d5 with the knight.",
-      "18": "10. Bxd5 — Capture on d5 with the bishop.",
-      "19": "10... Bxf5 — Capture on f5 with the bishop.",
-      "20": "11. Ne2 — Develop the knight to e2, improving piece coordination.",
-      "21": "11... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "22": "12. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "23": "12... Qc5 — Develop the queen to c5, improving piece coordination.",
-      "24": "13. c3 — Push the pawn to c3 to support your pawn structure.",
-      "25": "13... Qxc4 — Capture on c4 with the queen.",
-      "26": "14. cxd4 — Capture on d4 with the c-pawn.",
-      "27": "14... O-O-O — Castle queenside to activate the rook along the central file."
+      "15": "8... a6 — Push the pawn to a6 to support your pawn structure.",
+      "16": "8... a6 puts immediate pressure on White's bishop on b5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -974,7 +683,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. Nc3 Nd4 8. Qe3 Nxc2+",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "8... Nxc2+ lands a devastating knight fork against White's king on e1 and queen on e3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1kb1r/ppppq1pp/5n2/5P2/2B1p3/2N1Q3/PPnP1PPP/R1B1K1NR w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -992,7 +701,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
       "13": "7... Nd4 — Develop the knight to d4, improving piece coordination.",
       "14": "8. Qe3 — Place the queen on e3 to consolidate the repertoire position.",
-      "15": "8... Nxc2+ — Capture on c2 with the knight with check."
+      "15": "8... Nxc2+ — Capture on c2 with the knight with check.",
+      "16": "8... Nxc2+ lands a devastating knight fork against White's king on e1 and queen on e3 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1005,7 +715,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Qe2 Qe7 6. Ng1 Nf6 7. d3 Nd4 8. Qd2 Nxc2+ 9. Qxc2 exd3+ 10. Be6 dxc2",
-    "fullAnnotation": "Woahhhh. White is trying to be SNEAKY. Now that their queen is pinning our pawn to our king, we can no longer take the knight. Well not so fast, white! We can just play queen to e7 and all of a sudden, the threat on the knight is renewed.",
+    "fullAnnotation": "10... dxc2 won White's queen on c2, leaving Black up 7 points of material. Consolidate around c2 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kb1r/ppppq1pp/4Bn2/5P2/8/8/PPp2PPP/RNB1K1NR w KQkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1027,7 +737,8 @@ export const rousseauGambitSub1Lines = [
       "16": "9. Qxc2 — Capture on c2 with the queen.",
       "17": "9... exd3+ — Do you see the best move? The move that will make white quit the game? Hint: it's pawn takes pawn on d3, opening up a CHECK to the king and ATTACKING the queen. That means no-matter what white does, that queen is ours.",
       "18": "10. Be6 — Place the bishop on e6 to consolidate the repertoire position.",
-      "19": "10... dxc2 — Capture on c2 with the d-pawn."
+      "19": "10... dxc2 — Capture on c2 with the d-pawn.",
+      "20": "10... dxc2 won White's queen on c2, leaving Black up 7 points of material. Consolidate around c2 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1040,7 +751,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. g3 Qxf5 8. d3 Bb4+ 9. Bd2 Nge7",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "9... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1k2r/ppp1n1pp/2n5/3p1q2/1b2p3/1B1P2P1/PPPB1P1P/RN1QK1NR w KQkq - 3 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1060,7 +771,8 @@ export const rousseauGambitSub1Lines = [
       "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
       "15": "8... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "16": "9. Bd2 — Place the bishop on d2 to consolidate the repertoire position.",
-      "17": "9... Nge7 — Place the knight on e7 to consolidate the repertoire position."
+      "17": "9... Nge7 — Place the knight on e7 to consolidate the repertoire position.",
+      "18": "9... Nge7 develops the knight flexibly to e7 without blocking your bishops or pawn breaks. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1073,7 +785,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. g3 Qxf5 8. d3 Bb4+ 9. Nc3 d4",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "9... d4 puts immediate pressure on White's knight on c3, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k1nr/ppp3pp/2n5/5q2/1b1pp3/1BNP2P1/PPP2P1P/R1BQK1NR w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1093,7 +805,8 @@ export const rousseauGambitSub1Lines = [
       "14": "8. d3 — Push the pawn to d3 to support your pawn structure.",
       "15": "8... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... d4 — Advance the pawn to d4 to contest central space."
+      "17": "9... d4 — Advance the pawn to d4 to contest central space.",
+      "18": "9... d4 puts immediate pressure on White's knight on c3, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1106,7 +819,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Qh5+ Ke7 7. Bb3 Nf6 8. Qh4 Bxf5",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "8... Bxf5 recaptures on f5 to keep the structure healthy, backed by a lead in development (3 vs 1 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2q1b1r/ppp1k1pp/2n2n2/3p1b2/4p2Q/1B6/PPPP1PPP/RNB1K1NR w KQ - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1124,7 +837,8 @@ export const rousseauGambitSub1Lines = [
       "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
       "13": "7... Nf6 — Develop the knight to f6, improving piece coordination.",
       "14": "8. Qh4 — Place the queen on h4 to consolidate the repertoire position.",
-      "15": "8... Bxf5 — Capture on f5 with the bishop."
+      "15": "8... Bxf5 — Capture on f5 with the bishop.",
+      "16": "8... Bxf5 recaptures on f5 to keep the structure healthy, backed by a lead in development (3 vs 1 active minor pieces). Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1137,7 +851,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. d3 Qxg2 8. Qh5+ g6 9. fxg6 Nf6 10. Qh4 Qxh1",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "7... Qxg2 forked White's rook on h1 and knight on g1, leaving Black up a clean rook after 10... Qxh1. Consolidate around h1 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kb1r/ppp4p/2n2nP1/3p4/4p2Q/1B1P4/PPP2P1P/RNB1K1Nq w Qkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1159,7 +873,8 @@ export const rousseauGambitSub1Lines = [
       "16": "9. fxg6 — Capture on g6 with the f-pawn.",
       "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
       "18": "10. Qh4 — Place the queen on h4 to consolidate the repertoire position.",
-      "19": "10... Qxh1 — Capture on h1 with the queen."
+      "19": "10... Qxh1 — Capture on h1 with the queen.",
+      "20": "7... Qxg2 forked White's rook on h1 and knight on g1, leaving Black up a clean rook after 10... Qxh1. Consolidate around h1 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1172,7 +887,7 @@ export const rousseauGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. exf5 e4 5. Ng1 d5 6. Bb3 Qg5 7. g3 Qxf5 8. d3 Bb4+ 9. c3 Ne5 10. Be3 Nxd3+",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "10... Nxd3+ eliminates White's pawn on d3, clearing White's active pawn from d3 and simplifying into a favorable structure. Stay active on the open lines after Qxd3.",
     "previewFEN": "r1b1k1nr/ppp3pp/8/3p1q2/1b2p3/1BPnB1P1/PP3P1P/RN1QK1NR w KQkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1194,7 +909,8 @@ export const rousseauGambitSub1Lines = [
       "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
       "17": "9... Ne5 — Develop the knight to e5, improving piece coordination.",
       "18": "10. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "19": "10... Nxd3+ — Capture on d3 with the knight with check."
+      "19": "10... Nxd3+ — Capture on d3 with the knight with check.",
+      "20": "10... Nxd3+ eliminates White's pawn on d3, clearing White's active pawn from d3 and simplifying into a favorable structure. Stay active on the open lines after Qxd3."
     }
   }
 ];
@@ -1241,127 +957,6 @@ export const rousseauGambitSub2Lines = [
     }
   },
   {
-    "id": "rousseau-gambit-4-d3-02",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 11...f3 12. gxf3 d5 Line (2)",
-    "shortName": "11...f3 12. gxf3 d5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Nf7 Qh4 7. O-O Nf6 8. Nxh8 Ng4 9. h3 Nxf2 10. Rxf2 Qxf2+ 11. Kh1 f3 12. gxf3 d5 13. Bxd5 Bxh3",
-    "fullAnnotation": "White took our rook. So I guess we should just resign the game? JUST KIDDING! We've actually won the game with one move: knight to g4. All of a sudden, white isn't looking so comfortable. There's just too much pressure on the h2 and f2 squares.",
-    "previewFEN": "r3k2N/ppp3pp/2n5/2bBp3/4P3/3P1P1b/PPP2q2/RNBQ3K w q - 0 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "9": "5... f4 — White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-      "10": "6. Nf7 — Develop the knight to f7, improving piece coordination.",
-      "11": "6... Qh4 — Our rook and our queen are forked. I guess we should just resign.... JUST KIDDING! We still have a trick to try and even out the game. Queen to h4 threatening checkmate on f2.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Nf6 — White defended checkmate, so I guess we should just resign? JUST KIDDING! We have another trick to even out the game. Knight to f6, LOSING our rook.",
-      "14": "8. Nxh8 — Capture on h8 with the knight.",
-      "15": "8... Ng4 — White took our rook. So I guess we should just resign the game? JUST KIDDING! We've actually won the game with one move: knight to g4. All of a sudden, white isn't looking so comfortable. There's just too much pressure on the h2 and f2 squares.",
-      "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
-      "17": "9... Nxf2 — White had to defend checkmate on h2, but we still have knight takes pawn on f2.",
-      "18": "10. Rxf2 — Capture on f2 with the rook.",
-      "19": "10... Qxf2+ — We COULD take the rook with the bishop, but taking with the queen is actually better and will win us the game in just a few moves. Queen takes rook on f2.",
-      "20": "11. Kh1 — Develop the king to h1, improving piece coordination.",
-      "21": "11... f3 — OK so is our attack over? The white king looks pretty safe and we have no more checks to give. Well, here we have the deadly pawn to f3. A simple pawn push will win us the game. We are threatening mate with queen to g2.",
-      "22": "12. gxf3 — Capture on f3 with the g-pawn.",
-      "23": "12... d5 — Advance the pawn to d5 to contest central space.",
-      "24": "13. Bxd5 — Capture on d5 with the bishop.",
-      "25": "13... Bxh3 — Capture on h3 with the bishop."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-d3-03",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 4...Bc5 5. O-O Nf6 Line (3)",
-    "shortName": "4...Bc5 5. O-O Nf6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. O-O Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. O-O Nf6 6. Nc3 f4 7. a3 d6 8. b4 Bb6 9. Nd5 Nxd5 10. Bxd5 Nd4 11. Nxd4 Bxd4 12. Rb1 Qg5",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r1b1k2r/ppp3pp/3p4/3Bp1q1/1P1bPp2/P2P4/2P2PPP/1RBQ1RK1 w kq - 2 13",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... f4 — Push the pawn to f4 to support your pawn structure.",
-      "12": "7. a3 — Push the pawn to a3 to support your pawn structure.",
-      "13": "7... d6 — Push the pawn to d6 to support your pawn structure.",
-      "14": "8. b4 — Push the pawn to b4 to support your pawn structure.",
-      "15": "8... Bb6 — Develop the bishop to b6, improving piece coordination.",
-      "16": "9. Nd5 — Develop the knight to d5, improving piece coordination.",
-      "17": "9... Nxd5 — Capture on d5 with the knight.",
-      "18": "10. Bxd5 — Capture on d5 with the bishop.",
-      "19": "10... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "20": "11. Nxd4 — Capture on d4 with the knight.",
-      "21": "11... Bxd4 — Capture on d4 with the bishop.",
-      "22": "12. Rb1 — Place the rook on b1 to consolidate the repertoire position.",
-      "23": "12... Qg5 — Place the queen on g5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-d3-04",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 7...O-O 8. Nxc6 bxc6 Line (4)",
-    "shortName": "7...O-O 8. Nxc6 bxc6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. exf5 d5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. exf5 d5 6. Bb5 Ne7 7. Nxe5 O-O 8. Nxc6 bxc6 9. Ba4 Bxf2+ 10. Kxf2 Nxf5 11. Kg1 Qf6 12. Qf3 Qd4+ 13. Kf1 Ng3+",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r1b2rk1/p1p3pp/2p5/3p4/B2q4/3P1Qn1/PPP3PP/RNB2K1R w - - 6 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. exf5 — Capture on f5 with the e-pawn.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "11": "6... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Nxe5 — Capture on e5 with the knight.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Nxc6 — Capture on c6 with the knight.",
-      "15": "8... bxc6 — Capture on c6 with the b-pawn.",
-      "16": "9. Ba4 — Develop the bishop to a4, improving piece coordination.",
-      "17": "9... Bxf2+ — Capture on f2 with the bishop with check.",
-      "18": "10. Kxf2 — Capture on f2 with the king.",
-      "19": "10... Nxf5 — Capture on f5 with the knight.",
-      "20": "11. Kg1 — Develop the king to g1, improving piece coordination.",
-      "21": "11... Qf6 — Develop the queen to f6, improving piece coordination.",
-      "22": "12. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "23": "12... Qd4+ — Play queen to d4 with check, seizing the initiative.",
-      "24": "13. Kf1 — Place the king on f1 to consolidate the repertoire position.",
-      "25": "13... Ng3+ — Play knight to g3 with check, seizing the initiative."
-    }
-  },
-  {
     "id": "rousseau-gambit-4-d3-05",
     "courseId": "rousseau-gambit",
     "subCourseId": "rousseau-gambit-4-d3",
@@ -1401,7 +996,7 @@ export const rousseauGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Bg5 Be7",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Bg5 Be7 6. Bxe7 Qxe7",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "6... Qxe7 recaptures on e7 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1k1nr/ppppq1pp/2n5/4pp2/2B1P3/3P1N2/PPP2PPP/RN1QK2R w KQkq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1415,79 +1010,8 @@ export const rousseauGambitSub2Lines = [
       "8": "5. Bg5 — Develop the bishop to g5, improving piece coordination.",
       "9": "5... Be7 — Develop the bishop to e7, improving piece coordination.",
       "10": "6. Bxe7 — Capture on e7 with the bishop.",
-      "11": "6... Qxe7 — Capture on e7 with the queen."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-d3-07",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 6...Qh4 7. Qf3 d5 Line (7)",
-    "shortName": "6...Qh4 7. Qf3 d5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Nf7 Qh4 7. Qf3 d5 8. Bxd5 Bg4 9. g3 Qh5 10. Qg2 Nge7",
-    "fullAnnotation": "White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-    "previewFEN": "r3k2r/ppp1nNpp/2n5/2bBp2q/4Ppb1/3P2P1/PPP2PQP/RNB1K2R w KQkq - 3 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "9": "5... f4 — White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-      "10": "6. Nf7 — Develop the knight to f7, improving piece coordination.",
-      "11": "6... Qh4 — Our rook and our queen are forked. I guess we should just resign.... JUST KIDDING! We still have a trick to try and even out the game. Queen to h4 threatening checkmate on f2.",
-      "12": "7. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "13": "7... d5 — Advance the pawn to d5 to contest central space.",
-      "14": "8. Bxd5 — Capture on d5 with the bishop.",
-      "15": "8... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "16": "9. g3 — Push the pawn to g3 to support your pawn structure.",
-      "17": "9... Qh5 — Develop the queen to h5, improving piece coordination.",
-      "18": "10. Qg2 — Place the queen on g2 to consolidate the repertoire position.",
-      "19": "10... Nge7 — Place the knight on e7 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-d3-08",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 9...Bg4 10. f3 fxg3 Line (8)",
-    "shortName": "9...Bg4 10. f3 fxg3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Nf7 Qh4 7. g3 Qh3 8. Nxh8 d5 9. Bxd5 Bg4 10. f3 fxg3 11. fxg4 g2",
-    "fullAnnotation": "White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-    "previewFEN": "r3k1nN/ppp3pp/2n5/2bBp3/4P1P1/3P3q/PPP3pP/RNBQK2R w KQq - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "9": "5... f4 — White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-      "10": "6. Nf7 — Develop the knight to f7, improving piece coordination.",
-      "11": "6... Qh4 — Our rook and our queen are forked. I guess we should just resign.... JUST KIDDING! We still have a trick to try and even out the game. Queen to h4 threatening checkmate on f2.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... Qh3 — Develop the queen to h3, improving piece coordination.",
-      "14": "8. Nxh8 — Capture on h8 with the knight.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Bxd5 — Capture on d5 with the bishop.",
-      "17": "9... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "18": "10. f3 — Push the pawn to f3 to support your pawn structure.",
-      "19": "10... fxg3 — Capture on g3 with the f-pawn.",
-      "20": "11. fxg4 — Capture on g4 with the f-pawn.",
-      "21": "11... g2 — Push the pawn to g2 to support your pawn structure."
+      "11": "6... Qxe7 — Capture on e7 with the queen.",
+      "12": "6... Qxe7 recaptures on e7 to keep the structure healthy. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1500,7 +1024,7 @@ export const rousseauGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Nf7 Qh4 7. O-O Nf6 8. Nxh8 Ng4 9. h3 Nxf2 10. Qf3 Nxh3+ 11. Kh2 Ng1+ 12. Qh3 Nxh3",
-    "fullAnnotation": "White took our rook. So I guess we should just resign the game? JUST KIDDING! We've actually won the game with one move: knight to g4. All of a sudden, white isn't looking so comfortable. There's just too much pressure on the h2 and f2 squares.",
+    "fullAnnotation": "12... Nxh3 completes the tactical refutation, emerging up 3 points of material. With White's king stranded without castling on h2, activate your rooks on the central files and simplify into a won endgame.",
     "previewFEN": "r1b1k2N/pppp2pp/2n5/2b1p3/2B1Pp1q/3P3n/PPP3PK/RNB2R2 w q - 0 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1526,7 +1050,8 @@ export const rousseauGambitSub2Lines = [
       "20": "11. Kh2 — Develop the king to h2, improving piece coordination.",
       "21": "11... Ng1+ — Play knight to g1 with check, seizing the initiative.",
       "22": "12. Qh3 — Place the queen on h3 to consolidate the repertoire position.",
-      "23": "12... Nxh3 — Capture on h3 with the knight."
+      "23": "12... Nxh3 — Capture on h3 with the knight.",
+      "24": "12... Nxh3 completes the tactical refutation, emerging up 3 points of material. With White's king stranded without castling on h2, activate your rooks on the central files and simplify into a won endgame."
     }
   },
   {
@@ -1539,7 +1064,7 @@ export const rousseauGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Bf7+ Kf8",
-    "fullAnnotation": "White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
+    "fullAnnotation": "6... Kf8 centralizes the king on f8. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bq1knr/pppp1Bpp/2n5/2b1p1N1/4Pp2/3P4/PPP2PPP/RNBQK2R w KQ - 2 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1553,7 +1078,8 @@ export const rousseauGambitSub2Lines = [
       "8": "5. Ng5 — Develop the knight to g5, improving piece coordination.",
       "9": "5... f4 — White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
       "10": "6. Bf7+ — Play bishop to f7 with check, seizing the initiative.",
-      "11": "6... Kf8 — Place the king on f8 to consolidate the repertoire position."
+      "11": "6... Kf8 — Place the king on f8 to consolidate the repertoire position.",
+      "12": "6... Kf8 centralizes the king on f8. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1566,7 +1092,7 @@ export const rousseauGambitSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Nf7 Qh4 7. Nxh8 Qxf2#",
-    "fullAnnotation": "White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
+    "fullAnnotation": "Exploiting White's unguarded king on e1, 7... Qxf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Rousseau Gambit.",
     "previewFEN": "r1b1k1nN/pppp2pp/2n5/2b1p3/2B1Pp2/3P4/PPP2qPP/RNBQK2R w KQq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1582,160 +1108,13 @@ export const rousseauGambitSub2Lines = [
       "10": "6. Nf7 — Develop the knight to f7, improving piece coordination.",
       "11": "6... Qh4 — Our rook and our queen are forked. I guess we should just resign.... JUST KIDDING! We still have a trick to try and even out the game. Queen to h4 threatening checkmate on f2.",
       "12": "7. Nxh8 — Capture on h8 with the knight.",
-      "13": "7... Qxf2# — Deliver checkmate on f2!"
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-d3-12",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 9...Nxf2 10. Qe2 Nxh3+ Line (12)",
-    "shortName": "9...Nxf2 10. Qe2 Nxh3+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Nf7 Qh4 7. O-O Nf6 8. Nxh8 Ng4 9. h3 Nxf2 10. Qe2 Nxh3+",
-    "fullAnnotation": "White took our rook. So I guess we should just resign the game? JUST KIDDING! We've actually won the game with one move: knight to g4. All of a sudden, white isn't looking so comfortable. There's just too much pressure on the h2 and f2 squares.",
-    "previewFEN": "r1b1k2N/pppp2pp/2n5/2b1p3/2B1Pp1q/3P3n/PPP1Q1P1/RNB2RK1 w q - 0 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "9": "5... f4 — White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-      "10": "6. Nf7 — Develop the knight to f7, improving piece coordination.",
-      "11": "6... Qh4 — Our rook and our queen are forked. I guess we should just resign.... JUST KIDDING! We still have a trick to try and even out the game. Queen to h4 threatening checkmate on f2.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Nf6 — White defended checkmate, so I guess we should just resign? JUST KIDDING! We have another trick to even out the game. Knight to f6, LOSING our rook.",
-      "14": "8. Nxh8 — Capture on h8 with the knight.",
-      "15": "8... Ng4 — White took our rook. So I guess we should just resign the game? JUST KIDDING! We've actually won the game with one move: knight to g4. All of a sudden, white isn't looking so comfortable. There's just too much pressure on the h2 and f2 squares.",
-      "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
-      "17": "9... Nxf2 — White had to defend checkmate on h2, but we still have knight takes pawn on f2.",
-      "18": "10. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "19": "10... Nxh3+ — Capture on h3 with the knight with check."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-d3-13",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 9...Bg4 10. Qd2 Nd4 Line (13)",
-    "shortName": "9...Bg4 10. Qd2 Nd4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. Ng5 f4 6. Nf7 Qh4 7. g3 Qh3 8. Nxh8 d5 9. Bxd5 Bg4 10. Qd2 Nd4",
-    "fullAnnotation": "White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-    "previewFEN": "r3k1nN/ppp3pp/8/2bBp3/3nPpb1/3P2Pq/PPPQ1P1P/RNB1K2R w KQq - 3 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. Ng5 — Develop the knight to g5, improving piece coordination.",
-      "9": "5... f4 — White is trying to put their knight on f7, forking our queen and rook. We need to stop it! How do we stop it? Shoot... there's no way to stop it. The best move here is actually pawn to f4, completely ignoring white's threat.",
-      "10": "6. Nf7 — Develop the knight to f7, improving piece coordination.",
-      "11": "6... Qh4 — Our rook and our queen are forked. I guess we should just resign.... JUST KIDDING! We still have a trick to try and even out the game. Queen to h4 threatening checkmate on f2.",
-      "12": "7. g3 — Push the pawn to g3 to support your pawn structure.",
-      "13": "7... Qh3 — Develop the queen to h3, improving piece coordination.",
-      "14": "8. Nxh8 — Capture on h8 with the knight.",
-      "15": "8... d5 — Advance the pawn to d5 to contest central space.",
-      "16": "9. Bxd5 — Capture on d5 with the bishop.",
-      "17": "9... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "18": "10. Qd2 — Place the queen on d2 to consolidate the repertoire position.",
-      "19": "10... Nd4 — Place the knight on d4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "rousseau-gambit-4-d3-14",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-4-d3",
-    "side": "black",
-    "name": "Rousseau Gambit (4. d3) – 7...O-O 8. Bxc6 Nxc6 Line (14)",
-    "shortName": "7...O-O 8. Bxc6 Nxc6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. exf5 d5",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Bc5 5. exf5 d5 6. Bb5 Ne7 7. Nxe5 O-O 8. Bxc6 Nxc6 9. Nxc6 Qe8+ 10. Qe2 Qxc6 11. O-O Bxf5",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r4rk1/ppp3pp/2q5/2bp1b2/8/3P4/PPP1QPPP/RNB2RK1 w - - 0 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d3 — Push the pawn to d3 to support your pawn structure.",
-      "7": "4... Bc5 — OK white played a good move here, but hope is not lost! We still have tons of chances here. Bishop to c5.",
-      "8": "5. exf5 — Capture on f5 with the e-pawn.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
-      "11": "6... Ne7 — Develop the knight to e7, improving piece coordination.",
-      "12": "7. Nxe5 — Capture on e5 with the knight.",
-      "13": "7... O-O — Castle kingside to secure king safety and connect the rooks.",
-      "14": "8. Bxc6 — Capture on c6 with the bishop.",
-      "15": "8... Nxc6 — Capture on c6 with the knight.",
-      "16": "9. Nxc6 — Capture on c6 with the knight.",
-      "17": "9... Qe8+ — Play queen to e8 with check, seizing the initiative.",
-      "18": "10. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "19": "10... Qxc6 — Capture on c6 with the queen.",
-      "20": "11. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "21": "11... Bxf5 — Capture on f5 with the bishop."
+      "13": "7... Qxf2# — Deliver checkmate on f2!",
+      "14": "Exploiting White's unguarded king on e1, 7... Qxf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Rousseau Gambit."
     }
   }
 ];
 
 export const rousseauGambitSub3Lines = [
-  {
-    "id": "rousseau-gambit-sidelines-01",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-sidelines",
-    "side": "black",
-    "name": "Rousseau Gambit Sidelines – 4...exd4 5. Nxd4 Nf6 Line (1)",
-    "shortName": "4...exd4 5. Nxd4 Nf6 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. Nxd4 Nf6",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. Nxd4 Nf6 6. Nxf5 d5 7. exd5 Bxf5 8. dxc6 Qxd1+ 9. Kxd1 O-O-O+ 10. Bd2 Ng4 11. cxb7+ Kxb7 12. Ke2 Bc5 13. f3 Rhe8+",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "3rr3/pkp3pp/8/2b2b2/2B3n1/5P2/PPPBK1PP/RN5R w - - 1 14",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. d4 — Advance the pawn to d4 to contest central space.",
-      "7": "4... exd4 — 4.d4 is White’s best move in the center. Capture immediately with pawn takes d4.",
-      "8": "5. Nxd4 — Capture on d4 with the knight.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nxf5 — Capture on f5 with the knight.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. exd5 — Capture on d5 with the e-pawn.",
-      "13": "7... Bxf5 — Capture on f5 with the bishop.",
-      "14": "8. dxc6 — Capture on c6 with the d-pawn.",
-      "15": "8... Qxd1+ — Capture on d1 with the queen with check.",
-      "16": "9. Kxd1 — Capture on d1 with the king.",
-      "17": "9... O-O-O+ — Castle queenside to activate the rook along the central file.",
-      "18": "10. Bd2 — Develop the bishop to d2, improving piece coordination.",
-      "19": "10... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "20": "11. cxb7+ — Capture on b7 with the c-pawn with check.",
-      "21": "11... Kxb7 — Capture on b7 with the king.",
-      "22": "12. Ke2 — Develop the king to e2, improving piece coordination.",
-      "23": "12... Bc5 — Develop the bishop to c5, improving piece coordination.",
-      "24": "13. f3 — Push the pawn to f3 to support your pawn structure.",
-      "25": "13... Rhe8+ — Play rook to e8 with check, seizing the initiative."
-    }
-  },
   {
     "id": "rousseau-gambit-sidelines-02",
     "courseId": "rousseau-gambit",
@@ -1746,7 +1125,7 @@ export const rousseauGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. exf5 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d4 exd4 5. exf5 d5 6. Bb5 Qe7+ 7. Qe2 Qxe2+",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "7... Qxe2+ eliminates White's queen on e2, clearing White's active queen from e2 and simplifying into a favorable structure. Stay active on the e-file after Bxe2.",
     "previewFEN": "r1b1kbnr/ppp3pp/2n5/1B1p1P2/3p4/5N2/PPP1qPPP/RNB1K2R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1762,7 +1141,8 @@ export const rousseauGambitSub3Lines = [
       "10": "6. Bb5 — Develop the bishop to b5, improving piece coordination.",
       "11": "6... Qe7+ — Play queen to e7 with check, seizing the initiative.",
       "12": "7. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "13": "7... Qxe2+ — Capture on e2 with the queen with check."
+      "13": "7... Qxe2+ — Capture on e2 with the queen with check.",
+      "14": "7... Qxe2+ eliminates White's queen on e2, clearing White's active queen from e2 and simplifying into a favorable structure. Stay active on the e-file after Bxe2."
     }
   },
   {
@@ -1807,7 +1187,7 @@ export const rousseauGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. Nc3 fxe4 5. Nxe4 d5",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. Nc3 fxe4 5. Nxe4 d5 6. Bxd5 Qxd5 7. Nc3 Qf7 8. O-O Bg4",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "6... Qxd5 won White's bishop on d5, leaving Black up two clean pawns. Consolidate around g4 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r3kbnr/ppp2qpp/2n5/4p3/6b1/2N2N2/PPPP1PPP/R1BQ1RK1 w kq - 4 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1825,44 +1205,8 @@ export const rousseauGambitSub3Lines = [
       "12": "7. Nc3 — Develop the knight to c3, improving piece coordination.",
       "13": "7... Qf7 — Develop the queen to f7, improving piece coordination.",
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "15": "8... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "rousseau-gambit-sidelines-05",
-    "courseId": "rousseau-gambit",
-    "subCourseId": "rousseau-gambit-sidelines",
-    "side": "black",
-    "name": "Rousseau Gambit Sidelines – 3...f5 4. Bxg8 Rxg8 Line (5)",
-    "shortName": "3...f5 4. Bxg8 Rxg8 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. Bxg8 Rxg8 5. exf5 e4",
-    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. Bxg8 Rxg8 5. exf5 e4 6. Ng1 d5 7. Qh5+ g6 8. fxg6 Rxg6 9. Qxh7 Qg5 10. g3 Rh6 11. Qxc7 Bd6",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-    "previewFEN": "r1b1k3/ppQ5/2nb3r/3p2q1/4p3/6P1/PPPP1P1P/RNB1K1NR w KQq - 1 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — it is SO aggressive. It is SO trappy. Best of all, it is SO fun. We begin with pawn to e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nc6 — We'll defend our pawn with knight to c6 next. So far this is all standard stuff. The fun begins on the next move.",
-      "4": "3. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "5": "3... f5 — The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
-      "6": "4. Bxg8 — Capture on g8 with the bishop.",
-      "7": "4... Rxg8 — Capture on g8 with the rook.",
-      "8": "5. exf5 — Capture on f5 with the e-pawn.",
-      "9": "5... e4 — Advance the pawn to e4 to contest central space.",
-      "10": "6. Ng1 — Develop the knight to g1, improving piece coordination.",
-      "11": "6... d5 — Advance the pawn to d5 to contest central space.",
-      "12": "7. Qh5+ — Play queen to h5 with check, seizing the initiative.",
-      "13": "7... g6 — Push the pawn to g6 to support your pawn structure.",
-      "14": "8. fxg6 — Capture on g6 with the f-pawn.",
-      "15": "8... Rxg6 — Capture on g6 with the rook.",
-      "16": "9. Qxh7 — Capture on h7 with the queen.",
-      "17": "9... Qg5 — Develop the queen to g5, improving piece coordination.",
-      "18": "10. g3 — Push the pawn to g3 to support your pawn structure.",
-      "19": "10... Rh6 — Develop the rook to h6, improving piece coordination.",
-      "20": "11. Qxc7 — Capture on c7 with the queen.",
-      "21": "11... Bd6 — Place the bishop on d6 to consolidate the repertoire position."
+      "15": "8... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
+      "16": "6... Qxd5 won White's bishop on d5, leaving Black up two clean pawns. Consolidate around g4 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1875,7 +1219,7 @@ export const rousseauGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. Ng5 Qxg5 5. d4 Qxg2",
     "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. Ng5 Qxg5 5. d4 Qxg2",
-    "fullAnnotation": "The next move is just disgusting. I guarantee your opponent has never seen it before and I guarantee you'll win a LOT of games with it: pawn to f5. Yup, we're giving away a pawn AND exposing our king. Trust me and do it :)",
+    "fullAnnotation": "4... Qxg5 won White's knight on g5, leaving Black up a clean knight and pawns. Consolidate around g2 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1kbnr/pppp2pp/2n5/4pp2/2BPP3/8/PPP2PqP/RNBQK2R w KQkq - 0 6",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1887,7 +1231,8 @@ export const rousseauGambitSub3Lines = [
       "6": "4. Ng5 — Develop the knight to g5, improving piece coordination.",
       "7": "4... Qxg5 — Capture on g5 with the queen.",
       "8": "5. d4 — Advance the pawn to d4 to contest central space.",
-      "9": "5... Qxg2 — Capture on g2 with the queen."
+      "9": "5... Qxg2 — Capture on g2 with the queen.",
+      "10": "4... Qxg5 won White's knight on g5, leaving Black up a clean knight and pawns. Consolidate around g2 and trade pieces to convert the extra material smoothly."
     }
   }
 ];

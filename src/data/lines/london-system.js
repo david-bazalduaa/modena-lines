@@ -13,7 +13,7 @@ export const londonSystemSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Bxg3 5. hxg3 Nf6",
     "pgn": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Bxg3 5. hxg3 Nf6 6. Nf3 Nc6 7. c4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk2r/ppp2ppp/2n1pn2/3p4/2PP4/4PNP1/PP3PP1/RN1QKB1R b KQkq - 0 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -28,7 +28,8 @@ export const londonSystemSub1Lines = [
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Nf3 — No rush to play Bd3 yet since h7 is still guarded; bring the knight to its best square first.",
       "11": "6... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "12": "7. c4 — Advance the pawn to c4 to contest central space."
+      "12": "7. c4 — Advance the pawn to c4 to contest central space.",
+      "13": "7. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -41,7 +42,7 @@ export const londonSystemSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 d5 2. Bf4 e6 3. e3 Nf6 4. Nf3 Bd6 5. Bg3 c5",
     "pgn": "1. d4 d5 2. Bf4 e6 3. e3 Nf6 4. Nf3 Bd6 5. Bg3 c5 6. Nbd2 Qc7 7. dxc5 Qxc5 8. c4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "8. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnb1k2r/pp3ppp/3bpn2/2qp4/2P5/4PNB1/PP1N1PPP/R2QKB1R b KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -58,7 +59,8 @@ export const londonSystemSub1Lines = [
       "11": "6... Qc7 — Develop the queen to c7, improving piece coordination.",
       "12": "7. dxc5 — Capture on c5 with the d-pawn.",
       "13": "7... Qxc5 — Capture on c5 with the queen.",
-      "14": "8. c4 — Advance the pawn to c4 to contest central space."
+      "14": "8. c4 — Advance the pawn to c4 to contest central space.",
+      "15": "8. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -71,7 +73,7 @@ export const londonSystemSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 Nc6 5. Nd2 Nf6",
     "pgn": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 Nc6 5. Nd2 Nf6 6. Ngf3 Bd6 7. Bg3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. Bg3 puts immediate pressure on Black's bishop on d6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqk2r/pp3ppp/2nbpn2/2pp4/3P4/2P1PNB1/PP1N1PPP/R2QKB1R b KQkq - 6 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -86,7 +88,8 @@ export const londonSystemSub1Lines = [
       "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
       "10": "6. Ngf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
-      "12": "7. Bg3 — Place the bishop on g3 to consolidate the repertoire position."
+      "12": "7. Bg3 — Place the bishop on g3 to consolidate the repertoire position.",
+      "13": "7. Bg3 puts immediate pressure on Black's bishop on d6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -99,7 +102,7 @@ export const londonSystemSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Nf6 5. Nf3",
     "pgn": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Nf6 5. Nf3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk2r/ppp2ppp/3bpn2/3p4/3P4/4PNB1/PPP2PPP/RN1QKB1R b KQkq - 4 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -110,7 +113,8 @@ export const londonSystemSub1Lines = [
       "5": "3... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "6": "4. Bg3 — Never trade on d6 yourself — that helps Black’s queen develop. Retreat to g3 whenever Black’s c8-bishop is still locked behind e6.",
       "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "8": "5. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "9": "5. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -123,7 +127,7 @@ export const londonSystemSub1Lines = [
     "category": "Main Line",
     "eco": "1. d4 d5 2. Bf4 e6 3. e3 Nf6 4. Nf3 c5 5. Nbd2 Nc6",
     "pgn": "1. d4 d5 2. Bf4 e6 3. e3 Nf6 4. Nf3 c5 5. Nbd2 Nc6 6. c3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. c3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2P1PN2/PP1N1PPP/R2QKB1R b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -136,159 +140,8 @@ export const londonSystemSub1Lines = [
       "7": "4... c5 — Advance the pawn to c5 to contest central space.",
       "8": "5. Nbd2 — Develop the knight to d2, improving piece coordination.",
       "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "10": "6. c3 — Push the pawn to c3 to support your pawn structure."
-    }
-  },
-  {
-    "id": "london-system-2-e6-06",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-e6",
-    "side": "white",
-    "name": "London System (2...e6) – 4. c3 cxd4 5. exd4 Line (6)",
-    "shortName": "4. c3 cxd4 5. exd4 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 cxd4 5. exd4 Nc6",
-    "pgn": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 cxd4 5. exd4 Nc6 6. Nd2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r1bqkbnr/pp3ppp/2n1p3/3p4/3P1B2/2P5/PP1N1PPP/R2QKBNR b KQkq - 2 6",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... cxd4 — Capture on d4 with the c-pawn.",
-      "8": "5. exd4 — Capture on d4 with the e-pawn.",
-      "9": "5... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "10": "6. Nd2 — Place the knight on d2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-e6-07",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-e6",
-    "side": "white",
-    "name": "London System (2...e6) – 3. e3 a6 4. Nd2 Line (7)",
-    "shortName": "3. e3 a6 4. Nd2 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Bf4 e6 3. e3 a6 4. Nd2",
-    "pgn": "1. d4 d5 2. Bf4 e6 3. e3 a6 4. Nd2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "rnbqkbnr/1pp2ppp/p3p3/3p4/3P1B2/4P3/PPPN1PPP/R2QKBNR b KQkq - 1 4",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Nd2 — Place the knight on d2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-e6-08",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-e6",
-    "side": "white",
-    "name": "London System (2...e6) – 5. Nd2 Qb6 6. Qc2 Line (8)",
-    "shortName": "5. Nd2 Qb6 6. Qc2 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 Nc6 5. Nd2 Qb6",
-    "pgn": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 Nc6 5. Nd2 Qb6 6. Qc2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r1b1kbnr/pp3ppp/1qn1p3/2pp4/3P1B2/2P1P3/PPQN1PPP/R3KBNR b KQkq - 4 6",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. Nd2 — Develop the knight to d2, improving piece coordination.",
-      "9": "5... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
-      "10": "6. Qc2 — Place the queen on c2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-e6-09",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-e6",
-    "side": "white",
-    "name": "London System (2...e6) – 5. hxg3 h6 6. c4 Line (9)",
-    "shortName": "5. hxg3 h6 6. c4 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Bxg3 5. hxg3 h6",
-    "pgn": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Bxg3 5. hxg3 h6 6. c4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "rnbqk1nr/ppp2pp1/4p2p/3p4/2PP4/4P1P1/PP3PP1/RN1QKBNR b KQkq - 0 6",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "6": "4. Bg3 — Never trade on d6 yourself — that helps Black’s queen develop. Retreat to g3 whenever Black’s c8-bishop is still locked behind e6.",
-      "7": "4... Bxg3 — Capture on g3 with the bishop.",
-      "8": "5. hxg3 — Recapture toward the center with the h-pawn. White’s h1-rook now stares straight down the half-open h-file at h7 without ever moving.",
-      "9": "5... h6 — Push the pawn to h6 to support your pawn structure.",
-      "10": "6. c4 — Advance the pawn to c4 to contest central space."
-    }
-  },
-  {
-    "id": "london-system-2-e6-10",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-e6",
-    "side": "white",
-    "name": "London System (2...e6) – 4. c3 Qb6 5. Qc2 Line (10)",
-    "shortName": "4. c3 Qb6 5. Qc2 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 Qb6 5. Qc2",
-    "pgn": "1. d4 d5 2. Bf4 e6 3. e3 c5 4. c3 Qb6 5. Qc2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "rnb1kbnr/pp3ppp/1q2p3/2pp4/3P1B2/2P1P3/PPQ2PPP/RN2KBNR b KQkq - 2 5",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. c3 — Push the pawn to c3 to support your pawn structure.",
-      "7": "4... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
-      "8": "5. Qc2 — Place the queen on c2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-e6-11",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-e6",
-    "side": "white",
-    "name": "London System (2...e6) – 6. Nf3 h6 7. Nbd2 Line (11)",
-    "shortName": "6. Nf3 h6 7. Nbd2 Variation",
-    "category": "Main Line",
-    "eco": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Bxg3 5. hxg3 Nf6",
-    "pgn": "1. d4 d5 2. Bf4 e6 3. e3 Bd6 4. Bg3 Bxg3 5. hxg3 Nf6 6. Nf3 h6 7. Nbd2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "rnbqk2r/ppp2pp1/4pn1p/3p4/3P4/4PNP1/PPPN1PP1/R2QKB1R b KQkq - 1 7",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... e6 — Push the pawn to e6 to support your pawn structure.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "6": "4. Bg3 — Never trade on d6 yourself — that helps Black’s queen develop. Retreat to g3 whenever Black’s c8-bishop is still locked behind e6.",
-      "7": "4... Bxg3 — Capture on g3 with the bishop.",
-      "8": "5. hxg3 — Recapture toward the center with the h-pawn. White’s h1-rook now stares straight down the half-open h-file at h7 without ever moving.",
-      "9": "5... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "10": "6. Nf3 — No rush to play Bd3 yet since h7 is still guarded; bring the knight to its best square first.",
-      "11": "6... h6 — Push the pawn to h6 to support your pawn structure.",
-      "12": "7. Nbd2 — Place the knight on d2 to consolidate the repertoire position."
+      "10": "6. c3 — Push the pawn to c3 to support your pawn structure.",
+      "11": "6. c3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -380,91 +233,6 @@ export const londonSystemSub2Lines = [
     }
   },
   {
-    "id": "london-system-2-c5-02",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 5. Nbd2 Bg4 6. c3 Line (2)",
-    "shortName": "5. Nbd2 Bg4 6. c3 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Nf6 5. Nbd2 Bg4",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Nf6 5. Nbd2 Bg4 6. c3 e6",
-    "fullAnnotation": "We obviously want to develop our bishop to the best diagonal: b1-h7, via d3. Since we can break the pin by pushing our pawns to h3 and g4 if needed, we don't really need to play the bishop to e2.",
-    "previewFEN": "r2qkb1r/pp3ppp/2n1pn2/2pp4/3P1Bb1/2P1PN2/PP1N1PPP/R2QKB1R w KQkq - 0 7",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — Black develops, so we develop too. We play the knight to f3 rather than developing the f1-bishop, because our knight has only one good square to develop to, but the bishop has multiple, so we'd rather wait and see which one ends up being the best.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nbd2 — Black remains flexible with this move, so we too stay flexible with knight to d2. Playing pawn to c3 here is worse, because now Black can play bishop to f5, and we can't really play pawn to c4 because we would be a tempo short.",
-      "9": "5... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "10": "6. c3 — We execute our standard development idea of pawn to c3, bishop to d3 and castling short.",
-      "11": "6... e6 — Push the pawn to e6 to support your pawn structure.",
-      "12": "We obviously want to develop our bishop to the best diagonal: b1-h7, via d3. Since we can break the pin by pushing our pawns to h3 and g4 if needed, we don't really need to play the bishop to e2."
-    }
-  },
-  {
-    "id": "london-system-2-c5-03",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 5...cxd4 6. exd4 Bg4 Line (3)",
-    "shortName": "5...cxd4 6. exd4 Bg4 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Nf6 5. Nbd2 cxd4",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Nf6 5. Nbd2 cxd4 6. exd4 Bg4",
-    "fullAnnotation": "We keep developing normally.",
-    "previewFEN": "r2qkb1r/pp2pppp/2n2n2/3p4/3P1Bb1/5N2/PPPN1PPP/R2QKB1R w KQkq - 1 7",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — Black develops, so we develop too. We play the knight to f3 rather than developing the f1-bishop, because our knight has only one good square to develop to, but the bishop has multiple, so we'd rather wait and see which one ends up being the best.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nbd2 — Black remains flexible with this move, so we too stay flexible with knight to d2. Playing pawn to c3 here is worse, because now Black can play bishop to f5, and we can't really play pawn to c4 because we would be a tempo short.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. exd4 — This is the better version of 3...cxd4 4...Nf6?!. Black can actually develop their bishop to f5 to stop our bishop from going to d3. If they do, we will play bishop to b5 instead. Obviously, our next move needs no additional explanation. We recapture with the pawn to keep control over e5.",
-      "11": "6... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "12": "We keep developing normally."
-    }
-  },
-  {
-    "id": "london-system-2-c5-04",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 6. exd4 Bf5 7. c3 Line (4)",
-    "shortName": "6. exd4 Bf5 7. c3 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Nf6 5. Nbd2 cxd4",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Nf6 5. Nbd2 cxd4 6. exd4 Bf5 7. c3",
-    "fullAnnotation": "We will be doing Qb3, Be2, 0-0, then play slowly with moves like a4-a5, h3, Ne5, etc., trying to gain as much space as possible since there are no good pawn breaks in these positions. In longer games, we shouldn't get impatient here and try to force through Ne5-h3-g4-Bg3-f4 attacking plans, though these plans can be quite dangerous if Black doesn't respond properly, especially in shorter time controls.",
-    "previewFEN": "r2qkb1r/pp2pppp/2n2n2/3p1b2/3P1B2/2P2N2/PP1N1PPP/R2QKB1R b KQkq - 0 7",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — Black develops, so we develop too. We play the knight to f3 rather than developing the f1-bishop, because our knight has only one good square to develop to, but the bishop has multiple, so we'd rather wait and see which one ends up being the best.",
-      "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "8": "5. Nbd2 — Black remains flexible with this move, so we too stay flexible with knight to d2. Playing pawn to c3 here is worse, because now Black can play bishop to f5, and we can't really play pawn to c4 because we would be a tempo short.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. exd4 — This is the better version of 3...cxd4 4...Nf6?!. Black can actually develop their bishop to f5 to stop our bishop from going to d3. If they do, we will play bishop to b5 instead. Obviously, our next move needs no additional explanation. We recapture with the pawn to keep control over e5.",
-      "11": "6... Bf5 — Place the bishop on f5 to consolidate the repertoire position.",
-      "12": "7. c3 — We develop. One nuance in these cxd4 and Bf5 lines is that we want to play queen to b3, since now queen to e2 has no point (we will also play bishop to e2).",
-      "13": "We will be doing Qb3, Be2, 0-0, then play slowly with moves like a4-a5, h3, Ne5, etc., trying to gain as much space as possible since there are no good pawn breaks in these positions. In longer games, we shouldn't get impatient here and try to force through Ne5-h3-g4-Bg3-f4 attacking plans, though these plans can be quite dangerous if Black doesn't respond properly, especially in shorter time controls."
-    }
-  },
-  {
     "id": "london-system-2-c5-05",
     "courseId": "london-system",
     "subCourseId": "london-system-2-c5",
@@ -503,7 +271,7 @@ export const londonSystemSub2Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Bf4 c5 3. e3 cxd4 4. exd4 Nc6 5. c3 Nf6",
     "pgn": "1. d4 d5 2. Bf4 c5 3. e3 cxd4 4. exd4 Nc6 5. c3 Nf6 6. Bd3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Bd3 places the bishop on an active diagonal from d3. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/pp2pppp/2n2n2/3p4/3P1B2/2PB4/PP3PPP/RN1QK1NR b KQkq - 2 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -516,141 +284,8 @@ export const londonSystemSub2Lines = [
       "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
       "8": "5. c3 — Push the pawn to c3 to support your pawn structure.",
       "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. Bd3 — Place the bishop on d3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-c5-07",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 4. Nf3 Bf5 5. Bb5 Line (7)",
-    "shortName": "4. Nf3 Bf5 5. Bb5 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bf5 5. Bb5",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bf5 5. Bb5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r2qkbnr/pp2pppp/2n5/1Bpp1b2/3P1B2/4PN2/PPP2PPP/RN1QK2R b KQkq - 4 5",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — Black develops, so we develop too. We play the knight to f3 rather than developing the f1-bishop, because our knight has only one good square to develop to, but the bishop has multiple, so we'd rather wait and see which one ends up being the best.",
-      "7": "4... Bf5 — Place the bishop on f5 to consolidate the repertoire position.",
-      "8": "5. Bb5 — Place the bishop on b5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-c5-08",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 6. exd4 Nxd4 7. Nxd4 Line (8)",
-    "shortName": "6. exd4 Nxd4 7. Nxd4 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bg4 5. Nbd2 cxd4",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bg4 5. Nbd2 cxd4 6. exd4 Nxd4 7. Nxd4 Bxd1 8. Bb5+",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r2qkbnr/pp2pppp/8/1B1p4/3N1B2/8/PPPN1PPP/R2bK2R b KQkq - 1 8",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — Black develops, so we develop too. We play the knight to f3 rather than developing the f1-bishop, because our knight has only one good square to develop to, but the bishop has multiple, so we'd rather wait and see which one ends up being the best.",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. Nbd2 — This puts our center under pressure. Right now, Black is threatening to take on f3 with the bishop, forcing us to double our pawns in order not to lose the d4 pawn. Knight to d2 is a better way to defend d4 than pawn to c3, since it develops a piece and also sets up a neat trap.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. exd4 — Capture on d4 with the e-pawn.",
-      "11": "6... Nxd4 — Capture on d4 with the knight.",
-      "12": "7. Nxd4 — Capture on d4 with the knight.",
-      "13": "7... Bxd1 — Capture on d1 with the bishop.",
-      "14": "8. Bb5+ — Play bishop to b5 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "london-system-2-c5-09",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 5. c3 Bf5 6. Nf3 Line (9)",
-    "shortName": "5. c3 Bf5 6. Nf3 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 cxd4 4. exd4 Nc6 5. c3 Bf5",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 cxd4 4. exd4 Nc6 5. c3 Bf5 6. Nf3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r2qkbnr/pp2pppp/2n5/3p1b2/3P1B2/2P2N2/PP3PPP/RN1QKB1R b KQkq - 2 6",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... cxd4 — Capture on d4 with the c-pawn.",
-      "6": "4. exd4 — Capture on d4 with the e-pawn.",
-      "7": "4... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "8": "5. c3 — Push the pawn to c3 to support your pawn structure.",
-      "9": "5... Bf5 — Place the bishop on f5 to consolidate the repertoire position.",
-      "10": "6. Nf3 — Place the knight on f3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-c5-10",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 6. exd4 Nf6 7. c3 Line (10)",
-    "shortName": "6. exd4 Nf6 7. c3 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bg4 5. Nbd2 cxd4",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bg4 5. Nbd2 cxd4 6. exd4 Nf6 7. c3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r2qkb1r/pp2pppp/2n2n2/3p4/3P1Bb1/2P2N2/PP1N1PPP/R2QKB1R b KQkq - 0 7",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — Black develops, so we develop too. We play the knight to f3 rather than developing the f1-bishop, because our knight has only one good square to develop to, but the bishop has multiple, so we'd rather wait and see which one ends up being the best.",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. Nbd2 — This puts our center under pressure. Right now, Black is threatening to take on f3 with the bishop, forcing us to double our pawns in order not to lose the d4 pawn. Knight to d2 is a better way to defend d4 than pawn to c3, since it develops a piece and also sets up a neat trap.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. exd4 — Capture on d4 with the e-pawn.",
-      "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "12": "7. c3 — Push the pawn to c3 to support your pawn structure."
-    }
-  },
-  {
-    "id": "london-system-2-c5-11",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-c5",
-    "side": "white",
-    "name": "London System (2...c5) – 5. Nbd2 cxd4 6. exd4 Line (11)",
-    "shortName": "5. Nbd2 cxd4 6. exd4 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bg4 5. Nbd2 cxd4",
-    "pgn": "1. d4 d5 2. Bf4 c5 3. e3 Nc6 4. Nf3 Bg4 5. Nbd2 cxd4 6. exd4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r2qkbnr/pp2pppp/2n5/3p4/3P1Bb1/5N2/PPPN1PPP/R2QKB1R b KQkq - 0 6",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... c5 — Advance the pawn to c5 to contest central space.",
-      "4": "3. e3 — Black's pawn push to c5 is one of the most critical ways to play against the London. Black knows how dangerous our kingside attack can be if given enough time, so they try to build up their queenside counterattack as fast as possible. We meet this move with pawn to e3, because pawn to c3 allows Black to open up the c-file, leading to a very different style of game, and other moves like knight to f3 are obviously dubious because after Black takes on d4 and we recapture with the knight, we lose control of the important e5 square.",
-      "5": "3... Nc6 — Develop the knight to c6, improving piece coordination.",
-      "6": "4. Nf3 — Black develops, so we develop too. We play the knight to f3 rather than developing the f1-bishop, because our knight has only one good square to develop to, but the bishop has multiple, so we'd rather wait and see which one ends up being the best.",
-      "7": "4... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "8": "5. Nbd2 — This puts our center under pressure. Right now, Black is threatening to take on f3 with the bishop, forcing us to double our pawns in order not to lose the d4 pawn. Knight to d2 is a better way to defend d4 than pawn to c3, since it develops a piece and also sets up a neat trap.",
-      "9": "5... cxd4 — Capture on d4 with the c-pawn.",
-      "10": "6. exd4 — Capture on d4 with the e-pawn."
+      "10": "6. Bd3 — Place the bishop on d3 to consolidate the repertoire position.",
+      "11": "6. Bd3 places the bishop on an active diagonal from d3. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];
@@ -695,7 +330,7 @@ export const londonSystemSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 Nf6 4. Nf3 Bg4 5. c4 e6",
     "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 Nf6 4. Nf3 Bg4 5. c4 e6 6. Nc3 Bb4 7. Rc1",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. Rc1 activates the rook on the c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qk2r/ppp2ppp/2n1pn2/3p4/1bPP1Bb1/2N1PN2/PP3PPP/2RQKB1R b Kkq - 3 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -710,7 +345,8 @@ export const londonSystemSub3Lines = [
       "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "12": "7. Rc1 — Place the rook on c1 to consolidate the repertoire position."
+      "12": "7. Rc1 — Place the rook on c1 to consolidate the repertoire position.",
+      "13": "7. Rc1 activates the rook on the c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -752,7 +388,7 @@ export const londonSystemSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 Nf6 4. Nf3 Bf5 5. c4 e6",
     "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 Nf6 4. Nf3 Bf5 5. c4 e6 6. Nc3 Bb4 7. Rc1",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. Rc1 activates the rook on the c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qk2r/ppp2ppp/2n1pn2/3p1b2/1bPP1B2/2N1PN2/PP3PPP/2RQKB1R b Kkq - 3 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -767,7 +403,8 @@ export const londonSystemSub3Lines = [
       "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
       "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
       "11": "6... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "12": "7. Rc1 — Place the rook on c1 to consolidate the repertoire position."
+      "12": "7. Rc1 — Place the rook on c1 to consolidate the repertoire position.",
+      "13": "7. Rc1 activates the rook on the c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -780,7 +417,7 @@ export const londonSystemSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 e6 4. Nf3 Bd6 5. Bg3 Bxg3",
     "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 e6 4. Nf3 Bd6 5. Bg3 Bxg3 6. hxg3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. hxg3 recaptures on g3 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqk1nr/ppp2ppp/2n1p3/3p4/3P4/4PNP1/PPP2PP1/RN1QKB1R b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -793,7 +430,8 @@ export const londonSystemSub3Lines = [
       "7": "4... Bd6 — Develop the bishop to d6, improving piece coordination.",
       "8": "5. Bg3 — Develop the bishop to g3, improving piece coordination.",
       "9": "5... Bxg3 — Capture on g3 with the bishop.",
-      "10": "6. hxg3 — Capture on g3 with the h-pawn."
+      "10": "6. hxg3 — Capture on g3 with the h-pawn.",
+      "11": "6. hxg3 recaptures on g3 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -806,7 +444,7 @@ export const londonSystemSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 Bf5 4. c4 dxc4 5. Bxc4 e6",
     "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 Bf5 4. c4 dxc4 5. Bxc4 e6 6. Nf3 Bb4+ 7. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qk1nr/ppp2ppp/2n1p3/5b2/1bBP1B2/2N1PN2/PP3PPP/R2QK2R b KQkq - 3 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -821,7 +459,8 @@ export const londonSystemSub3Lines = [
       "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "13": "7. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -834,7 +473,7 @@ export const londonSystemSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 a6 4. Nf3 Nf6 5. c4",
     "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 a6 4. Nf3 Nf6 5. c4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r1bqkb1r/1pp1pppp/p1n2n2/3p4/2PP1B2/4PN2/PP3PPP/RN1QKB1R b KQkq - 0 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -845,7 +484,8 @@ export const londonSystemSub3Lines = [
       "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "8": "5. c4 — Advance the pawn to c4 to contest central space."
+      "8": "5. c4 — Advance the pawn to c4 to contest central space.",
+      "9": "5. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -858,7 +498,7 @@ export const londonSystemSub3Lines = [
     "category": "1. d4 Openings",
     "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 Bf5 4. c4 Nf6 5. Nc3 e6",
     "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 Bf5 4. c4 Nf6 5. Nc3 e6 6. Nf3 Bd6 7. Bg5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. Bg5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r2qk2r/ppp2ppp/2nbpn2/3p1bB1/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQkq - 3 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -873,61 +513,8 @@ export const londonSystemSub3Lines = [
       "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
       "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
       "11": "6... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
-      "12": "7. Bg5 — Place the bishop on g5 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-nc6-09",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-nc6",
-    "side": "white",
-    "name": "London System (2...Nc6) – 5. Bg3 Nf6 6. Nbd2 Line (9)",
-    "shortName": "5. Bg3 Nf6 6. Nbd2 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 e6 4. Nf3 Bd6 5. Bg3 Nf6",
-    "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 e6 4. Nf3 Bd6 5. Bg3 Nf6 6. Nbd2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r1bqk2r/ppp2ppp/2nbpn2/3p4/3P4/4PNB1/PPPN1PPP/R2QKB1R b KQkq - 5 6",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... Nc6 — Unprincipled in d4 openings: Black blocks their own c-pawn from challenging the center with ...c5.",
-      "4": "3. e3 — Playing the knight to c6 is unprincipled, because now Black can't push their c-pawn to c5 at all, making their central control worse. In exchange, they are looking to force through pawn to e5, often by playing f6. We don't really fear Black playing f6 and then e5, since we can always respond to f6 with pawn to c4, opening up the centre to punish their dubious f6 move, so we keep developing normally.",
-      "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
-      "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "7": "4... Bd6 — Develop the bishop to d6, improving piece coordination.",
-      "8": "5. Bg3 — Develop the bishop to g3, improving piece coordination.",
-      "9": "5... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "10": "6. Nbd2 — Place the knight on d2 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-2-nc6-10",
-    "courseId": "london-system",
-    "subCourseId": "london-system-2-nc6",
-    "side": "white",
-    "name": "London System (2...Nc6) – 6. Nf3 Nf6 7. Nc3 Line (10)",
-    "shortName": "6. Nf3 Nf6 7. Nc3 Variation",
-    "category": "1. d4 Openings",
-    "eco": "1. d4 d5 2. Bf4 Nc6 3. e3 Bf5 4. c4 dxc4 5. Bxc4 e6",
-    "pgn": "1. d4 d5 2. Bf4 Nc6 3. e3 Bf5 4. c4 dxc4 5. Bxc4 e6 6. Nf3 Nf6 7. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r2qkb1r/ppp2ppp/2n1pn2/5b2/2BP1B2/2N1PN2/PP3PPP/R2QK2R b KQkq - 3 7",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... Nc6 — Unprincipled in d4 openings: Black blocks their own c-pawn from challenging the center with ...c5.",
-      "4": "3. e3 — Playing the knight to c6 is unprincipled, because now Black can't push their c-pawn to c5 at all, making their central control worse. In exchange, they are looking to force through pawn to e5, often by playing f6. We don't really fear Black playing f6 and then e5, since we can always respond to f6 with pawn to c4, opening up the centre to punish their dubious f6 move, so we keep developing normally.",
-      "5": "3... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "6": "4. c4 — With the c6 square occupied by the knight and unavailable to the c-pawn, we are very happy to play pawn to c4 rather than c3, completely shutting off any future ...f6-e5 ideas. If Black wants to play knight to b4, we can respond with queen to a4 with check, forcing the knight back if they don't want to lose a piece.",
-      "7": "4... dxc4 — Capture on c4 with the d-pawn.",
-      "8": "5. Bxc4 — Capture on c4 with the bishop.",
-      "9": "5... e6 — Push the pawn to e6 to support your pawn structure.",
-      "10": "6. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "12": "7. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "12": "7. Bg5 — Place the bishop on g5 to consolidate the repertoire position.",
+      "13": "7. Bg5 puts immediate pressure on Black's knight on f6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   }
 ];
@@ -943,7 +530,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 Nc6 4. Nf3 e6 5. c4 Bd6",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 Nc6 4. Nf3 e6 5. c4 Bd6 6. Bg3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Bg3 puts immediate pressure on Black's bishop on d6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1bqk2r/ppp2ppp/2nbpn2/3p4/2PP4/4PNB1/PP3PPP/RN1QKB1R b KQkq - 2 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -956,7 +543,8 @@ export const londonSystemSub4Lines = [
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
       "8": "5. c4 — Advance the pawn to c4 to contest central space.",
       "9": "5... Bd6 — Place the bishop on d6 to consolidate the repertoire position.",
-      "10": "6. Bg3 — Place the bishop on g3 to consolidate the repertoire position."
+      "10": "6. Bg3 — Place the bishop on g3 to consolidate the repertoire position.",
+      "11": "6. Bg3 puts immediate pressure on Black's bishop on d6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -969,7 +557,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 Bf5 4. c4 e6 5. Nc3 Bb4",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 Bf5 4. c4 e6 5. Nc3 Bb4 6. Nf3 Ne4 7. Qb3 Nc6 8. cxd5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "8. cxd5 eliminates Black's pawn on d5, clearing Black's active pawn from d5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxd5.",
     "previewFEN": "r2qk2r/ppp2ppp/2n1p3/3P1b2/1b1PnB2/1QN1PN2/PP3PPP/R3KB1R b KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -986,7 +574,8 @@ export const londonSystemSub4Lines = [
       "11": "6... Ne4 — Develop the knight to e4, improving piece coordination.",
       "12": "7. Qb3 — Develop the queen to b3, improving piece coordination.",
       "13": "7... Nc6 — Place the knight on c6 to consolidate the repertoire position.",
-      "14": "8. cxd5 — Capture on d5 with the c-pawn."
+      "14": "8. cxd5 — Capture on d5 with the c-pawn.",
+      "15": "8. cxd5 eliminates Black's pawn on d5, clearing Black's active pawn from d5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxd5."
     }
   },
   {
@@ -999,7 +588,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 Bg4 4. Nf3 e6 5. c4 Bb4+",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 Bg4 4. Nf3 e6 5. c4 Bb4+ 6. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qk2r/ppp2ppp/4pn2/3p4/1bPP1Bb1/2N1PN2/PP3PPP/R2QKB1R b KQkq - 2 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1012,7 +601,8 @@ export const londonSystemSub4Lines = [
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
       "8": "5. c4 — Advance the pawn to c4 to contest central space.",
       "9": "5... Bb4+ — Play bishop to b4 with check, seizing the initiative.",
-      "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "11": "6. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1025,7 +615,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. Nf3",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. Nf3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/pp2pppp/5n2/2pp4/3P1B2/4PN2/PPP2PPP/RN1QKB1R b KQkq - 1 4",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1034,7 +624,8 @@ export const londonSystemSub4Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
       "5": "3... c5 — Advance the pawn to c5 to contest central space.",
-      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "7": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1047,7 +638,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 Nc6 4. Nf3 Bf5 5. c4 dxc4",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 Nc6 4. Nf3 Bf5 5. c4 dxc4 6. Bxc4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Bxc4 recaptures on c4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkb1r/ppp1pppp/2n2n2/5b2/2BP1B2/4PN2/PP3PPP/RN1QK2R b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1060,7 +651,8 @@ export const londonSystemSub4Lines = [
       "7": "4... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "8": "5. c4 — Advance the pawn to c4 to contest central space.",
       "9": "5... dxc4 — Capture on c4 with the d-pawn.",
-      "10": "6. Bxc4 — Capture on c4 with the bishop."
+      "10": "6. Bxc4 — Capture on c4 with the bishop.",
+      "11": "6. Bxc4 recaptures on c4 to keep the structure healthy. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1073,7 +665,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 g6 4. Nf3",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 g6 4. Nf3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/ppp1pp1p/5np1/3p4/3P1B2/4PN2/PPP2PPP/RN1QKB1R b KQkq - 1 4",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1082,7 +674,8 @@ export const londonSystemSub4Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
       "5": "3... g6 — Push the pawn to g6 to support your pawn structure.",
-      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "7": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1095,7 +688,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 a6 4. Nf3",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 a6 4. Nf3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/1pp1pppp/p4n2/3p4/3P1B2/4PN2/PPP2PPP/RN1QKB1R b KQkq - 1 4",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1104,41 +697,8 @@ export const londonSystemSub4Lines = [
       "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
       "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
       "5": "3... a6 — Push the pawn to a6 to support your pawn structure.",
-      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position."
-    }
-  },
-  {
-    "id": "london-system-sidelines-08",
-    "courseId": "london-system",
-    "subCourseId": "london-system-sidelines",
-    "side": "white",
-    "name": "London System Sidelines – 6. Qb3 Qb6 7. c5 Line (8)",
-    "shortName": "6. Qb3 Qb6 7. c5 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 Bf5 4. c4 e6 5. Nc3 c6",
-    "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 Bf5 4. c4 e6 5. Nc3 c6 6. Qb3 Qb6 7. c5 Qxb3 8. axb3 Nbd7 9. b4 a6 10. b5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r3kb1r/1p1n1ppp/p1p1pn2/1PPp1b2/3P1B2/2N1P3/1P3PPP/R3KBNR b KQkq - 0 10",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
-      "5": "3... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
-      "10": "6. Qb3 — Develop the queen to b3, improving piece coordination.",
-      "11": "6... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "12": "7. c5 — Advance the pawn to c5 to contest central space.",
-      "13": "7... Qxb3 — Capture on b3 with the queen.",
-      "14": "8. axb3 — Capture on b3 with the a-pawn.",
-      "15": "8... Nbd7 — Develop the knight to d7, improving piece coordination.",
-      "16": "9. b4 — Push the pawn to b4 to support your pawn structure.",
-      "17": "9... a6 — Push the pawn to a6 to support your pawn structure.",
-      "18": "10. b5 — Push the pawn to b5 to support your pawn structure."
+      "6": "4. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "7": "4. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1151,7 +711,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 Bg4 4. Nf3 e6 5. c4 c6",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 Bg4 4. Nf3 e6 5. c4 c6 6. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkb1r/pp3ppp/2p1pn2/3p4/2PP1Bb1/2N1PN2/PP3PPP/R2QKB1R b KQkq - 1 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1164,7 +724,8 @@ export const londonSystemSub4Lines = [
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
       "8": "5. c4 — Advance the pawn to c4 to contest central space.",
       "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
-      "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "10": "6. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "11": "6. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1177,7 +738,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Nf6 3. e3 Bf5 4. c4 e6 5. Nc3 c6",
     "pgn": "1. d4 d5 2. Bf4 Nf6 3. e3 Bf5 4. c4 e6 5. Nc3 c6 6. Qb3 b6",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Qb3 centralizes the queen on b3. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkb1r/p4ppp/1pp1pn2/3p1b2/2PP1B2/1QN1P3/PP3PPP/R3KBNR w KQkq - 0 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1191,7 +752,8 @@ export const londonSystemSub4Lines = [
       "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
       "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
       "10": "6. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
-      "11": "6... b6 — Push the pawn to b6 to support your pawn structure."
+      "11": "6... b6 — Push the pawn to b6 to support your pawn structure.",
+      "12": "6. Qb3 centralizes the queen on b3. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1204,7 +766,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 e6 4. Nc3 Bb4 5. cxd5",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 e6 4. Nc3 Bb4 5. cxd5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. cxd5 eliminates Black's pawn on d5, clearing Black's active pawn from d5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxd5.",
     "previewFEN": "rn1qk1nr/ppp2ppp/4p3/3P1b2/1b1P1B2/2N5/PP2PPPP/R2QKBNR b KQkq - 0 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1215,7 +777,8 @@ export const londonSystemSub4Lines = [
       "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
       "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
       "7": "4... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "8": "5. cxd5 — Capture on d5 with the c-pawn."
+      "8": "5. cxd5 — Capture on d5 with the c-pawn.",
+      "9": "5. cxd5 eliminates Black's pawn on d5, clearing Black's active pawn from d5 and simplifying into a favorable structure. Stay active on the open lines after ...Qxd5."
     }
   },
   {
@@ -1228,7 +791,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 dxc4 4. e3 b5 5. a4 c6",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 dxc4 4. e3 b5 5. a4 c6 6. axb5 cxb5 7. b3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. b3 claims key space on b3 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkbnr/p3pppp/8/1p3b2/2pP1B2/1P2P3/5PPP/RN1QKBNR b KQkq - 0 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1243,7 +806,8 @@ export const londonSystemSub4Lines = [
       "9": "5... c6 — Push the pawn to c6 to support your pawn structure.",
       "10": "6. axb5 — Capture on b5 with the a-pawn.",
       "11": "6... cxb5 — Capture on b5 with the c-pawn.",
-      "12": "7. b3 — Push the pawn to b3 to support your pawn structure."
+      "12": "7. b3 — Push the pawn to b3 to support your pawn structure.",
+      "13": "7. b3 claims key space on b3 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1256,7 +820,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 e6 5. Qb3 Qb6",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 e6 5. Qb3 Qb6 6. c5 Qxb3 7. axb3 Nf6 8. e3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "8. e3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn2kb1r/pp3ppp/2p1pn2/2Pp1b2/3P1B2/1PN1P3/1P3PPP/R3KBNR b KQkq - 0 8",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1273,7 +837,8 @@ export const londonSystemSub4Lines = [
       "11": "6... Qxb3 — Capture on b3 with the queen.",
       "12": "7. axb3 — Capture on b3 with the a-pawn.",
       "13": "7... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "14": "8. e3 — Push the pawn to e3 to support your pawn structure."
+      "14": "8. e3 — Push the pawn to e3 to support your pawn structure.",
+      "15": "8. e3 reinforces the d4-pawn and opens diagonals for your remaining pieces. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1286,7 +851,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 Nf6 4. Nc3 e6",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 Nf6 4. Nc3 e6",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkb1r/ppp2ppp/4pn2/3p1b2/2PP1B2/2N5/PP2PPPP/R2QKBNR w KQkq - 0 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1296,7 +861,8 @@ export const londonSystemSub4Lines = [
       "4": "3. c4 — When Black copies you with 2...Bf5, break the symmetry immediately with 3.c4. Playing 3.c3 and letting Black play ...c5 turns the position into a reversed London where White gives up the first-move edge.",
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure."
+      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
+      "8": "4. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1309,7 +875,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 e6 4. Nc3 Nf6 5. e3 Bb4",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 e6 4. Nc3 Nf6 5. e3 Bb4 6. Qb3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Qb3 puts immediate pressure on Black's bishop on b4, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rn1qk2r/ppp2ppp/4pn2/3p1b2/1bPP1B2/1QN1P3/PP3PPP/R3KBNR b KQkq - 2 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1322,7 +888,8 @@ export const londonSystemSub4Lines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. e3 — Push the pawn to e3 to support your pawn structure.",
       "9": "5... Bb4 — Place the bishop on b4 to consolidate the repertoire position.",
-      "10": "6. Qb3 — Place the queen on b3 to consolidate the repertoire position."
+      "10": "6. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
+      "11": "6. Qb3 puts immediate pressure on Black's bishop on b4, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1335,7 +902,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 dxc4 4. e3 e6 5. Nc3",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 dxc4 4. e3 e6 5. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares, backed by targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkbnr/ppp2ppp/4p3/5b2/2pP1B2/2N1P3/PP3PPP/R2QKBNR b KQkq - 1 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1346,7 +913,8 @@ export const londonSystemSub4Lines = [
       "5": "3... dxc4 — Capture on c4 with the d-pawn.",
       "6": "4. e3 — Push the pawn to e3 to support your pawn structure.",
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "9": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares, backed by targetable doubled pawns on Black's c-file. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1359,7 +927,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 e6 5. Qb3 b6",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 e6 5. Qb3 b6 6. e3 Nf6 7. Nf3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "7. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkb1r/p4ppp/1pp1pn2/3p1b2/2PP1B2/1QN1PN2/PP3PPP/R3KB1R b KQkq - 2 7",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1374,7 +942,8 @@ export const londonSystemSub4Lines = [
       "9": "5... b6 — Push the pawn to b6 to support your pawn structure.",
       "10": "6. e3 — Push the pawn to e3 to support your pawn structure.",
       "11": "6... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position."
+      "12": "7. Nf3 — Place the knight on f3 to consolidate the repertoire position.",
+      "13": "7. Nf3 develops the knight flexibly to f3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1387,7 +956,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 Nf6 5. Qb3 Qb6",
     "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 Nf6 5. Qb3 Qb6 6. c5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. c5 puts immediate pressure on Black's queen on b6, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rn2kb1r/pp2pppp/1qp2n2/2Pp1b2/3P1B2/1QN5/PP2PPPP/R3KBNR b KQkq - 0 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1400,7 +969,8 @@ export const londonSystemSub4Lines = [
       "7": "4... Nf6 — Develop the knight to f6, improving piece coordination.",
       "8": "5. Qb3 — Develop the queen to b3, improving piece coordination.",
       "9": "5... Qb6 — Place the queen on b6 to consolidate the repertoire position.",
-      "10": "6. c5 — Advance the pawn to c5 to contest central space."
+      "10": "6. c5 — Advance the pawn to c5 to contest central space.",
+      "11": "6. c5 puts immediate pressure on Black's queen on b6, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1435,42 +1005,6 @@ export const londonSystemSub4Lines = [
     }
   },
   {
-    "id": "london-system-sidelines-20",
-    "courseId": "london-system",
-    "subCourseId": "london-system-sidelines",
-    "side": "white",
-    "name": "London System Sidelines – 7. axb3 Na6 8. e3 Line (20)",
-    "shortName": "7. axb3 Na6 8. e3 Variation",
-    "category": "Sideline Refutation",
-    "eco": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 e6 5. Qb3 Qb6",
-    "pgn": "1. d4 d5 2. Bf4 Bf5 3. c4 c6 4. Nc3 e6 5. Qb3 Qb6 6. c5 Qxb3 7. axb3 Na6 8. e3 Nb4 9. Kd2 Nf6 10. Ra4 a5 11. Bc7",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-    "previewFEN": "r3kb1r/1pB2ppp/2p1pn2/p1Pp1b2/Rn1P4/1PN1P3/1P1K1PPP/5BNR b kq - 1 11",
-    "annotations": {
-      "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
-      "1": "1... d5 — Advance the pawn to d5 to contest central space.",
-      "2": "2. Bf4 — The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
-      "3": "2... Bf5 — Develop the bishop to f5, improving piece coordination.",
-      "4": "3. c4 — When Black copies you with 2...Bf5, break the symmetry immediately with 3.c4. Playing 3.c3 and letting Black play ...c5 turns the position into a reversed London where White gives up the first-move edge.",
-      "5": "3... c6 — Push the pawn to c6 to support your pawn structure.",
-      "6": "4. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Qb3 — Because Black’s light-squared bishop already left c8, the b7-pawn is undefended. Hit it immediately with 5.Qb3 before Black gets time for ...Nd7.",
-      "9": "5... Qb6 — Develop the queen to b6, improving piece coordination.",
-      "10": "6. c5 — Clamp down on the queenside and force the queen exchange on White’s terms.",
-      "11": "6... Qxb3 — Capture on b3 with the queen.",
-      "12": "7. axb3 — Capture on b3 with the a-pawn.",
-      "13": "7... Na6 — Develop the knight to a6, improving piece coordination.",
-      "14": "8. e3 — Push the pawn to e3 to support your pawn structure.",
-      "15": "8... Nb4 — Develop the knight to b4, improving piece coordination.",
-      "16": "9. Kd2 — Develop the king to d2, improving piece coordination.",
-      "17": "9... Nf6 — Develop the knight to f6, improving piece coordination.",
-      "18": "10. Ra4 — Develop the rook to a4, improving piece coordination.",
-      "19": "10... a5 — Push the pawn to a5 to support your pawn structure.",
-      "20": "11. Bc7 — Place the bishop on c7 to consolidate the repertoire position."
-    }
-  },
-  {
     "id": "london-system-sidelines-21",
     "courseId": "london-system",
     "subCourseId": "london-system-sidelines",
@@ -1480,7 +1014,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 c6 3. e3 Bf5 4. c4 e6 5. Nc3",
     "pgn": "1. d4 d5 2. Bf4 c6 3. e3 Bf5 4. c4 e6 5. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkbnr/pp3ppp/2p1p3/3p1b2/2PP1B2/2N1P3/PP3PPP/R2QKBNR b KQkq - 1 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1491,7 +1025,8 @@ export const londonSystemSub4Lines = [
       "5": "3... Bf5 — Develop the bishop to f5, improving piece coordination.",
       "6": "4. c4 — Advance the pawn to c4 to contest central space.",
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "9": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1504,7 +1039,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 c6 3. e3 Nf6 4. c4 Bf5 5. Nc3",
     "pgn": "1. d4 d5 2. Bf4 c6 3. e3 Nf6 4. c4 Bf5 5. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2PP1B2/2N1P3/PP3PPP/R2QKBNR b KQkq - 2 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1515,7 +1050,8 @@ export const londonSystemSub4Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. c4 — Advance the pawn to c4 to contest central space.",
       "7": "4... Bf5 — Place the bishop on f5 to consolidate the repertoire position.",
-      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "9": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1528,7 +1064,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 c6 3. e3 e6 4. c4",
     "pgn": "1. d4 d5 2. Bf4 c6 3. e3 e6 4. c4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkbnr/pp3ppp/2p1p3/3p4/2PP1B2/4P3/PP3PPP/RN1QKBNR b KQkq - 0 4",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1537,7 +1073,8 @@ export const londonSystemSub4Lines = [
       "3": "2... c6 — Push the pawn to c6 to support your pawn structure.",
       "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
       "5": "3... e6 — Push the pawn to e6 to support your pawn structure.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space."
+      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
+      "7": "4. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1550,7 +1087,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 c6 3. e3 Nf6 4. c4 e6 5. Nc3",
     "pgn": "1. d4 d5 2. Bf4 c6 3. e3 Nf6 4. c4 e6 5. Nc3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/pp3ppp/2p1pn2/3p4/2PP1B2/2N1P3/PP3PPP/R2QKBNR b KQkq - 1 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1561,7 +1098,8 @@ export const londonSystemSub4Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. c4 — Advance the pawn to c4 to contest central space.",
       "7": "4... e6 — Push the pawn to e6 to support your pawn structure.",
-      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position."
+      "8": "5. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
+      "9": "5. Nc3 develops the knight flexibly to c3 eyeing key central squares. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1574,7 +1112,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 c6 3. e3 Nf6 4. c4 Bg4 5. Qb3",
     "pgn": "1. d4 d5 2. Bf4 c6 3. e3 Nf6 4. c4 Bg4 5. Qb3",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. Qb3 centralizes the queen on b3. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rn1qkb1r/pp2pppp/2p2n2/3p4/2PP1Bb1/1Q2P3/PP3PPP/RN2KBNR b KQkq - 2 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1585,7 +1123,8 @@ export const londonSystemSub4Lines = [
       "5": "3... Nf6 — Develop the knight to f6, improving piece coordination.",
       "6": "4. c4 — Advance the pawn to c4 to contest central space.",
       "7": "4... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "8": "5. Qb3 — Place the queen on b3 to consolidate the repertoire position."
+      "8": "5. Qb3 — Place the queen on b3 to consolidate the repertoire position.",
+      "9": "5. Qb3 centralizes the queen on b3. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1598,7 +1137,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 f6 3. e3 Nc6 4. Bd3 Be6 5. Nf3 Bg4",
     "pgn": "1. d4 d5 2. Bf4 f6 3. e3 Nc6 4. Bd3 Be6 5. Nf3 Bg4 6. Be2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "6. Be2 places the bishop on an active diagonal from e2. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "r2qkbnr/ppp1p1pp/2n2p2/3p4/3P1Bb1/4PN2/PPP1BPPP/RN1QK2R b KQkq - 6 6",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1611,7 +1150,8 @@ export const londonSystemSub4Lines = [
       "7": "4... Be6 — Develop the bishop to e6, improving piece coordination.",
       "8": "5. Nf3 — Develop the knight to f3, improving piece coordination.",
       "9": "5... Bg4 — Place the bishop on g4 to consolidate the repertoire position.",
-      "10": "6. Be2 — Place the bishop on e2 to consolidate the repertoire position."
+      "10": "6. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
+      "11": "6. Be2 places the bishop on an active diagonal from e2. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1624,7 +1164,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 f6 3. e3 e5 4. dxe5",
     "pgn": "1. d4 d5 2. Bf4 f6 3. e3 e5 4. dxe5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. dxe5 eliminates Black's pawn on e5, saddling Black with structural weaknesses after ...fxe5. Stay active on the open lines after ...fxe5.",
     "previewFEN": "rnbqkbnr/ppp3pp/5p2/3pP3/5B2/4P3/PPP2PPP/RN1QKBNR b KQkq - 0 4",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1633,7 +1173,8 @@ export const londonSystemSub4Lines = [
       "3": "2... f6 — Push the pawn to f6 to support your pawn structure.",
       "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
       "5": "3... e5 — Advance the pawn to e5 to contest central space.",
-      "6": "4. dxe5 — Capture on e5 with the d-pawn."
+      "6": "4. dxe5 — Capture on e5 with the d-pawn.",
+      "7": "4. dxe5 eliminates Black's pawn on e5, saddling Black with structural weaknesses after ...fxe5. Stay active on the open lines after ...fxe5."
     }
   },
   {
@@ -1646,7 +1187,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 h6 3. e3 g5 4. Be5",
     "pgn": "1. d4 d5 2. Bf4 h6 3. e3 g5 4. Be5",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. Be5 puts immediate pressure on Black's rook on h8, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "rnbqkbnr/ppp1pp2/7p/3pB1p1/3P4/4P3/PPP2PPP/RN1QKBNR b KQkq - 1 4",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1655,7 +1196,8 @@ export const londonSystemSub4Lines = [
       "3": "2... h6 — Push the pawn to h6 to support your pawn structure.",
       "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
       "5": "3... g5 — Push the pawn to g5 to support your pawn structure.",
-      "6": "4. Be5 — Place the bishop on e5 to consolidate the repertoire position."
+      "6": "4. Be5 — Place the bishop on e5 to consolidate the repertoire position.",
+      "7": "4. Be5 puts immediate pressure on Black's rook on h8, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1668,7 +1210,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 h6 3. e3 Nf6 4. c4",
     "pgn": "1. d4 d5 2. Bf4 h6 3. e3 Nf6 4. c4",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "4. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqkb1r/ppp1ppp1/5n1p/3p4/2PP1B2/4P3/PP3PPP/RN1QKBNR b KQkq - 0 4",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1677,7 +1219,8 @@ export const londonSystemSub4Lines = [
       "3": "2... h6 — Push the pawn to h6 to support your pawn structure.",
       "4": "3. e3 — Push the pawn to e3 to support your pawn structure.",
       "5": "3... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "6": "4. c4 — Advance the pawn to c4 to contest central space."
+      "6": "4. c4 — Advance the pawn to c4 to contest central space.",
+      "7": "4. c4 claims key space on c4 and restricts Black's counterplay. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   },
   {
@@ -1690,7 +1233,7 @@ export const londonSystemSub4Lines = [
     "category": "Sideline Refutation",
     "eco": "1. d4 d5 2. Bf4 g6 3. e3 Bg7 4. Nf3 Nf6 5. Nbd2",
     "pgn": "1. d4 d5 2. Bf4 g6 3. e3 Bg7 4. Nf3 Nf6 5. Nbd2",
-    "fullAnnotation": "The trademark move of the London System. The f4-square is one of the strongest squares to develop the c1-bishop to: We control the critical e5-square preventing Black's ...e5 pawn breaks, forcing the center to stay closed. Thus, Black will often choose to play on the queenside with ...c5, ...c4, ...b5, but the bishop on f4 makes such plans awkward too, by preventing a ...Rb8 move. This bishop is often why the London System has a reputation for being suffocating to play against. And when we switch gears and start attacking, the bishop will often be a powerful attacker, often by pressuring an f6 knight by moving to e5, or the h4-d8 diagonal. Our normal development plan is e3, Nf3, Nbd2, c3, Bd3, 0-0. Many instances in the commentary I'll mention 'We continue developing normally'. This generally means we play the above mentioned moves in that order. In some positions, we might need to do c3 or Nbd2 before Nf3, I'll mention there why it is so.",
+    "fullAnnotation": "5. Nbd2 develops the knight flexibly to d2 without blocking your bishops or pawn breaks. White keeps a clean, practical edge with harmonious development and clear middlegame plans.",
     "previewFEN": "rnbqk2r/ppp1ppbp/5np1/3p4/3P1B2/4PN2/PPPN1PPP/R2QKB1R b KQkq - 4 5",
     "annotations": {
       "0": "1. d4 — Hello everyone, I am Mitrabha Guha, a Grandmaster from India. Today we will be learning how to play the (in)famous London System as White. If you aren't familiar with it, the London System has a reputation for being an extremely solid line that Black players often dread facing. We will be playing pawn to d4 and bishop to f4 for our first two moves in almost every game, and then we will develop with Nf3, e3, (c3 or c4 as necessary), Be2/Bd3, 0-0. Once we are developed, we have multiple attacking plans that are very strong and hard to defend against, so despite being 'solid', it is far from boring to play. As London System players, we avoid a lot of mainline theory that openings like the Queen's Gambit would require us to learn. This allows us to focus more on learning the common plans associated with the various London pawn structures. It is one of the best openings to learn as a newer player, because it lets us focus on improving our middlegame and endgame skills without needing to spend too much time memorizing opening theory.",
@@ -1701,7 +1244,8 @@ export const londonSystemSub4Lines = [
       "5": "3... Bg7 — Develop the bishop to g7, improving piece coordination.",
       "6": "4. Nf3 — Develop the knight to f3, improving piece coordination.",
       "7": "4... Nf6 — Place the knight on f6 to consolidate the repertoire position.",
-      "8": "5. Nbd2 — Place the knight on d2 to consolidate the repertoire position."
+      "8": "5. Nbd2 — Place the knight on d2 to consolidate the repertoire position.",
+      "9": "5. Nbd2 develops the knight flexibly to d2 without blocking your bishops or pawn breaks. White keeps a clean, practical edge with harmonious development and clear middlegame plans."
     }
   }
 ];

@@ -45,7 +45,7 @@ export const staffordGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. h3 Bxf2+ 7. Kxf2 Nxe4+ 8. Ke1 Qh4+ 9. Ke2 Qf2#",
-    "fullAnnotation": "Checkmate.",
+    "fullAnnotation": "After White's king was forced to f2 (7. Kxf2), 9... Qf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/8/4n3/3P3P/PPP1KqP1/RNBQ1B1R w kq - 4 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -66,7 +66,7 @@ export const staffordGambitSub1Lines = [
       "15": "8... Qh4+ — From here, let's play queen to h4",
       "16": "9. Ke2 — Place the king on e2 to consolidate the repertoire position.",
       "17": "9... Qf2# — From here, let's play queen to f2",
-      "18": "Checkmate."
+      "18": "After White's king was forced to f2 (7. Kxf2), 9... Qf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -115,7 +115,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. c3 Ng4 8. d4 Qh4 9. g3 Qf6 10. f3 h4 11. fxg4 hxg3 12. Rf1 gxh2 13. Rxf6 gxf6",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "13... gxf6 recaptures on f6 to keep the structure healthy, backed by a cramping passed pawn on h2. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1k2r/ppp2p2/2p2p2/2b5/3PP1P1/2P5/PP2B2p/RNBQK3 w Qkq - 0 14",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -143,50 +143,8 @@ export const staffordGambitSub1Lines = [
       "22": "12. Rf1 — Develop the rook to f1, improving piece coordination.",
       "23": "12... gxh2 — Capture on h2 with the g-pawn.",
       "24": "13. Rxf6 — Capture on f6 with the rook.",
-      "25": "13... gxf6 — Capture on f6 with the g-pawn."
-    }
-  },
-  {
-    "id": "stafford-gambit-5-d3-05",
-    "courseId": "stafford-gambit",
-    "subCourseId": "stafford-gambit-5-d3",
-    "side": "black",
-    "name": "Stafford Gambit (5. d3) – 8...Bxe3 9. Qf3 Qg5 Line (5)",
-    "shortName": "8...Bxe3 9. Qf3 Qg5 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
-    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Nc3 Ng4 7. Be3 Nxe3 8. fxe3 Bxe3 9. Qf3 Qg5 10. Rd1 Bg4 11. Qg3 Bf4 12. Qf2 Bxd1 13. Nxd1 Qe5 14. g3 Bh6",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-    "previewFEN": "r3k2r/ppp2ppp/2p4b/4q3/4P3/3P2P1/PPP2Q1P/3NKB1R w Kkq - 1 15",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — First, let's respond to pawn e4 with pawn e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nf6 — Now, let's move the knight from g8 to f6. Copying our opponent... easy peasy.",
-      "4": "3. Nxe5 — Capture on e5 with the knight.",
-      "5": "3... Nc6 — To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-      "6": "4. Nxc6 — Capture on c6 with the knight.",
-      "7": "4... dxc6 — They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-      "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
-      "9": "5... Bc5 — Let's develop our bishop to c5.",
-      "10": "6. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "11": "6... Ng4 — Develop the knight to g4, improving piece coordination.",
-      "12": "7. Be3 — Develop the bishop to e3, improving piece coordination.",
-      "13": "7... Nxe3 — Capture on e3 with the knight.",
-      "14": "8. fxe3 — Capture on e3 with the f-pawn.",
-      "15": "8... Bxe3 — Capture on e3 with the bishop.",
-      "16": "9. Qf3 — Develop the queen to f3, improving piece coordination.",
-      "17": "9... Qg5 — Develop the queen to g5, improving piece coordination.",
-      "18": "10. Rd1 — Develop the rook to d1, improving piece coordination.",
-      "19": "10... Bg4 — Develop the bishop to g4, improving piece coordination.",
-      "20": "11. Qg3 — Develop the queen to g3, improving piece coordination.",
-      "21": "11... Bf4 — Develop the bishop to f4, improving piece coordination.",
-      "22": "12. Qf2 — Develop the queen to f2, improving piece coordination.",
-      "23": "12... Bxd1 — Capture on d1 with the bishop.",
-      "24": "13. Nxd1 — Capture on d1 with the knight.",
-      "25": "13... Qe5 — Develop the queen to e5, improving piece coordination.",
-      "26": "14. g3 — Push the pawn to g3 to support your pawn structure.",
-      "27": "14... Bh6 — Place the bishop on h6 to consolidate the repertoire position."
+      "25": "13... gxf6 — Capture on f6 with the g-pawn.",
+      "26": "13... gxf6 recaptures on f6 to keep the structure healthy, backed by a cramping passed pawn on h2. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -199,7 +157,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be3 Bxe3 7. fxe3 Qd6 8. Qf3 Qb4+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "8... Qb4+ seizes the initiative as White's uncastled king is caught on e1 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent White from castling or untangling.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p2n2/8/1q2P3/3PPQ2/PPP3PP/RN2KB1R w KQkq - 3 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -217,7 +175,8 @@ export const staffordGambitSub1Lines = [
       "12": "7. fxe3 — Capture on e3 with the f-pawn.",
       "13": "7... Qd6 — Develop the queen to d6, improving piece coordination.",
       "14": "8. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "15": "8... Qb4+ — Play queen to b4 with check, seizing the initiative."
+      "15": "8... Qb4+ — Play queen to b4 with check, seizing the initiative.",
+      "16": "8... Qb4+ seizes the initiative as White's uncastled king is caught on e1 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent White from castling or untangling."
     }
   },
   {
@@ -230,7 +189,7 @@ export const staffordGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. O-O Ng4 8. h3 Qd6 9. hxg4 hxg4 10. g3 Qxg3#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "Exploiting White's unguarded king on g1, 10... Qxg3# delivers checkmate with the queen on g3. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2pp1/2p5/2b5/4P1p1/3P2q1/PPP1BP2/RNBQ1RK1 w kq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -252,7 +211,8 @@ export const staffordGambitSub1Lines = [
       "16": "9. hxg4 — Capture on g4 with the h-pawn.",
       "17": "9... hxg4 — Capture on g4 with the h-pawn.",
       "18": "10. g3 — Push the pawn to g3 to support your pawn structure.",
-      "19": "10... Qxg3# — Deliver checkmate on g3!"
+      "19": "10... Qxg3# — Deliver checkmate on g3!",
+      "20": "Exploiting White's unguarded king on g1, 10... Qxg3# delivers checkmate with the queen on g3. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -265,7 +225,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. Bg5 Qd4 8. O-O Ng4 9. Bxg4 hxg4 10. c3 Qe5",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "10... Qe5 puts immediate pressure on White's bishop on g5, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/ppp2pp1/2p5/2b1q1B1/4P1p1/2PP4/PP3PPP/RN1Q1RK1 w kq - 1 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -287,7 +247,8 @@ export const staffordGambitSub1Lines = [
       "16": "9. Bxg4 — Capture on g4 with the bishop.",
       "17": "9... hxg4 — Capture on g4 with the h-pawn.",
       "18": "10. c3 — Push the pawn to c3 to support your pawn structure.",
-      "19": "10... Qe5 — Place the queen on e5 to consolidate the repertoire position."
+      "19": "10... Qe5 — Place the queen on e5 to consolidate the repertoire position.",
+      "20": "10... Qe5 puts immediate pressure on White's bishop on g5, forcing a retreat or concession while maintaining the bishop pair. Follow up with rapid development and central control."
     }
   },
   {
@@ -300,7 +261,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Bg5 Nxe4 7. dxe4 Bxf2+ 8. Ke2 Bg4+ 9. Kxf2 Qxd1",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Qxd1 lands a devastating queen fork against White's bishop on f1 and knight on b1 to emerge up 4 points of material. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r3k2r/ppp2ppp/2p5/6B1/4P1b1/8/PPP2KPP/RN1q1B1R w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -320,7 +281,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. Ke2 — Develop the king to e2, improving piece coordination.",
       "15": "8... Bg4+ — Play bishop to g4 with check, seizing the initiative.",
       "16": "9. Kxf2 — Capture on f2 with the king.",
-      "17": "9... Qxd1 — Capture on d1 with the queen."
+      "17": "9... Qxd1 — Capture on d1 with the queen.",
+      "18": "9... Qxd1 lands a devastating queen fork against White's bishop on f1 and knight on b1 to emerge up 4 points of material. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -333,7 +295,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. h3 Bxf2+ 7. Kxf2 Nxe4+ 8. dxe4 Qxd1 9. Nc3 Qd4+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Qd4+ lands a devastating queen fork against White's king on f2 and knight on c3 to emerge up 4 points of material. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/8/3qP3/2N4P/PPP2KP1/R1B2B1R w kq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -353,7 +315,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. dxe4 — Capture on e4 with the d-pawn.",
       "15": "8... Qxd1 — Capture on d1 with the queen.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... Qd4+ — Play queen to d4 with check, seizing the initiative."
+      "17": "9... Qd4+ — Play queen to d4 with check, seizing the initiative.",
+      "18": "9... Qd4+ lands a devastating queen fork against White's king on f2 and knight on c3 to emerge up 4 points of material. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -366,7 +329,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. g3 Ng4 7. Be3 Bxe3 8. fxe3 Qf6 9. Qe2 Qxb2",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Qxb2 lands a devastating queen fork against White's rook on a1 and knight on b1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/8/4P1n1/3PP1P1/PqP1Q2P/RN2KB1R w KQkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -386,7 +349,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. fxe3 — Capture on e3 with the f-pawn.",
       "15": "8... Qf6 — Develop the queen to f6, improving piece coordination.",
       "16": "9. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "17": "9... Qxb2 — Capture on b2 with the queen."
+      "17": "9... Qxb2 — Capture on b2 with the queen.",
+      "18": "9... Qxb2 lands a devastating queen fork against White's rook on a1 and knight on b1 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -399,7 +363,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Nc3 Ng4 7. Be3 Nxe3 8. fxe3 Bxe3 9. Qe2 Bg5 10. h4 Bxh4+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "10... Bxh4+ eliminates White's pawn on h4, clearing White's active pawn from h4 and simplifying into a favorable structure. Stay active on the open lines after Rxh4.",
     "previewFEN": "r1bqk2r/ppp2ppp/2p5/8/4P2b/2NP4/PPP1Q1P1/R3KB1R w KQkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -421,7 +385,8 @@ export const staffordGambitSub1Lines = [
       "16": "9. Qe2 — Develop the queen to e2, improving piece coordination.",
       "17": "9... Bg5 — Develop the bishop to g5, improving piece coordination.",
       "18": "10. h4 — Push the pawn to h4 to support your pawn structure.",
-      "19": "10... Bxh4+ — Capture on h4 with the bishop with check."
+      "19": "10... Bxh4+ — Capture on h4 with the bishop with check.",
+      "20": "10... Bxh4+ eliminates White's pawn on h4, clearing White's active pawn from h4 and simplifying into a favorable structure. Stay active on the open lines after Rxh4."
     }
   },
   {
@@ -434,7 +399,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. h3 Bxf2+ 7. Kxf2 Nxe4+ 8. Ke1 Qh4+ 9. g3 Qxg3+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Qxg3+ seizes the initiative as White's king lost castling on e1 (7. Kxf2) (more than compensating for the sacrificed pawn). Swing your rooks along the open e-file and prevent White from castling or untangling.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/8/4n3/3P2qP/PPP5/RNBQKB1R w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -454,53 +419,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. Ke1 — Develop the king to e1, improving piece coordination.",
       "15": "8... Qh4+ — From here, let's play queen to h4",
       "16": "9. g3 — Push the pawn to g3 to support your pawn structure.",
-      "17": "9... Qxg3+ — Capture on g3 with the queen with check."
-    }
-  },
-  {
-    "id": "stafford-gambit-5-d3-14",
-    "courseId": "stafford-gambit",
-    "subCourseId": "stafford-gambit-5-d3",
-    "side": "black",
-    "name": "Stafford Gambit (5. d3) – 8...Qd6 9. Bxg4 hxg4 Line (14)",
-    "shortName": "8...Qd6 9. Bxg4 hxg4 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
-    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. O-O Ng4 8. h3 Qd6 9. Bxg4 hxg4 10. e5 Qg6 11. d4 gxh3 12. g3 h2+ 13. Kh1 Qe4+ 14. f3 Qxd4 15. Qxd4 Bxd4",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-    "previewFEN": "r1b1k2r/ppp2pp1/2p5/4P3/3b4/5PP1/PPP4p/RNB2R1K w kq - 0 16",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — First, let's respond to pawn e4 with pawn e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nf6 — Now, let's move the knight from g8 to f6. Copying our opponent... easy peasy.",
-      "4": "3. Nxe5 — Capture on e5 with the knight.",
-      "5": "3... Nc6 — To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-      "6": "4. Nxc6 — Capture on c6 with the knight.",
-      "7": "4... dxc6 — They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-      "8": "5. d3 — Push the pawn to d3 to support your pawn structure.",
-      "9": "5... Bc5 — Let's develop our bishop to c5.",
-      "10": "6. Be2 — Develop the bishop to e2, improving piece coordination.",
-      "11": "6... h5 — White is playing the main line with 6.Be2. Push pawn to h5 first so you can plant your knight on g4 on the next move.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Ng4 — White castled their king directly into your attack. Continue your plan with knight to g4, hoping White captures and opens your h-file rook.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
-      "16": "9. Bxg4 — Capture on g4 with the bishop.",
-      "17": "9... hxg4 — Capture on g4 with the h-pawn.",
-      "18": "10. e5 — Advance the pawn to e5 to contest central space.",
-      "19": "10... Qg6 — After 9.Bxg4 hxg4 10.e5, do not take the e5-pawn or your queen gets pinned. Slide your queen to g6 instead, threatening gxh3 since White’s g2-pawn is pinned.",
-      "20": "11. d4 — Advance the pawn to d4 to contest central space.",
-      "21": "11... gxh3 — Capture on h3 with the g-pawn.",
-      "22": "12. g3 — Push the pawn to g3 to support your pawn structure.",
-      "23": "12... h2+ — Play pawn to h2 with check, seizing the initiative.",
-      "24": "13. Kh1 — Develop the king to h1, improving piece coordination.",
-      "25": "13... Qe4+ — Play queen to e4 with check, seizing the initiative.",
-      "26": "14. f3 — Push the pawn to f3 to support your pawn structure.",
-      "27": "14... Qxd4 — After 11.d4 gxh3 12.g3 h2+ 13.Kh1 Qe4+ 14.f3, both your queen and bishop are attacked by pawns. Solve both problems in one move with queen takes d4, recapturing with Bxd4.",
-      "28": "15. Qxd4 — Capture on d4 with the queen.",
-      "29": "15... Bxd4 — Capture on d4 with the bishop.",
-      "30": "When White knows 6.Be2, launch 6...h5 and 7...Ng4, sacrificing the knight with 8...Qd6 to rip open the h-file."
+      "17": "9... Qxg3+ — Capture on g3 with the queen with check.",
+      "18": "9... Qxg3+ seizes the initiative as White's king lost castling on e1 (7. Kxf2) (more than compensating for the sacrificed pawn). Swing your rooks along the open e-file and prevent White from castling or untangling."
     }
   },
   {
@@ -513,7 +433,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. Bg5 Qd4 8. O-O Ng4 9. c3 Qe5",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Qe5 puts immediate pressure on White's bishop on g5, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/ppp2pp1/2p5/2b1q1Bp/4P1n1/2PP4/PP2BPPP/RN1Q1RK1 w kq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -533,7 +453,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. O-O — Castle kingside to secure king safety and connect the rooks.",
       "15": "8... Ng4 — Develop the knight to g4, improving piece coordination.",
       "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
-      "17": "9... Qe5 — Place the queen on e5 to consolidate the repertoire position."
+      "17": "9... Qe5 — Place the queen on e5 to consolidate the repertoire position.",
+      "18": "9... Qe5 puts immediate pressure on White's bishop on g5, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -546,7 +467,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Bg5 Nxe4 7. Be3 Bxe3 8. fxe3 Qh4+ 9. g3 Nxg3 10. hxg3 Qxh1",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "10... Qxh1 won White's rook on h1, leaving Black up the exchange. Consolidate around h1 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/8/8/3PP1P1/PPP5/RN1QKB1q w Qkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -568,7 +489,8 @@ export const staffordGambitSub1Lines = [
       "16": "9. g3 — Push the pawn to g3 to support your pawn structure.",
       "17": "9... Nxg3 — Capture on g3 with the knight.",
       "18": "10. hxg3 — Capture on g3 with the h-pawn.",
-      "19": "10... Qxh1 — Capture on h1 with the queen."
+      "19": "10... Qxh1 — Capture on h1 with the queen.",
+      "20": "10... Qxh1 won White's rook on h1, leaving Black up the exchange. Consolidate around h1 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -581,7 +503,7 @@ export const staffordGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. h3 Bxf2+ 7. Kxf2 Nxe4+ 8. Kg1 Qd4+ 9. Kh2 Qe5+ 10. g3 Qxg3#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "After White's king was forced to f2 (7. Kxf2), 10... Qxg3# delivers checkmate with the queen on g3. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/8/4n3/3P2qP/PPP4K/RNBQ1B1R w kq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -603,7 +525,8 @@ export const staffordGambitSub1Lines = [
       "16": "9. Kh2 — Develop the king to h2, improving piece coordination.",
       "17": "9... Qe5+ — Play queen to e5 with check, seizing the initiative.",
       "18": "10. g3 — Push the pawn to g3 to support your pawn structure.",
-      "19": "10... Qxg3# — Deliver checkmate on g3!"
+      "19": "10... Qxg3# — Deliver checkmate on g3!",
+      "20": "After White's king was forced to f2 (7. Kxf2), 10... Qxg3# delivers checkmate with the queen on g3. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -616,7 +539,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. O-O Ng4 8. h3 Qd6 9. g3 Qxg3+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Qxg3+ puts immediate pressure on White's king on g1, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/ppp2pp1/2p5/2b4p/4P1n1/3P2qP/PPP1BP2/RNBQ1RK1 w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -636,7 +559,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. g3 — Push the pawn to g3 to support your pawn structure.",
-      "17": "9... Qxg3+ — Capture on g3 with the queen with check."
+      "17": "9... Qxg3+ — Capture on g3 with the queen with check.",
+      "18": "9... Qxg3+ puts immediate pressure on White's king on g1, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -649,7 +573,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Nc3 Ng4 7. f3 Nf2 8. Qe2 Nxh1",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "7... Nf2 forked White's queen on d1 and rook on h1, leaving Black up a clean rook after 8... Nxh1. Consolidate around h1 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1bqk2r/ppp2ppp/2p5/2b5/4P3/2NP1P2/PPP1Q1PP/R1B1KB1n w Qkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -667,7 +591,8 @@ export const staffordGambitSub1Lines = [
       "12": "7. f3 — Push the pawn to f3 to support your pawn structure.",
       "13": "7... Nf2 — Develop the knight to f2, improving piece coordination.",
       "14": "8. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "15": "8... Nxh1 — Capture on h1 with the knight."
+      "15": "8... Nxh1 — Capture on h1 with the knight.",
+      "16": "7... Nf2 forked White's queen on d1 and rook on h1, leaving Black up a clean rook after 8... Nxh1. Consolidate around h1 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -680,7 +605,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Nc3 Ng4 7. Qf3 Nxf2 8. Rg1 Nxd3+ 9. Bxd3 Bxg1",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Bxg1 won White's rook on g1, leaving Black up the exchange. Consolidate around g1 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1bqk2r/ppp2ppp/2p5/8/4P3/2NB1Q2/PPP3PP/R1B1K1b1 w Qkq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -700,7 +625,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. Rg1 — Develop the rook to g1, improving piece coordination.",
       "15": "8... Nxd3+ — Capture on d3 with the knight with check.",
       "16": "9. Bxd3 — Capture on d3 with the bishop.",
-      "17": "9... Bxg1 — Capture on g1 with the bishop."
+      "17": "9... Bxg1 — Capture on g1 with the bishop.",
+      "18": "9... Bxg1 won White's rook on g1, leaving Black up the exchange. Consolidate around g1 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -713,7 +639,7 @@ export const staffordGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. O-O Ng4 8. h3 Qd6 9. Nc3 Qh2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "Exploiting White's unguarded king on g1, 9... Qh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2pp1/2p5/2b4p/4P1n1/2NP3P/PPP1BPPq/R1BQ1RK1 w kq - 3 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -733,7 +659,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... Qh2# — Deliver checkmate on h2!"
+      "17": "9... Qh2# — Deliver checkmate on h2!",
+      "18": "Exploiting White's unguarded king on g1, 9... Qh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -746,7 +673,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Nc3 Ng4 7. Be3 Nxe3 8. fxe3 Bxe3 9. Be2 Bh3",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Bh3 places the bishop on an active diagonal from h3, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r2qk2r/ppp2ppp/2p5/8/4P3/2NPb2b/PPP1B1PP/R2QK2R w KQkq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -766,7 +693,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. fxe3 — Capture on e3 with the f-pawn.",
       "15": "8... Bxe3 — Capture on e3 with the bishop.",
       "16": "9. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "17": "9... Bh3 — Place the bishop on h3 to consolidate the repertoire position."
+      "17": "9... Bh3 — Place the bishop on h3 to consolidate the repertoire position.",
+      "18": "9... Bh3 places the bishop on an active diagonal from h3, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -779,7 +707,7 @@ export const staffordGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. O-O Ng4 8. h3 Qd6 9. c3 Qh2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "Exploiting White's unguarded king on g1, 9... Qh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2pp1/2p5/2b4p/4P1n1/2PP3P/PP2BPPq/RNBQ1RK1 w kq - 1 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -799,7 +727,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Qd6 — Play queen to d6, ignoring the attack on your knight. If White takes on g4, you open your rook and threaten checkmate down the h-file.",
       "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
-      "17": "9... Qh2# — Deliver checkmate on h2!"
+      "17": "9... Qh2# — Deliver checkmate on h2!",
+      "18": "Exploiting White's unguarded king on g1, 9... Qh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -812,7 +741,7 @@ export const staffordGambitSub1Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Bg5 Nxe4 7. Be3 Bxe3 8. fxe3 Qh4+ 9. Ke2 Qf2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "After White's king was forced to e2 (9. Ke2), 9... Qf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/8/4n3/3PP3/PPP1KqPP/RN1Q1B1R w kq - 3 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -832,7 +761,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. fxe3 — Capture on e3 with the f-pawn.",
       "15": "8... Qh4+ — Play queen to h4 with check, seizing the initiative.",
       "16": "9. Ke2 — Place the king on e2 to consolidate the repertoire position.",
-      "17": "9... Qf2# — Deliver checkmate on f2!"
+      "17": "9... Qf2# — Deliver checkmate on f2!",
+      "18": "After White's king was forced to e2 (9. Ke2), 9... Qf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -845,7 +775,7 @@ export const staffordGambitSub1Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Nc3 Ng4 7. Be3 Nxe3 8. fxe3 Bxe3 9. Qf3 Qg5",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Qg5 centralizes the queen on g5, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/6q1/4P3/2NPbQ2/PPP3PP/R3KB1R w KQkq - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -865,7 +795,8 @@ export const staffordGambitSub1Lines = [
       "14": "8. fxe3 — Capture on e3 with the f-pawn.",
       "15": "8... Bxe3 — Capture on e3 with the bishop.",
       "16": "9. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "17": "9... Qg5 — Place the queen on g5 to consolidate the repertoire position."
+      "17": "9... Qg5 — Place the queen on g5 to consolidate the repertoire position.",
+      "18": "9... Qg5 centralizes the queen on g5, backed by the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   }
 ];
@@ -910,42 +841,6 @@ export const staffordGambitSub2Lines = [
     }
   },
   {
-    "id": "stafford-gambit-5-nc3-02",
-    "courseId": "stafford-gambit",
-    "subCourseId": "stafford-gambit-5-nc3",
-    "side": "black",
-    "name": "Stafford Gambit (5. Nc3) – Knight Hook",
-    "shortName": "Knight Hook",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
-    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Bxf7+ Kf8 10. Qf3 Nxh3+",
-    "fullAnnotation": "Mate in 6.",
-    "previewFEN": "r1b2k1r/ppp2Bpp/2p5/2b5/4P2q/2N2Q1n/PPPP2P1/R1B2RK1 w - - 0 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — First, let's respond to pawn e4 with pawn e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nf6 — Now, let's move the knight from g8 to f6. Copying our opponent... easy peasy.",
-      "4": "3. Nxe5 — Capture on e5 with the knight.",
-      "5": "3... Nc6 — To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-      "6": "4. Nxc6 — Capture on c6 with the knight.",
-      "7": "4... dxc6 — They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bc5 — Let's naturally develop our bishop to c5, attacking the f2 pawn.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Ng4 — White is developing naturally and trying to castle - let's punish them with the same idea: knight to g4.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Qh4 — Castling added a defender to the f2 square. Let's add an attacker with queen h4. This also threatens checkmate on h2! White is in trouble.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Nxf2 — Let's take the f2 pawn with the knight, hitting the queen and threatening discovered check.",
-      "16": "9. Bxf7+ — Capture on f7 with the bishop with check.",
-      "17": "9... Kf8 — White is trying to be sneaky and sacrifice their bishop. If we take, we open our king up to Queen f3 check, losing us all our advantage. Instead, let's slide our king to safety to the f8 square.",
-      "18": "10. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "19": "10... Nxh3+ — Now let's play knight captures the pawn on h3",
-      "20": "Mate in 6."
-    }
-  },
-  {
     "id": "stafford-gambit-5-nc3-03",
     "courseId": "stafford-gambit",
     "subCourseId": "stafford-gambit-5-nc3",
@@ -955,7 +850,7 @@ export const staffordGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Rxf2 Bxf2+ 10. Kh1 Bxh3 11. Bxf7+ Kxf7 12. Qf3+ Bf5+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Bxf2+ won White's rook on f2, leaving Black up a clean rook. Consolidate around f5 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r6r/ppp2kpp/2p5/5b2/4P2q/2N2Q2/PPPP1bP1/R1B4K w - - 2 13",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -981,7 +876,8 @@ export const staffordGambitSub2Lines = [
       "20": "11. Bxf7+ — Capture on f7 with the bishop with check.",
       "21": "11... Kxf7 — Capture on f7 with the king.",
       "22": "12. Qf3+ — Play queen to f3 with check, seizing the initiative.",
-      "23": "12... Bf5+ — Play bishop to f5 with check, seizing the initiative."
+      "23": "12... Bf5+ — Play bishop to f5 with check, seizing the initiative.",
+      "24": "9... Bxf2+ won White's rook on f2, leaving Black up a clean rook. Consolidate around f5 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -994,7 +890,7 @@ export const staffordGambitSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. Bxf7+ Ke7 9. h3 Bxf2+ 10. Kh1 Qg3 11. hxg4 Qh4#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "After White's king was forced to h1 (10. Kh1), 11... Qh4# delivers checkmate with the queen on h4. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b4r/ppp1kBpp/2p5/8/4P1Pq/2N5/PPPP1bP1/R1BQ1R1K w - - 1 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1018,7 +914,8 @@ export const staffordGambitSub2Lines = [
       "18": "10. Kh1 — Develop the king to h1, improving piece coordination.",
       "19": "10... Qg3 — Develop the queen to g3, improving piece coordination.",
       "20": "11. hxg4 — Capture on g4 with the h-pawn.",
-      "21": "11... Qh4# — Deliver checkmate on h4!"
+      "21": "11... Qh4# — Deliver checkmate on h4!",
+      "22": "After White's king was forced to h1 (10. Kh1), 11... Qh4# delivers checkmate with the queen on h4. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -1031,7 +928,7 @@ export const staffordGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. d4 Bxd4 7. Ne2 Bxf2+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "7... Bxf2+ eliminates White's pawn on f2, clearing White's active pawn from f2 and simplifying into a favorable structure. Stay active on the d-file after Kxf2.",
     "previewFEN": "r1bqk2r/ppp2ppp/2p2n2/8/4P3/8/PPP1NbPP/R1BQKB1R w KQkq - 0 8",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1047,7 +944,8 @@ export const staffordGambitSub2Lines = [
       "10": "6. d4 — Advance the pawn to d4 to contest central space.",
       "11": "6... Bxd4 — Capture on d4 with the bishop.",
       "12": "7. Ne2 — Place the knight on e2 to consolidate the repertoire position.",
-      "13": "7... Bxf2+ — Capture on f2 with the bishop with check."
+      "13": "7... Bxf2+ — Capture on f2 with the bishop with check.",
+      "14": "7... Bxf2+ eliminates White's pawn on f2, clearing White's active pawn from f2 and simplifying into a favorable structure. Stay active on the d-file after Kxf2."
     }
   },
   {
@@ -1060,7 +958,7 @@ export const staffordGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bd3 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Qf3 Nxh3+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Nxh3+ puts immediate pressure on White's king on g1, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/2b5/4P2q/2NB1Q1n/PPPP2P1/R1B2RK1 w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1080,7 +978,8 @@ export const staffordGambitSub2Lines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Nxf2 — Capture on f2 with the knight.",
       "16": "9. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "17": "9... Nxh3+ — Capture on h3 with the knight with check."
+      "17": "9... Nxh3+ — Capture on h3 with the knight with check.",
+      "18": "9... Nxh3+ puts immediate pressure on White's king on g1, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1093,7 +992,7 @@ export const staffordGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Rxf2 Bxf2+ 10. Kf1 Be6 11. Bxe6 fxe6",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Bxf2+ won White's rook on f2, leaving Black up the exchange. With White's king stranded without castling on f1, activate your rooks on the f-file and simplify into a won endgame.",
     "previewFEN": "r3k2r/ppp3pp/2p1p3/8/4P2q/2N4P/PPPP1bP1/R1BQ1K2 w kq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1117,7 +1016,8 @@ export const staffordGambitSub2Lines = [
       "18": "10. Kf1 — Develop the king to f1, improving piece coordination.",
       "19": "10... Be6 — Develop the bishop to e6, improving piece coordination.",
       "20": "11. Bxe6 — Capture on e6 with the bishop.",
-      "21": "11... fxe6 — Capture on e6 with the f-pawn."
+      "21": "11... fxe6 — Capture on e6 with the f-pawn.",
+      "22": "9... Bxf2+ won White's rook on f2, leaving Black up the exchange. With White's king stranded without castling on f1, activate your rooks on the f-file and simplify into a won endgame."
     }
   },
   {
@@ -1130,7 +1030,7 @@ export const staffordGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. d4 Nxd1 10. Bxf7+ Ke7",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Nxd1 won White's queen on d1, leaving Black up a full queen. Consolidate around e7 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b4r/ppp1kBpp/2p5/2b5/3PP2q/2N4P/PPP3P1/R1Bn1RK1 w - - 1 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1152,7 +1052,8 @@ export const staffordGambitSub2Lines = [
       "16": "9. d4 — Advance the pawn to d4 to contest central space.",
       "17": "9... Nxd1 — Capture on d1 with the knight.",
       "18": "10. Bxf7+ — Capture on f7 with the bishop with check.",
-      "19": "10... Ke7 — Place the king on e7 to consolidate the repertoire position."
+      "19": "10... Ke7 — Place the king on e7 to consolidate the repertoire position.",
+      "20": "9... Nxd1 won White's queen on d1, leaving Black up a full queen. Consolidate around e7 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1165,7 +1066,7 @@ export const staffordGambitSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. g3 Qxh2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/2b5/2B1P1n1/2N3P1/PPPP1P1q/R1BQ1RK1 w kq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1183,7 +1084,8 @@ export const staffordGambitSub2Lines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Qh4 — Castling added a defender to the f2 square. Let's add an attacker with queen h4. This also threatens checkmate on h2! White is in trouble.",
       "14": "8. g3 — Push the pawn to g3 to support your pawn structure.",
-      "15": "8... Qxh2# — Deliver checkmate on h2!"
+      "15": "8... Qxh2# — Deliver checkmate on h2!",
+      "16": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -1196,7 +1098,7 @@ export const staffordGambitSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. Qf3 Qxh2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/2b5/2B1P1n1/2N2Q2/PPPP1PPq/R1B2RK1 w kq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1214,44 +1116,8 @@ export const staffordGambitSub2Lines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Qh4 — Castling added a defender to the f2 square. Let's add an attacker with queen h4. This also threatens checkmate on h2! White is in trouble.",
       "14": "8. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "15": "8... Qxh2# — Deliver checkmate on h2!"
-    }
-  },
-  {
-    "id": "stafford-gambit-5-nc3-11",
-    "courseId": "stafford-gambit",
-    "subCourseId": "stafford-gambit-5-nc3",
-    "side": "black",
-    "name": "Stafford Gambit (5. Nc3) – 9...Bxf2+ 10. Rxf2 Qxf2+ Line (11)",
-    "shortName": "9...Bxf2+ 10. Rxf2 Qxf2+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
-    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. Bxf7+ Ke7 9. h3 Bxf2+ 10. Rxf2 Qxf2+ 11. Kh1 Qh4",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-    "previewFEN": "r1b4r/ppp1kBpp/2p5/8/4P1nq/2N4P/PPPP2P1/R1BQ3K w - - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — First, let's respond to pawn e4 with pawn e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nf6 — Now, let's move the knight from g8 to f6. Copying our opponent... easy peasy.",
-      "4": "3. Nxe5 — Capture on e5 with the knight.",
-      "5": "3... Nc6 — To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-      "6": "4. Nxc6 — Capture on c6 with the knight.",
-      "7": "4... dxc6 — They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bc5 — Let's naturally develop our bishop to c5, attacking the f2 pawn.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Ng4 — White is developing naturally and trying to castle - let's punish them with the same idea: knight to g4.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Qh4 — Castling added a defender to the f2 square. Let's add an attacker with queen h4. This also threatens checkmate on h2! White is in trouble.",
-      "14": "8. Bxf7+ — Capture on f7 with the bishop with check.",
-      "15": "8... Ke7 — Develop the king to e7, improving piece coordination.",
-      "16": "9. h3 — Push the pawn to h3 to support your pawn structure.",
-      "17": "9... Bxf2+ — Capture on f2 with the bishop with check.",
-      "18": "10. Rxf2 — Capture on f2 with the rook.",
-      "19": "10... Qxf2+ — Capture on f2 with the queen with check.",
-      "20": "11. Kh1 — Place the king on h1 to consolidate the repertoire position.",
-      "21": "11... Qh4 — Place the queen on h4 to consolidate the repertoire position."
+      "15": "8... Qxh2# — Deliver checkmate on h2!",
+      "16": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -1264,7 +1130,7 @@ export const staffordGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Qe2 Nxh3+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Nxh3+ puts immediate pressure on White's king on g1, forcing a retreat or concession. Follow up with rapid development and central control.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/2b5/2B1P2q/2N4n/PPPPQ1P1/R1B2RK1 w kq - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1284,7 +1150,8 @@ export const staffordGambitSub2Lines = [
       "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
       "15": "8... Nxf2 — Let's take the f2 pawn with the knight, hitting the queen and threatening discovered check.",
       "16": "9. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "17": "9... Nxh3+ — Capture on h3 with the knight with check."
+      "17": "9... Nxh3+ — Capture on h3 with the knight with check.",
+      "18": "9... Nxh3+ puts immediate pressure on White's king on g1, forcing a retreat or concession. Follow up with rapid development and central control."
     }
   },
   {
@@ -1297,7 +1164,7 @@ export const staffordGambitSub2Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Rxf2 Bxf2+ 10. Kh1 Bxh3 11. Qf3 Bg4+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "9... Bxf2+ won White's rook on f2, leaving Black up the exchange. Consolidate around g4 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r3k2r/ppp2ppp/2p5/8/2B1P1bq/2N2Q2/PPPP1bP1/R1B4K w kq - 2 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1321,7 +1188,8 @@ export const staffordGambitSub2Lines = [
       "18": "10. Kh1 — Develop the king to h1, improving piece coordination.",
       "19": "10... Bxh3 — Capture on h3 with the bishop.",
       "20": "11. Qf3 — Place the queen on f3 to consolidate the repertoire position.",
-      "21": "11... Bg4+ — Play bishop to g4 with check, seizing the initiative."
+      "21": "11... Bg4+ — Play bishop to g4 with check, seizing the initiative.",
+      "22": "9... Bxf2+ won White's rook on f2, leaving Black up the exchange. Consolidate around g4 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1334,7 +1202,7 @@ export const staffordGambitSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. d4 Qxh2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/2b5/2BPP1n1/2N5/PPP2PPq/R1BQ1RK1 w kq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1352,44 +1220,8 @@ export const staffordGambitSub2Lines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Qh4 — Castling added a defender to the f2 square. Let's add an attacker with queen h4. This also threatens checkmate on h2! White is in trouble.",
       "14": "8. d4 — Advance the pawn to d4 to contest central space.",
-      "15": "8... Qxh2# — Deliver checkmate on h2!"
-    }
-  },
-  {
-    "id": "stafford-gambit-5-nc3-15",
-    "courseId": "stafford-gambit",
-    "subCourseId": "stafford-gambit-5-nc3",
-    "side": "black",
-    "name": "Stafford Gambit (5. Nc3) – 9...Kf8 10. Rxf2 Qxf2+ Line (15)",
-    "shortName": "9...Kf8 10. Rxf2 Qxf2+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
-    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Bxf7+ Kf8 10. Rxf2 Qxf2+ 11. Kh1 Bg4",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-    "previewFEN": "r4k1r/ppp2Bpp/2p5/2b5/4P1b1/2N4P/PPPP1qP1/R1BQ3K w - - 2 12",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — First, let's respond to pawn e4 with pawn e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nf6 — Now, let's move the knight from g8 to f6. Copying our opponent... easy peasy.",
-      "4": "3. Nxe5 — Capture on e5 with the knight.",
-      "5": "3... Nc6 — To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-      "6": "4. Nxc6 — Capture on c6 with the knight.",
-      "7": "4... dxc6 — They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
-      "8": "5. Nc3 — Develop the knight to c3, improving piece coordination.",
-      "9": "5... Bc5 — Let's naturally develop our bishop to c5, attacking the f2 pawn.",
-      "10": "6. Bc4 — Develop the bishop to c4, improving piece coordination.",
-      "11": "6... Ng4 — White is developing naturally and trying to castle - let's punish them with the same idea: knight to g4.",
-      "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "13": "7... Qh4 — Castling added a defender to the f2 square. Let's add an attacker with queen h4. This also threatens checkmate on h2! White is in trouble.",
-      "14": "8. h3 — Push the pawn to h3 to support your pawn structure.",
-      "15": "8... Nxf2 — Let's take the f2 pawn with the knight, hitting the queen and threatening discovered check.",
-      "16": "9. Bxf7+ — Capture on f7 with the bishop with check.",
-      "17": "9... Kf8 — White is trying to be sneaky and sacrifice their bishop. If we take, we open our king up to Queen f3 check, losing us all our advantage. Instead, let's slide our king to safety to the f8 square.",
-      "18": "10. Rxf2 — Capture on f2 with the rook.",
-      "19": "10... Qxf2+ — Capture on f2 with the queen with check.",
-      "20": "11. Kh1 — Place the king on h1 to consolidate the repertoire position.",
-      "21": "11... Bg4 — Place the bishop on g4 to consolidate the repertoire position."
+      "15": "8... Qxh2# — Deliver checkmate on h2!",
+      "16": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -1402,7 +1234,7 @@ export const staffordGambitSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. h3 Nxf2 9. Rxf2 Bxf2+ 10. Kh1 Bxh3 11. gxh3 Qxh3#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "After White's king was forced to h1 (10. Kh1), 11... Qxh3# delivers checkmate with the queen on h3. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r3k2r/ppp2ppp/2p5/8/2B1P3/2N4q/PPPP1b2/R1BQ3K w kq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1426,7 +1258,8 @@ export const staffordGambitSub2Lines = [
       "18": "10. Kh1 — Develop the king to h1, improving piece coordination.",
       "19": "10... Bxh3 — Capture on h3 with the bishop.",
       "20": "11. gxh3 — Capture on h3 with the g-pawn.",
-      "21": "11... Qxh3# — Deliver checkmate on h3!"
+      "21": "11... Qxh3# — Deliver checkmate on h3!",
+      "22": "After White's king was forced to h1 (10. Kh1), 11... Qxh3# delivers checkmate with the queen on h3. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -1439,7 +1272,7 @@ export const staffordGambitSub2Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 Ng4 7. O-O Qh4 8. Qe2 Qxh2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/2b5/2B1P1n1/2N5/PPPPQPPq/R1B2RK1 w kq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1457,7 +1290,8 @@ export const staffordGambitSub2Lines = [
       "12": "7. O-O — Castle kingside to secure king safety and connect the rooks.",
       "13": "7... Qh4 — Castling added a defender to the f2 square. Let's add an attacker with queen h4. This also threatens checkmate on h2! White is in trouble.",
       "14": "8. Qe2 — Place the queen on e2 to consolidate the repertoire position.",
-      "15": "8... Qxh2# — Deliver checkmate on h2!"
+      "15": "8... Qxh2# — Deliver checkmate on h2!",
+      "16": "Exploiting White's unguarded king on g1, 8... Qxh2# delivers checkmate with the queen on h2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   },
   {
@@ -1545,7 +1379,7 @@ export const staffordGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. d3 Bc5 7. dxe4 Bxf2+ 8. Ke2 Bg4+ 9. Kxf2 Qxd1 10. Nc3 Qxc2+ 11. Be2 Bxe2",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "10... Qxc2+ forked White's king on f2 and knight on c3, leaving Black up 4 points of material after 11... Bxe2. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "r3k2r/ppp2ppp/2p5/4P3/4P3/2N5/PPq1bKPP/R1B4R w kq - 0 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1569,7 +1403,8 @@ export const staffordGambitSub3Lines = [
       "18": "10. Nc3 — Develop the knight to c3, improving piece coordination.",
       "19": "10... Qxc2+ — Capture on c2 with the queen with check.",
       "20": "11. Be2 — Place the bishop on e2 to consolidate the repertoire position.",
-      "21": "11... Bxe2 — Capture on e2 with the bishop."
+      "21": "11... Bxe2 — Capture on e2 with the bishop.",
+      "22": "10... Qxc2+ forked White's king on f2 and knight on c3, leaving Black up 4 points of material after 11... Bxe2. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -1582,7 +1417,7 @@ export const staffordGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. d3 Bc5 7. Be3 Bxe3 8. fxe3 Qh4+ 9. g3 Nxg3 10. hxg3 Qxh1",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "10... Qxh1 won White's rook on h1, leaving Black up the exchange. Consolidate around h1 and trade pieces to convert the extra material smoothly.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/4P3/8/3PP1P1/PPP5/RN1QKB1q w Qkq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1604,7 +1439,8 @@ export const staffordGambitSub3Lines = [
       "16": "9. g3 — Push the pawn to g3 to support your pawn structure.",
       "17": "9... Nxg3 — Capture on g3 with the knight.",
       "18": "10. hxg3 — Capture on g3 with the h-pawn.",
-      "19": "10... Qxh1 — Capture on h1 with the queen."
+      "19": "10... Qxh1 — Capture on h1 with the queen.",
+      "20": "10... Qxh1 won White's rook on h1, leaving Black up the exchange. Consolidate around h1 and trade pieces to convert the extra material smoothly."
     }
   },
   {
@@ -1617,7 +1453,7 @@ export const staffordGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. d3 Bc5 7. dxe4 Bxf2+ 8. Kxf2 Qxd1 9. Be3 Rf8",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "8... Qxd1 forked White's bishop on f1 and bishop on c1, leaving Black up 3 points of material after 9... Rf8. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "r1b1kr2/ppp2ppp/2p5/4P3/4P3/4B3/PPP2KPP/RN1q1B1R w q - 2 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1637,7 +1473,8 @@ export const staffordGambitSub3Lines = [
       "14": "8. Kxf2 — Capture on f2 with the king.",
       "15": "8... Qxd1 — With the king out of the way, let's take the queen with queen d1.",
       "16": "9. Be3 — Place the bishop on e3 to consolidate the repertoire position.",
-      "17": "9... Rf8 — Place the rook on f8 to consolidate the repertoire position."
+      "17": "9... Rf8 — Place the rook on f8 to consolidate the repertoire position.",
+      "18": "8... Qxd1 forked White's bishop on f1 and bishop on c1, leaving Black up 3 points of material after 9... Rf8. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -1650,7 +1487,7 @@ export const staffordGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. f3 Qh4+",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "6... Qh4+ seizes the initiative as White's uncastled king is caught on e1 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent White from castling or untangling.",
     "previewFEN": "r1b1kb1r/ppp2ppp/2p5/4P3/4n2q/5P2/PPPP2PP/RNBQKB1R w KQkq - 1 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1664,7 +1501,8 @@ export const staffordGambitSub3Lines = [
       "8": "5. e5 — Advance the pawn to e5 to contest central space.",
       "9": "5... Ne4 — White is attacking our knight, not even giving us a chance to develop our bishop. It's best here to put our knight in the center to e4, threatening bishop to c5.",
       "10": "6. f3 — Push the pawn to f3 to support your pawn structure.",
-      "11": "6... Qh4+ — Play queen to h4 with check, seizing the initiative."
+      "11": "6... Qh4+ — Play queen to h4 with check, seizing the initiative.",
+      "12": "6... Qh4+ seizes the initiative as White's uncastled king is caught on e1 (more than compensating for the sacrificed pawn). Swing your rooks down the central lines and prevent White from castling or untangling."
     }
   },
   {
@@ -1677,7 +1515,7 @@ export const staffordGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. d3 Bc5 7. dxe4 Bxf2+ 8. Ke2 Bg4+ 9. Kxf2 Qxd1 10. Be3 Qxc2+ 11. Nd2 O-O-O",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "10... Qxc2+ forked White's king on f2 and knight on b1, leaving Black up 4 points of material after 11... O-O-O. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame.",
     "previewFEN": "2kr3r/ppp2ppp/2p5/4P3/4P1b1/4B3/PPqN1KPP/R4B1R w - - 2 12",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1701,7 +1539,8 @@ export const staffordGambitSub3Lines = [
       "18": "10. Be3 — Develop the bishop to e3, improving piece coordination.",
       "19": "10... Qxc2+ — Capture on c2 with the queen with check.",
       "20": "11. Nd2 — Place the knight on d2 to consolidate the repertoire position.",
-      "21": "11... O-O-O — Castle queenside to activate the rook along the central file."
+      "21": "11... O-O-O — Castle queenside to activate the rook along the central file.",
+      "22": "10... Qxc2+ forked White's king on f2 and knight on b1, leaving Black up 4 points of material after 11... O-O-O. With White's king stranded without castling on f2, activate your rooks on the d-file and simplify into a won endgame."
     }
   },
   {
@@ -1714,7 +1553,7 @@ export const staffordGambitSub3Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. d3 Bc5 7. dxe4 Bxf2+ 8. Ke2 Bg4+ 9. Kxf2 Qxd1 10. h3 Qxc1",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "10... Qxc1 lands a devastating queen fork against White's bishop on f1 and knight on b1 to emerge up 6 points of material. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r3k2r/ppp2ppp/2p5/4P3/4P1b1/7P/PPP2KP1/RNq2B1R w kq - 0 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1736,7 +1575,8 @@ export const staffordGambitSub3Lines = [
       "16": "9. Kxf2 — Capture on f2 with the king.",
       "17": "9... Qxd1 — With the king out of the way, let's take the queen with queen d1.",
       "18": "10. h3 — Push the pawn to h3 to support your pawn structure.",
-      "19": "10... Qxc1 — Capture on c1 with the queen."
+      "19": "10... Qxc1 — Capture on c1 with the queen.",
+      "20": "10... Qxc1 lands a devastating queen fork against White's bishop on f1 and knight on b1 to emerge up 6 points of material. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1749,7 +1589,7 @@ export const staffordGambitSub3Lines = [
     "category": "Mating Attack",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. d3 Bc5 7. Be3 Bxe3 8. fxe3 Qh4+ 9. Ke2 Qf2#",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "After White's king was forced to e2 (9. Ke2), 9... Qf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit.",
     "previewFEN": "r1b1k2r/ppp2ppp/2p5/4P3/4n3/3PP3/PPP1KqPP/RN1Q1B1R w kq - 3 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1769,47 +1609,13 @@ export const staffordGambitSub3Lines = [
       "14": "8. fxe3 — Capture on e3 with the f-pawn.",
       "15": "8... Qh4+ — Play queen to h4 with check, seizing the initiative.",
       "16": "9. Ke2 — Place the king on e2 to consolidate the repertoire position.",
-      "17": "9... Qf2# — Deliver checkmate on f2!"
+      "17": "9... Qf2# — Deliver checkmate on f2!",
+      "18": "After White's king was forced to e2 (9. Ke2), 9... Qf2# delivers checkmate with the queen on f2. Always look for forcing king-hunt finishes whenever White neglects king safety in the Stafford Gambit."
     }
   }
 ];
 
 export const staffordGambitSub4Lines = [
-  {
-    "id": "stafford-gambit-sidelines-01",
-    "courseId": "stafford-gambit",
-    "subCourseId": "stafford-gambit-sidelines",
-    "side": "black",
-    "name": "Stafford Gambit Sidelines – 8...Nd4 9. c3 Nxb3 Line (1)",
-    "shortName": "8...Nd4 9. c3 Nxb3 Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5",
-    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5 6. exd5 b5 7. Bb3 Qe8+ 8. Kf1 Nd4 9. c3 Nxb3 10. Qxb3 Qe4",
-    "fullAnnotation": "To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-    "previewFEN": "r1b2b1r/p1p2kpp/5n2/1p1P4/4q3/1QP5/PP1P1PPP/RNB2K1R w - - 1 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — First, let's respond to pawn e4 with pawn e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nf6 — Now, let's move the knight from g8 to f6. Copying our opponent... easy peasy.",
-      "4": "3. Nxe5 — Capture on e5 with the knight.",
-      "5": "3... Nc6 — To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-      "6": "4. Nxf7 — Capture on f7 with the knight.",
-      "7": "4... Kxf7 — Capture on f7 with the king.",
-      "8": "5. Bc4+ — Play bishop to c4 with check, seizing the initiative.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. exd5 — Capture on d5 with the e-pawn.",
-      "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
-      "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "13": "7... Qe8+ — Play queen to e8 with check, seizing the initiative.",
-      "14": "8. Kf1 — Develop the king to f1, improving piece coordination.",
-      "15": "8... Nd4 — Develop the knight to d4, improving piece coordination.",
-      "16": "9. c3 — Push the pawn to c3 to support your pawn structure.",
-      "17": "9... Nxb3 — Capture on b3 with the knight.",
-      "18": "10. Qxb3 — Capture on b3 with the queen.",
-      "19": "10... Qe4 — Place the queen on e4 to consolidate the repertoire position."
-    }
-  },
   {
     "id": "stafford-gambit-sidelines-02",
     "courseId": "stafford-gambit",
@@ -1820,7 +1626,7 @@ export const staffordGambitSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5 6. exd5 b5 7. dxc6+ bxc4 8. O-O Qd5 9. Nc3 Qxc6 10. d4 Bb7",
-    "fullAnnotation": "To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
+    "fullAnnotation": "10... Bb7 places the bishop on an active diagonal from b7, backed by a clean extra pawn and the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r4b1r/pbp2kpp/2q2n2/8/2pP4/2N5/PPP2PPP/R1BQ1RK1 w - - 1 11",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1842,7 +1648,8 @@ export const staffordGambitSub4Lines = [
       "16": "9. Nc3 — Develop the knight to c3, improving piece coordination.",
       "17": "9... Qxc6 — Capture on c6 with the queen.",
       "18": "10. d4 — Advance the pawn to d4 to contest central space.",
-      "19": "10... Bb7 — Place the bishop on b7 to consolidate the repertoire position."
+      "19": "10... Bb7 — Place the bishop on b7 to consolidate the repertoire position.",
+      "20": "10... Bb7 places the bishop on an active diagonal from b7, backed by a clean extra pawn and the bishop pair. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1855,7 +1662,7 @@ export const staffordGambitSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5 6. exd5 b5 7. Bxb5 Qxd5 8. Bxc6 Qe6+",
-    "fullAnnotation": "To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
+    "fullAnnotation": "8... Qe6+ lands a devastating queen fork against White's king on e1 and bishop on c6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured.",
     "previewFEN": "r1b2b1r/p1p2kpp/2B1qn2/8/8/8/PPPP1PPP/RNBQK2R w KQ - 1 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1873,42 +1680,8 @@ export const staffordGambitSub4Lines = [
       "12": "7. Bxb5 — Capture on b5 with the bishop.",
       "13": "7... Qxd5 — Capture on d5 with the queen.",
       "14": "8. Bxc6 — Capture on c6 with the bishop.",
-      "15": "8... Qe6+ — Play queen to e6 with check, seizing the initiative."
-    }
-  },
-  {
-    "id": "stafford-gambit-sidelines-04",
-    "courseId": "stafford-gambit",
-    "subCourseId": "stafford-gambit-sidelines",
-    "side": "black",
-    "name": "Stafford Gambit Sidelines – 7...Qe8+ 8. Qe2 Qxe2+ Line (4)",
-    "shortName": "7...Qe8+ 8. Qe2 Qxe2+ Variation",
-    "category": "Tactical Gambit",
-    "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5",
-    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5 6. exd5 b5 7. Bb3 Qe8+ 8. Qe2 Qxe2+ 9. Kxe2 Nd4+ 10. Kd3 Bc5",
-    "fullAnnotation": "To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-    "previewFEN": "r1b4r/p1p2kpp/5n2/1pbP4/3n4/1B1K4/PPPP1PPP/RNB4R w - - 3 11",
-    "annotations": {
-      "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
-      "1": "1... e5 — First, let's respond to pawn e4 with pawn e5.",
-      "2": "2. Nf3 — Develop the knight to f3, improving piece coordination.",
-      "3": "2... Nf6 — Now, let's move the knight from g8 to f6. Copying our opponent... easy peasy.",
-      "4": "3. Nxe5 — Capture on e5 with the knight.",
-      "5": "3... Nc6 — To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
-      "6": "4. Nxf7 — Capture on f7 with the knight.",
-      "7": "4... Kxf7 — Capture on f7 with the king.",
-      "8": "5. Bc4+ — Play bishop to c4 with check, seizing the initiative.",
-      "9": "5... d5 — Advance the pawn to d5 to contest central space.",
-      "10": "6. exd5 — Capture on d5 with the e-pawn.",
-      "11": "6... b5 — Push the pawn to b5 to support your pawn structure.",
-      "12": "7. Bb3 — Develop the bishop to b3, improving piece coordination.",
-      "13": "7... Qe8+ — Play queen to e8 with check, seizing the initiative.",
-      "14": "8. Qe2 — Develop the queen to e2, improving piece coordination.",
-      "15": "8... Qxe2+ — Capture on e2 with the queen with check.",
-      "16": "9. Kxe2 — Capture on e2 with the king.",
-      "17": "9... Nd4+ — Play knight to d4 with check, seizing the initiative.",
-      "18": "10. Kd3 — Place the king on d3 to consolidate the repertoire position.",
-      "19": "10... Bc5 — Place the bishop on c5 to consolidate the repertoire position."
+      "15": "8... Qe6+ — Play queen to e6 with check, seizing the initiative.",
+      "16": "8... Qe6+ lands a devastating queen fork against White's king on e1 and bishop on c6 to win decisive material on the next turn. Convert cleanly by trading down once the material is secured."
     }
   },
   {
@@ -1921,7 +1694,7 @@ export const staffordGambitSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxf7 Kxf7 5. Bc4+ d5 6. exd5 b5 7. Bb3 Qe8+ 8. Kf1 Nd4 9. Nc3 a5",
-    "fullAnnotation": "To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
+    "fullAnnotation": "9... a5 seizes the initiative as White's king lost castling on f1 (8. Kf1). Swing your rooks along the open e-file and prevent White from castling or untangling.",
     "previewFEN": "r1b1qb1r/2p2kpp/5n2/pp1P4/3n4/1BN5/PPPP1PPP/R1BQ1K1R w - - 0 10",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1941,7 +1714,8 @@ export const staffordGambitSub4Lines = [
       "14": "8. Kf1 — Develop the king to f1, improving piece coordination.",
       "15": "8... Nd4 — Develop the knight to d4, improving piece coordination.",
       "16": "9. Nc3 — Place the knight on c3 to consolidate the repertoire position.",
-      "17": "9... a5 — Push the pawn to a5 to support your pawn structure."
+      "17": "9... a5 — Push the pawn to a5 to support your pawn structure.",
+      "18": "9... a5 seizes the initiative as White's king lost castling on f1 (8. Kf1). Swing your rooks along the open e-file and prevent White from castling or untangling."
     }
   },
   {
@@ -1954,7 +1728,7 @@ export const staffordGambitSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nf3 Nxe4 5. Qe2 Qe7",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nf3 Nxe4 5. Qe2 Qe7 6. Nc3 Nxc3 7. Qxe7+ Bxe7 8. dxc3 d6",
-    "fullAnnotation": "To play the Stafford Gambit, we need White to take this pawn. Rather than winning back the pawn, let's play knight c6.",
+    "fullAnnotation": "8... d6 claims key space on d6 and restricts White's counterplay, backed by targetable doubled pawns on White's c-file and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1b1k2r/ppp1bppp/2np4/8/8/2P2N2/PPP2PPP/R1B1KB1R w KQkq - 0 9",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1972,7 +1746,8 @@ export const staffordGambitSub4Lines = [
       "12": "7. Qxe7+ — Capture on e7 with the queen with check.",
       "13": "7... Bxe7 — Capture on e7 with the bishop.",
       "14": "8. dxc3 — Capture on c3 with the d-pawn.",
-      "15": "8... d6 — Push the pawn to d6 to support your pawn structure."
+      "15": "8... d6 — Push the pawn to d6 to support your pawn structure.",
+      "16": "8... d6 claims key space on d6 and restricts White's counterplay, backed by targetable doubled pawns on White's c-file and rook activity on the open e-file. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
@@ -1985,7 +1760,7 @@ export const staffordGambitSub4Lines = [
     "category": "Tactical Gambit",
     "eco": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Bd3 Bc5",
     "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. Bd3 Bc5 6. O-O h5",
-    "fullAnnotation": "They took our knight and the computer says we are completely lost. However, we are about to unleash some nasty tricks on our opponent. Let's take the knight back with our d pawn, opening the file for our queen and the diagonal for our bishop. The point of this opening is accelerating our development at the cost of giving away a pawn.",
+    "fullAnnotation": "6... h5 claims key space on h5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances.",
     "previewFEN": "r1bqk2r/ppp2pp1/2p2n2/2b4p/4P3/3B4/PPPP1PPP/RNBQ1RK1 w kq - 0 7",
     "annotations": {
       "0": "1. e4 — Open with the King's pawn, claiming central space and freeing the light-squared bishop and queen.",
@@ -1999,7 +1774,8 @@ export const staffordGambitSub4Lines = [
       "8": "5. Bd3 — Develop the bishop to d3, improving piece coordination.",
       "9": "5... Bc5 — Develop the bishop to c5, improving piece coordination.",
       "10": "6. O-O — Castle kingside to secure king safety and connect the rooks.",
-      "11": "6... h5 — Push the pawn to h5 to support your pawn structure."
+      "11": "6... h5 — Push the pawn to h5 to support your pawn structure.",
+      "12": "6... h5 claims key space on h5 and restricts White's counterplay. Black reaches a comfortable, fully playable position with smooth development and counterattacking chances."
     }
   },
   {
