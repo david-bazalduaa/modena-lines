@@ -250,7 +250,7 @@ export function renderHeaderAuth(containerElement, user, onSignInClick) {
   if (!user) {
     // Logged Out / Guest State
     $container.html(`
-      <button id="header-signin-btn" class="header-auth-btn" title="Sign in to sync progress across devices">
+      <button id="header-signin-btn" class="header-auth-btn" aria-label="Sign In" title="Sign in to sync progress across devices">
         <svg class="auth-btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
           <polyline points="10 17 15 12 10 7"/>
