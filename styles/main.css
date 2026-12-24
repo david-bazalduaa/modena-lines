@@ -1060,7 +1060,9 @@ body {
   }
 
   #btn-search-mobile,
-  .search-pill-btn {
+  .search-pill-btn,
+  #btn-bluetooth,
+  .bluetooth-pill-btn {
     display: flex !important;
     align-items: center;
     justify-content: center;
@@ -1093,6 +1095,19 @@ body {
   }
 
   @media (max-width: 440px) {
+    #app-header {
+      padding-left: 8px !important;
+      padding-right: 8px !important;
+    }
+    .header-content {
+      gap: 6px !important;
+    }
+    .header-actions {
+      gap: 4px;
+    }
+    #app-title {
+      font-size: 1.04rem;
+    }
     .donate-pill {
       width: 32px;
       height: 32px;

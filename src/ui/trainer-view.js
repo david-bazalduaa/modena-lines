@@ -25,6 +25,8 @@ import { modeDialogModal } from './mode-lock-modal.js';
 import { soundManager } from '../engine/sound-manager.js';
 import { DrillDeckController } from '../engine/drill-controller.js';
 import { resolveInitialLearnLineIndex, LearnQueueController } from '../engine/learn-controller.js';
+import { boardSyncController } from '../hardware/board-sync-controller.js';
+import { LED_COLOR } from '../hardware/chessnut-move.js';
 
 /**
  * Strips all emoji characters from a string for crisp, pure text rendering.
@@ -89,6 +91,7 @@ export class TrainerView {
 
     // Unified move execution alias
     this.attemptMove = this.handleUserMove.bind(this);
+    boardSyncController.attachTrainer(this);
   }
 
   /**
@@ -433,6 +436,15 @@ export class TrainerView {
     }
     this.clearPremove();
     this.handleUserMove(orig, dest);
+  }
+
+  /**
+   * Dispatches a verified legal move detected from a connected physical e-board
+   * through the exact same validation, sound, eval, commentary, and progress pipeline.
+   */
+  handlePhysicalBoardMove(orig, dest, promoPiece = 'q') {
+    this.clearPremove();
+    return this.handleUserMove(orig, dest, promoPiece || 'q', false, true);
   }
 
   /**
@@ -978,6 +990,7 @@ export class TrainerView {
       } else {
         this.isBlackAnimating = false;
         this.syncBoardState();
+        boardSyncController.syncToFen(this.game.fen(), { reason: 'line-start' });
       }
     };
 
@@ -1121,7 +1134,7 @@ export class TrainerView {
    * Validates user move strictly against the target repertoire line.
    * If incorrect, registers failure penalty immediately and reverts board position.
    */
-  handleUserMove(fromSquare, toSquare, promoPiece = 'q', isPremove = false) {
+  handleUserMove(fromSquare, toSquare, promoPiece = 'q', isPremove = false, isPhysicalMove = false) {
     if (!this.currentLine || this.moveIndex >= this.currentLine.moves.length) return null;
 
     if (this.board) {
@@ -1178,6 +1191,18 @@ export class TrainerView {
       // Record mistake penalty in progress metrics
       userProgress.recordMistake(this.currentLine.id);
 
+      // Flash red LEDs and robotically return misplaced physical piece to expected position
+      if (isPhysicalMove) {
+        boardSyncController.onWrongPhysicalMove({
+          attemptedFrom: fromSquare,
+          attemptedTo: toSquare,
+          expectedFrom: expected.from,
+          expectedTo: expected.to,
+          revertFen: this.game.fen(),
+          isBlindStreak: this.isBlindStreak
+        });
+      }
+
       // In blind streak modes (Drill/Arena), terminate the run and capture finalScore before resetting
       if (this.isBlindStreak) {
         this.onBlindStreakEnd();
@@ -1198,8 +1223,8 @@ export class TrainerView {
     }
 
     if (this.board) {
-      if (isPremove) {
-        // Premove was waiting in queue: execute hardware-accelerated piece glide onto target
+      if (isPremove || isPhysicalMove) {
+        // Premove or physical board move: execute hardware-accelerated piece glide onto target
         this.board.move(testMove.from, testMove.to);
       }
       // Resync FEN only on special moves (castling, promotion, en-passant) to avoid DOM teardown flicker
@@ -1207,10 +1232,19 @@ export class TrainerView {
         this.board.setFen(this.game.fen());
       }
     }
+    if (isPhysicalMove) {
+      boardSyncController.onCorrectUserMove(testMove.from, testMove.to);
+    }
     this.triggerSuccessGlow();
     requestAnimationFrame(() => this.updateUI());
 
     if (this.moveIndex >= this.currentLine.moves.length) {
+      if (!isPhysicalMove) {
+        boardSyncController.syncToFen(this.game.fen(), {
+          reason: 'user-final-web-move',
+          leds: { [testMove.to]: LED_COLOR.GREEN }
+        });
+      }
       this.isBlackAnimating = false;
       this.clearPremove();
       this.syncBoardState();
@@ -1264,6 +1298,14 @@ export class TrainerView {
     if (this.evalBar) {
       this.evalBar.updateForPosition(this.game.fen(), this.game);
     }
+    boardSyncController.syncToFen(this.game.fen(), {
+      reason: 'opponent-move',
+      leds: {
+        [oppMoveData.from]: LED_COLOR.BLUE,
+        [oppMoveData.to]: LED_COLOR.GREEN
+      },
+      clearLedsAfterMs: 1400
+    });
 
     const playerColor = this.getPlayerColor();
     const oppName = playerColor === 'white' ? 'Black' : 'White';
@@ -1364,6 +1406,7 @@ export class TrainerView {
     if (this.board) {
       this.board.highlightHint(expected.from, expected.to);
     }
+    boardSyncController.showHintLeds(expected.from, expected.to);
 
     if (!this.isBlindStreak) {
       this.showToast(`Hint: Play ${expected.piece.toUpperCase()} to ${expected.to} (${expected.san})`, 'success');
@@ -1538,6 +1581,7 @@ export class TrainerView {
       if (this.evalBar) {
         this.evalBar.updateForPosition(this.game.fen(), this.game);
       }
+      boardSyncController.syncToFen(this.game.fen(), { reason: 'step-prev' });
       this.syncBoardState();
       this.updateUI();
     }
@@ -1559,6 +1603,7 @@ export class TrainerView {
       if (this.evalBar) {
         this.evalBar.updateForPosition(this.game.fen(), this.game);
       }
+      boardSyncController.syncToFen(this.game.fen(), { reason: 'step-next' });
       this.syncBoardState();
       this.updateUI();
     }

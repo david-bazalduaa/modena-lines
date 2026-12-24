@@ -810,6 +810,104 @@
   stroke: currentColor;
 }
 
+/* ── Chessnut Move Top-Bar Bluetooth Button ── */
+.bluetooth-pill-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  border: none;
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-extruded-sm);
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+  transition: all var(--spring-transition);
+  touch-action: manipulation;
+  flex-shrink: 0;
+}
+
+.bluetooth-pill-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-extruded);
+  color: var(--primary-accent-dark, #1e293b);
+}
+
+.bluetooth-pill-btn:active {
+  transform: scale(0.95);
+  box-shadow: var(--shadow-pressed);
+}
+
+.bluetooth-pill-btn.is-connecting {
+  color: var(--primary-accent, #334155);
+  animation: btPulseRing 1.4s ease-in-out infinite;
+}
+
+.bluetooth-pill-btn.is-connected {
+  color: var(--primary-accent-dark, #1e293b);
+}
+
+.bluetooth-pill-btn.is-syncing {
+  color: #0284c7;
+}
+
+.bluetooth-btn-icon {
+  display: block;
+  stroke: currentColor;
+}
+
+.bt-status-dot {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1.5px solid transparent;
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+.bluetooth-pill-btn.is-connecting .bt-status-dot {
+  background: #f59e0b;
+  border-color: var(--bg-surface, #e0e5ec);
+  animation: btDotBlink 1s ease-in-out infinite;
+}
+
+.bluetooth-pill-btn.is-connected .bt-status-dot {
+  background: #10b981;
+  border-color: var(--bg-surface, #e0e5ec);
+  box-shadow: 0 0 6px rgba(16, 185, 129, 0.55);
+}
+
+.bluetooth-pill-btn.is-syncing .bt-status-dot {
+  background: #0ea5e9;
+  border-color: var(--bg-surface, #e0e5ec);
+  box-shadow: 0 0 7px rgba(14, 165, 233, 0.65);
+  animation: btDotBlink 0.75s ease-in-out infinite;
+}
+
+@keyframes btPulseRing {
+  0%, 100% {
+    box-shadow: var(--shadow-extruded-sm), 0 0 0 0 rgba(51, 65, 85, 0.22);
+  }
+  50% {
+    box-shadow: var(--shadow-extruded-sm), 0 0 0 5px rgba(51, 65, 85, 0);
+  }
+}
+
+@keyframes btDotBlink {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.82); }
+}
+
 /* ── Mobile Monochromatic Search Bar Overlay ── */
 .mobile-search-overlay {
   position: fixed;
@@ -2463,6 +2561,257 @@ body.modal-open {
   display: grid;
   grid-template-columns: 1.35fr 1fr;
   gap: 0.65rem;
+}
+
+/* ── Chessnut Move Bluetooth Control Popover ── */
+.bluetooth-popover-overlay {
+  z-index: 100015;
+}
+
+.bluetooth-popover-card {
+  max-width: 380px;
+}
+
+.bt-icon-badge {
+  color: var(--primary-accent-dark, #1e293b);
+}
+
+.bt-unsupported-panel,
+.bt-connected-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.bt-unsupported-panel.hidden,
+.bt-connected-panel.hidden {
+  display: none !important;
+}
+
+.bt-notice-box {
+  padding: 0.85rem 0.95rem;
+  border-radius: var(--radius-md, 14px);
+  background: var(--bg-surface, #e0e5ec);
+  box-shadow: var(--shadow-inset-sm, inset 3px 3px 6px #a3b1c6, inset -3px -3px 6px #ffffff);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.bt-notice-title {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 0.35rem 0;
+}
+
+.bt-notice-text {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.bt-status-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-md, 14px);
+  background: var(--bg-surface, #e0e5ec);
+  box-shadow: var(--shadow-inset-sm, inset 3px 3px 6px #a3b1c6, inset -3px -3px 6px #ffffff);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.bt-status-left {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.bt-panel-dot {
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  border-radius: 50%;
+  background: #94a3b8;
+  transition: all 0.2s ease;
+}
+
+.bt-panel-dot.is-connecting {
+  background: #f59e0b;
+  box-shadow: 0 0 6px rgba(245, 158, 11, 0.55);
+  animation: btDotBlink 1s ease-in-out infinite;
+}
+
+.bt-panel-dot.is-connected {
+  background: #10b981;
+  box-shadow: 0 0 7px rgba(16, 185, 129, 0.55);
+}
+
+.bt-panel-dot.is-syncing {
+  background: #0ea5e9;
+  box-shadow: 0 0 8px rgba(14, 165, 233, 0.65);
+  animation: btDotBlink 0.75s ease-in-out infinite;
+}
+
+.bt-status-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.bt-status-title {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.bt-device-name {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bt-battery-badge {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--primary-accent-dark, #1e293b);
+  background: var(--bg-surface, #e0e5ec);
+  box-shadow: var(--shadow-extruded-sm);
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-pill, 9999px);
+  flex-shrink: 0;
+}
+
+.bt-battery-badge.hidden {
+  display: none !important;
+}
+
+.bt-actions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.bt-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  padding: 0.68rem 0.75rem;
+  border-radius: var(--radius-md, 14px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: var(--bg-surface, #e0e5ec);
+  box-shadow: var(--shadow-extruded-sm);
+  color: var(--primary-accent-dark, #1e293b);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--spring-transition);
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.bt-action-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-extruded);
+}
+
+.bt-action-btn:active:not(:disabled) {
+  transform: scale(0.98);
+  box-shadow: var(--shadow-inset-sm);
+}
+
+.bt-action-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.bt-action-stop {
+  color: #dc2626;
+}
+
+.bt-switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-md, 14px);
+  background: var(--bg-surface, #e0e5ec);
+  box-shadow: var(--shadow-extruded-sm);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.bt-switch-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.bt-switch-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.bt-switch-hint {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.bt-switch-btn {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  min-width: 44px;
+  padding: 2px;
+  border-radius: var(--radius-pill, 9999px);
+  border: none;
+  background: var(--bg-surface, #e0e5ec);
+  box-shadow: var(--shadow-inset-sm, inset 2px 2px 5px #a3b1c6, inset -2px -2px 5px #ffffff);
+  cursor: pointer;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+  touch-action: manipulation;
+}
+
+.bt-switch-btn.active {
+  background: var(--primary-accent-dark, #1e293b);
+  box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.bt-switch-thumb {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 1px 1px 3px rgba(15, 23, 42, 0.25);
+  transform: translateX(0);
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.bt-switch-btn.active .bt-switch-thumb {
+  transform: translateX(20px);
+}
+
+.bt-footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bt-footer-actions .hidden {
+  display: none !important;
 }
 
 

@@ -8,6 +8,7 @@ import { userProgress } from './storage/user-progress.js';
 import { authService } from './services/auth-service.js';
 import { authModal, renderHeaderAuth } from './ui/auth-modal.js';
 import { supportModal } from './ui/support-modal.js';
+import { bluetoothModal } from './ui/bluetooth-modal.js';
 import { HeaderView } from './ui/header-view.js';
 import { renderDashboard } from './ui/dashboard-view.js';
 import { CatalogSearchController } from './ui/catalog-search.js';
@@ -82,6 +83,9 @@ class App {
       e.preventDefault();
       supportModal.open();
     });
+
+    // Initialize Chessnut Move Web Bluetooth top-bar button and control popover
+    bluetoothModal.init();
   }
 
   initAuth() {

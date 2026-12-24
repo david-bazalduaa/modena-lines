@@ -113,6 +113,23 @@
           </svg>
         </button>
 
+        <!-- Chessnut Move Web Bluetooth Top-Bar Button -->
+        <button
+          id="btn-bluetooth"
+          type="button"
+          class="nav-pill-btn bluetooth-pill-btn"
+          data-bt-state="disconnected"
+          aria-label="Connect Chessnut Move Board"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+          title="Connect Chessnut Move Board"
+        >
+          <svg class="bluetooth-btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"></polyline>
+          </svg>
+          <span class="bt-status-dot" aria-hidden="true"></span>
+        </button>
+
         <button
           id="btn-donate"
           type="button"
@@ -609,6 +626,91 @@
         <button id="btn-md-secondary" class="lc-btn lc-btn-secondary" type="button">
           <span id="btn-md-secondary-label">Close</span>
         </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chessnut Move Web Bluetooth Control Popover -->
+  <div id="bluetooth-popover-overlay" class="mode-popover-overlay bluetooth-popover-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="bluetooth-popover-title">
+    <div class="mode-popover-card bluetooth-popover-card">
+      <div class="mode-popover-header">
+        <div class="mode-popover-title-row">
+          <div class="mode-popover-icon-badge bt-icon-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"></polyline>
+            </svg>
+          </div>
+          <div class="lc-title-block">
+            <h3 id="bluetooth-popover-title" class="mode-popover-title">Chessnut Move</h3>
+            <p id="bluetooth-popover-subtitle" class="mode-popover-subtitle">Robotic Bluetooth E-Board</p>
+          </div>
+        </div>
+        <button id="bluetooth-popover-close" class="mode-popover-close-btn" type="button" aria-label="Close Bluetooth Menu">&times;</button>
+      </div>
+
+      <!-- Unsupported Browser Notice (shown when navigator.bluetooth is unavailable) -->
+      <div id="bt-unsupported-panel" class="bt-unsupported-panel hidden">
+        <div class="bt-notice-box">
+          <p class="bt-notice-title">Web Bluetooth Unavailable</p>
+          <p class="bt-notice-text">
+            Connecting a physical Chessnut Move board requires Web Bluetooth. Open Modena Lines in <strong>Chrome</strong> or <strong>Edge</strong> on desktop, <strong>Chrome</strong> on Android, or <strong>Bluefy</strong> on iOS and iPadOS.
+          </p>
+        </div>
+        <button id="btn-bt-unsupported-close" class="lc-btn lc-btn-primary" type="button">Got It</button>
+      </div>
+
+      <!-- Connected / Pairing Control Panel -->
+      <div id="bt-connected-panel" class="bt-connected-panel">
+        <div class="bt-status-card">
+          <div class="bt-status-left">
+            <span id="bt-panel-dot" class="bt-panel-dot" aria-hidden="true"></span>
+            <div class="bt-status-texts">
+              <span id="bt-status-title" class="bt-status-title">Disconnected</span>
+              <span id="bt-device-name" class="bt-device-name">Ready to pair via Web Bluetooth</span>
+            </div>
+          </div>
+          <span id="bt-battery-badge" class="bt-battery-badge hidden" title="Board Battery Level"></span>
+        </div>
+
+        <div class="bt-actions-grid">
+          <button id="btn-bt-sync" class="bt-action-btn" type="button" title="Force physical pieces to match the current board position">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <polyline points="1 20 1 14 7 14"></polyline>
+              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+            </svg>
+            <span>Sync Board</span>
+          </button>
+
+          <button id="btn-bt-stop" class="bt-action-btn bt-action-stop" type="button" title="Immediately halt robotic piece movement">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+            </svg>
+            <span>Stop Movement</span>
+          </button>
+        </div>
+
+        <div class="bt-switch-row">
+          <div class="bt-switch-copy">
+            <span class="bt-switch-label">Flip Physical Board</span>
+            <span class="bt-switch-hint">Rotate square mapping 180°</span>
+          </div>
+          <button
+            id="btn-bt-flip-toggle"
+            class="bt-switch-btn"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            aria-label="Flip Physical Board"
+          >
+            <span class="bt-switch-thumb"></span>
+          </button>
+        </div>
+
+        <div class="bt-footer-actions">
+          <button id="btn-bt-connect" class="lc-btn lc-btn-primary hidden" type="button">Connect Board</button>
+          <button id="btn-bt-disconnect" class="lc-btn lc-btn-secondary" type="button">Disconnect</button>
+        </div>
       </div>
     </div>
   </div>

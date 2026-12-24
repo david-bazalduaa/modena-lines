@@ -10,6 +10,7 @@ const REOPEN_IGNORE_SELECTOR = [
   '#mode-dialog-overlay',
   '#line-complete-overlay',
   '#mode-popover-overlay',
+  '#bluetooth-popover-overlay',
   '#auth-modal-overlay',
   '#support-modal-overlay',
   '#desktop-board-toolbar',

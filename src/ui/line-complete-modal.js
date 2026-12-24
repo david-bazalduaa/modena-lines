@@ -39,6 +39,7 @@ const REOPEN_IGNORE_SELECTOR = [
   '#line-complete-overlay',
   '#mode-dialog-overlay',
   '#mode-popover-overlay',
+  '#bluetooth-popover-overlay',
   '#auth-modal-overlay',
   '#support-modal-overlay',
   '#desktop-board-toolbar',
