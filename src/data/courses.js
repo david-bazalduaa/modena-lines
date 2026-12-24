@@ -1,6 +1,6 @@
 /* ============================================================
    MASTER COURSES REGISTRY & ON-DEMAND LAZY-LOADED SUB-MODULES
-   55 Individual Repertoires | 210 Chapters & Sub-Courses | 1,918 Lines
+   56 Individual Repertoires | 215 Chapters & Sub-Courses | 1,953 Lines
    Initial bundle carries lightweight metadata + pre-indexed
    search & line IDs; full move/annotation modules load on demand.
    ============================================================ */
@@ -43,6 +43,7 @@ const LINE_MODULE_LOADERS = {
   "./lines/moscow-variation.js": () => import("./lines/moscow-variation.js"),
   "./lines/nimzo-larsen-attack.js": () => import("./lines/nimzo-larsen-attack.js"),
   "./lines/petroff-defense.js": () => import("./lines/petroff-defense.js"),
+  "./lines/pirc-defense.js": () => import("./lines/pirc-defense.js"),
   "./lines/ponziani-opening.js": () => import("./lines/ponziani-opening.js"),
   "./lines/queens-gambit-accepted.js": () => import("./lines/queens-gambit-accepted.js"),
   "./lines/queens-gambit-declined.js": () => import("./lines/queens-gambit-declined.js"),
@@ -3107,6 +3108,99 @@ export const COURSES = [
         "lineIds": ["kings-indian-defense-sidelines-01","kings-indian-defense-sidelines-02","kings-indian-defense-sidelines-03","kings-indian-defense-sidelines-04","kings-indian-defense-sidelines-05","kings-indian-defense-sidelines-06","kings-indian-defense-sidelines-07","kings-indian-defense-sidelines-08","kings-indian-defense-sidelines-09","kings-indian-defense-sidelines-10","kings-indian-defense-sidelines-11","kings-indian-defense-sidelines-12","kings-indian-defense-sidelines-13","kings-indian-defense-sidelines-14","kings-indian-defense-sidelines-15","kings-indian-defense-sidelines-16","kings-indian-defense-sidelines-17","kings-indian-defense-sidelines-18"],
         "_module": "./lines/kings-indian-defense.js",
         "_export": "kingsIndianDefenseSub2Lines",
+        "lines": []
+      }
+    ]
+  },
+  {
+    "id": "pirc-defense",
+    "title": "Pirc Defense",
+    "subtitle": "1. e4 d6 2. d4 Nf6 (35 Repertoire Lines)",
+    "category": "Black Defenses",
+    "side": "black",
+    "description": "Hypermodern 1... d6 defense against 1. e4 punishing premature e5 pushes, center fork traps, 150 Attack rushes, and Austrian Attack overextensions.",
+    "previewFEN": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+    "lineCount": 35,
+    "searchIndex": "pirc defense 1. e4 d6 2. d4 nf6 3. nc3 g6 35 repertoire lines black defenses hypermodern classical austrian 150 attack kholmov byrne fianchetto punishment trap pirc classical main line 6...bg4 8...e5 1. e4 d6 2. d4 nf6 3. nc3 g6 4. nf3 bg7 5. be2 6. bg4 7. be3 nc6 8. qd2 e5 premature punished with 7...ng4 blunder punishment dxe5 qxd1+ nxd1 ng4 bf4 pawn win grab 9. nxe5 bxe2 10. nxe2 11. 12. bc4 center fork trick 6...nxe4 tactical trap nxe4 d5 bxd5 qxd5 greedy bxf7+ refuted refutation rxf7 h6 bg5 bishop hunt 7...nh5 positional bh4 g5 bg3 nh5 h3 by 6...c5 7...qa5 pin c5 dxc5 qa5 austrian attack bd3 fxe5 nd5 f4 reckless queen centralization nxd5 countered 7...nb6 8...c5 demolition nfd7 nb6 bb3 cheap e6 sacrifice fxe6 bxe6+ kh8 9...nxd4 nxd4 cxd6 7...nxe4 150 delaying castling 4...c6 5...b5 c6 b5 f3 nbd7 missing 5...ng4 bh6 drops after 7...b4 bxh6 qxh6 b4 nce2 met 6...b4 exf6 bxc3 qxc3 slow h4 9...nc4 nc4 queenside invasion kb1 8...b4 9...be6 be6 early kxd1 kholmov wins the qe2 fxg7 rg8 3...nxe4 wayward qf3 4...ne5 ne2 ne5 qb3 nxc4 qxc4 7...nxd4 byrne 8...bxe5 rxd1 bxe5 fianchetto g3 8...ne5 pressure bg2 queenless file endgame squeeze nge2 qxd8 rxd8 na6 nb4 anti counterstrike 4...bg4 5...e5 c3 ne7 outpost c4 4...nbd7 nxd7 bxd7",
+    "subCourses": [
+      {
+        "id": "pirc-classical",
+        "courseId": "pirc-defense",
+        "side": "black",
+        "chapterNumber": 1,
+        "title": "Classical System (4. Nf3)",
+        "subtitle": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 (7 Variations)",
+        "category": "Main Line",
+        "description": "Core Classical counterplay with ...Bg4 and ...e5 plus concrete refutations of premature 5. e5?, 8. e5?, 5. Bc4, and 5. Bg5.",
+        "previewFEN": "r2q1rk1/ppp2pbp/2np1np1/4p3/3PP1b1/2N1BN2/PPPQBPPP/R4RK1 w - e6 0 9",
+        "lineCount": 7,
+        "lineIds": ["pirc-classical-01","pirc-classical-02","pirc-classical-03","pirc-classical-04","pirc-classical-05","pirc-classical-06","pirc-classical-07"],
+        "_module": "./lines/pirc-defense.js",
+        "_export": "pircDefenseSub1Lines",
+        "lines": []
+      },
+      {
+        "id": "pirc-austrian",
+        "courseId": "pirc-defense",
+        "side": "black",
+        "chapterNumber": 2,
+        "title": "Austrian Attack (4. f4)",
+        "subtitle": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. f4 Bg7 (7 Variations)",
+        "category": "Sharp Attack",
+        "description": "Counter-punching White's aggressive 4. f4 pawn storm by punishing premature 5. e5?, 6. Bc4?, 8. e5?, and greedy dxc5 grabs.",
+        "previewFEN": "r1bq1rk1/ppp1ppbp/2n3p1/3nP3/3P4/2NB1N2/PPP3PP/R1BQK2R w KQ - 1 9",
+        "lineCount": 7,
+        "lineIds": ["pirc-austrian-01","pirc-austrian-02","pirc-austrian-03","pirc-austrian-04","pirc-austrian-05","pirc-austrian-06","pirc-austrian-07"],
+        "_module": "./lines/pirc-defense.js",
+        "_export": "pircDefenseSub2Lines",
+        "lines": []
+      },
+      {
+        "id": "pirc-150-attack",
+        "courseId": "pirc-defense",
+        "side": "black",
+        "chapterNumber": 3,
+        "title": "150 Attack & Be3/Qd2 (4. Be3)",
+        "subtitle": "1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Be3 (7 Variations)",
+        "category": "Sharp Attack",
+        "description": "Sidestepping White's kingside storm by delaying castling with 4... c6 and 5... b5, punishing 5. Qd2 Ng4!, 6. Bh6?, 6. e5?, and slow h4 pushes.",
+        "previewFEN": "r1b1kb1r/p2npp1p/2pp1np1/qp6/3PP3/2N1BP2/PPPQ2PP/2KR1BNR w kq - 3 8",
+        "lineCount": 7,
+        "lineIds": ["pirc-150-01","pirc-150-02","pirc-150-03","pirc-150-04","pirc-150-05","pirc-150-06","pirc-150-07"],
+        "_module": "./lines/pirc-defense.js",
+        "_export": "pircDefenseSub3Lines",
+        "lines": []
+      },
+      {
+        "id": "pirc-early-traps",
+        "courseId": "pirc-defense",
+        "side": "black",
+        "chapterNumber": 4,
+        "title": "Early Traps & Bishop Sidelines (4. Bc4 / 4. Bg5 / 2. Bc4)",
+        "subtitle": "1. e4 d6 2. d4 Nf6 (7 Variations)",
+        "category": "Sideline Refutation",
+        "description": "Punishing the most common club-level mistakes: 3. e5?, Kholmov 6. e5? Nxd4!, 2. Bc4 3. Nc3 Nxe4!, early Qf3 sorties, and 4. Bg5 bishop traps.",
+        "previewFEN": "rnb1kb1r/ppp1pppp/8/4P3/6n1/8/PPP2PPP/RNBK1BNR w kq - 1 6",
+        "lineCount": 7,
+        "lineIds": ["pirc-traps-01","pirc-traps-02","pirc-traps-03","pirc-traps-04","pirc-traps-05","pirc-traps-06","pirc-traps-07"],
+        "_module": "./lines/pirc-defense.js",
+        "_export": "pircDefenseSub4Lines",
+        "lines": []
+      },
+      {
+        "id": "pirc-fianchetto-sidelines",
+        "courseId": "pirc-defense",
+        "side": "black",
+        "chapterNumber": 5,
+        "title": "Fianchetto (4. g3) & Anti-Pirc Setups",
+        "subtitle": "1. e4 d6 2. d4 Nf6 (7 Variations)",
+        "category": "Sideline Refutation",
+        "description": "Practical counters against 4. g3, 2. f4 Grand Prix setups, 3. Bd3, 3. f3, and queenless d-file squeezes when White plays quietly.",
+        "previewFEN": "r2q1rk1/ppp1ppbp/3p1np1/3Pn3/4P1b1/2N2NP1/PPP2PBP/R1BQ1RK1 w - - 1 9",
+        "lineCount": 7,
+        "lineIds": ["pirc-fianchetto-01","pirc-fianchetto-02","pirc-fianchetto-03","pirc-fianchetto-04","pirc-fianchetto-05","pirc-fianchetto-06","pirc-fianchetto-07"],
+        "_module": "./lines/pirc-defense.js",
+        "_export": "pircDefenseSub5Lines",
         "lines": []
       }
     ]

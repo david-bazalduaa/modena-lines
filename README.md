@@ -1,6 +1,6 @@
 # Modena Lines
 
-Interactive chess opening repertoire trainer built with Vite, Chessground, chess.js, and Firebase. Practice **55 opening repertoires** organized into **210 chapters** and **1,918 practical and punishment lines** with move-by-move coaching, a live evaluation bar, sound feedback, and cross-device progress sync.
+Interactive chess opening repertoire trainer built with Vite, Chessground, chess.js, and Firebase. Practice **56 opening repertoires** organized into **215 chapters** and **1,953 practical and punishment lines** with move-by-move coaching, a live evaluation bar, sound feedback, and cross-device progress sync.
 
 [![Deploy to GitHub Pages](https://github.com/david-bazalduaa/modena-lines/actions/workflows/deploy.yml/badge.svg)](https://github.com/david-bazalduaa/modena-lines/actions/workflows/deploy.yml)
 [![Live App](https://img.shields.io/badge/Live-david--bazalduaa.github.io%2Fmodena--lines-2ea44f?style=flat&logo=github)](https://david-bazalduaa.github.io/modena-lines/)
@@ -10,8 +10,8 @@ Interactive chess opening repertoire trainer built with Vite, Chessground, chess
 
 ## Features
 
-- **55 Openings, 210 Chapters, 1,918 Lines**
-  - **34 White Openings** (130 chapters, 1,039 lines) and **21 Black Defenses** (80 chapters, 879 lines), focused on practical lines and opponent mistake punishments rather than dry 20-move theory.
+- **56 Openings, 215 Chapters, 1,953 Lines**
+  - **34 White Openings** (130 chapters, 1,039 lines) and **22 Black Defenses** (85 chapters, 914 lines), focused on practical lines and opponent mistake punishments rather than dry 20-move theory.
 - **4 Training Modes**
   - **Study**: Guided walkthrough with move-by-move explanations, hints, and full board replay controls.
   - **Recall**: Active recall practice on lines you have already studied.
@@ -35,8 +35,8 @@ Interactive chess opening repertoire trainer built with Vite, Chessground, chess
 ### White Openings (34 Repertoires, 1,039 Lines)
 The Italian Game (90), Ruy Lopez (87), English Opening (77), Queen's Gambit (68), Bishop's Opening (59), Fried Liver Attack (51), Danish Gambit (47), London System (46), Scotch Game (41), Spanish Four Knights (40), King's Gambit (36), Ponziani Opening (35), Vienna Game (32), Counter the Scandinavian (26), Göring Gambit (25), Vienna Gambit (24), Scotch Gambit (22), Smith-Morra Gambit (22), 1. d4 Repertoire (21), Grand Prix Attack (20), Center Game (19), Evans Gambit (19), Jobava London (18), Réti Opening (18), Alapin Sicilian (16), Trompowsky Attack (15), Counter the Caro-Kann (12), Alien Gambit (11), Halloween Gambit (10), Nimzo-Larsen Attack (9), Catalan Opening (6), Counter the French (6), Moscow Variation (6), Zukertort Opening (5).
 
-### Black Defenses (21 Repertoires, 879 Lines)
-Sicilian Defense (178), Caro-Kann Defense (94), Traxler Counterattack (60), French Defense (57), Scandinavian Defense (57), Stafford Gambit (52), Petroff Defense (49), 1. e4 e5 Repertoire (45), King's Indian Defense (41), Rousseau Gambit (37), Albin Countergambit (36), Alekhine Defense (35), Counter the Vienna (30), Queen's Gambit Accepted (29), Budapest Gambit (23), Queen's Gambit Declined (22), Grünfeld Defense (10), Tarrasch Defense (8), Benoni Defense (6), Counter the London (5), Englund Gambit (5).
+### Black Defenses (22 Repertoires, 914 Lines)
+Sicilian Defense (178), Caro-Kann Defense (94), Traxler Counterattack (60), French Defense (57), Scandinavian Defense (57), Stafford Gambit (52), Petroff Defense (49), 1. e4 e5 Repertoire (45), King's Indian Defense (41), Rousseau Gambit (37), Albin Countergambit (36), Alekhine Defense (35), Pirc Defense (35), Counter the Vienna (30), Queen's Gambit Accepted (29), Budapest Gambit (23), Queen's Gambit Declined (22), Grünfeld Defense (10), Tarrasch Defense (8), Benoni Defense (6), Counter the London (5), Englund Gambit (5).
 
 ---
 
@@ -60,7 +60,7 @@ modena-lines/
 │   ├── config/                    # Firebase config and trainer settings
 │   ├── data/
 │   │   ├── courses.js             # Course and chapter registry with lazy module loaders
-│   │   └── lines/                 # Opening line modules (1,918 lines total)
+│   │   └── lines/                 # Opening line modules (1,953 lines total)
 │   ├── engine/
 │   │   ├── board-renderer.js      # Chessground wrapper and mini-board previews
 │   │   ├── chess-logic.js         # Move validation and FEN helpers
