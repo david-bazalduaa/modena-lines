@@ -200,21 +200,25 @@ export class BoardSyncController {
   /**
    * @param {Object} [options]
    * @param {import('./chessnut-move.js').ChessnutMoveDriver} [options.driver]
-   * @param {number} [options.debounceMs=350]
-   * @param {number} [options.arrivalSettleMs=180]
-   * @param {number} [options.syncTimeoutMs=2400]
-   * @param {number} [options.fullResetTimeoutMs=4500]
-   * @param {number} [options.wrongMoveRevertDelayMs=450]
+   * @param {number} [options.debounceMs=320]
+   * @param {number} [options.fastDebounceMs=110]
+   * @param {number} [options.arrivalSettleMs=140]
+   * @param {number} [options.syncTimeoutMs=2200]
+   * @param {number} [options.fullResetTimeoutMs=4200]
+   * @param {number} [options.wrongMoveRevertDelayMs=180]
    */
   constructor(options = {}) {
     this.driver = options.driver || chessnutMoveDriver;
     this.trainer = null;
 
-    this.debounceMs = typeof options.debounceMs === 'number' ? options.debounceMs : 350;
-    this.arrivalSettleMs = typeof options.arrivalSettleMs === 'number' ? options.arrivalSettleMs : 180;
-    this.syncTimeoutMs = typeof options.syncTimeoutMs === 'number' ? options.syncTimeoutMs : 2400;
-    this.fullResetTimeoutMs = typeof options.fullResetTimeoutMs === 'number' ? options.fullResetTimeoutMs : 4500;
-    this.wrongMoveRevertDelayMs = typeof options.wrongMoveRevertDelayMs === 'number' ? options.wrongMoveRevertDelayMs : 450;
+    this.debounceMs = typeof options.debounceMs === 'number' ? options.debounceMs : 320;
+    this.fastDebounceMs = typeof options.fastDebounceMs === 'number'
+      ? options.fastDebounceMs
+      : (typeof options.debounceMs === 'number' ? Math.min(options.debounceMs, 110) : 110);
+    this.arrivalSettleMs = typeof options.arrivalSettleMs === 'number' ? options.arrivalSettleMs : 140;
+    this.syncTimeoutMs = typeof options.syncTimeoutMs === 'number' ? options.syncTimeoutMs : 2200;
+    this.fullResetTimeoutMs = typeof options.fullResetTimeoutMs === 'number' ? options.fullResetTimeoutMs : 4200;
+    this.wrongMoveRevertDelayMs = typeof options.wrongMoveRevertDelayMs === 'number' ? options.wrongMoveRevertDelayMs : 180;
 
     this.isSyncing = false;
     this.syncTargetPlacement = null;
@@ -266,6 +270,45 @@ export class BoardSyncController {
     if (typeof fn !== 'function') return () => {};
     this._statusListeners.add(fn);
     return () => this._statusListeners.delete(fn);
+  }
+
+  isMoveBoardConnected() {
+    return this.driver.isConnected() && this.driver.isMoveProfile();
+  }
+
+  /**
+   * Returns true if `placement` already matches the exact expected repertoire move
+   * for the user's current turn (allowing a fast 110ms settle instead of 320ms).
+   * Excludes 1-square king steps along a castling rank when castling is also legal.
+   */
+  _isExpectedRepertoirePlacement(placement) {
+    const trainer = this.trainer;
+    if (!trainer || !trainer.currentLine || !trainer.currentLine.moves) return false;
+    if (trainer.moveIndex >= trainer.currentLine.moves.length) return false;
+    if (trainer.isBlackAnimating || !trainer.game) return false;
+
+    const playerColor = typeof trainer.getPlayerColor === 'function' ? trainer.getPlayerColor() : 'white';
+    if (trainer.game.turn() !== playerColor[0]) return false;
+
+    const expectedMove = trainer.currentLine.moves[trainer.moveIndex];
+    if (!expectedMove || !expectedMove.san) return false;
+
+    if (/^K[fd][18]/.test(expectedMove.san)) {
+      return false;
+    }
+
+    if (expectedMove.fen && extractPlacement(expectedMove.fen) === placement) {
+      return true;
+    }
+
+    try {
+      const ChessCtor = typeof Chess === 'function' ? Chess : globalThis.Chess;
+      const sim = new ChessCtor(trainer.game.fen());
+      const res = sim.move(expectedMove.san);
+      return Boolean(res && extractPlacement(sim.fen()) === placement);
+    } catch (_) {
+      return false;
+    }
   }
 
   getStatus() {
@@ -608,10 +651,13 @@ export class BoardSyncController {
 
     this._clearDebounceTimer();
     this._clearAnimRetryTimer();
+    const settleDelayMs = this._isExpectedRepertoirePlacement(placement)
+      ? this.fastDebounceMs
+      : this.debounceMs;
     this._debounceTimer = setTimeout(() => {
       this._debounceTimer = null;
       this._evaluateSettledPlacement(placement, 0);
-    }, this.debounceMs);
+    }, settleDelayMs);
   }
 
   _scheduleArrivalSettle(targetPlacement) {

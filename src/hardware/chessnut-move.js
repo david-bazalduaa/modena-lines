@@ -21,7 +21,8 @@ export const CHESSNUT_BLE = Object.freeze({
   MOVE_BATTERY_CMD: Object.freeze([0x41, 0x01, 0x0C]),
   MOVE_PIECE_STATUS_CMD: Object.freeze([0x41, 0x01, 0x0B]),
 
-  MIN_WRITE_INTERVAL_MS: 200
+  MIN_WRITE_INTERVAL_MS: 50,
+  MIN_CONTROL_WRITE_INTERVAL_MS: 120
 });
 
 export const LED_COLOR = Object.freeze({
@@ -390,6 +391,9 @@ export class ChessnutMoveDriver {
     this._minWriteIntervalMs = typeof options.minWriteIntervalMs === 'number'
       ? options.minWriteIntervalMs
       : CHESSNUT_BLE.MIN_WRITE_INTERVAL_MS;
+    this._minControlWriteIntervalMs = typeof options.minWriteIntervalMs === 'number'
+      ? options.minWriteIntervalMs
+      : CHESSNUT_BLE.MIN_CONTROL_WRITE_INTERVAL_MS;
 
     this.device = null;
     this.server = null;
@@ -413,9 +417,11 @@ export class ChessnutMoveDriver {
       error: new Set()
     };
 
-    // Serialized FIFO write queue enforcing minimum 200ms pacing between BLE writes
+    // Serialized FIFO write queue enforcing safe pacing between BLE writes
     this._writeChain = Promise.resolve();
     this._lastWriteTimestamp = 0;
+    this._lastWriteWasControl = false;
+    this._hasActiveLeds = false;
     this._batteryPollTimer = null;
 
     this._boundOnDisconnected = this._handleGattDisconnected.bind(this);
@@ -652,19 +658,28 @@ export class ChessnutMoveDriver {
   async setSquareLeds(squareColors = {}) {
     if (!this.isConnected()) return false;
 
+    let hasAnyLit = false;
     const matrix = Array.from({ length: 8 }, () => Array(8).fill(LED_COLOR.OFF));
     for (const [sq, color] of Object.entries(squareColors)) {
+      if (!color || color === LED_COLOR.OFF) continue;
       const coords = squareToGridCoords(sq);
       if (!coords) continue;
       const r = this.flipped ? 7 - coords.row : coords.row;
       const f = this.flipped ? 7 - coords.file : coords.file;
       matrix[r][f] = color;
+      hasAnyLit = true;
+    }
+
+    // Skip redundant 34-byte all-off BLE write when LEDs are already off
+    if (!hasAnyLit && !this._hasActiveLeds) {
+      return true;
     }
 
     const cmd = this.isMoveProfile()
       ? buildMoveLedCommand(matrix)
       : buildClassicLedCommand(matrix);
 
+    this._hasActiveLeds = hasAnyLit;
     await this._enqueueWrite(cmd, { withResponse: false });
     return true;
   }
@@ -740,13 +755,17 @@ export class ChessnutMoveDriver {
       }
       const now = Date.now();
       const elapsed = now - this._lastWriteTimestamp;
-      if (elapsed < this._minWriteIntervalMs) {
-        await new Promise(resolve => setTimeout(resolve, this._minWriteIntervalMs - elapsed));
+      const requiredGap = this._lastWriteWasControl
+        ? this._minControlWriteIntervalMs
+        : this._minWriteIntervalMs;
+      if (elapsed < requiredGap) {
+        await new Promise(resolve => setTimeout(resolve, requiredGap - elapsed));
       }
       if (!this.isConnected() || !this._opsWriteChar) {
         throw new Error('BLE disconnected before command write completed.');
       }
       this._lastWriteTimestamp = Date.now();
+      this._lastWriteWasControl = withResponse;
       await this._performCharacteristicWrite(this._opsWriteChar, payload, withResponse);
     };
 
@@ -875,6 +894,7 @@ export class ChessnutMoveDriver {
     this.lastPlacement = null;
     this.fenPacketCount = 0;
     this.realtimeAckReceived = false;
+    this._hasActiveLeds = false;
     this.battery = null;
   }
 }

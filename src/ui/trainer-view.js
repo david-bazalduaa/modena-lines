@@ -982,11 +982,14 @@ export class TrainerView {
         // Lock player input: movable color is black, but dests is empty Map and turnColor is white
         this.syncBoardState();
 
+        const firstMoveDelay = boardSyncController.isMoveBoardConnected()
+          ? 45
+          : (APP_CONFIG.blackDelayMs || 300);
         this.opponentMoveTimeout = setTimeout(() => {
           this.opponentMoveTimeout = null;
           if (sessionToken !== this._sessionToken) return;
           this.playOpponentMove();
-        }, APP_CONFIG.blackDelayMs || 300);
+        }, firstMoveDelay);
       } else {
         this.isBlackAnimating = false;
         this.syncBoardState();
@@ -1232,13 +1235,19 @@ export class TrainerView {
         this.board.setFen(this.game.fen());
       }
     }
-    if (isPhysicalMove) {
+    const playerColor = this.getPlayerColor();
+    const isLineFinished = this.moveIndex >= this.currentLine.moves.length;
+    const willTriggerOpponentReply = !isLineFinished && (this.game.turn() !== playerColor[0]);
+
+    // Only emit a separate user-move LED BLE packet when no opponent auto-move is about to fire;
+    // otherwise playBlackResponse sends setAutoMove + LEDs immediately without BLE queue contention.
+    if (isPhysicalMove && (!willTriggerOpponentReply || !boardSyncController.isMoveBoardConnected())) {
       boardSyncController.onCorrectUserMove(testMove.from, testMove.to);
     }
     this.triggerSuccessGlow();
     requestAnimationFrame(() => this.updateUI());
 
-    if (this.moveIndex >= this.currentLine.moves.length) {
+    if (isLineFinished) {
       if (!isPhysicalMove) {
         boardSyncController.syncToFen(this.game.fen(), {
           reason: 'user-final-web-move',
@@ -1253,17 +1262,19 @@ export class TrainerView {
       return testMove;
     }
 
-    const playerColor = this.getPlayerColor();
-    if (this.game.turn() !== playerColor[0]) {
+    if (willTriggerOpponentReply) {
       const sessionToken = this._sessionToken;
       this.isBlackAnimating = true;
       this.syncBoardState();
       if (this.opponentMoveTimeout) clearTimeout(this.opponentMoveTimeout);
+      const replyDelayMs = (isPhysicalMove || boardSyncController.isMoveBoardConnected())
+        ? 40
+        : (APP_CONFIG.blackDelayMs || 300);
       this.opponentMoveTimeout = setTimeout(() => {
         this.opponentMoveTimeout = null;
         if (sessionToken !== this._sessionToken) return;
         this.playOpponentMove();
-      }, APP_CONFIG.blackDelayMs || 300);
+      }, replyDelayMs);
     }
     return testMove;
   }
@@ -1447,11 +1458,12 @@ export class TrainerView {
       this.updateUI();
       const sessionToken = this._sessionToken;
       if (this.blindNextLineTimer) clearTimeout(this.blindNextLineTimer);
+      const nextBlindDelayMs = boardSyncController.isMoveBoardConnected() ? 550 : 1000;
       this.blindNextLineTimer = setTimeout(() => {
         this.blindNextLineTimer = null;
         if (sessionToken !== this._sessionToken) return;
         this.pickNextBlindLine();
-      }, 1000);
+      }, nextBlindDelayMs);
       return;
     }
 

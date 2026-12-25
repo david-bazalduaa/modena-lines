@@ -617,6 +617,51 @@ await test('Wrong physical move flashes red LEDs and automatically sends Normal-
   await sync.disconnect();
 });
 
+await test('Two-tier fast-track debounce commits expected repertoire move rapidly while holding non-expected moves & skipping redundant clearLeds', async () => {
+  const env = createMockBluetoothEnvironment('Chessnut Move');
+  const driver = new ChessnutMoveDriver({ bluetooth: env.bluetooth, minWriteIntervalMs: 5 });
+  const sync = new BoardSyncController({
+    driver,
+    fastDebounceMs: 20,
+    debounceMs: 120
+  });
+
+  const commits = [];
+  sync.attachTrainer({
+    game: new Chess(),
+    currentLine: { moves: [{ san: 'e4', color: 'w' }] },
+    moveIndex: 0,
+    isBlackAnimating: false,
+    getPlayerColor: () => 'white',
+    handlePhysicalBoardMove(from, to) {
+      commits.push({ from, to });
+    }
+  });
+
+  await driver.connect();
+  await sleep(15);
+
+  // Redundant clearLeds when LEDs are already off must emit 0 BLE writes
+  const countBeforeClear = env.opsWriteChar.writes.length;
+  await driver.clearLeds();
+  assert.strictEqual(env.opsWriteChar.writes.length, countBeforeClear, 'Must skip redundant all-off clearLeds packet');
+
+  // Non-expected intermediate square 1. e3 uses slow debounce (120ms), so after 45ms it has NOT committed
+  const slidingE3 = 'rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR';
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(slidingE3));
+  await sleep(45);
+  assert.strictEqual(commits.length, 0, 'Intermediate non-expected move must not commit during fast window');
+
+  // Expected move 1. e4 uses fast-track debounce (20ms), committing immediately within 40ms!
+  const expectedE4 = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR';
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(expectedE4));
+  await sleep(40);
+  assert.strictEqual(commits.length, 1, 'Expected repertoire move must commit via fast-track debounce');
+  assert.deepStrictEqual(commits[0], { from: 'e2', to: 'e4' });
+
+  await sync.disconnect();
+});
+
 // ==========================================
 // 4. Documentation & UI Integration Checks
 // ==========================================
