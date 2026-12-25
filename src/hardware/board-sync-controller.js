@@ -18,6 +18,89 @@ import {
 const FLIP_STORAGE_KEY = 'modena_chessnut_physical_flipped';
 
 /**
+ * Detects if the user physically picked up a single piece of `playerColor` and placed it
+ * on an illegal chess square (e.g. `e2 -> e5` or `Bc1 -> f5`), while excluding intermediate
+ * lifts (piece held in the air) and half-completed legal castling moves (`Ke1 -> g1` before `Rh1 -> f1`).
+ *
+ * @param {string} currentFen
+ * @param {string} settledPlacement
+ * @param {'white'|'black'} playerColor
+ * @returns {{ from: string, to: string } | null}
+ */
+export function detectIllegalSinglePieceMove(currentFen, settledPlacement, playerColor = 'white') {
+  if (!currentFen || !settledPlacement) return null;
+  const currentPlacement = extractPlacement(currentFen);
+  if (settledPlacement === currentPlacement) return null;
+
+  let beforeGrid = null;
+  let afterGrid = null;
+  try {
+    beforeGrid = placementToGrid(currentPlacement);
+    afterGrid = placementToGrid(settledPlacement);
+  } catch (_) {
+    return null;
+  }
+
+  const isPlayerPiece = (ch) => {
+    if (!ch) return false;
+    return playerColor === 'black' ? ch === ch.toLowerCase() : ch === ch.toUpperCase();
+  };
+
+  const vacatedPlayerSquares = [];
+  const placedSquares = [];
+
+  for (let r = 0; r < 8; r++) {
+    for (let f = 0; f < 8; f++) {
+      const before = beforeGrid[r][f];
+      const after = afterGrid[r][f];
+      if (before === after) continue;
+
+      const sq = `${String.fromCharCode(97 + f)}${8 - r}`;
+      if (isPlayerPiece(before) && after === null) {
+        vacatedPlayerSquares.push({ sq, piece: before });
+      } else if (after !== null && isPlayerPiece(after)) {
+        placedSquares.push({ sq, piece: after });
+      } else {
+        // Opponent piece moved or multiple pieces disappeared (e.g. mid-capture lift): not a settled single-piece drop
+        return null;
+      }
+    }
+  }
+
+  if (vacatedPlayerSquares.length !== 1 || placedSquares.length !== 1) {
+    return null;
+  }
+  if (vacatedPlayerSquares[0].piece !== placedSquares[0].piece) {
+    return null;
+  }
+
+  const from = vacatedPlayerSquares[0].sq;
+  const to = placedSquares[0].sq;
+
+  // Exclude half-completed castling steps when castling is legal in currentFen
+  const ChessCtor = typeof Chess === 'function' ? Chess : globalThis.Chess;
+  const probe = new ChessCtor(currentFen);
+  const legalSans = new Set(probe.moves());
+  if (playerColor === 'white') {
+    if (legalSans.has('O-O') && ((from === 'e1' && to === 'g1') || (from === 'h1' && to === 'f1'))) {
+      return null;
+    }
+    if (legalSans.has('O-O-O') && ((from === 'e1' && to === 'c1') || (from === 'a1' && to === 'd1'))) {
+      return null;
+    }
+  } else {
+    if (legalSans.has('O-O') && ((from === 'e8' && to === 'g8') || (from === 'h8' && to === 'f8'))) {
+      return null;
+    }
+    if (legalSans.has('O-O-O') && ((from === 'e8' && to === 'c8') || (from === 'a8' && to === 'd8'))) {
+      return null;
+    }
+  }
+
+  return { from, to };
+}
+
+/**
  * Matches a settled physical placement FEN against every legal move from `currentFen`.
  * Supports:
  * 1. Exact 64-square placement match across all legal moves (normal, captures, castling, en passant, promotions).
@@ -211,22 +294,29 @@ export class BoardSyncController {
     this.driver = options.driver || chessnutMoveDriver;
     this.trainer = null;
 
-    this.debounceMs = typeof options.debounceMs === 'number' ? options.debounceMs : 320;
+    this.debounceMs = typeof options.debounceMs === 'number' ? options.debounceMs : 260;
     this.fastDebounceMs = typeof options.fastDebounceMs === 'number'
       ? options.fastDebounceMs
       : (typeof options.debounceMs === 'number' ? Math.min(options.debounceMs, 110) : 110);
+    this.illegalConfirmMs = typeof options.illegalConfirmMs === 'number'
+      ? options.illegalConfirmMs
+      : Math.max(80, Math.round(this.debounceMs * 0.65));
     this.arrivalSettleMs = typeof options.arrivalSettleMs === 'number' ? options.arrivalSettleMs : 140;
-    this.syncTimeoutMs = typeof options.syncTimeoutMs === 'number' ? options.syncTimeoutMs : 2200;
-    this.fullResetTimeoutMs = typeof options.fullResetTimeoutMs === 'number' ? options.fullResetTimeoutMs : 4200;
-    this.wrongMoveRevertDelayMs = typeof options.wrongMoveRevertDelayMs === 'number' ? options.wrongMoveRevertDelayMs : 180;
+    this.syncTimeoutMs = typeof options.syncTimeoutMs === 'number' ? options.syncTimeoutMs : 2000;
+    this.fullResetTimeoutMs = typeof options.fullResetTimeoutMs === 'number' ? options.fullResetTimeoutMs : 4000;
+    this.wrongMoveRevertDelayMs = typeof options.wrongMoveRevertDelayMs === 'number' ? options.wrongMoveRevertDelayMs : 160;
 
     this.isSyncing = false;
     this.syncTargetPlacement = null;
+    this._syncReason = null;
+    this._revertingFromSquare = null;
     this._preSyncPlacement = null;
+    this._lastObservedPlacement = null;
     this._turnBaselinePlacement = null;
     this._lastCommittedPlacement = null;
 
     this._debounceTimer = null;
+    this._illegalConfirmTimer = null;
     this._animRetryTimer = null;
     this._arrivalSettleTimer = null;
     this._syncSafetyTimer = null;
@@ -245,6 +335,7 @@ export class BoardSyncController {
         this._clearAllTimers();
         this._setSyncing(false, null);
         this._preSyncPlacement = null;
+        this._lastObservedPlacement = null;
         this._turnBaselinePlacement = null;
         this._lastCommittedPlacement = null;
       }
@@ -342,6 +433,10 @@ export class BoardSyncController {
     const changed = (this.isSyncing !== active) || (this.syncTargetPlacement !== targetPlacement);
     this.isSyncing = active;
     this.syncTargetPlacement = active ? targetPlacement : null;
+    if (!active) {
+      this._syncReason = null;
+      this._revertingFromSquare = null;
+    }
     if (changed) {
       this._emitStatus();
     }
@@ -462,6 +557,7 @@ export class BoardSyncController {
 
     const targetPlacement = extractPlacement(targetFen);
     this._clearDebounceTimer();
+    this._clearIllegalConfirmTimer();
     this._clearAnimRetryTimer();
     this._clearWrongMoveRevertTimer();
     this._lastCommittedPlacement = targetPlacement;
@@ -480,6 +576,7 @@ export class BoardSyncController {
     // Skip redundant auto-move if physical board already reports the exact target placement
     if (!options.force && this.driver.lastPlacement === targetPlacement) {
       this._preSyncPlacement = null;
+      this._lastObservedPlacement = targetPlacement;
       this._clearSyncTimers();
       this._setSyncing(false, null);
       if (options.leds) {
@@ -494,15 +591,22 @@ export class BoardSyncController {
     this._preSyncPlacement = (this.driver.lastPlacement && this.driver.lastPlacement !== targetPlacement)
       ? this.driver.lastPlacement
       : null;
+    this._lastObservedPlacement = this._preSyncPlacement || targetPlacement;
 
     this._clearSyncTimers();
+    this._syncReason = options.reason || 'auto';
+    this._revertingFromSquare = (options.reason === 'wrong-move-revert' && options.revertingFromSquare)
+      ? options.revertingFromSquare
+      : null;
     this._setSyncing(true, targetPlacement);
 
     const isFullReset = options.reason === 'line-start'
       || options.reason === 'manual-sync'
       || options.reason === 'initial-connect'
       || options.reason === 'flip-board';
-    const safetyMs = isFullReset ? this.fullResetTimeoutMs : this.syncTimeoutMs;
+    const safetyMs = isFullReset
+      ? this.fullResetTimeoutMs
+      : (options.reason === 'wrong-move-revert' ? Math.min(this.syncTimeoutMs, 1300) : this.syncTimeoutMs);
 
     this._armSyncSafetyTimeout(safetyMs);
 
@@ -556,6 +660,7 @@ export class BoardSyncController {
   onWrongPhysicalMove(params) {
     if (!this.driver.isConnected()) return;
     this._clearDebounceTimer();
+    this._clearIllegalConfirmTimer();
     this._clearAnimRetryTimer();
     this._clearWrongMoveRevertTimer();
 
@@ -583,6 +688,7 @@ export class BoardSyncController {
         this.syncToFen(params.revertFen, {
           force: true,
           reason: 'wrong-move-revert',
+          revertingFromSquare: params.attemptedFrom,
           clearLeds: false
         });
       }, this.wrongMoveRevertDelayMs);
@@ -622,8 +728,8 @@ export class BoardSyncController {
   _onPhysicalFen({ placement }) {
     if (!placement) return;
 
-    // Ignore lingering pre-sync frames emitted before robotic motion began;
-    // as soon as any square changes away from `_preSyncPlacement`, clear that guard.
+    // 1. Ignore lingering pre-sync frames emitted before robotic motion began;
+    //    as soon as any square changes away from `_preSyncPlacement`, clear that guard.
     if (this._preSyncPlacement) {
       if (placement === this._preSyncPlacement) {
         return;
@@ -631,32 +737,40 @@ export class BoardSyncController {
       this._preSyncPlacement = null;
     }
 
-    // Exact arrival at target auto-move position: settle & unlock motion indicator
+    // 2. Exact arrival at target auto-move position: settle & unlock motion indicator
     if (this.isSyncing && placement === this.syncTargetPlacement) {
+      this._lastObservedPlacement = placement;
       this._turnBaselinePlacement = placement;
       this._lastCommittedPlacement = placement;
       this._scheduleArrivalSettle(placement);
       return;
     }
 
-    // Note on real Chessnut Move hardware (verified in chessnut-move-rs):
-    // Firmware suppresses 1b7e8262 notifications while an auto-move is actively occurring
-    // and often emits no synthetic post-auto-move packet until the human lifts a piece.
-    // Therefore, any new placement arriving after auto-move must NEVER be dropped — we
-    // debounce it normally so human moves are detected immediately once settled!
+    // 3. CRITICAL: Chessnut boards broadcast periodic real-time FEN packets (~5 Hz / every ~200ms)
+    //    even while pieces stand still! Never cancel or restart a pending debounce timer when the
+    //    reported placement is identical to the previous packet, or moves using the 260ms non-expected
+    //    debounce window would get reset forever and never fire!
+    if (placement === this._lastObservedPlacement) {
+      return;
+    }
+    this._lastObservedPlacement = placement;
+
     if (this._arrivalSettleTimer) {
       clearTimeout(this._arrivalSettleTimer);
       this._arrivalSettleTimer = null;
     }
 
     this._clearDebounceTimer();
+    this._clearIllegalConfirmTimer();
     this._clearAnimRetryTimer();
-    const settleDelayMs = this._isExpectedRepertoirePlacement(placement)
+    const isRevertTransit = this.isSyncing && this._syncReason === 'wrong-move-revert';
+    const observedRevertFrom = isRevertTransit ? this._revertingFromSquare : null;
+    const settleDelayMs = (!isRevertTransit && this._isExpectedRepertoirePlacement(placement))
       ? this.fastDebounceMs
       : this.debounceMs;
     this._debounceTimer = setTimeout(() => {
       this._debounceTimer = null;
-      this._evaluateSettledPlacement(placement, 0);
+      this._evaluateSettledPlacement(placement, 0, observedRevertFrom);
     }, settleDelayMs);
   }
 
@@ -666,6 +780,7 @@ export class BoardSyncController {
       this._arrivalSettleTimer = null;
       if (this.isSyncing && this.driver.lastPlacement === targetPlacement) {
         this._clearSyncTimers();
+        this._lastObservedPlacement = targetPlacement;
         this._lastCommittedPlacement = targetPlacement;
         this._turnBaselinePlacement = targetPlacement;
         this._setSyncing(false, null);
@@ -677,17 +792,22 @@ export class BoardSyncController {
     if (this._syncSafetyTimer) {
       clearTimeout(this._syncSafetyTimer);
     }
+    const expectedTarget = this.syncTargetPlacement;
     this._syncSafetyTimer = setTimeout(() => {
       this._syncSafetyTimer = null;
       if (this.isSyncing) {
         this._clearSyncTimers();
         this._preSyncPlacement = null;
+        if (expectedTarget) {
+          // Reset observed baseline to target so repeating the exact same wrong move again triggers cleanly
+          this._lastObservedPlacement = expectedTarget;
+        }
         this._setSyncing(false, null);
       }
     }, durationMs);
   }
 
-  _evaluateSettledPlacement(settledPlacement, retryCount = 0) {
+  _evaluateSettledPlacement(settledPlacement, retryCount = 0, observedRevertFrom = null) {
     if (!this.driver.isConnected() || !this.trainer) return;
 
     const trainer = this.trainer;
@@ -705,7 +825,7 @@ export class BoardSyncController {
         this._clearAnimRetryTimer();
         this._animRetryTimer = setTimeout(() => {
           this._animRetryTimer = null;
-          this._evaluateSettledPlacement(settledPlacement, retryCount + 1);
+          this._evaluateSettledPlacement(settledPlacement, retryCount + 1, observedRevertFrom);
         }, 140);
       }
       return;
@@ -768,8 +888,40 @@ export class BoardSyncController {
       }
     }
 
+    const activeRevertFrom = observedRevertFrom
+      || ((this.isSyncing && this._syncReason === 'wrong-move-revert') ? this._revertingFromSquare : null);
+
     if (!matched) {
-      // Intermediate lift, illegal piece bump, or unfinished castling: wait for valid placement
+      // Check if the user placed a single player piece on an ILLEGAL chess square (e.g. e2->e5 or Ng1->g4)
+      const illegalMove = detectIllegalSinglePieceMove(currentFen, settledPlacement, playerColor);
+      if (illegalMove && (!activeRevertFrom || activeRevertFrom !== illegalMove.from)) {
+        this._clearIllegalConfirmTimer();
+        this._illegalConfirmTimer = setTimeout(() => {
+          this._illegalConfirmTimer = null;
+          if (!this.driver.isConnected() || !this.trainer) return;
+          if (this.driver.lastPlacement !== settledPlacement) return;
+          if (settledPlacement === this._lastCommittedPlacement) return;
+          if (activeRevertFrom && activeRevertFrom === illegalMove.from) {
+            return;
+          }
+
+          if (this.isSyncing) {
+            this._clearSyncTimers();
+            this._setSyncing(false, null);
+          }
+          this._lastCommittedPlacement = settledPlacement;
+          if (typeof trainer.handlePhysicalBoardMove === 'function') {
+            trainer.handlePhysicalBoardMove(illegalMove.from, illegalMove.to, 'q');
+          } else if (typeof trainer.handleUserMove === 'function') {
+            trainer.handleUserMove(illegalMove.from, illegalMove.to, 'q');
+          }
+        }, this.illegalConfirmMs);
+      }
+      return;
+    }
+
+    // Ignore intermediate transit squares while the robot is sliding the reverted piece back home
+    if (activeRevertFrom && matched.from === activeRevertFrom) {
       return;
     }
 
@@ -815,6 +967,13 @@ export class BoardSyncController {
     }
   }
 
+  _clearIllegalConfirmTimer() {
+    if (this._illegalConfirmTimer) {
+      clearTimeout(this._illegalConfirmTimer);
+      this._illegalConfirmTimer = null;
+    }
+  }
+
   _clearAnimRetryTimer() {
     if (this._animRetryTimer) {
       clearTimeout(this._animRetryTimer);
@@ -842,6 +1001,7 @@ export class BoardSyncController {
 
   _clearAllTimers() {
     this._clearDebounceTimer();
+    this._clearIllegalConfirmTimer();
     this._clearAnimRetryTimer();
     this._clearWrongMoveRevertTimer();
     this._clearSyncTimers();

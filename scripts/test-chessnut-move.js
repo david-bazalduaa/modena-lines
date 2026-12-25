@@ -40,6 +40,7 @@ import {
 
 import {
   matchLegalMoveByPlacement,
+  detectIllegalSinglePieceMove,
   BoardSyncController
 } from '../src/hardware/board-sync-controller.js';
 
@@ -658,6 +659,82 @@ await test('Two-tier fast-track debounce commits expected repertoire move rapidl
   await sleep(40);
   assert.strictEqual(commits.length, 1, 'Expected repertoire move must commit via fast-track debounce');
   assert.deepStrictEqual(commits[0], { from: 'e2', to: 'e4' });
+
+  await sync.disconnect();
+});
+
+await test('Periodic 5Hz identical FEN broadcasts do NOT starve wrong-move debounce & single-piece illegal drops trigger return', async () => {
+  const env = createMockBluetoothEnvironment('Chessnut Move');
+  const driver = new ChessnutMoveDriver({ bluetooth: env.bluetooth, minWriteIntervalMs: 5 });
+  const sync = new BoardSyncController({
+    driver,
+    fastDebounceMs: 20,
+    debounceMs: 90,
+    illegalConfirmMs: 45,
+    wrongMoveRevertDelayMs: 25,
+    syncTimeoutMs: 110
+  });
+
+  const attempted = [];
+  sync.attachTrainer({
+    game: new Chess(),
+    currentLine: { moves: [{ san: 'e4', color: 'w' }] },
+    moveIndex: 0,
+    isBlackAnimating: false,
+    getPlayerColor: () => 'white',
+    handlePhysicalBoardMove(from, to) {
+      attempted.push({ from, to });
+      // Simulate TrainerView rejecting wrong/illegal move and commanding piece return
+      sync.onWrongPhysicalMove({
+        attemptedFrom: from,
+        attemptedTo: to,
+        expectedFrom: 'e2',
+        expectedTo: 'e4',
+        revertFen: this.game.fen(),
+        isBlindStreak: false
+      });
+    }
+  });
+
+  await driver.connect();
+
+  // 1. Wrong legal move 1. d4 broadcast repeatedly every 30ms (< 90ms debounceMs!)
+  const wrongD4 = 'rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR';
+  const broadcastTimer = setInterval(() => {
+    env.fenNotifyChar.emitNotification(buildMockFenPacket(wrongD4));
+  }, 30);
+
+  await sleep(140);
+  clearInterval(broadcastTimer);
+
+  assert.strictEqual(attempted.length, 1, 'Wrong legal move MUST fire despite faster periodic FEN broadcasts');
+  assert.deepStrictEqual(attempted[0], { from: 'd2', to: 'd4' });
+
+  // Intermediate robotic transit square d3 while returning d4 -> d2 must NOT trigger a cascading 1. d3 mistake
+  await sleep(35);
+  assert.strictEqual(sync.isSyncing, true);
+  const transitD3 = 'rnbqkbnr/pppppppp/8/8/8/3P4/PPP1PPPP/RNBQKBNR';
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(transitD3));
+  await sleep(95);
+  assert.strictEqual(attempted.length, 1, 'Robotic return transit square d3 must NOT fire a false second wrong move');
+
+  // Wait for wrong-move revert sync safety timeout to unlock baseline, then test illegal jump e2 -> e5!
+  await sleep(150);
+  const illegalE5 = 'rnbqkbnr/pppppppp/8/4P3/8/8/PPPP1PPP/RNBQKBNR';
+  assert.deepStrictEqual(
+    detectIllegalSinglePieceMove(new Chess().fen(), illegalE5, 'white'),
+    { from: 'e2', to: 'e5' }
+  );
+
+  // Half-completed legal castling (Ke1 -> g1 while Rook still on h1) must NOT be flagged as illegal
+  const castleReadyFen = 'r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4';
+  const halfCastlePlacement = 'r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQ2KR';
+  assert.strictEqual(detectIllegalSinglePieceMove(castleReadyFen, halfCastlePlacement, 'white'), null);
+
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(illegalE5));
+  await sleep(170);
+  assert.strictEqual(attempted.length, 2, 'Illegal single-piece drop must also trigger error & robotic piece return');
+  assert.deepStrictEqual(attempted[1], { from: 'e2', to: 'e5' });
 
   await sync.disconnect();
 });

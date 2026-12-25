@@ -57,6 +57,7 @@ export class TrainerView {
     
     // Blind streak game mode state
     this.isBlindStreak = false;
+    this.isStreakFailedLocked = false;
     this.currentMode = 'learn'; // 'learn' | 'practice' | 'drill' | 'arena'
     this.streakScore = 0;
     this.blindPool = [];
@@ -636,6 +637,7 @@ export class TrainerView {
     this.cancelAutoAdvance();
     lineCompleteModal.close();
     modeDialogModal.close();
+    this.isStreakFailedLocked = false;
     this.currentMode = selectedMode;
     this.completedInLoop.clear();
     this.closeModePopover();
@@ -729,6 +731,7 @@ export class TrainerView {
     this.isBlackAnimating = false;
     this.clearPremove();
     this.isBlindStreak = false;
+    this.isStreakFailedLocked = false;
     this.streakScore = 0;
     this.currentMode = 'learn';
     this.isAllMasteredReviewPass = false;
@@ -748,11 +751,13 @@ export class TrainerView {
     this.clearPendingTimers();
     lineCompleteModal.close();
     modeDialogModal.close();
+    this.isStreakFailedLocked = false;
     this.isBlackAnimating = false;
     this.clearPremove();
 
     // Deterministically enforce reset to default 'learn' mode upon entering any sub-module
     this.isBlindStreak = false;
+    this.isStreakFailedLocked = false;
     this.streakScore = 0;
     this.currentMode = 'learn';
     this.completedInLoop.clear();
@@ -923,6 +928,7 @@ export class TrainerView {
     this.clearPendingTimers();
     lineCompleteModal.close();
     modeDialogModal.close();
+    this.isStreakFailedLocked = false;
     this.isBlackAnimating = false;
     this.clearPremove();
     $('#board').css('pointer-events', '');
@@ -1140,6 +1146,22 @@ export class TrainerView {
   handleUserMove(fromSquare, toSquare, promoPiece = 'q', isPremove = false, isPhysicalMove = false) {
     if (!this.currentLine || this.moveIndex >= this.currentLine.moves.length) return null;
 
+    // In Sharpen / Spar, once a mistake ended the streak, lock line continuation until Retry / Back to Study
+    if (this.isStreakFailedLocked) {
+      if (isPhysicalMove) {
+        boardSyncController.onWrongPhysicalMove({
+          attemptedFrom: fromSquare,
+          attemptedTo: toSquare,
+          revertFen: this.game.fen(),
+          isBlindStreak: true
+        });
+        if (!modeDialogModal.isOpen && modeDialogModal.canReopen) {
+          modeDialogModal.reopen();
+        }
+      }
+      return null;
+    }
+
     if (this.board) {
       this.board.clearCustomHighlights();
     }
@@ -1165,11 +1187,37 @@ export class TrainerView {
     }
 
     if (!testMove) {
-      if (this.board) this.board.setFen(this.game.fen());
-      soundManager.playWrongMove();
-      this.showToast('Illegal move!', 'error');
-      this.triggerErrorShake();
       this.clearHighlights();
+      if (this.board) {
+        this.board.setFen(this.game.fen());
+        if (!this.isBlindStreak && expected) {
+          this.board.highlightHint(expected.from, expected.to);
+        }
+      }
+      soundManager.playWrongMove();
+      this.triggerErrorShake();
+
+      if (isPhysicalMove) {
+        boardSyncController.onWrongPhysicalMove({
+          attemptedFrom: fromSquare,
+          attemptedTo: toSquare,
+          expectedFrom: expected ? expected.from : undefined,
+          expectedTo: expected ? expected.to : undefined,
+          revertFen: this.game.fen(),
+          isBlindStreak: this.isBlindStreak
+        });
+      }
+
+      if (this.isBlindStreak) {
+        userProgress.recordMistake(this.currentLine.id);
+        this.onBlindStreakEnd();
+        return null;
+      }
+
+      this.showToast(
+        expected ? `Illegal move! Expected ${expected.san}. Try again!` : 'Illegal move!',
+        'error'
+      );
       this.syncBoardState();
       return null;
     }
@@ -1178,13 +1226,15 @@ export class TrainerView {
     if (testMove.san !== expected.san) {
       // Revert incorrect move on chess board
       this.game.undo();
+      this.clearHighlights();
       if (this.board) {
         this.board.setFen(this.game.fen());
-        this.board.highlightHint(expected.from, expected.to);
+        if (!this.isBlindStreak) {
+          this.board.highlightHint(expected.from, expected.to);
+        }
       }
       soundManager.playWrongMove();
       this.triggerErrorShake();
-      this.clearHighlights();
 
       // Ensure attempt was captured before recording mistake penalty
       if (!this.currentAttemptRegistered && this.currentLine) {
@@ -1206,13 +1256,13 @@ export class TrainerView {
         });
       }
 
-      // In blind streak modes (Drill/Arena), terminate the run and capture finalScore before resetting
+      // In blind streak modes (Sharpen/Spar), terminate the run immediately (cannot continue line)
       if (this.isBlindStreak) {
         this.onBlindStreakEnd();
         return null;
       }
 
-      // In standard modes, show failure notification and require manual retry
+      // In Study / Recall modes, show failure notification and allow immediate retry after piece returns
       this.showToast(`Incorrect move! Expected ${expected.san}. Try again!`, 'error');
       this.syncBoardState();
       return null;
@@ -1520,6 +1570,7 @@ export class TrainerView {
   }
 
   onBlindStreakEnd() {
+    this.isStreakFailedLocked = true;
     const finalScore = this.streakScore;
     const scopeId = this.currentSubCourse?.id || this.currentCourse?.id || null;
     const streakMode = this.currentMode === 'arena' ? 'arena' : 'drill';
@@ -1582,6 +1633,7 @@ export class TrainerView {
     this.clearPendingTimers();
     lineCompleteModal.close();
     modeDialogModal.close();
+    this.isStreakFailedLocked = false;
     this.isBlackAnimating = false;
     if (this.moveIndex > 0) {
       this.moveIndex--;
