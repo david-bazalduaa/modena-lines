@@ -72,8 +72,10 @@ function buildMockFenPacket(fen, totalBytes = 38) {
 class MockCharacteristic {
   constructor(uuid) {
     this.uuid = uuid;
+    this.properties = { write: true, writeWithoutResponse: true, notify: true };
     this.notificationsStarted = false;
     this.writes = [];
+    this.writeLog = []; // { bytes, mode: 'withResponse' | 'withoutResponse' | 'legacy' }
     this.value = null;
     this._listeners = new Set();
   }
@@ -100,8 +102,22 @@ class MockCharacteristic {
     }
   }
 
+  async writeValueWithResponse(uint8) {
+    const copy = new Uint8Array(uint8);
+    this.writes.push(copy);
+    this.writeLog.push({ bytes: copy, mode: 'withResponse' });
+  }
+
+  async writeValueWithoutResponse(uint8) {
+    const copy = new Uint8Array(uint8);
+    this.writes.push(copy);
+    this.writeLog.push({ bytes: copy, mode: 'withoutResponse' });
+  }
+
   async writeValue(uint8) {
-    this.writes.push(new Uint8Array(uint8));
+    const copy = new Uint8Array(uint8);
+    this.writes.push(copy);
+    this.writeLog.push({ bytes: copy, mode: 'legacy' });
   }
 
   emitNotification(bytes) {
@@ -326,11 +342,16 @@ await test('Driver connects via namePrefix Chessnut, enables real-time FEN, deco
   assert.ok(reqOpts.optionalServices.includes(CHESSNUT_BLE.OPS_SERVICE_UUID));
 
   // Verify real-time reporting handshake [0x21, 0x01, 0x00] and paced Move battery request [0x41, 0x01, 0x0C]
+  // BOTH must use GATT Write-With-Response even when writeWithoutResponse is advertised!
   await sleep(15);
   assert.deepStrictEqual(Array.from(env.opsWriteChar.writes[0]), [0x21, 0x01, 0x00]);
+  assert.strictEqual(env.opsWriteChar.writeLog[0].mode, 'withResponse');
   assert.deepStrictEqual(Array.from(env.opsWriteChar.writes[1]), [0x41, 0x01, 0x0C]);
+  assert.strictEqual(env.opsWriteChar.writeLog[1].mode, 'withResponse');
 
-  // Simulate battery notification
+  // Simulate undocumented [0x23, 0x01, 0x00] realtime-enable acknowledgement + battery notification
+  env.opsNotifyChar.emitNotification([0x23, 0x01, 0x00]);
+  assert.strictEqual(driver.realtimeAckReceived, true);
   env.opsNotifyChar.emitNotification([0x41, 0x03, 0x0C, 0x00, 88]);
   assert.deepStrictEqual(observedBattery, { percentage: 88, isCharging: false });
 
@@ -339,11 +360,13 @@ await test('Driver connects via namePrefix Chessnut, enables real-time FEN, deco
   env.fenNotifyChar.emitNotification(buildMockFenPacket(afterE4, 38));
   assert.strictEqual(observedFens[0], afterE4);
 
-  // Test 180-degree physical board flip on setAutoMove & incoming FEN
+  // Test 180-degree physical board flip on setAutoMove (must use WriteWithoutResponse & Normal mode 0x01 by default)
   driver.setFlipped(true);
-  await driver.setAutoMove(afterE4, true);
-  const lastWrite = env.opsWriteChar.writes[env.opsWriteChar.writes.length - 1];
-  const decodedPhysicalTarget = decodePlacementFromPacket(new Uint8Array([0, 0, ...lastWrite.slice(2, 34)]));
+  await driver.setAutoMove(afterE4);
+  const lastLog = env.opsWriteChar.writeLog[env.opsWriteChar.writeLog.length - 1];
+  assert.strictEqual(lastLog.mode, 'withoutResponse');
+  assert.strictEqual(lastLog.bytes[34], 0x01);
+  const decodedPhysicalTarget = decodePlacementFromPacket(new Uint8Array([0, 0, ...lastLog.bytes.slice(2, 34)]));
   assert.strictEqual(decodedPhysicalTarget, rotatePlacement180(afterE4));
 
   // Simulate unexpected GATT disconnect
@@ -427,20 +450,20 @@ await test('Debounced physical move detection ignores intermediate lifted states
   await sync.disconnect();
 });
 
-await test('Motion lock (isSyncing) blocks user move detection during auto-move, unlocks on arrival, and falls back on timeout', async () => {
+await test('Sync guards ignore stale pre-sync & transient opponent frames, while detecting real-hardware White & Black human moves without synthetic arrival packets', async () => {
   const env = createMockBluetoothEnvironment('Chessnut Move');
   const driver = new ChessnutMoveDriver({ bluetooth: env.bluetooth, minWriteIntervalMs: 5 });
   const sync = new BoardSyncController({
     driver,
     debounceMs: 30,
-    arrivalSettleMs: 25,
-    syncTimeoutMs: 120,
-    fullResetTimeoutMs: 150
+    arrivalSettleMs: 20,
+    syncTimeoutMs: 140,
+    fullResetTimeoutMs: 180
   });
 
-  let falseMoveCount = 0;
+  const committed = [];
   const mockTrainer = {
-    game: new Chess('rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2'),
+    game: new Chess(),
     currentLine: {
       moves: [
         { san: 'e4', color: 'w' },
@@ -448,45 +471,117 @@ await test('Motion lock (isSyncing) blocks user move detection during auto-move,
         { san: 'Nf3', color: 'w' }
       ]
     },
-    moveIndex: 2,
+    moveIndex: 0,
     isBlackAnimating: false,
-    getPlayerColor: () => 'white',
-    handlePhysicalBoardMove() {
-      falseMoveCount += 1;
+    playerColor: 'white',
+    getPlayerColor() { return this.playerColor; },
+    handlePhysicalBoardMove(from, to, promo) {
+      committed.push({ side: this.playerColor, from, to, promo });
+      this.game.move({ from, to, promotion: promo });
+      this.moveIndex += 1;
     }
   };
   sync.attachTrainer(mockTrainer);
   await driver.connect();
 
-  const targetFen = mockTrainer.game.fen();
-  const targetPlacement = extractPlacement(targetFen);
-
-  // Trigger opponent reply sync
-  await sync.syncToFen(targetFen, { reason: 'opponent-reply' });
+  // 1. WHITE TURN AT LINE START: syncToFen('start') runs, board emits NO post-auto-move start packet,
+  //    user immediately grabs e2 and plays 1. e4 while isSyncing is still true!
+  await sync.syncToFen(mockTrainer.game.fen(), { force: true, reason: 'line-start' });
   assert.strictEqual(sync.isSyncing, true);
 
-  // While robotic pieces are moving, emit a legal-looking intermediate FEN (Nf3) — MUST be ignored!
-  const prematureNf3 = 'rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R';
-  env.fenNotifyChar.emitNotification(buildMockFenPacket(prematureNf3));
-  await sleep(45);
-  assert.strictEqual(falseMoveCount, 0);
-  assert.strictEqual(sync.isSyncing, true);
-
-  // Physical board arrives at targetPlacement -> settles and unlocks isSyncing
-  env.fenNotifyChar.emitNotification(buildMockFenPacket(targetPlacement));
-  await sleep(45);
+  const after1e4 = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR';
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(after1e4));
+  await sleep(55);
+  assert.strictEqual(committed.length, 1);
+  assert.deepStrictEqual(committed[0], { side: 'white', from: 'e2', to: 'e4', promo: 'q' });
   assert.strictEqual(sync.isSyncing, false);
 
-  // Verify safety timeout fallback when physical arrival never arrives
-  await sync.syncToFen('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR', { force: true, reason: 'line-start' });
+  // 2. Opponent plays 1... e5 automatically; transient e6 frame + stale pre-sync 1. e4 frame must NOT trigger moves
+  mockTrainer.game.move('e5');
+  mockTrainer.moveIndex = 2;
+  await sync.syncToFen(mockTrainer.game.fen(), { reason: 'opponent-move' });
   assert.strictEqual(sync.isSyncing, true);
-  await sleep(180);
+
+  // Stale pre-sync frame (after1e4) arrives before robot moves -> ignored
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(after1e4));
+  await sleep(45);
+  assert.strictEqual(committed.length, 1);
+
+  // Transient opponent pawn passing through e6 -> ignored
+  const transientE6 = 'rnbqkbnr/pppp1ppp/4p3/8/4P3/8/PPPP1PPP/RNBQKBNR';
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(transientE6));
+  await sleep(45);
+  assert.strictEqual(committed.length, 1);
+
+  // User plays 2. Nf3 WITHOUT firmware emitting an intermediate 1...e5 arrival packet!
+  const after2Nf3 = 'rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R';
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(after2Nf3));
+  await sleep(55);
+  assert.strictEqual(committed.length, 2);
+  assert.deepStrictEqual(committed[1], { side: 'white', from: 'g1', to: 'f3', promo: 'q' });
+
+  // 3. BLACK REPERTOIRE (e.g. Pirc Defense 1. e4 d6): White plays 1. e4 via setAutoMove,
+  //    firmware emits NO post-auto-move packet, user physically plays 1... d6 as Black!
+  mockTrainer.playerColor = 'black';
+  mockTrainer.game = new Chess();
+  mockTrainer.currentLine = {
+    moves: [
+      { san: 'e4', color: 'w' },
+      { san: 'd6', color: 'b' }
+    ]
+  };
+  mockTrainer.game.move('e4');
+  mockTrainer.moveIndex = 1;
+  await sync.syncToFen(mockTrainer.game.fen(), { force: true, reason: 'opponent-move' });
+  assert.strictEqual(sync.isSyncing, true);
+
+  const after1e4d6 = 'rnbqkbnr/ppp1pppp/3p4/8/4P3/8/PPPP1PPP/RNBQKBNR';
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(after1e4d6));
+  await sleep(55);
+  assert.strictEqual(committed.length, 3);
+  assert.deepStrictEqual(committed[2], { side: 'black', from: 'd7', to: 'd6', promo: 'q' });
   assert.strictEqual(sync.isSyncing, false);
 
   await sync.disconnect();
 });
 
-await test('Wrong physical move flashes red LEDs and automatically sends setAutoMove to return piece', async () => {
+await test('Delta-from-baseline fallback detects legal move with 1 low-battery corner piece & auto-heals 180° orientation', async () => {
+  // 1. Missing a8 rook sensor ('1nbqkbnr/...') still detects 1. e4 cleanly via strict square-delta fallback
+  const startFen = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
+  const baselineMissingA8 = '1nbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR';
+  const afterE4MissingA8 = '1nbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR';
+  const deltaMatched = matchLegalMoveByPlacement(startFen, afterE4MissingA8, 'q', baselineMissingA8);
+  assert.ok(deltaMatched, 'Must detect e4 even if an unrelated corner piece coil is undetected');
+  assert.strictEqual(deltaMatched.san, 'e4');
+
+  // 2. Physical board physically placed 180° rotated without toggling Flip Physical Board auto-heals on first move
+  const env = createMockBluetoothEnvironment('Chessnut Move');
+  const driver = new ChessnutMoveDriver({ bluetooth: env.bluetooth, minWriteIntervalMs: 5 });
+  const sync = new BoardSyncController({ driver, debounceMs: 25 });
+  const autoFlipCommits = [];
+  sync.attachTrainer({
+    game: new Chess(),
+    currentLine: { moves: [{ san: 'e4', color: 'w' }] },
+    moveIndex: 0,
+    isBlackAnimating: false,
+    getPlayerColor: () => 'white',
+    handlePhysicalBoardMove(from, to) {
+      autoFlipCommits.push({ from, to });
+    }
+  });
+  await driver.connect();
+  assert.strictEqual(driver.flipped, false);
+
+  const upsideDownE4 = rotatePlacement180('rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR');
+  env.fenNotifyChar.emitNotification(buildMockFenPacket(upsideDownE4));
+  await sleep(55);
+
+  assert.strictEqual(driver.flipped, true, 'Driver must auto-align flipped=true when all 32 pieces are rotated 180°');
+  assert.deepStrictEqual(autoFlipCommits, [{ from: 'e2', to: 'e4' }]);
+  await sync.disconnect();
+});
+
+await test('Wrong physical move flashes red LEDs and automatically sends Normal-mode setAutoMove (0x01) to return piece', async () => {
   const env = createMockBluetoothEnvironment('Chessnut Move');
   const driver = new ChessnutMoveDriver({ bluetooth: env.bluetooth, minWriteIntervalMs: 5 });
   const sync = new BoardSyncController({
@@ -514,10 +609,10 @@ await test('Wrong physical move flashes red LEDs and automatically sends setAuto
   await sleep(75);
   const newWrites = env.opsWriteChar.writes.slice(writesBefore);
   const hasLedCmd = newWrites.some((w) => w[0] === 0x43 && w[1] === 0x20);
-  const hasAutoRevertCmd = newWrites.some((w) => w[0] === 0x42 && w[1] === 0x21 && w[34] === 0x00);
+  const hasAutoRevertCmd = newWrites.some((w) => w[0] === 0x42 && w[1] === 0x21 && w[34] === 0x01);
 
   assert.ok(hasLedCmd, 'Must transmit 0x43 0x20 RGB LED feedback on wrong physical move');
-  assert.ok(hasAutoRevertCmd, 'Must transmit 0x42 0x21 setAutoMove revert command to return misplaced piece');
+  assert.ok(hasAutoRevertCmd, 'Must transmit 0x42 0x21 Normal-mode (0x01) setAutoMove revert command to return misplaced piece');
 
   await sync.disconnect();
 });

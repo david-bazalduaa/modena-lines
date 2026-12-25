@@ -16,6 +16,7 @@ export const CHESSNUT_BLE = Object.freeze({
   OPS_NOTIFY_CHAR_UUID: '1b7e8273-2877-41c3-b46e-cf057c562023',
 
   ENABLE_REALTIME_CMD: Object.freeze([0x21, 0x01, 0x00]),
+  REALTIME_ACK_HEADER: 0x23,
   CLASSIC_BATTERY_CMD: Object.freeze([0x29, 0x01, 0x00]),
   MOVE_BATTERY_CMD: Object.freeze([0x41, 0x01, 0x0C]),
   MOVE_PIECE_STATUS_CMD: Object.freeze([0x41, 0x01, 0x0B]),
@@ -236,11 +237,13 @@ export function encodePlacementToBytes(fen) {
 /**
  * Builds the 35-byte Chessnut Move `setAutoMove` command:
  * `[0x42, 0x21, ...32 placement bytes..., force ? 0x00 : 0x01]`.
+ * `force = false` (`0x01`, Normal mode) stops auto-move cleanly when a user touches a piece.
+ * `force = true` (`0x00`, Force mode) continues toward target despite user interaction.
  * @param {string} fen
- * @param {boolean} [force=true]
+ * @param {boolean} [force=false]
  * @returns {Uint8Array}
  */
-export function buildMoveAutoMoveCommand(fen, force = true) {
+export function buildMoveAutoMoveCommand(fen, force = false) {
   const payload = encodePlacementToBytes(fen);
   const cmd = new Uint8Array(35);
   cmd[0] = 0x42;
@@ -394,6 +397,8 @@ export class ChessnutMoveDriver {
     this.state = 'disconnected'; // 'disconnected' | 'connecting' | 'connected'
     this.flipped = false;
     this.lastPlacement = null;
+    this.fenPacketCount = 0;
+    this.realtimeAckReceived = false;
     this.battery = null; // { percentage, isCharging }
 
     this._fenNotifyChar = null;
@@ -537,16 +542,14 @@ export class ChessnutMoveDriver {
       const server = await device.gatt.connect();
       this.server = server;
 
-      const [fenService, opsService] = await Promise.all([
-        server.getPrimaryService(CHESSNUT_BLE.FEN_SERVICE_UUID),
-        server.getPrimaryService(CHESSNUT_BLE.OPS_SERVICE_UUID)
-      ]);
+      // Discover GATT services and characteristics sequentially (prevents Web Bluetooth
+      // "GATT operation already in progress" race conditions on macOS/Windows/iOS stacks)
+      const fenService = await server.getPrimaryService(CHESSNUT_BLE.FEN_SERVICE_UUID);
+      const fenNotifyChar = await fenService.getCharacteristic(CHESSNUT_BLE.FEN_NOTIFY_CHAR_UUID);
 
-      const [fenNotifyChar, opsWriteChar, opsNotifyChar] = await Promise.all([
-        fenService.getCharacteristic(CHESSNUT_BLE.FEN_NOTIFY_CHAR_UUID),
-        opsService.getCharacteristic(CHESSNUT_BLE.OPS_WRITE_CHAR_UUID),
-        opsService.getCharacteristic(CHESSNUT_BLE.OPS_NOTIFY_CHAR_UUID)
-      ]);
+      const opsService = await server.getPrimaryService(CHESSNUT_BLE.OPS_SERVICE_UUID);
+      const opsWriteChar = await opsService.getCharacteristic(CHESSNUT_BLE.OPS_WRITE_CHAR_UUID);
+      const opsNotifyChar = await opsService.getCharacteristic(CHESSNUT_BLE.OPS_NOTIFY_CHAR_UUID);
 
       this._fenNotifyChar = fenNotifyChar;
       this._opsWriteChar = opsWriteChar;
@@ -555,13 +558,15 @@ export class ChessnutMoveDriver {
       fenNotifyChar.addEventListener('characteristicvaluechanged', this._boundOnFenValue);
       opsNotifyChar.addEventListener('characteristicvaluechanged', this._boundOnOpsValue);
 
+      // Protocol-required startup order (verified in chessnut-move-rs):
+      // 1. Subscribe to real-time position notifications (1b7e8262)
+      // 2. Write [0x21, 0x01, 0x00] WITH GATT response to enable real-time updates
+      // 3. Subscribe to command response notifications (1b7e8273)
       await fenNotifyChar.startNotifications();
-      await opsNotifyChar.startNotifications();
-
       this._setState('connected');
 
-      // Enable real-time FEN stream
       await this.enableRealtimeReporting();
+      await opsNotifyChar.startNotifications();
 
       // Request initial battery status non-blockingly and poll every 60s
       this.requestBatteryStatus().catch(() => {});
@@ -599,19 +604,21 @@ export class ChessnutMoveDriver {
   }
 
   /**
-   * Sends `[0x21, 0x01, 0x00]` to enable real-time FEN reporting.
+   * Sends `[0x21, 0x01, 0x00]` using GATT Write-With-Response to enable real-time FEN reporting.
    */
   async enableRealtimeReporting() {
-    return this._enqueueWrite(new Uint8Array(CHESSNUT_BLE.ENABLE_REALTIME_CMD));
+    return this._enqueueWrite(new Uint8Array(CHESSNUT_BLE.ENABLE_REALTIME_CMD), { withResponse: true });
   }
 
   /**
    * Commands the Chessnut Move's robotic pieces to form `fen`.
    * Accounts for `this.flipped` when rotated 180 degrees.
+   * Defaults to `force = false` (`0x01`, `AutoMoveMode::Normal`) so user piece movement
+   * immediately stops auto-move and resumes real-time position notifications.
    * @param {string} fen - Target FEN string (full or placement-only)
-   * @param {boolean} [force=true] - Verified protocol flag (`true` -> `0x00`, `false` -> `0x01`)
+   * @param {boolean} [force=false] - Verified protocol flag (`true` -> `0x00` Force, `false` -> `0x01` Normal)
    */
-  async setAutoMove(fen, force = true) {
+  async setAutoMove(fen, force = false) {
     if (!this.isConnected()) {
       throw new Error('Chessnut board is not connected.');
     }
@@ -621,7 +628,7 @@ export class ChessnutMoveDriver {
     const logicalPlacement = extractPlacement(fen);
     const physicalPlacement = this.flipped ? rotatePlacement180(logicalPlacement) : logicalPlacement;
     const cmd = buildMoveAutoMoveCommand(physicalPlacement, force);
-    await this._enqueueWrite(cmd);
+    await this._enqueueWrite(cmd, { withResponse: false });
     return true;
   }
 
@@ -633,7 +640,7 @@ export class ChessnutMoveDriver {
       return false;
     }
     const cmd = buildMoveStopAutoMoveCommand();
-    await this._enqueueWrite(cmd);
+    await this._enqueueWrite(cmd, { withResponse: false });
     return true;
   }
 
@@ -658,7 +665,7 @@ export class ChessnutMoveDriver {
       ? buildMoveLedCommand(matrix)
       : buildClassicLedCommand(matrix);
 
-    await this._enqueueWrite(cmd);
+    await this._enqueueWrite(cmd, { withResponse: false });
     return true;
   }
 
@@ -670,28 +677,63 @@ export class ChessnutMoveDriver {
   }
 
   /**
-   * Queries current board battery status (`0x41 0x01 0x0C` on Move, `0x29 0x01 0x00` on Classic).
+   * Queries current board battery status (`0x41 0x01 0x0C` on Move, `0x29 0x01 0x00` on Classic)
+   * using GATT Write-With-Response.
    */
   async requestBatteryStatus() {
     if (!this.isConnected()) return null;
     const cmd = this.isMoveProfile()
       ? new Uint8Array(CHESSNUT_BLE.MOVE_BATTERY_CMD)
       : new Uint8Array(CHESSNUT_BLE.CLASSIC_BATTERY_CMD);
-    await this._enqueueWrite(cmd);
+    await this._enqueueWrite(cmd, { withResponse: true });
     return this.battery;
   }
 
   /**
-   * Queries 34-piece battery & coordinate status on Chessnut Move (`0x41 0x01 0x0B`).
+   * Queries 34-piece battery & coordinate status on Chessnut Move (`0x41 0x01 0x0B`)
+   * using GATT Write-With-Response.
    */
   async requestPieceStatus() {
     if (!this.isConnected() || !this.isMoveProfile()) return false;
-    await this._enqueueWrite(new Uint8Array(CHESSNUT_BLE.MOVE_PIECE_STATUS_CMD));
+    await this._enqueueWrite(new Uint8Array(CHESSNUT_BLE.MOVE_PIECE_STATUS_CMD), { withResponse: true });
     return true;
   }
 
-  _enqueueWrite(bytes) {
+  async _performCharacteristicWrite(ch, payload, withResponse = false) {
+    const props = ch.properties || {};
+    if (withResponse) {
+      if (typeof ch.writeValueWithResponse === 'function' && props.write !== false) {
+        await ch.writeValueWithResponse(payload);
+        return;
+      }
+      if (typeof ch.writeValue === 'function') {
+        await ch.writeValue(payload);
+        return;
+      }
+      if (typeof ch.writeValueWithoutResponse === 'function') {
+        await ch.writeValueWithoutResponse(payload);
+        return;
+      }
+    } else {
+      if (props.writeWithoutResponse && typeof ch.writeValueWithoutResponse === 'function') {
+        await ch.writeValueWithoutResponse(payload);
+        return;
+      }
+      if (typeof ch.writeValueWithResponse === 'function') {
+        await ch.writeValueWithResponse(payload);
+        return;
+      }
+      if (typeof ch.writeValue === 'function') {
+        await ch.writeValue(payload);
+        return;
+      }
+    }
+    throw new Error('BLE characteristic does not expose a supported write method.');
+  }
+
+  _enqueueWrite(bytes, options = {}) {
     const payload = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
+    const withResponse = Boolean(options.withResponse);
     const run = async () => {
       if (!this.isConnected() || !this._opsWriteChar) {
         throw new Error('Cannot write BLE command while disconnected.');
@@ -705,15 +747,7 @@ export class ChessnutMoveDriver {
         throw new Error('BLE disconnected before command write completed.');
       }
       this._lastWriteTimestamp = Date.now();
-      const ch = this._opsWriteChar;
-      const props = ch.properties || {};
-      if (props.writeWithoutResponse && typeof ch.writeValueWithoutResponse === 'function') {
-        await ch.writeValueWithoutResponse(payload);
-      } else if (typeof ch.writeValueWithResponse === 'function') {
-        await ch.writeValueWithResponse(payload);
-      } else {
-        await ch.writeValue(payload);
-      }
+      await this._performCharacteristicWrite(this._opsWriteChar, payload, withResponse);
     };
 
     const task = this._writeChain.then(run, run);
@@ -722,28 +756,57 @@ export class ChessnutMoveDriver {
     return task;
   }
 
-  _handleFenCharacteristicChanged(event) {
-    const dv = event?.target?.value;
-    if (!dv) return;
-    const bytes = new Uint8Array(dv.buffer, dv.byteOffset, dv.byteLength);
+  _ingestPlacementPacket(bytes) {
     try {
       const rawPlacement = decodePlacementFromPacket(bytes);
       const logicalPlacement = this.flipped ? rotatePlacement180(rawPlacement) : rawPlacement;
+      const isFirstPacket = this.fenPacketCount === 0;
+      this.fenPacketCount += 1;
       this.lastPlacement = logicalPlacement;
       this._emit('fen', {
         placement: logicalPlacement,
         rawPlacement,
         rawBytes: bytes
       });
+      if (isFirstPacket) {
+        this._emit('state', {
+          state: this.state,
+          deviceName: this.device ? (this.device.name || 'Chessnut Board') : null,
+          profile: this.profile,
+          flipped: this.flipped,
+          battery: this.battery,
+          fenPacketCount: this.fenPacketCount
+        });
+      }
     } catch (err) {
-      // Ignore malformed/truncated BLE packets (matching EasyLinkSwiftSDK behavior)
+      console.warn('[ChessnutMoveDriver] Ignored malformed FEN packet:', err?.message || err);
     }
+  }
+
+  _handleFenCharacteristicChanged(event) {
+    const dv = event?.target?.value;
+    if (!dv) return;
+    const bytes = new Uint8Array(dv.buffer, dv.byteOffset, dv.byteLength);
+    this._ingestPlacementPacket(bytes);
   }
 
   _handleOpsCharacteristicChanged(event) {
     const dv = event?.target?.value;
     if (!dv) return;
     const bytes = new Uint8Array(dv.buffer, dv.byteOffset, dv.byteLength);
+
+    // Undocumented [0x23, 0x01, 0x00] acknowledgement for enable_realtime_updates
+    if (bytes.length >= 1 && bytes[0] === CHESSNUT_BLE.REALTIME_ACK_HEADER) {
+      this.realtimeAckReceived = true;
+      this._emit('response', { bytes, realtimeAck: true, battery: null, pieceStatus: null });
+      return;
+    }
+
+    // Fallback: some firmware revisions can emit 0x01 placement frames on 1b7e8273
+    if (bytes.length >= 34 && bytes[0] === 0x01) {
+      this._ingestPlacementPacket(bytes);
+      return;
+    }
 
     const battery = parseBatteryResponse(this.profile, bytes);
     if (battery) {
@@ -754,7 +817,8 @@ export class ChessnutMoveDriver {
         deviceName: this.device ? (this.device.name || 'Chessnut Board') : null,
         profile: this.profile,
         flipped: this.flipped,
-        battery: this.battery
+        battery: this.battery,
+        fenPacketCount: this.fenPacketCount
       });
     }
 
@@ -809,6 +873,8 @@ export class ChessnutMoveDriver {
     this._cleanupDeviceListeners();
     this.server = null;
     this.lastPlacement = null;
+    this.fenPacketCount = 0;
+    this.realtimeAckReceived = false;
     this.battery = null;
   }
 }

@@ -43,9 +43,11 @@ All UUIDs are lowercase 128-bit GATT identifiers shared across Chessnut Move and
 | **Ops Notify** | Command Response Characteristic | `1b7e8273-2877-41c3-b46e-cf057c562023` | `Notify` / `Read` |
 | **File Service** *(optional)* | OTB Storage Service / Notify | `1b7e8281-2877-41c3-b46e-cf057c562023` / `1b7e8283-...` | `Notify` (not required for live play) |
 
-### Transport Write Pacing & Serialization
+### Transport Write Pacing, GATT Write Types & Serialization
 - Serialize all outgoing command writes through a FIFO queue with a **200 ms minimum interval** (`minimumWriteInterval = 0.2s` in `CoreBluetoothEasyLinkTransport.swift`) so back-to-back commands (e.g., LED flash followed by `setAutoMove`) are never dropped by the board's BLE controller.
-- Prefer `writeValueWithoutResponse` if `characteristic.properties.writeWithoutResponse` is `true`; otherwise use `writeValueWithResponse` (falling back to `writeValue`).
+- **Per-Command GATT Write Types** (verified against `chessnutech/chess_move_api` / `chessnut-move-rs`):
+  - **Session Control & Status Queries (`[0x21, 0x01, 0x00]`, `[0x41, 0x01, 0x0C]`, `[0x41, 0x01, 0x0B]`, `[0x29, 0x01, 0x00]`)**: Use **GATT Write With Response** (`writeValueWithResponse`). Sending `[0x21, 0x01, 0x00]` with response enables real-time position streaming and emits an acknowledgement `[0x23, 0x01, 0x00]` on `1b7e8273-...`.
+  - **Streaming Motion & LED Commands (`[0x42, 0x21, ...]` and `[0x43, 0x20, ...]`)**: Use **GATT Write Without Response** (`writeValueWithoutResponse` when supported by characteristic properties, falling back to `writeValueWithResponse`).
 
 ---
 
@@ -114,22 +116,23 @@ When the user physically rotates the board 180 degrees (`flipped = true`), squar
 
 ## 5. Robotic Movement Commands (Chessnut Move Only)
 
-### `setAutoMove(fen, force = true)`
+### `setAutoMove(fen, force = false)`
 Commands the Chessnut Move's self-moving pieces to transition to the target placement FEN.
-- Characteristic: **Ops Write** (`1b7e8272-...`)
+- Characteristic: **Ops Write** (`1b7e8272-...`, `WriteWithoutResponse`)
 - Total length: **35 bytes**
 - Byte structure:
   ```text
   Byte [0]     : 0x42
   Byte [1]     : 0x21 (33-byte payload length)
   Bytes [2..33]: 32-byte encoded board placement (encodePlacement(fen))
-  Byte [34]    : forceFlag -> 0x00 when force === true, 0x01 when force === false
+  Byte [34]    : modeFlag -> 0x00 = Force (continues despite user piece touch)
+                             0x01 = Normal (stops automatic movement if user moves a piece)
   ```
-  > **Critical Verified Detail (`EasyLinkCodec.swift:132`, `EasyLinkCodecTests.swift:56-64`):** `force: true` encodes the trailing byte as **`0x00`**, whereas `force: false` encodes it as **`0x01`**.
+  > **Critical Verified Detail (`EasyLinkCodec.swift:132`, `chessnut-move-rs/src/protocol/command.rs:80-106`):** `force: true` encodes `0x00` (`AutoMoveMode::Force`), whereas `force: false` encodes `0x01` (`AutoMoveMode::Normal`). Interactive gameplay should default to `Normal` (`0x01`) so the firmware immediately yields and resumes sensor notifications when the user picks up a piece.
 
 ### `stopAutoMove()`
 Immediately halts all active robotic piece motion on the board.
-- Characteristic: **Ops Write** (`1b7e8272-...`)
+- Characteristic: **Ops Write** (`1b7e8272-...`, `WriteWithoutResponse`)
 - Total length: **35 bytes**
 - Byte structure:
   ```text
@@ -138,10 +141,8 @@ Immediately halts all active robotic piece motion on the board.
   Bytes [2..34]: 33 zero bytes (0x00 * 33)
   ```
 
-### Auto-Move Completion Detection
-`EasyLinkSwiftSDK` does not block on an opcode-correlated completion packet in `ResponseRouter` for `0x42`. Instead, while robotic pieces travel across the surface, the board streams real-time FEN notifications on `1b7e8262-...`. Physical motion completion is established when:
-1. Incoming decoded placement FEN on `1b7e8262-...` matches the target placement FEN (stabilized for ~250 ms so a piece sliding across a square does not prematurely unlock), **or**
-2. A safety timeout expires (e.g., 8–12 seconds depending on distance/reset) or `stopAutoMove()` / disconnect is invoked, guaranteeing the UI motion lock (`isSyncing`) can never deadlock.
+### Position Notifications During & After Auto-Move
+Per `chessnut-move-rs` (`event.rs:53-55`, `command.rs:136-138`), real-time `1b7e8262-...` position notifications are **suppressed by the board firmware while an automatic movement is actively occurring**, and only fire when square occupancy changes outside active auto-move. In particular, once an auto-move finishes (or if the physical pieces were already at the target FEN), the board may not emit a redundant post-move notification until the human player physically lifts a piece for their turn. Consequently, the host controller must never drop human move notifications waiting indefinitely for a synthetic post-auto-move arrival packet.
 
 ---
 

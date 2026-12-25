@@ -195,7 +195,8 @@ class BluetoothModalController {
       $('#bt-device-name').text(status.deviceName || 'Chessnut Move');
     } else if (visualState === 'connected') {
       $('#bt-status-title').text('Connected');
-      $('#bt-device-name').text(status.deviceName || 'Chessnut Move');
+      const sensorTag = status.fenPacketCount > 0 ? ' · Live Sensors' : '';
+      $('#bt-device-name').text(`${status.deviceName || 'Chessnut Move'}${sensorTag}`);
     } else if (visualState === 'connecting') {
       $('#bt-status-title').text('Connecting...');
       $('#bt-device-name').text('Awaiting Bluetooth handshake');
